@@ -11606,6 +11606,426 @@
           "Oui. Les créatures volantes font partie de la collection."
         ]
       ]
+    },
+    "snowtrail-legends": {
+      "category": "Course de luge sans fin",
+      "summary": "Dirigez votre luge dans une forêt enneigée. Sautez par-dessus les troncs et ramassez des objets pour débloquer d’autres luges.",
+      "aboutTitle": "Faufilez-vous entre les arbres et les obstacles",
+      "about": [
+        "Le parcours forestier change à chaque fois. Cherchez en descente les espaces entre les arbres. Tournez assez tôt pour avoir suffisamment de temps pour passer à travers les brèches.",
+        "Des bûches roulent et des boules de neige peuvent croiser votre chemin. Contournez un obstacle en mouvement si vous voyez un autre chemin dégagé. Si vous sautez par-dessus une bûche, assurez-vous qu'il n'y a pas d'arbres là où vous atterrirez.",
+        "Collectez des objets pour débloquer des traîneaux dans la boutique. Les traîneaux se manient et sautent différemment. Essayez une nouvelle luge plusieurs fois avant de tenter de battre votre record de distance."
+      ],
+      "steps": [
+        [
+          "Dirigez la luge",
+          "Utilisez les touches fléchées gauche et droite pour vous déplacer entre les arbres."
+        ],
+        [
+          "Sautez par-dessus un tronc",
+          "Appuyez sur la flèche vers le haut lorsque vous êtes suffisamment proche."
+        ],
+        [
+          "Repérez le point de réception",
+          "Vérifiez les arbres au-delà de la bûche avant de sauter."
+        ],
+        [
+          "Ramassez les objets en sécurité",
+          "Récupérez-les lorsque la voie à suivre est claire. Débloquez des traîneaux dans la boutique."
+        ]
+      ],
+      "faq": [
+        [
+          "Le cap change-t-il ?",
+          "Oui. Vous pouvez rencontrer différents obstacles à chaque tentative."
+        ],
+        [
+          "A quoi servent les articles ?",
+          "Ils vous permettent de débloquer de nouveaux traîneaux."
+        ],
+        [
+          "Quand dois-je diriger au lieu de sauter ?",
+          "Dirigez-vous lorsque vous voyez un chemin dégagé pour contourner l’obstacle."
+        ]
+      ]
+    },
+    "loot-and-scoot": {
+      "category": "Jeu de plateforme à travers les étages",
+      "summary": "Faites descendre le voleur d’étage en étage. Ramassez des pièces en évitant les gardes et les lasers.",
+      "aboutTitle": "Repérez la pièce du dessous avant de tomber",
+      "about": [
+        "Faites glisser le voleur pour changer l'endroit où tombe le personnage. Regardez dans la pièce du dessous avant d’aller chercher une pièce. Un garde ou un laser attend peut-être en dessous.",
+        "Si vous atterrissez sur une baignoire, vous pouvez traverser plusieurs étages à la fois. Vérifiez les pièces situées sous la baignoire afin de pouvoir vous déplacer en toute sécurité après avoir traversé les étages.",
+        "La disposition des salles change à chaque partie. Les rayons qui rétrécissent rendent le personnage plus petit et rendent plus difficile la destruction des planchers. Adaptez votre itinéraire au fur et à mesure que vous voyez chaque pièce."
+      ],
+      "steps": [
+        [
+          "Dirigez la chute",
+          "Maintenez le bouton de la souris enfoncé et faites glisser le personnage vers une zone sûre."
+        ],
+        [
+          "Inspectez la pièce du dessous",
+          "Vérifiez où se trouvent les gardes et les lasers."
+        ],
+        [
+          "Atterrissez sur une baignoire",
+          "Essayez ceci s'il y a un chemin sûr en dessous."
+        ],
+        [
+          "Laissez les pièces près des pièges",
+          "Choisissez un autre chemin si un piège se trouve directement sous une pièce de monnaie."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je casser plusieurs étages à la fois ?",
+          "Atterrir sur une baignoire peut vous permettre de casser plusieurs étages en une seule chute."
+        ],
+        [
+          "Que fait un rayon qui rétrécit ?",
+          "Cela rétrécit le personnage, qui a alors plus de mal à briser les sols."
+        ],
+        [
+          "Les chambres sont-elles toujours les mêmes ?",
+          "Non. Faites attention à la pièce en dessous chaque fois qu’elle apparaît."
+        ]
+      ]
+    },
+    "ball-orbit": {
+      "category": "Jeu de tir et de rebond",
+      "summary": "Lancez une balle et faites-la rebondir le plus loin possible. Dépensez vos pièces pour améliorer vos tirs.",
+      "aboutTitle": "Gagnez de la distance dès le premier rebond",
+      "about": [
+        "Maintenez le bouton de la souris enfoncé pour régler la puissance du tir. Relâchez le bouton pour envoyer la balle voler. Regardez le premier rebond pour voir où la balle atterrit.",
+        "Les rampes, les tremplins et les accélérateurs peuvent aider à maintenir la balle en mouvement. Les balles lancées avec la même puissance peuvent parcourir des distances différentes selon ce qu'elles frappent.",
+        "Gagnez des pièces en lançant la balle plus loin. Utilisez-les pour améliorer la puissance, la glisse ou le rebond. Si vos tirs sont courts dès le départ, commencez par une amélioration de puissance."
+      ],
+      "steps": [
+        [
+          "Réglez la puissance",
+          "Maintenez le bouton de la souris enfoncé et regardez l'indicateur d'alimentation."
+        ],
+        [
+          "Lancez la balle",
+          "Relâchez le bouton lorsque l'indicateur atteint la puissance souhaitée."
+        ],
+        [
+          "Observez le premier rebond",
+          "Voyez si la balle rebondit à nouveau ou ralentit."
+        ],
+        [
+          "Achetez une amélioration",
+          "Améliorez la partie de la tentative qui limite le plus souvent votre distance."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment envoyer le ballon voler ?",
+          "Maintenez le bouton de la souris enfoncé pour régler la puissance. Relâchez-le pour lancer la balle."
+        ],
+        [
+          "Qu'est-ce qui peut aider la balle à voyager plus loin ?",
+          "Les tapis de rebond, les rampes et les accélérateurs peuvent prolonger son voyage."
+        ],
+        [
+          "Que puis-je acheter avec des pièces ?",
+          "Vous pouvez améliorer la puissance, la glisse ou le rebond."
+        ]
+      ]
+    },
+    "mayhem-drive": {
+      "category": "Cascades en monde ouvert",
+      "summary": "Explorez une carte en 3D avec des rampes et des loopings. Collectez des pièces pour débloquer d’autres véhicules.",
+      "aboutTitle": "Prenez de l’élan avant la rampe",
+      "about": [
+        "Commencez par un tronçon droit pour découvrir comment votre véhicule accélère. Approchez-vous d'une rampe depuis le centre pour pouvoir prédire où vous atterrirez.",
+        "Recherchez sur la carte des pièces, des sauts et des événements. Si un événement apparaît alors que vous êtes dans les airs, terminez votre saut et reprenez le contrôle avant de changer de cap.",
+        "Essayez la même rampe avec un nouveau véhicule pour comparer la maniabilité et la réception. Commencez par un passage dégagé avant d’essayer une rampe étroite."
+      ],
+      "steps": [
+        [
+          "Conduisez et braquez",
+          "Utilisez WASD ou les touches fléchées. W ou Up avance. S ou Down s'inverse."
+        ],
+        [
+          "Alignez le véhicule avec la rampe",
+          "Visez le milieu de la rampe avant d’accélérer."
+        ],
+        [
+          "Vérifiez la zone de réception",
+          "Cherchez une zone d'atterrissage dégagée au-delà de la rampe."
+        ],
+        [
+          "Débloquez d’autres véhicules",
+          "Collectez des pièces et essayez d'obtenir des scores de cascades plus élevés."
+        ]
+      ],
+      "faq": [
+        [
+          "Dois-je suivre une piste ?",
+          "Vous pouvez explorer librement et rejoindre des événements sur la carte."
+        ],
+        [
+          "Comment puis-je inverser ?",
+          "Maintenez S ou la flèche vers le bas."
+        ],
+        [
+          "Pourquoi essayer la même rampe avec un véhicule différent ?",
+          "Une rampe familière vous aide à comparer la direction, la vitesse et l'atterrissage."
+        ]
+      ]
+    },
+    "arcade-volley": {
+      "category": "Volley-ball à deux contre deux",
+      "summary": "Disputez des matchs rapides à deux contre deux. Placez-vous sous le ballon et trouvez le bon moment pour sauter et attaquer.",
+      "aboutTitle": "Placez-vous sous le ballon avant de sauter",
+      "about": [
+        "Vous contrôlez une équipe de deux joueurs. Lorsque le ballon traverse le filet, avancez vers l’endroit où il atterrira. Sautez trop tôt et vous risquez d'atterrir avant d'atteindre le ballon.",
+        "Votre équipe peut toucher le ballon jusqu'à trois fois. Utilisez la première touche pour contrôler un ballon difficile. Lorsque vous êtes prêt à attaquer, sautez et appuyez à nouveau sur la touche de saut en l'air.",
+        "La première équipe à 15 points gagne. Entraînez-vous à renvoyer les ballons qui atterrissent profondément dans votre terrain. Jouez des matchs réguliers pour travailler votre timing avant de tenter le tournoi."
+      ],
+      "steps": [
+        [
+          "Déplacez-vous vers le ballon",
+          "Appuyez sur A ou D, ou utilisez les touches fléchées gauche et droite."
+        ],
+        [
+          "Sautez pour atteindre le ballon",
+          "Appuyez sur W ou sur la flèche vers le haut une fois que vous êtes suffisamment proche."
+        ],
+        [
+          "Attaquez en l’air",
+          "Appuyez à nouveau sur W ou sur la flèche vers le haut pendant que vous êtes dans les airs."
+        ],
+        [
+          "Contrôlez les ballons difficiles",
+          "Utilisez une touche pour le configurer avant de l'envoyer sur le net."
+        ]
+      ],
+      "faq": [
+        [
+          "Combien de fois mon équipe peut-elle toucher le ballon ?",
+          "Jusqu'à trois fois avant que le ballon ne traverse le filet."
+        ],
+        [
+          "De combien de points dois-je gagner ?",
+          "La première équipe à atteindre 15 points gagne."
+        ],
+        [
+          "Quelle clé dois-je utiliser pour attaquer ?",
+          "Appuyez à nouveau sur la touche de saut pendant que vous êtes dans les airs."
+        ]
+      ]
+    },
+    "god-simulator": {
+      "category": "Stratégie et évolution des croyances",
+      "summary": "Choisissez une croyance, développez ses enseignements et adaptez-vous aux événements au fil des époques.",
+      "aboutTitle": "Adaptez votre croyance aux changements d’époque",
+      "about": [
+        "Commencez par choisir le type de foi que vous souhaitez développer. Le monothéisme et le chamanisme en sont des exemples. Lisez les traits de chaque type avant de vous décider.",
+        "Développez des enseignements et des caractéristiques à mesure que votre foi grandit. Utilisez des missionnaires ou des temples lorsque vous avez besoin d’étendre votre influence. Décidez si vous souhaitez atteindre de nouvelles régions ou renforcer vos communautés existantes.",
+        "De nouveaux événements et oppositions peuvent apparaître à chaque époque. Lorsque la croissance ralentit, lisez les événements récents. Un nouveau trait ou un miracle peut vous aider à réagir."
+      ],
+      "steps": [
+        [
+          "Choisissez une croyance",
+          "Cliquez sur un type et lisez ses traits de départ."
+        ],
+        [
+          "Développez ses enseignements",
+          "Choisissez des croyances qui correspondent à la direction que vous souhaitez prendre."
+        ],
+        [
+          "Étendez votre influence",
+          "Utilisez des options telles que les missionnaires et les temples."
+        ],
+        [
+          "Réagissez aux événements",
+          "Lisez l'événement et décidez si un trait ou un miracle pourrait aider."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu’est-ce que le type de foi change ?",
+          "Cela détermine les traits de départ de votre foi."
+        ],
+        [
+          "Comment faire des choix ?",
+          "Utilisez la souris pour interagir avec la carte et les menus."
+        ],
+        [
+          "Et si ma foi grandissait plus lentement ?",
+          "Lisez les événements récents pour connaître les nouvelles oppositions et les développements."
+        ]
+      ]
+    },
+    "block-blast-3d": {
+      "category": "Puzzle de blocs en 3D",
+      "summary": "Faites pivoter le plateau, placez vos blocs et complétez des lignes ou des colonnes pour libérer des cases.",
+      "aboutTitle": "Examinez les trois blocs avant de poser le premier",
+      "about": [
+        "Vous recevez trois formes à placer sur une grille. Trouvez les cases vides qui correspondent à la plus grande forme. Évitez d'utiliser ces cases pour une forme plus petite si elle s'adapte ailleurs.",
+        "Une ligne ou une colonne complète disparaît. Une pièce peut effacer à la fois une ligne et une colonne si elle remplit les cases manquantes des deux lignes.",
+        "Essayez de laisser des groupes de cases vides ensemble. Les cases isolés dispersés peuvent être trop petits pour la série suivante. Regardez où les espaces resteront après la disparition de la ligne suivante."
+      ],
+      "steps": [
+        [
+          "Examinez les trois formes",
+          "Recherchez la forme qui s’adapte au moins d’endroits."
+        ],
+        [
+          "Faites pivoter le plateau",
+          "Maintenez le bouton de la souris enfoncé et faites glisser le plateau pour voir un autre angle."
+        ],
+        [
+          "Placez un bloc sur la grille",
+          "Faites-le glisser vers un groupe de cases vides de même forme."
+        ],
+        [
+          "Complétez une ligne ou une colonne",
+          "Remplissez chaque carré de la ligne ou de la colonne pour effacer la ligne."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment effacer une ligne ?",
+          "Remplissez chaque carré d'une ligne ou d'une colonne."
+        ],
+        [
+          "À quoi sert le fait de faire glisser le plateau ?",
+          "Cela change votre angle de vue."
+        ],
+        [
+          "Quand dois-je utiliser le plus petit bloc ?",
+          "Utilisez-le pour un petit espace si les blocs plus gros ont déjà de bons emplacements."
+        ]
+      ]
+    },
+    "kitten-defense": {
+      "category": "Défense du chaton",
+      "summary": "Aidez un chaton à repousser les poissons en augmentant les dégâts, la cadence de tir ou le nombre de projectiles.",
+      "aboutTitle": "Adaptez vos tirs aux poissons qui s’approchent",
+      "about": [
+        "Le chaton tire automatiquement à l'approche des groupes de poissons. Regardez quel poisson s'approche du chaton. Certains peuvent se déplacer plus rapidement et d’autres peuvent subir plus de coups.",
+        "Après avoir vaincu suffisamment de poissons, vous pouvez choisir une amélioration. Plus de projectiles peuvent être utiles lorsque plusieurs poissons s'approchent ensemble. Des dégâts plus élevés peuvent aider contre un poisson qui peut encaisser de nombreux coups.",
+        "Observez le groupe suivant après avoir choisi une amélioration. Si un cadence de tir plus élevée arrête le poissons rapides mais que des poissons plus coriaces se rapprochent encore, essayez ensuite d'augmenter les dégâts."
+      ],
+      "steps": [
+        [
+          "Observez les tirs du chaton",
+          "Recherchez les poissons qui atteignent la zone proche du chaton."
+        ],
+        [
+          "Choisissez une amélioration",
+          "Cliquez sur une option lorsque le panneau de amélioration s'ouvre."
+        ],
+        [
+          "Adaptez votre choix aux poissons",
+          "Utilisez plus de projectiles pour les groupes ou plus de dégâts pour les poissons qui subissent de nombreux coups."
+        ],
+        [
+          "Vérifiez le résultat",
+          "Observez quels poissons atteignent encore le chaton après la amélioration."
+        ]
+      ],
+      "faq": [
+        [
+          "Dois-je cliquer pour tirer ?",
+          "Le chaton tire automatiquement. Cliquez pour choisir les mises à niveau."
+        ],
+        [
+          "Quand puis-je choisir une amélioration ?",
+          "Le panneau de amélioration s'ouvre une fois que vous avez vaincu suffisamment de poissons."
+        ],
+        [
+          "Tirer plus vite est-il toujours utile ?",
+          "Cela aide lorsque les poissons s’approchent rapidement. Des dégâts plus élevés peuvent être plus utiles contre les poissons qui subissent de nombreux coups."
+        ]
+      ]
+    },
+    "merge-brainrot": {
+      "category": "Puzzle de fusion",
+      "summary": "Faites tomber des créatures dans un bac. Fusionnez les paires identiques pour libérer de la place avant que le bac ne déborde.",
+      "aboutTitle": "Rapprochez les créatures identiques",
+      "about": [
+        "Déposez les créatures dans le bac une par une. Lorsque deux créatures identiques se touchent, elles deviennent une créature plus grande. Essayez de déposer chaque créature au-dessus d'une autre du même type.",
+        "Une créature nouvellement formée peut rouler et toucher une autre créature du même genre. Observez dans quelle direction la créature roule. Une grande créature peut bloquer l'accès aux plus petites créatures situées en dessous.",
+        "Lorsque le bac est bondé, vérifiez s'il y a de la place sur les côtés. Si vous ne voyez aucune créature identique, déposez la nouvelle dans un espace bas que vous pouvez toujours atteindre par le haut."
+      ],
+      "steps": [
+        [
+          "Repérez une créature identique",
+          "Cherchez dans le bac un autre du même genre."
+        ],
+        [
+          "Faites tomber la suivante",
+          "Cliquez à un endroit où les deux créatures sont susceptibles de se toucher."
+        ],
+        [
+          "Attendez que les créatures s’immobilisent",
+          "Vérifiez où ils s’installent avant d’en laisser tomber un autre."
+        ],
+        [
+          "Gardez de la place en haut",
+          "Utilisez les espaces inférieurs pour les créatures que vous ne pouvez pas encore combiner."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je combiner deux créatures différentes ?",
+          "Seules les créatures du même genre se combinent."
+        ],
+        [
+          "Comment une goutte peut-elle provoquer deux combinaisons ?",
+          "La nouvelle créature peut rouler dans une autre créature du même type après la première combinaison."
+        ],
+        [
+          "Qu'est-ce qui termine le jeu ?",
+          "Le jeu peut se terminer lorsque les créatures remplissent le bac et débordent."
+        ]
+      ]
+    },
+    "doom-rider": {
+      "category": "Drift à moto à un bouton",
+      "summary": "Pilotez une moto dans un monde souterrain. Dérapez dans les virages, évitez les pièges et affrontez des boss squelettes.",
+      "aboutTitle": "Relâchez le bouton quand la moto pointe vers la sortie",
+      "about": [
+        "La moto continue d'avancer tout au long du parcours. Anticipez les virages et aux pièges. Si vous amorcez le virage trop tard, vous risquez de manquer de place.",
+        "Cliquez pour changer de direction. Maintenez le bouton gauche de la souris pour déraper et continuer à tourner. Relâchez le bouton lorsque la moto est orientée dans la direction souhaitée.",
+        "Les attaques de boss peuvent se déplacer sur le parcours. Recherchez une ouverture et décidez quand relâcher le bouton avant d’entrer dans un virage serré."
+      ],
+      "steps": [
+        [
+          "Changez de direction",
+          "Cliquez sur le bouton de la souris à l'approche d'un virage."
+        ],
+        [
+          "Prolongez le dérapage",
+          "Maintenez le bouton gauche de la souris enfoncé pour continuer à tourner."
+        ],
+        [
+          "Redressez la moto",
+          "Relâchez le bouton lorsque la moto pointe vers un chemin dégagé."
+        ],
+        [
+          "Surveillez les obstacles mobiles",
+          "Regardez le piège ou l'attaque du boss avant de commencer à tourner."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment puis-je déraper ?",
+          "Maintenez le bouton gauche de la souris. Relâchez-le pour redresser la moto."
+        ],
+        [
+          "Pourquoi est-ce que je me tourne trop loin ?",
+          "Vous maintenez peut-être le bouton enfoncé trop longtemps. Relâchez-le une fois que la moto pointe vers la sortie."
+        ],
+        [
+          "Qu'est-ce qui change lors d'un combat de boss ?",
+          "Vous devez éviter les attaques en mouvement ainsi que les virages et les pièges."
+        ]
+      ]
     }
   }
 }

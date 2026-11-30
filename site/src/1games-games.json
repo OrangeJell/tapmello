@@ -19423,5 +19423,879 @@
         ]
       }
     }
+  },
+  {
+    "id": "snowtrail-legends",
+    "localizedOn": "2026-11-30",
+    "title": "Snowtrail Legends",
+    "category": {
+      "en": "Endless sledding"
+    },
+    "source": "https://1games.io/snowtrail-legends",
+    "url": "https://1games.io/game/snowtrail-legends/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/snowtrail-legends-icon.png",
+      "artwork": "/assets/1games/snowtrail-legends-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/snowtrail-legends-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/snowtrail-legends/snowtrail-legends.png",
+        "artwork": "https://1games.io/data/image/game/snowtrail-legends/banner/snowtrail-legends-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/snowtrail-legends/snowtrail-legends.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-07-10",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "snow-games",
+        "endless-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer a sled through a changing winter forest, jump over logs, and collect items to unlock more sleds.",
+        "aboutTitle": "Find a line through the moving obstacles",
+        "about": [
+          "Snowtrail Legends sends your sled down a snowy forest course that changes between attempts. Watch the gaps in the trees farther downhill so you have time to steer before the next trunk reaches you.",
+          "Logs and snow boulders can move into a gap that looked open a moment ago. A short sideways correction works well when there is an open lane. When a low log crosses your line, time a jump and check the space where you will land.",
+          "The items along the route help unlock sleds in the shop. Some sleds handle or jump differently, so give a new one a few runs before chasing your distance record. Leave a collectible behind if reaching it would narrow your next escape route."
+        ],
+        "steps": [
+          [
+            "Steer the sled",
+            "Press the left and right arrow keys to line up with an open gap."
+          ],
+          [
+            "Jump over a low obstacle",
+            "Press the up arrow as you approach an obstacle you can clear."
+          ],
+          [
+            "Look past the landing",
+            "Check for trees just beyond the log before you commit to a jump."
+          ],
+          [
+            "Collect items on clear routes",
+            "Use the shop to try other sleds once you can unlock them."
+          ]
+        ],
+        "faq": [
+          [
+            "Does the route stay the same?",
+            "No. The course varies between attempts, and moving obstacles can change a gap mid-run."
+          ],
+          [
+            "What do the collectibles unlock?",
+            "They help you unlock new sleds in the shop."
+          ],
+          [
+            "When is steering the better option?",
+            "Take an open lane if it gives you more room to handle the hazard after this one."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "loot-and-scoot",
+    "localizedOn": "2026-11-30",
+    "title": "Loot & Scoot",
+    "category": {
+      "en": "Floor-breaking platformer"
+    },
+    "source": "https://1games.io/loot-and-scoot",
+    "url": "https://1games.io/game/loot-and-scoot/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/loot-and-scoot-icon.png",
+      "artwork": "/assets/1games/loot-and-scoot-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/loot-and-scoot-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/loot-and-scoot/loot-and-scoot.png",
+        "artwork": "https://1games.io/data/image/game/loot-and-scoot/banner/loot-and-scoot-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/loot-and-scoot/loot-scoot.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-07-01",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "destruction-games",
+        "collecting-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a tumbling thief through the floors of a cartoon building, scooping up coins and avoiding traps as you fall.",
+        "aboutTitle": "Choose where to crash through the next floor",
+        "about": [
+          "In Loot & Scoot you travel down through a building, breaking through floors and picking up coins in the rooms below. Drag the character toward a clear landing. Spending too long lining up a coin can leave you falling straight into a guard or laser.",
+          "A bathtub can carry a crash through several floors in succession. If you see one beneath you, adjust your fall before reaching it. A chain can pay off, but look below the tub so you have room to move when the drop ends.",
+          "Layouts vary from run to run. Shrink rays let you take up less space and reduce how easily you break floors. Change your route around whichever obstacle would be hardest to handle after the next landing."
+        ],
+        "steps": [
+          [
+            "Guide the fall",
+            "Hold and drag to move the character toward an opening."
+          ],
+          [
+            "Spot the next hazard",
+            "Scan the room beneath you for guards and lasers."
+          ],
+          [
+            "Line up with a bathtub",
+            "Land on it when the route below gives you room to keep falling."
+          ],
+          [
+            "Leave a risky coin",
+            "Choose a clear path if collecting the coin would put you directly above a trap."
+          ]
+        ],
+        "faq": [
+          [
+            "Can a bathtub break several floors?",
+            "Landing on one can chain a single drop through multiple floors."
+          ],
+          [
+            "What does a shrink ray change?",
+            "It makes the character smaller and reduces the ability to break through floors."
+          ],
+          [
+            "Can I repeat the same route every run?",
+            "Rooms and hazards vary, so choose a route as each floor comes into view."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "ball-orbit",
+    "localizedOn": "2026-11-30",
+    "title": "Ball Orbit",
+    "category": {
+      "en": "Launch-and-upgrade arcade"
+    },
+    "source": "https://1games.io/ball-orbit",
+    "url": "https://1games.io/game/ball-orbit/",
+    "width": 420,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/ball-orbit-icon.png",
+      "artwork": "/assets/1games/ball-orbit-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/ball-orbit-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/ball-orbit/ball-orbit.png",
+        "artwork": "https://1games.io/data/image/game/ball-orbit/banner/ball-orbit-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/ball-orbit/ball-orbit.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-06-27",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "one-button-games",
+        "timing-games",
+        "incremental-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Launch a bouncing ball for distance, reach pads and boosts, and spend your coins on stronger attempts.",
+        "aboutTitle": "Set up a launch that survives the first bounce",
+        "about": [
+          "Ball Orbit begins each run with a single launch. Hold the mouse button to set power and release it to send the ball downrange. Watch where the first bounce lands so you can compare a short release with a stronger shot.",
+          "Beyond the launch, ramps, bounce pads, and turbo spots can keep the ball travelling. The angle of the terrain matters. Two shots that start with similar power can end very differently if one meets a booster and the other loses speed on its landing.",
+          "Longer trips bring in coins for power, glide, and bounce. If the ball repeatedly comes down too early, try a glide upgrade and compare how the next launch carries. When the opening itself is short, start by improving launch power."
+        ],
+        "steps": [
+          [
+            "Set the launch power",
+            "Hold the mouse button and watch the launch indicator."
+          ],
+          [
+            "Release to launch",
+            "Let go when the indicator reaches the power you want to try."
+          ],
+          [
+            "Watch the first landing",
+            "Notice whether it sets up another bounce or the ball quickly slows down."
+          ],
+          [
+            "Spend the run's coins",
+            "Try upgrading the part of the run that most often limits your distance."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I launch with a single mouse control?",
+            "Yes. Hold the mouse button to set power and release it to launch."
+          ],
+          [
+            "What keeps the ball moving farther?",
+            "Bounce pads, angled terrain, and turbo spots can extend the trip after launch."
+          ],
+          [
+            "What do coins buy?",
+            "They buy improvements to launch power, glide, or bounce."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "mayhem-drive",
+    "localizedOn": "2026-11-30",
+    "title": "Mayhem Drive",
+    "category": {
+      "en": "Open-world stunt driving"
+    },
+    "source": "https://1games.io/mayhem-drive",
+    "url": "https://1games.io/game/mayhem-drive/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/mayhem-drive-icon.png",
+      "artwork": "/assets/1games/mayhem-drive-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/mayhem-drive-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/mayhem-drive/mayhem-drive.png",
+        "artwork": "https://1games.io/data/image/game/mayhem-drive/banner/mayhem-drive-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/mayhem-drive/mayhem-drive1.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-06-27",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "stunt-games",
+        "open-world-games",
+        "vehicles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore a 3D driving playground, line up jumps and loops, and collect coins to unlock different vehicles.",
+        "aboutTitle": "Give yourself room to build speed for a stunt",
+        "about": [
+          "Mayhem Drive drops you into an open area with ramps, loops, and breakable scenery. Use a straight stretch to learn how quickly your starter vehicle picks up speed. A cleaner approach makes it easier to see where a jump will send you.",
+          "Coins and stunt points give you reasons to explore beyond the nearest ramp. You may also encounter events such as bonus races or destruction challenges. Clear a stunt and find your bearings before switching directions to join an event.",
+          "Try a different line on a familiar ramp after changing vehicles. A bus and a monster truck feel different as you turn in and land, and a wide run-up gives you space to learn the new handling before trying a tighter jump."
+        ],
+        "steps": [
+          [
+            "Drive and steer",
+            "Use WASD or the arrow keys. W or Up moves forward, and S or Down reverses."
+          ],
+          [
+            "Line up before accelerating",
+            "Point the vehicle at the middle of a ramp while you still have space to correct."
+          ],
+          [
+            "Read the landing",
+            "Look for open ground beyond the jump before trying it at full speed."
+          ],
+          [
+            "Try another vehicle",
+            "Collect coins and pursue stunt scores to unlock more rides."
+          ]
+        ],
+        "faq": [
+          [
+            "Do I have to stay on a track?",
+            "You can freely explore the map and take on events you find."
+          ],
+          [
+            "Is there a way to reverse?",
+            "Hold S or the down arrow."
+          ],
+          [
+            "Why use the same ramp with a new vehicle?",
+            "A familiar approach makes it easier to notice differences in steering, speed, and landing."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "arcade-volley",
+    "localizedOn": "2026-11-30",
+    "title": "Arcade Volley",
+    "category": {
+      "en": "Two-on-two arcade volleyball"
+    },
+    "source": "https://1games.io/arcade-volley",
+    "url": "https://1games.io/game/arcade-volley/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/arcade-volley-icon.png",
+      "artwork": "/assets/1games/arcade-volley-icon.png",
+      "artworkWidth": 400,
+      "artworkHeight": 260,
+      "preview": "/assets/1games/arcade-volley-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/arcade-volley/arcade-volley.png",
+        "artwork": "https://1games.io/data/image/game/arcade-volley/banner/arcade-volley.png",
+        "preview": "https://cdn.1games.io/file/game/arcade-volley/arcade-volley.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-06-27",
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "competitive-games",
+        "timing-games",
+        "pixel-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play fast 2v2 volleyball, position your team under the ball, and time jumps and spikes to win rallies.",
+        "aboutTitle": "Get under the ball before you go for a spike",
+        "about": [
+          "Arcade Volley gives you control of your two-player side. As the ball crosses the net, move toward where it is coming down. If you jump too early from a poor position, you can be back on the sand before the ball reaches you.",
+          "Your team has up to three touches. A controlled first contact can set up a better attack than swinging immediately at a difficult ball. When you have a good setup, jump and press the jump control again in the air to spike.",
+          "Matches go to 15 points. Build a reliable return before going for sharper attacks every rally, especially when the opponent sends the ball deep. Use the regular matches to get your timing down before trying the tournament."
+        ],
+        "steps": [
+          [
+            "Move into position",
+            "Press A or D, or use the left and right arrow keys."
+          ],
+          [
+            "Jump to meet the ball",
+            "Press W or the up arrow once you are in position."
+          ],
+          [
+            "Spike in the air",
+            "Press W or the up arrow again while airborne to attack."
+          ],
+          [
+            "Use an extra touch when needed",
+            "Reset a difficult ball before you try to send it back across the net."
+          ]
+        ],
+        "faq": [
+          [
+            "How many touches can my team take?",
+            "Your side can touch the ball up to three times before sending it back."
+          ],
+          [
+            "How many points win a match?",
+            "The first team to reach 15 points wins."
+          ],
+          [
+            "Does a spike use a separate key?",
+            "No. Use the jump key again while you are in the air."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "god-simulator",
+    "localizedOn": "2026-11-30",
+    "title": "God Simulator",
+    "category": {
+      "en": "Faith and civilization strategy"
+    },
+    "source": "https://1games.io/god-simulator",
+    "url": "https://1games.io/game/god-simulator/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/god-simulator-icon.png",
+      "artwork": "/assets/1games/god-simulator-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/god-simulator-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/god-simulator/god-simulator.png",
+        "artwork": "https://1games.io/data/image/game/god-simulator/banner/god-simulator-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/god-simulator/god-simulator.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-06-20",
+      "genres": [
+        "strategy"
+      ],
+      "tags": [
+        "decision-games",
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Choose a faith archetype, develop its teachings, and adapt your strategy as civilizations pass through new eras.",
+        "aboutTitle": "Build a following that can adapt over time",
+        "about": [
+          "God Simulator starts by asking you to choose a faith archetype. Options such as Monotheism and Shamanism give your campaign different starting directions. Take a moment to see how the available traits fit the way you want to expand.",
+          "As your faith develops, use teachings and traits to influence its growth. Missionaries and temples give you ways to spread influence. Read what each choice does and decide whether your immediate problem is reaching new regions or strengthening your current following.",
+          "The world's eras bring new events and resistance. If expansion slows during a shift, review what changed before investing in the same approach again. Miracles offer another way to respond when passive growth is too slow for the situation you face."
+        ],
+        "steps": [
+          [
+            "Choose a starting archetype",
+            "Click an available archetype and review its starting traits."
+          ],
+          [
+            "Develop your teachings",
+            "Choose tenets that fit the kind of following you are building."
+          ],
+          [
+            "Extend your influence",
+            "Use options such as missionaries and temples when they fit your goal."
+          ],
+          [
+            "Adapt to a new era",
+            "Read the event and consider whether a new trait or a miracle would help."
+          ]
+        ],
+        "faq": [
+          [
+            "What changes with the archetype?",
+            "It sets the initial direction and traits of the faith you are creating."
+          ],
+          [
+            "How do I make selections?",
+            "Use the mouse to interact with the map and game menus."
+          ],
+          [
+            "What should I check if growth slows?",
+            "Read recent events and check whether resistance or a change of era has affected your current approach."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "block-blast-3d",
+    "localizedOn": "2026-11-30",
+    "title": "Block Blast 3D",
+    "category": {
+      "en": "3D block placement puzzle"
+    },
+    "source": "https://1games.io/block-blast-3d",
+    "url": "https://1games.io/game/block-blast-3d/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/block-blast-3d-icon.png",
+      "artwork": "/assets/1games/block-blast-3d-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/block-blast-3d-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/block-blast-3d/block-blast-3d.png",
+        "artwork": "https://1games.io/data/image/game/block-blast-3d/banner/block-blast-3d-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/block-blast-3d/block-blast-3d.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic",
+        "brain-training-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Rotate a 3D board, fit blocks onto open squares, and clear full lines to make room for the next set.",
+        "aboutTitle": "Plan all three blocks before placing the first",
+        "about": [
+          "Block Blast 3D gives you a set of three shapes to fit onto a grid. Drag the board to inspect it from another angle when a shape is hard to place. Look for the only spaces that fit your longest or widest piece before using those spaces for smaller shapes.",
+          "A filled row or column clears and frees its squares for future pieces. Leave a useful gap when you can complete it with one of your remaining shapes. If placing a piece completes a row and a column at the same time, that move can open more than one part of the board.",
+          "Small islands of empty space are easy to create and hard to use. Keep a patch of adjacent squares open so a larger shape has somewhere to go later. Check what the board will look like after a clear before settling on your next placement."
+        ],
+        "steps": [
+          [
+            "Inspect all three shapes",
+            "Find the piece with the fewest possible positions before you commit."
+          ],
+          [
+            "Rotate the board",
+            "Hold and drag with the mouse to change the viewing angle."
+          ],
+          [
+            "Place a piece",
+            "Drag the block over a free area that fits its shape and drop it."
+          ],
+          [
+            "Clear a full line",
+            "Fill every square in a row or column to remove that line and recover space."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I clear blocks?",
+            "Complete a horizontal row or a vertical column to clear the line."
+          ],
+          [
+            "Does rotating the board rotate a piece?",
+            "Dragging the board changes the viewing angle. Use that view to check where the piece fits."
+          ],
+          [
+            "What should I do with the smallest block?",
+            "Save it for an awkward opening if the other pieces already have good positions."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "kitten-defense",
+    "localizedOn": "2026-11-30",
+    "title": "Kitten Defense",
+    "category": {
+      "en": "Automatic wave defense"
+    },
+    "source": "https://1games.io/kitten-defense",
+    "url": "https://1games.io/game/kitten-defense/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/kitten-defense-icon.png",
+      "artwork": "/assets/1games/kitten-defense-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/kitten-defense-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/kitten-defense/kitten-defense.png",
+        "artwork": "https://1games.io/data/image/game/kitten-defense/banner/kitten-defense-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/kitten-defense/kitten-defense.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-06-12",
+      "genres": [
+        "action"
+      ],
+      "tags": [
+        "horde-survival-games",
+        "defense-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Help a kitten survive fish waves by choosing upgrades for damage, firing pace, and coverage as they appear.",
+        "aboutTitle": "Choose upgrades for the fish that get closest",
+        "about": [
+          "Kitten Defense puts a kitten at the center of waves of fish. The weapon fires automatically. Watch where the fish get through and how long the tougher ones take to stop, since those are clues about which upgrade to take.",
+          "Defeating enough fish brings up a choice of boosts. More projectiles can help cover groups, and faster fire reduces the gaps between attacks. If one sturdy fish keeps advancing despite repeated hits, added damage may matter more on your next choice.",
+          "Later waves put several kinds of pressure on the defense together. Use each upgrade as a small test. When a faster rate clears the quick fish but tough ones still get close, balance the next pick toward damage or broader coverage."
+        ],
+        "steps": [
+          [
+            "Watch the automatic fire",
+            "Look for fish that stay alive long enough to reach the kitten."
+          ],
+          [
+            "Choose a boost",
+            "Click one of the upgrade options when the panel appears."
+          ],
+          [
+            "Match the boost to the wave",
+            "Try broader fire for groups or more damage for enemies taking too many hits."
+          ],
+          [
+            "Check the effect right away",
+            "See what gets through after the upgrade before choosing what to improve next."
+          ]
+        ],
+        "faq": [
+          [
+            "Do I need to click to fire?",
+            "The kitten fires automatically. Click to select upgrades."
+          ],
+          [
+            "When do new upgrades appear?",
+            "An upgrade choice appears after you defeat enough fish."
+          ],
+          [
+            "Is faster fire always the best choice?",
+            "It helps against repeated attacks. Damage may help more when a single sturdy fish is the problem."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "merge-brainrot",
+    "localizedOn": "2026-11-30",
+    "title": "Merge Brainrot",
+    "category": {
+      "en": "Creature drop-and-merge puzzle"
+    },
+    "source": "https://1games.io/merge-brainrot",
+    "url": "https://1games.io/game/merge-brainrot/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/merge-brainrot-icon.png",
+      "artwork": "/assets/1games/merge-brainrot-cover.png",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": "/assets/1games/merge-brainrot-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/merge-brainrot/merge-brainrot.png",
+        "artwork": "https://1games.io/data/image/game/merge-brainrot/banner/merge-brainrot-512x512-new.png",
+        "preview": "https://cdn.1games.io/file/game/merge-brainrot/merge-brainrot.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-06-06",
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "italian-brainrot",
+        "stacking-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drop creatures into a crowded bin and bring matching pairs together to make larger forms without overflowing.",
+        "aboutTitle": "Keep matching creatures within reach",
+        "about": [
+          "Merge Brainrot gives you a bin and a series of creatures to drop into it. Two of the same kind combine when they touch. Start a new creature over its match where possible, so it can join up before the next piece takes that landing spot.",
+          "After a merge, the new shape may roll or fall into another of its kind. Use slopes in the pile to your advantage. Check where a creature might settle and whether a large shape would wall off smaller pieces that you still need.",
+          "As the stack climbs, the center may look convenient even when the sides have more room. If the incoming creature has no match, put it in a low pocket you can still reach from above. Clearing one small pair can open the lane for a much larger merge later."
+        ],
+        "steps": [
+          [
+            "Find a matching creature",
+            "Look across the stack for the same kind before you click."
+          ],
+          [
+            "Drop above that match",
+            "Click at a position that gives the creature room to settle into contact."
+          ],
+          [
+            "Leave room for rolling pieces",
+            "Allow the stack to settle before trying the next drop."
+          ],
+          [
+            "Keep the top clear",
+            "Use a lower pocket for pieces that cannot merge straight away."
+          ]
+        ],
+        "faq": [
+          [
+            "Do different creatures merge?",
+            "A merge requires two creatures of the same kind."
+          ],
+          [
+            "How can one drop trigger more than one merge?",
+            "The new creature can touch a matching one after the first pair combines."
+          ],
+          [
+            "What ends a run?",
+            "The pile can overflow when the playing area fills up."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "doom-rider",
+    "localizedOn": "2026-11-30",
+    "title": "Doom Rider",
+    "category": {
+      "en": "One-button drift racing"
+    },
+    "source": "https://1games.io/doom-rider",
+    "url": "https://1games.io/game/doom-rider/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/doom-rider-icon.png",
+      "artwork": "/assets/1games/doom-rider-cover.png",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": "/assets/1games/doom-rider-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/doom-rider/doom-rider.png",
+        "artwork": "https://1games.io/data/image/game/doom-rider/banner/doom-rider-512x512_logo.png",
+        "preview": "https://cdn.1games.io/file/game/doom-rider/doom-rider.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "one-button-games",
+        "timing-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drift a motorbike through a fantasy underworld, time releases around traps, and tackle skeleton boss encounters.",
+        "aboutTitle": "Release the drift while you still have space",
+        "about": [
+          "Doom Rider uses one mouse button to manage a motorbike through an underworld course. The bike keeps moving, so you have to decide when to turn as soon as you see the bend. A late correction leaves little room to avoid the next hazard.",
+          "Click to change direction and hold the left mouse button for a sustained drift. Release when you have the line you need so the bike returns to its forward direction. A short hold is often enough when a bend leads straight into a narrow opening.",
+          "Boss encounters add moving attacks to the usual turns and traps. Watch how the arena changes before committing to a long drift. When a turn and a hazard come together, plan the release point before you enter the corner."
+        ],
+        "steps": [
+          [
+            "Change direction",
+            "Click the mouse as you approach the turn."
+          ],
+          [
+            "Hold for a longer drift",
+            "Keep the left mouse button down while you need the bike to keep turning."
+          ],
+          [
+            "Release through the opening",
+            "Let go once the bike is lined up with a clear stretch."
+          ],
+          [
+            "Read moving hazards early",
+            "Watch the trap or boss attack before deciding how long to hold the drift."
+          ]
+        ],
+        "faq": [
+          [
+            "Which button controls drifting?",
+            "Hold the left mouse button to drift and release it to straighten out."
+          ],
+          [
+            "Why do I overshoot tight turns?",
+            "A long hold can carry the bike past the opening. Try releasing as soon as you line up."
+          ],
+          [
+            "What changes in a boss encounter?",
+            "Moving attacks add another timing decision to the turns and obstacles on the course."
+          ]
+        ]
+      }
+    }
   }
 ]
