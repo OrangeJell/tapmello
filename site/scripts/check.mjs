@@ -25,19 +25,17 @@ assert.deepEqual(
   'Publish partner games in all supported languages',
 );
 const gamePages = new Set();
-const legacyGameRedirects = new Map([['/games/coming-soon', '/screw-sort']]);
+const retiredGamePaths = new Set(['/games/coming-soon']);
 for (const code of languageCodes) {
   for (const slug of ['mahjong', 'marble-sort', 'screw-sort']) {
     gamePages.add(localPath(code, '/' + slug));
-    legacyGameRedirects.set(localPath(code, '/games/' + slug), localPath(code, '/' + slug));
+    retiredGamePaths.add(localPath(code, '/games/' + slug));
   }
   for (const game of partnerGamesFor(code)) {
     gamePages.add(localPath(code, '/' + game.id));
-    legacyGameRedirects.set(localPath(code, `/play/${game.provider}/${game.id}`), partnerGamePath(code, game));
+    retiredGamePaths.add(localPath(code, `/play/${game.provider}/${game.id}`));
   }
 }
-const workerRedirects = JSON.parse(await readFile(path.join(dist, 'legacy-game-redirects.json'), 'utf8'));
-assert.deepEqual(workerRedirects, Object.fromEntries(legacyGameRedirects), 'Legacy game redirect destinations');
 for (const code of retiredLanguageCodes) {
   for (const file of [code, `assets/game-search-${code}.json`, `assets/game-recommendations-${code}.json`]) {
     await assert.rejects(stat(path.join(dist, file)), { code: 'ENOENT' }, `Retired locale asset: ${file}`);
@@ -50,7 +48,7 @@ for (const line of redirects.split('\n')) {
   if (!rule || rule.startsWith('#')) continue;
   const [source, , status = '302'] = rule.split(/\s+/);
   assert.ok(!retiredLanguageCodes.includes(source.split('/')[1]), `Retired locale redirect: ${source}`);
-  assert.ok(!legacyGameRedirects.has(source.replace(/\/$/, '')), `Duplicate legacy game redirect: ${source}`);
+  assert.ok(!retiredGamePaths.has(source.replace(/\/(?:index\.html)?$/, '')), `Retired game redirect: ${source}`);
   if (status.startsWith('3')) redirectSources.add(source);
 }
 const runtimePaths = new Set(['/play/mahjong/', '/play/marble-sort/', '/play/screw-sort/']);
@@ -75,7 +73,7 @@ async function localTarget(value, page) {
   const key = url.pathname + url.hash;
   if (checkedTargets.has(key)) return;
   let target = path.join(dist, decodeURIComponent(url.pathname));
-  assert.ok(!legacyGameRedirects.has(url.pathname.replace(/\/(?:index\.html)?$/, '')), `Legacy game link: ${value} on ${page}`);
+  assert.ok(!retiredGamePaths.has(url.pathname.replace(/\/(?:index\.html)?$/, '')), `Retired game link: ${value} on ${page}`);
   if (gamePages.has(url.pathname)) {
     target += '.html';
   } else if (url.pathname.endsWith('/')) {
@@ -119,7 +117,7 @@ for (const file of htmlFiles) {
     assert.match(html, /name="robots" content="noindex, follow"/);
     continue;
   }
-  assert.ok(!legacyGameRedirects.has(page.replace(/\/$/, '')), `Legacy game HTML: ${page}`);
+  assert.ok(!retiredGamePaths.has(page.replace(/\/$/, '')), `Retired game HTML: ${page}`);
   assert.match(html, /class="discovery-nav"/, `Shared navigation: ${page}`);
   assert.match(html, /<details class="language-picker">/, `Language picker: ${page}`);
   if (historyPaths.has(page)) {
@@ -224,7 +222,7 @@ assert.deepEqual(new Set(sitemapUrls), indexable, 'Sitemap contains only indexab
 for (const route of gamePages) assert.ok(indexable.has(origin + route), `Game in sitemap: ${route}`);
 for (const url of sitemapUrls) {
   const { pathname } = new URL(url);
-  assert.ok(!redirectSources.has(pathname) && !legacyGameRedirects.has(pathname.replace(/\/(?:index\.html)?$/, '')), `Redirect in sitemap: ${url}`);
+  assert.ok(!redirectSources.has(pathname), `Redirect in sitemap: ${url}`);
   await localTarget(url, '/');
 }
 function pageCopy(html) {
