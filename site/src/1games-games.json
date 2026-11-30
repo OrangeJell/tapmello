@@ -20297,5 +20297,885 @@
         ]
       }
     }
+  },
+  {
+    "id": "red-rush",
+    "localizedOn": "2026-11-30",
+    "title": "Red Rush",
+    "category": {
+      "en": "High-speed obstacle dodging"
+    },
+    "source": "https://1games.io/red-rush",
+    "url": "https://1games.io/game/red-rush/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/red-rush-icon.png",
+      "artwork": "/assets/1games/red-rush-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/red-rush-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/red-rush/red-rush.png",
+        "artwork": "https://1games.io/data/image/game/red-rush/banner/red-rush-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/red-rush/red-rush.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-05-30",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games",
+        "obstacles-games",
+        "fast-paced-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer a ship through gaps in red barriers. Survive as the pace rises and unlock new obstacle patterns.",
+        "aboutTitle": "Look for the next gap before clearing the current one",
+        "about": [
+          "Red Rush sends your ship through a series of barriers. Use the arrow keys to steer into the safe part of the screen. Look ahead as soon as you enter a gap so you can see which side is open next.",
+          "The ship accelerates during a run. If you keep crashing when you cross from one side to the other, start steering a little earlier on the next attempt. Release the key when you have enough space to pass. Extra movement can put you in the wrong position for the next barrier.",
+          "Survival time unlocks more levels with different patterns. Practise the opening of a level until you can reach the faster section reliably. Then use the same habit of looking ahead when new obstacles appear."
+        ],
+        "steps": [
+          [
+            "Steer the ship",
+            "Use the left and right arrow keys to move toward an opening."
+          ],
+          [
+            "Look past the nearest barrier",
+            "Check which side opens next while clearing the current gap."
+          ],
+          [
+            "Use short movements",
+            "Release the key once the ship has enough room to pass."
+          ],
+          [
+            "Survive for longer",
+            "Try to pass 30 seconds to unlock the next level."
+          ]
+        ],
+        "faq": [
+          [
+            "Does the ship speed stay the same?",
+            "No. The ship accelerates during each run."
+          ],
+          [
+            "How do I unlock the next level?",
+            "Survive beyond 30 seconds in the current challenge."
+          ],
+          [
+            "How should I handle two obstacles in quick succession?",
+            "Look for the second gap as soon as you are lined up with the first."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fall-flat-battle",
+    "localizedOn": "2026-11-30",
+    "title": "Fall Flat Battle",
+    "category": {
+      "en": "Physics arena brawler"
+    },
+    "source": "https://1games.io/fall-flat-battle",
+    "url": "https://1games.io/game/fall-flat-battle/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/fall-flat-battle-icon.png",
+      "artwork": "/assets/1games/fall-flat-battle-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/fall-flat-battle-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/fall-flat-battle/fall-flat-battle.png",
+        "artwork": "https://1games.io/data/image/game/fall-flat-battle/banner/fall-flat-battle-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/fall-flat-battle/fall-flat-battle.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-05-28",
+      "genres": [
+        "action"
+      ],
+      "tags": [
+        "arena-games",
+        "throwing-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a wobbly character through an arena, pick up loose objects, and throw them at rivals to earn points.",
+        "aboutTitle": "Keep a clear route back after throwing",
+        "about": [
+          "In Fall Flat Battle, your character automatically picks up objects when you move close to them. Start by walking through a part of the arena with room to turn. That gives you a chance to collect an item before other characters surround you.",
+          "Press Space to throw the item you are carrying. Wait until a rival moves into the path of the throw, then keep moving. A successful knockout earns points while the round continues.",
+          "Uneven ground and edges make it harder to turn and recover. If you are near a drop, go back toward the middle before trying another throw. In a new arena, find an open route you can return to when the crowd gets dense."
+        ],
+        "steps": [
+          [
+            "Move through the arena",
+            "Use WASD or the arrow keys to move."
+          ],
+          [
+            "Pick up an object",
+            "Walk close to a loose object so the character collects it automatically."
+          ],
+          [
+            "Throw the object",
+            "Press Space when a rival moves into the path of the throw."
+          ],
+          [
+            "Return to open ground",
+            "Leave enough room to turn if the character stumbles."
+          ]
+        ],
+        "faq": [
+          [
+            "Do I need a key to pick up objects?",
+            "No. Objects are picked up automatically when you move close."
+          ],
+          [
+            "How do I earn points?",
+            "Knock out rivals during the round."
+          ],
+          [
+            "What can I do if I keep falling?",
+            "Move away from the edge before turning and choose open ground for your next throw."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "tung-sahur-horror",
+    "localizedOn": "2026-11-30",
+    "title": "Tung Sahur Horror",
+    "category": {
+      "en": "Haunted house escape"
+    },
+    "source": "https://1games.io/tung-sahur-horror",
+    "url": "https://1games.io/game/tung-sahur-horror/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/tung-sahur-horror-icon.png",
+      "artwork": "/assets/1games/tung-sahur-horror-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/tung-sahur-horror-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/tung-sahur-horror/tung-sahur-horror.png",
+        "artwork": "https://1games.io/data/image/game/tung-sahur-horror/banner/tung-sahur-horror-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/tung-sahur-horror/tung-sahur-horror.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-05-16",
+      "genres": [
+        "adventure"
+      ],
+      "tags": [
+        "horror-escape",
+        "stealth-action",
+        "mystery-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Search a haunted house for clues and tools, then find the exit without drawing Tung Sahur toward you.",
+        "aboutTitle": "Learn the house in Practice mode",
+        "about": [
+          "Tung Sahur Horror takes place in a house patrolled by Tung Sahur. Start in Practice mode to learn where the hallways and rooms connect. You can spend time working out where to look because the creature does not appear in that mode.",
+          "Search shelves, drawers, and corners for tools and clues. Use the interaction key to examine objects. When you find an item that could help you open the exit, remember where you found it and which path leads back to it.",
+          "Sound matters when the creature is active. Listen before moving across an exposed hallway and decide which room you can reach if the route ahead closes. Knowing a second way through the house helps you continue the search when one route is unsafe."
+        ],
+        "steps": [
+          [
+            "Choose a difficulty",
+            "Select Practice to learn the layout without Tung Sahur."
+          ],
+          [
+            "Move and look around",
+            "Use WASD to walk and move the mouse to turn your view."
+          ],
+          [
+            "Interact with objects",
+            "Press E near an object you want to check."
+          ],
+          [
+            "Listen before crossing a hallway",
+            "Choose a nearby place to retreat if you hear the creature approaching."
+          ]
+        ],
+        "faq": [
+          [
+            "Does Tung Sahur appear in Practice mode?",
+            "No. You can explore the house without the creature."
+          ],
+          [
+            "Which key interacts with objects?",
+            "Press E when you are close to an object."
+          ],
+          [
+            "Where can I find useful clues?",
+            "Check drawers, shelves, and corners while looking for the tools that open the exit."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "spear-warzone",
+    "localizedOn": "2026-11-30",
+    "title": "Spear Warzone",
+    "category": {
+      "en": "Stick figure throwing arcade"
+    },
+    "source": "https://1games.io/spear-warzone",
+    "url": "https://1games.io/game/spear-warzone/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/spear-warzone-icon.png",
+      "artwork": "/assets/1games/spear-warzone-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/spear-warzone-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/spear-warzone/spear-wazone.png",
+        "artwork": "https://1games.io/data/image/game/spear-warzone/banner/spear-wazone-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/spear-warzone/spear-warzone.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-05-08",
+      "genres": [
+        "action"
+      ],
+      "tags": [
+        "throwing-games",
+        "defense-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Aim and release fixed-power throws against waves of stick figures. Spend your rewards on protection and recovery.",
+        "aboutTitle": "Adjust the aim between throws",
+        "about": [
+          "Spear Warzone sends waves of stick figures across the arena. Drag with the mouse to choose the direction of the next throw and release to launch. Watch the result before changing the direction again.",
+          "The game uses the same power for each throw. If a throw falls short of a sprite, adjust the angle on the next attempt. The time spent holding the mouse button does not give the throw more power.",
+          "Between fights, check the shop for helmets, defensive upgrades, or apples that restore health. Look at how the last wave ended before choosing. If you still have plenty of health, a defensive upgrade may be a better use of the reward than an apple."
+        ],
+        "steps": [
+          [
+            "Aim a throw",
+            "Drag with the mouse to change the direction."
+          ],
+          [
+            "Release to throw",
+            "Let go of the mouse button as soon as the direction is set."
+          ],
+          [
+            "Watch the result",
+            "Change the angle slightly if the previous throw missed."
+          ],
+          [
+            "Choose a shop item",
+            "Use an apple when you need recovery or pick a defensive upgrade for later waves."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I charge a throw?",
+            "No. Every throw uses fixed power. Drag to set the direction."
+          ],
+          [
+            "What can I buy in the shop?",
+            "The shop offers protection, defensive upgrades, and apples for recovery."
+          ],
+          [
+            "What changes between waves?",
+            "Different stick figure enemies enter the arena, including archers and spellcasters."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "crazy-mouse-battle",
+    "localizedOn": "2026-11-30",
+    "title": "Crazy Mouse Battle",
+    "category": {
+      "en": "Mouse survival arena"
+    },
+    "source": "https://1games.io/crazy-mouse-battle",
+    "url": "https://1games.io/game/crazy-mouse-battle/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/crazy-mouse-battle-icon.png",
+      "artwork": "/assets/1games/crazy-mouse-battle-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/crazy-mouse-battle-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/crazy-mouse-battle/crazy-mouse-battle.png",
+        "artwork": "https://1games.io/data/image/game/crazy-mouse-battle/banner/crazy-mouse-battle-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/crazy-mouse-battle/crazy-mouse-battle.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-05-08",
+      "genres": [
+        "action"
+      ],
+      "tags": [
+        "arena-games",
+        "reaction-games",
+        "competitive-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer a mouse through a fenced arena, survive collisions with computer-controlled rivals, and earn cheese for skins.",
+        "aboutTitle": "Leave yourself space to turn",
+        "about": [
+          "Crazy Mouse Battle puts your mouse in a fenced arena with computer-controlled rivals. Use the arrow keys to keep moving and look for space away from the fence. A wide path gives you more time to respond when another mouse turns.",
+          "You can score by landing the first hit in a collision. If a rival hits first, the round ends. When two rivals are closing on the same part of the arena, move around them so you have a clear direction to take afterward.",
+          "Your performance earns cheese, which unlocks new appearances. Use the ranking to see how a longer run compares with a short run that has a few successful hits. Try to stay mobile even when an easy target appears near the fence."
+        ],
+        "steps": [
+          [
+            "Move the mouse character",
+            "Use the arrow keys to steer around the arena."
+          ],
+          [
+            "Keep away from the fence",
+            "Leave enough room to turn if a rival approaches."
+          ],
+          [
+            "Choose when to make contact",
+            "Approach an isolated rival when you still have space to move away."
+          ],
+          [
+            "Use your cheese",
+            "Spend rewards to unlock new mouse skins."
+          ]
+        ],
+        "faq": [
+          [
+            "Who are the other mice?",
+            "They are controlled by the game."
+          ],
+          [
+            "What ends the round?",
+            "A rival hitting your mouse first in a collision ends the run."
+          ],
+          [
+            "What does cheese unlock?",
+            "It unlocks different looks for your mouse."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "forest-mouse",
+    "localizedOn": "2026-11-30",
+    "title": "Forest Mouse",
+    "category": {
+      "en": "Mouse survival simulation"
+    },
+    "source": "https://1games.io/forest-mouse",
+    "url": "https://1games.io/game/forest-mouse/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/forest-mouse-icon.png",
+      "artwork": "/assets/1games/forest-mouse-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/forest-mouse-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/forest-mouse/forest-mouse.png",
+        "artwork": "https://1games.io/data/image/game/forest-mouse/banner/forest-mouse-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/forest-mouse/forest-mouse.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-05-06",
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "resource-management-games",
+        "building-games",
+        "collecting-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Gather food and materials as a forest mouse, explore a cottage, and put your finds to work at your nest.",
+        "aboutTitle": "Bring home supplies before exploring farther",
+        "about": [
+          "In Forest Mouse, the forest and the cottage offer different things to collect. Use the forest to find nearby resources and learn the route home. The cottage has items in places you can reach by jumping onto furniture, but it also has different dangers.",
+          "Search with a purpose. If you need material for your nest, go after the items that help with that job and leave riskier finds for another trip. Remember a clear way back before you move farther into the cottage.",
+          "Use resources to build, improve, or repair your nest. Check what the next improvement needs before leaving. A short trip with a specific goal can be more useful than exploring a larger area without knowing what to bring back."
+        ],
+        "steps": [
+          [
+            "Move around",
+            "Use WASD or the arrow keys to guide the mouse."
+          ],
+          [
+            "Jump and run",
+            "Press Space to jump and hold Shift to run."
+          ],
+          [
+            "Collect and interact",
+            "Click to pick up resources or use an available action."
+          ],
+          [
+            "Improve the nest",
+            "Return home and use your supplies for building or repairs."
+          ]
+        ],
+        "faq": [
+          [
+            "Where can I look for supplies?",
+            "The forest and cottage both contain resources, with different items and hazards."
+          ],
+          [
+            "What is the jump key?",
+            "Press Space to jump onto furniture or over a small obstacle."
+          ],
+          [
+            "What should I do with collected materials?",
+            "Use them to build, upgrade, or repair your nest."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "chicken-jockey-clicker",
+    "localizedOn": "2026-11-30",
+    "title": "Chicken Jockey Clicker",
+    "category": {
+      "en": "Incremental pixel clicker"
+    },
+    "source": "https://1games.io/chicken-jockey-clicker",
+    "url": "https://chicken-jockey-clicker.1games.io/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/chicken-jockey-clicker-icon.png",
+      "artwork": "/assets/1games/chicken-jockey-clicker-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/chicken-jockey-clicker-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/chicken-jockey-clicker/chicken-jockey-clicker.png",
+        "artwork": "https://1games.io/data/image/game//banner/chicken-jockey-clicker1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/chicken-jockey-clicker/chicken-jockey-clicker.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-04-25",
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "incremental-games",
+        "one-button-games",
+        "pixel-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Click a pixel chicken jockey to earn points, buy upgrades, and build up automatic earnings.",
+        "aboutTitle": "Make the first clicks pay for later upgrades",
+        "about": [
+          "Start by clicking the chicken jockey and watch the points climb. The upgrade list gives you a way to spend those points on stronger clicks or automatic earnings. Pick a purchase you can afford and check how the counter changes.",
+          "Automatic earnings help you make progress without clicking every second. If you still plan to click regularly, an upgrade that increases points per click can help you reach the next purchase sooner. Compare the prices before spending everything on the cheapest item.",
+          "As you earn more, review newly available upgrades and try the appearance options you unlock. Set yourself a target purchase when the list gets longer. Watching how quickly you reach it is a useful way to compare different upgrade choices."
+        ],
+        "steps": [
+          [
+            "Earn the first points",
+            "Click the chicken jockey in the middle of the screen."
+          ],
+          [
+            "Read the upgrade list",
+            "Check the price and effect of each available upgrade."
+          ],
+          [
+            "Buy an automatic upgrade",
+            "Choose an upgrade that adds points while you wait."
+          ],
+          [
+            "Save toward a target",
+            "Pick an upgrade and check your points before you spend them elsewhere."
+          ]
+        ],
+        "faq": [
+          [
+            "Do I need to hold the mouse button?",
+            "Use individual clicks to earn points and select upgrades."
+          ],
+          [
+            "Can the game produce points automatically?",
+            "Yes. Buy an upgrade that adds automatic earnings."
+          ],
+          [
+            "What should I upgrade first?",
+            "Try automatic earnings if you want progress between clicks, or improve each click if you plan to keep clicking."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "chicken-jockey-combat",
+    "localizedOn": "2026-11-30",
+    "title": "Chicken Jockey Combat",
+    "category": {
+      "en": "Voxel arena shooter"
+    },
+    "source": "https://1games.io/chicken-jockey-combat",
+    "url": "https://1games.io/game/chicken-jockey-combat/",
+    "width": 512,
+    "height": 384,
+    "media": {
+      "icon": "/assets/1games/chicken-jockey-combat-icon.png",
+      "artwork": "/assets/1games/chicken-jockey-combat-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/chicken-jockey-combat-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/chicken-jockey-combat/chicken-jockey-combat512x384.png",
+        "artwork": "https://1games.io/data/image/game/chicken-jockey-combat/banner/chicken-jockey-combat1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/chicken-jockey-combat/chicken-jockey-combat.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-04-25",
+      "genres": [
+        "shooting"
+      ],
+      "tags": [
+        "voxel-games",
+        "arena-games",
+        "fast-paced-action"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore blocky arenas with chicken mounts, pick up new equipment, and survive faster enemy waves.",
+        "aboutTitle": "Learn a route through the blocky arena",
+        "about": [
+          "Chicken Jockey Combat sends you into a voxel arena with enemies and equipment pickups. Use the first part of a round to see how the platforms and open areas connect. That makes it easier to return to equipment when the arena becomes crowded.",
+          "Your chicken mount moves quickly. Use the jump control to reach a raised platform and look at the routes below before moving again. An open route makes it easier to collect an item and continue past it without getting stuck at the edge.",
+          "When the next wave starts, pay attention to your current equipment and where the next pickup is. Use a quieter moment to reload. If you keep getting caught in the same place, choose a different route through the arena in the next round."
+        ],
+        "steps": [
+          [
+            "Move and jump",
+            "Use WASD or the arrow keys to move. Press Space to jump and Shift to sprint."
+          ],
+          [
+            "Use the mouse",
+            "Move it to aim and click the left button to fire. Use the right button for the aimed view."
+          ],
+          [
+            "Pick up equipment",
+            "Look for pickups on the map as you move between platforms."
+          ],
+          [
+            "Reload when you have time",
+            "Press R before the next wave reaches your part of the arena."
+          ]
+        ],
+        "faq": [
+          [
+            "What does the right mouse button do?",
+            "It switches to the aimed view."
+          ],
+          [
+            "Where can I find different equipment?",
+            "Look for equipment pickups around the arena."
+          ],
+          [
+            "Which keys help with movement?",
+            "Use WASD or the arrow keys to move, Space to jump, and Shift to sprint."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "crazy-animal-city",
+    "localizedOn": "2026-11-30",
+    "title": "Crazy Animal City",
+    "category": {
+      "en": "Open-world animal sandbox"
+    },
+    "source": "https://1games.io/crazy-animal-city",
+    "url": "https://1games.io/game/crazy-animal-city/",
+    "width": 402,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/crazy-animal-city-icon.png",
+      "artwork": "/assets/1games/crazy-animal-city-icon.png",
+      "artworkWidth": 402,
+      "artworkHeight": 260,
+      "preview": "/assets/1games/crazy-animal-city-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/crazy-animal-city/crazy-animal.png",
+        "artwork": "https://1games.io/data/image/game/crazy-animal-city/crazy-animal.png",
+        "preview": "https://cdn.1games.io/file/game/crazy-animal-city/crazy-animal-city.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-04-25",
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "open-world-games",
+        "destruction-games",
+        "quests-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore a destructible city as a wild animal. Finish in-game challenges, collect rewards, and unlock more animals.",
+        "aboutTitle": "Read the current challenge before trying an ability",
+        "about": [
+          "In Crazy Animal City, you control an animal in a city full of scenery and objects that respond to its actions. Start by moving around the nearest streets and open areas. Observe what happens when you interact with a vehicle or another object.",
+          "Check the challenge before roaming farther. A specific goal can help you decide where to go and when to use your animal's special ability. In a crowded part of the map, look for space to move before stopping to try another interaction.",
+          "Completing challenges unlocks animals with different abilities. Try a new animal in a familiar part of the map first. Test its movement and special action so you know how it behaves before taking on another challenge."
+        ],
+        "steps": [
+          [
+            "Explore the map",
+            "Use WASD or the arrow keys. Press Space to jump."
+          ],
+          [
+            "Interact with nearby objects",
+            "Use the left mouse button for the animal's regular action."
+          ],
+          [
+            "Try the special ability",
+            "Use the right mouse button to see how your current animal's ability works."
+          ],
+          [
+            "Unlock more animals",
+            "Follow the active challenges and use the rewards to progress."
+          ]
+        ],
+        "faq": [
+          [
+            "Is the map open to explore?",
+            "Yes. You can roam and find challenges across the map."
+          ],
+          [
+            "How do I use a special ability?",
+            "Press the right mouse button."
+          ],
+          [
+            "Why try a new animal in a familiar area?",
+            "That makes it easier to compare movement and abilities without learning a new route at the same time."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "flying-kong",
+    "localizedOn": "2026-11-30",
+    "title": "Flying Kong",
+    "category": {
+      "en": "Endless jungle flight"
+    },
+    "source": "https://1games.io/flying-kong",
+    "url": "https://1games.io/game/flying-kong/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/flying-kong-icon.png",
+      "artwork": "/assets/1games/flying-kong-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/flying-kong-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/flying-kong/flying-kong.png",
+        "artwork": "https://1games.io/data/image/game/flying-kong/banner/flying-kong-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/flying-kong/flying-kong.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-04-25",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "collecting-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a flying gorilla past jungle obstacles, collect bananas, and use rings to speed up on clear routes.",
+        "aboutTitle": "Choose a clear path before reaching for bananas",
+        "about": [
+          "Flying Kong moves the gorilla forward through the jungle. Swipe left or right with the mouse to change direction. Watch animals and obstacles farther ahead while you decide which side of the path has more space.",
+          "Bananas add to your score, while glowing rings can give you a speed boost. A ring is worth trying when you can also reach a gap beyond it. If an obstacle blocks the exit from the ring, stay on the clearer route and keep the run going.",
+          "The pace increases as you fly farther. Small changes of direction give you more time to reach the next gap. Collect rewards along the way and try new gorilla appearances when you unlock them."
+        ],
+        "steps": [
+          [
+            "Steer left or right",
+            "Swipe the mouse in the direction you want to go."
+          ],
+          [
+            "Collect bananas on your route",
+            "Take the bananas you can reach without running into an animal or obstacle."
+          ],
+          [
+            "Line up with a glowing ring",
+            "Fly through it for a speed boost when the next stretch is clear."
+          ],
+          [
+            "Look ahead as the pace rises",
+            "Choose the next opening before you reach the obstacle in front of it."
+          ]
+        ],
+        "faq": [
+          [
+            "What do the glowing rings do?",
+            "They speed up the gorilla when you fly through them."
+          ],
+          [
+            "What are bananas for?",
+            "They add to your score and help you earn rewards."
+          ],
+          [
+            "How can I avoid obstacles at higher speed?",
+            "Look ahead and start small steering movements before you reach each gap."
+          ]
+        ]
+      }
+    }
   }
 ]

@@ -12026,6 +12026,426 @@
           "Vous devez éviter les attaques en mouvement ainsi que les virages et les pièges."
         ]
       ]
+    },
+    "red-rush": {
+      "category": "Esquive à grande vitesse",
+      "summary": "Pilotez un vaisseau entre les obstacles rouges. Tenez le plus longtemps possible pour débloquer de nouveaux parcours.",
+      "aboutTitle": "Repérez la prochaine ouverture en avance",
+      "about": [
+        "Red Rush envoie votre vaisseau à travers une série de barrières. Utilisez les touches fléchées pour vous diriger vers la partie sûre de l'écran. Regardez devant vous dès que vous entrez dans une brèche afin de voir quel côté est ensuite ouvert.",
+        "Le vaisseau accélère pendant une course. Si vous continuez à vous écraser lorsque vous traversez d'un côté à l'autre, commencez à diriger un peu plus tôt lors de la prochaine tentative. Relâchez la clé lorsque vous disposez de suffisamment d'espace pour passer. Un mouvement supplémentaire peut vous mettre dans une mauvaise position pour la prochaine barrière.",
+        "Le temps de survie débloque plus de niveaux avec différents modèles. Entraînez-vous à ouvrir un niveau jusqu'à ce que vous puissiez atteindre la section la plus rapide de manière fiable. Utilisez ensuite la même habitude de regarder vers l’avenir lorsque de nouveaux obstacles apparaissent."
+      ],
+      "steps": [
+        [
+          "Pilotez le vaisseau",
+          "Utilisez les touches fléchées gauche et droite pour vous déplacer vers une ouverture."
+        ],
+        [
+          "Regardez au-delà du premier obstacle",
+          "Pendant que vous franchissez la première ouverture, repérez de quel côté se trouve la suivante."
+        ],
+        [
+          "Ajustez votre trajectoire",
+          "Relâchez la touche dès que le vaisseau a assez de place pour passer."
+        ],
+        [
+          "Tenez plus longtemps",
+          "Essayez de passer 30 secondes pour débloquer le niveau suivant."
+        ]
+      ],
+      "faq": [
+        [
+          "La vitesse du vaisseau reste-t-elle la même ?",
+          "Non. Le vaisseau accélère à chaque course."
+        ],
+        [
+          "Comment débloquer le niveau suivant ?",
+          "Survivez au-delà de 30 secondes dans le défi actuel."
+        ],
+        [
+          "Comment franchir deux obstacles rapprochés ?",
+          "Repérez la deuxième ouverture dès que votre vaisseau est aligné sur la première."
+        ]
+      ]
+    },
+    "fall-flat-battle": {
+      "category": "Combat d’arène avec physique",
+      "summary": "Déplacez votre personnage dans l’arène, ramassez des objets et lancez-les sur vos adversaires pour marquer des points.",
+      "aboutTitle": "Gardez un passage dégagé après chaque lancer",
+      "about": [
+        "Dans Fall Flat Battle, votre personnage ramasse automatiquement les objets lorsque vous vous en approchez. Commencez par traverser une partie de l’arène avec de la place pour tourner. Cela vous donne une chance de collecter un objet avant que d'autres personnages ne vous entourent.",
+        "Appuyez sur Espace pour lancer l'objet que vous transportez. Attendez qu'un rival se place sur la trajectoire du lancer, puis continuez à avancer. Un KO réussi rapporte des points pendant que le tour continue.",
+        "Le sol et les bords inégaux rendent les virages et la récupération plus difficiles. Si vous êtes près d'une chute, revenez vers le milieu avant de tenter un autre lancer. Dans une nouvelle arène, trouvez un itinéraire ouvert sur lequel vous pourrez revenir lorsque la foule devient dense."
+      ],
+      "steps": [
+        [
+          "Déplacez-vous dans l’arène",
+          "Utilisez WASD ou les touches fléchées pour vous déplacer."
+        ],
+        [
+          "Ramassez un objet",
+          "Approchez-vous d’un objet lâche pour que le personnage le récupère automatiquement."
+        ],
+        [
+          "Lancez l’objet",
+          "Appuyez sur Espace lorsqu'un rival se déplace sur la trajectoire du lancer."
+        ],
+        [
+          "Regagnez une zone dégagée",
+          "Laissez suffisamment d'espace pour vous retourner si le personnage trébuche."
+        ]
+      ],
+      "faq": [
+        [
+          "Ai-je besoin d’une clé pour récupérer des objets ?",
+          "Non. Les objets sont ramassés automatiquement lorsque vous vous en approchez."
+        ],
+        [
+          "Comment gagner des points ?",
+          "Éliminez vos rivaux pendant le tour."
+        ],
+        [
+          "Que puis-je faire si je continue de tomber ?",
+          "Éloignez-vous du bord avant de tourner et choisissez un terrain découvert pour votre prochain lancer."
+        ]
+      ]
+    },
+    "tung-sahur-horror": {
+      "category": "Évasion d’une maison hantée",
+      "summary": "Cherchez des indices et des outils pour ouvrir la sortie en évitant d’attirer Tung Sahur.",
+      "aboutTitle": "Repérez les lieux en mode entraînement",
+      "about": [
+        "Tung Sahur Horror se déroule dans une maison patrouillé par Tung Sahur. Commencez en mode Entraînement pour savoir où les couloirs et les pièces se connectent. Vous pouvez passer du temps à déterminer où chercher car la créature n'apparaît pas dans ce mode.",
+        "Recherchez des outils et des indices dans les étagères, les tiroirs et les coins. Utilisez la clé d'interaction pour examiner les objets. Lorsque vous trouvez un objet qui pourrait vous aider à ouvrir la sortie, rappelez-vous où vous l'avez trouvé et quel chemin y mène.",
+        "Le son compte lorsque la créature est active. Écoutez avant de traverser un couloir exposé et décidez quelle pièce vous pouvez atteindre si l’itinéraire se ferme. Connaître un deuxième chemin à travers la maison vous aide à poursuivre la recherche lorsqu'un itinéraire n'est pas sûr."
+      ],
+      "steps": [
+        [
+          "Choisissez une difficulté",
+          "Sélectionnez Entraînement pour apprendre la mise en page sans Tung Sahur."
+        ],
+        [
+          "Déplacez-vous et regardez autour de vous",
+          "Utilisez WASD pour marcher et déplacez la souris pour changer de vue."
+        ],
+        [
+          "Examinez les objets",
+          "Appuyez sur E à proximité d'un objet que vous souhaitez vérifier."
+        ],
+        [
+          "Écoutez avant de traverser le couloir",
+          "Choisissez un endroit à proximité pour vous retirer si vous entendez la créature approcher."
+        ]
+      ],
+      "faq": [
+        [
+          "Tung Sahur apparaît-il en mode Entraînement ?",
+          "Non, vous pouvez explorer la maison sans la créature."
+        ],
+        [
+          "Quelle clé interagit avec les objets ?",
+          "Appuyez sur E lorsque vous êtes proche d'un objet."
+        ],
+        [
+          "Où puis-je trouver des indices utiles ?",
+          "Vérifiez les tiroirs, les étagères et les coins tout en recherchant les outils qui ouvrent la sortie."
+        ]
+      ]
+    },
+    "spear-warzone": {
+      "category": "Arcade de lancer contre des bonshommes bâtons",
+      "summary": "Visez et lancez à puissance fixe contre des vagues de bonshommes bâtons. Achetez des protections ou de quoi récupérer.",
+      "aboutTitle": "Ajustez votre visée après chaque lancer",
+      "about": [
+        "Spear Warzone envoie des vagues de bonhommes allumettes à travers l'arène. Faites glisser avec la souris pour choisir la direction du prochain lancer et relâchez pour lancer. Regardez le résultat avant de changer à nouveau de direction.",
+        "Le jeu utilise la même puissance à chaque lancer. Si un lancer n’atteint pas un sprite, ajustez l’angle lors de la prochaine tentative. Le temps passé à maintenir le bouton de la souris enfoncé ne donne pas plus de puissance au lancer.",
+        "Entre les combats, consultez la boutique pour trouver des casques, des améliorations défensives ou des pommes qui restaurent la santé. Regardez comment s’est terminée la dernière vague avant de choisir. Si vous avez encore beaucoup de santé, une amélioration défensive peut être une meilleure utilisation de la récompense qu'une pomme."
+      ],
+      "steps": [
+        [
+          "Visez le prochain lancer",
+          "Faites glisser avec la souris pour changer la direction."
+        ],
+        [
+          "Relâchez pour lancer",
+          "Lâchez le bouton de la souris dès que la direction est définie."
+        ],
+        [
+          "Observez le résultat",
+          "Changez légèrement l'angle si le lancer précédent a raté."
+        ],
+        [
+          "Choisissez un objet en boutique",
+          "Utilisez une pomme lorsque vous avez besoin de récupération ou choisissez une mise à niveau défensive pour les vagues ultérieures."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je charger un lancer ?",
+          "Non, chaque lancer utilise une puissance fixe. Faites glisser pour définir la direction."
+        ],
+        [
+          "Que puis-je acheter dans la boutique ?",
+          "La boutique offre une protection, des améliorations défensives et des pommes pour la récupération."
+        ],
+        [
+          "Qu'est-ce qui change entre les vagues ?",
+          "Différents ennemis en forme de bonhomme allumette entrent dans l'arène, notamment des archers et des lanceurs de sorts."
+        ]
+      ]
+    },
+    "crazy-mouse-battle": {
+      "category": "Arène de survie entre souris",
+      "summary": "Dirigez une souris dans une arène clôturée, évitez les collisions et gagnez du fromage pour débloquer des apparences.",
+      "aboutTitle": "Gardez assez de place pour tourner",
+      "about": [
+        "Crazy Mouse Battle place votre souris dans une arène clôturée avec des rivaux contrôlés par ordinateur. Utilisez les touches fléchées pour continuer à avancer et chercher un espace loin de la clôture. Un chemin large vous donne plus de temps pour réagir lorsqu'une autre souris tourne.",
+        "Vous pouvez marquer en réussissant le premier coup lors d’une collision. Si un rival frappe en premier, le tour se termine. Lorsque deux rivaux se rapprochent dans la même partie de l'arène, contournez-les pour avoir une direction claire à prendre par la suite.",
+        "Votre performance rapporte du fromage, qui débloque de nouvelles apparences. Utilisez le classement pour voir comment une série plus longue se compare à une série courte comportant quelques succès. Essayez de rester mobile même lorsqu'une cible facile apparaît près de la clôture."
+      ],
+      "steps": [
+        [
+          "Dirigez votre souris",
+          "Utilisez les touches fléchées pour vous déplacer dans l'arène."
+        ],
+        [
+          "Éloignez-vous de la clôture",
+          "Laissez suffisamment d’espace pour vous retourner si un rival s’approche."
+        ],
+        [
+          "Choisissez quand entrer en contact",
+          "Approchez-vous d'un rival isolé alors que vous avez encore de la place pour vous éloigner."
+        ],
+        [
+          "Utilisez votre fromage",
+          "Échangez le fromage gagné contre de nouvelles apparences."
+        ]
+      ],
+      "faq": [
+        [
+          "Qui dirige les autres souris ?",
+          "Elles sont contrôlées par le jeu."
+        ],
+        [
+          "Quand la partie se termine-t-elle ?",
+          "Elle prend fin lorsqu’un adversaire percute votre souris en premier."
+        ],
+        [
+          "À quoi sert le fromage ?",
+          "À débloquer de nouvelles apparences pour votre souris."
+        ]
+      ]
+    },
+    "forest-mouse": {
+      "category": "Simulation de survie d’une souris",
+      "summary": "Explorez la forêt et une maisonnette pour trouver de la nourriture et des matériaux, puis rapportez-les à votre nid.",
+      "aboutTitle": "Rapportez des ressources avant de partir plus loin",
+      "about": [
+        "Dans petite souris, la forêt et le chalet proposent différentes choses à collectionner. Utilisez la forêt pour trouver des ressources à proximité et apprendre le chemin du retour. Le chalet contient des objets à des endroits que vous pouvez atteindre en sautant sur les meubles, mais il présente également différents dangers.",
+        "Rechercher avec un but. Si vous avez besoin de matériel pour votre nid, recherchez les objets qui vous aident dans ce travail et laissez les découvertes plus risquées pour un autre voyage. N'oubliez pas de laisser un chemin de retour dégagé avant de vous déplacer plus loin dans le chalet.",
+        "Utilisez des ressources pour construire, améliorer ou réparer votre nid. Vérifiez quelles sont les prochaines améliorations nécessaires avant de partir. Un court voyage avec un objectif précis peut s’avérer plus utile que d’explorer une zone plus vaste sans savoir quoi rapporter."
+      ],
+      "steps": [
+        [
+          "Déplacez votre souris",
+          "Utilisez WASD ou les touches fléchées pour guider la souris."
+        ],
+        [
+          "Sautez et courez",
+          "Appuyez sur Espace pour sauter et maintenez Shift pour courir."
+        ],
+        [
+          "Ramassez et interagissez",
+          "Cliquez pour récupérer des ressources ou utiliser une action disponible."
+        ],
+        [
+          "Améliorez le nid",
+          "Rentrez chez vous et utilisez vos fournitures pour la construction ou les réparations."
+        ]
+      ],
+      "faq": [
+        [
+          "Où puis-je chercher des fournitures ?",
+          "La forêt et le chalet contiennent tous deux des ressources, avec des objets et des dangers différents."
+        ],
+        [
+          "Quelle est la touche de saut ?",
+          "Appuyez sur Espace pour sauter sur un meuble ou par-dessus un petit obstacle."
+        ],
+        [
+          "Que dois-je faire des matériaux récupérés ?",
+          "Utilisez-les pour construire, améliorer ou réparer votre nid."
+        ]
+      ]
+    },
+    "chicken-jockey-clicker": {
+      "category": "Jeu de clic en pixels",
+      "summary": "Cliquez sur le poulet et son cavalier pour gagner des points, acheter des améliorations et générer des revenus automatiques.",
+      "aboutTitle": "Utilisez vos premiers clics pour financer les améliorations",
+      "about": [
+        "Commencez par cliquer sur le poulet et son cavalier et regardez les points grimper. La liste de amélioration vous permet de dépenser ces points pour des clics plus forts ou des gains automatiques. Choisissez un achat que vous pouvez vous permettre et vérifiez comment le compteur évolue.",
+        "Les gains automatiques vous aident à progresser sans cliquer à chaque seconde. Si vous envisagez toujours de cliquer régulièrement, une amélioration qui augmente les points par clic peut vous aider à atteindre le prochain achat plus tôt. Comparez les prix avant de tout dépenser pour l’article le moins cher.",
+        "Au fur et à mesure que vous gagnez plus, examinez les améliorations nouvellement disponibles et essayez les options d'apparence que vous débloquez. Fixez-vous un objectif d'achat lorsque la liste s'allonge. Observer la rapidité avec laquelle vous l’atteignez est un moyen utile de comparer les différents choix de amélioration."
+      ],
+      "steps": [
+        [
+          "Gagnez vos premiers points",
+          "Cliquez sur le poulet et son cavalier au milieu de l'écran."
+        ],
+        [
+          "Consultez les améliorations",
+          "Vérifiez le prix et l'effet de chaque amélioration disponible."
+        ],
+        [
+          "Achetez un revenu automatique",
+          "Choisissez une amélioration qui ajoute des points pendant que vous attendez."
+        ],
+        [
+          "Économisez pour un achat",
+          "Choisissez un surclassement et vérifiez vos points avant de les dépenser ailleurs."
+        ]
+      ],
+      "faq": [
+        [
+          "Dois-je maintenir le bouton de la souris enfoncé ?",
+          "Utilisez des clics individuels pour gagner des points et sélectionner des améliorations."
+        ],
+        [
+          "Le jeu peut-il produire des points automatiquement ?",
+          "Oui. Achetez une amélioration qui ajoute des gains automatiques."
+        ],
+        [
+          "Que dois-je mettre à niveau en premier ?",
+          "Essayez les gains automatiques si vous souhaitez progresser entre les clics, ou améliorez chaque clic si vous prévoyez de continuer à cliquer."
+        ]
+      ]
+    },
+    "chicken-jockey-combat": {
+      "category": "Jeu de tir en arène voxel",
+      "summary": "Explorez des arènes cubiques, ramassez de l’équipement et survivez aux vagues d’ennemis.",
+      "aboutTitle": "Repérez un parcours dans l’arène",
+      "about": [
+        "Chicken Jockey Combat vous envoie dans une arène de voxels avec des ennemis et des équipements à récupérer. Utilisez la première partie d’un tour pour voir comment les plates-formes et les zones ouvertes se connectent. Cela facilite le retour à l’équipement lorsque l’arène devient bondée.",
+        "Votre monture poulet se déplace rapidement. Utilisez la commande de saut pour atteindre une plate-forme surélevée et regardez les itinéraires ci-dessous avant de vous déplacer à nouveau. Un itinéraire ouvert permet de récupérer plus facilement un objet et de continuer à le dépasser sans rester coincé au bord.",
+        "Lorsque la prochaine vague commence, faites attention à votre équipement actuel et à l'endroit où se trouve le prochain ramassage. Profitez d’un moment plus calme pour recharger. Si vous continuez à vous faire prendre au même endroit, choisissez un itinéraire différent à travers l'arène au tour suivant."
+      ],
+      "steps": [
+        [
+          "Déplacez-vous et sautez",
+          "Utilisez WASD ou les touches fléchées pour vous déplacer. Appuyez sur Espace pour sauter et sur Shift pour sprinter."
+        ],
+        [
+          "Apprenez les commandes de la souris",
+          "Déplacez la souris pour viser. Cliquez à gauche pour tirer ou à droite pour passer à la vue de visée."
+        ],
+        [
+          "Ramassez de l’équipement",
+          "Repérez l’équipement au sol lors de vos déplacements entre les plateformes."
+        ],
+        [
+          "Profitez d’une pause pour recharger",
+          "Appuyez sur R avant que la prochaine vague n’atteigne votre partie de l’arène."
+        ]
+      ],
+      "faq": [
+        [
+          "A quoi sert le bouton droit de la souris ?",
+          "Il passe à la vue de visée."
+        ],
+        [
+          "Où trouver d’autres équipements ?",
+          "Vous pouvez en ramasser à différents endroits de l’arène."
+        ],
+        [
+          "Quelles touches aident au mouvement ?",
+          "Utilisez WASD ou les touches fléchées pour vous déplacer, Espace pour sauter et Maj pour sprinter."
+        ]
+      ]
+    },
+    "crazy-animal-city": {
+      "category": "Jeu animalier en monde ouvert",
+      "summary": "Explorez une ville destructible dans la peau d’un animal sauvage. Relevez des défis et débloquez de nouveaux animaux.",
+      "aboutTitle": "Consultez le défi avant de tester un pouvoir",
+      "about": [
+        "Dans Crazy Animal City, vous contrôlez un animal dans une ville pleine de paysages et d'objets qui répondent à ses actions. Commencez par vous déplacer dans les rues et les zones ouvertes les plus proches. Observez ce qui se passe lorsque vous interagissez avec un véhicule ou un autre objet.",
+        "Vérifiez le défi avant de vous déplacer plus loin. Un objectif spécifique peut vous aider à décider où aller et quand utiliser la capacité spéciale de votre animal. Dans une partie encombrée de la carte, cherchez un espace pour vous déplacer avant de vous arrêter pour tenter une autre interaction.",
+        "Relever des défis débloque des animaux dotés de différentes capacités. Essayez d'abord un nouvel animal dans une partie familière de la carte. Testez son mouvement et son action spéciale pour savoir comment il se comporte avant de relever un autre défi."
+      ],
+      "steps": [
+        [
+          "Explorez la carte",
+          "Utilisez WASD ou les touches fléchées. Appuyez sur Espace pour sauter."
+        ],
+        [
+          "Interagissez avec les objets",
+          "Utilisez le bouton gauche de la souris pour l'action régulière de l'animal."
+        ],
+        [
+          "Essayez la capacité spéciale",
+          "Utilisez le bouton droit de la souris pour voir comment fonctionne la capacité actuelle de votre animal."
+        ],
+        [
+          "Débloquez de nouveaux animaux",
+          "Suivez les défis actifs et utilisez les récompenses pour progresser."
+        ]
+      ],
+      "faq": [
+        [
+          "La carte est-elle ouverte à l'exploration ?",
+          "Oui. Vous pouvez vous déplacer et trouver des défis sur la carte."
+        ],
+        [
+          "Comment utiliser une capacité spéciale ?",
+          "Appuyez sur le bouton droit de la souris."
+        ],
+        [
+          "Pourquoi essayer un nouvel animal dans une zone familière ?",
+          "Cela facilite la comparaison des mouvements et des capacités sans apprendre en même temps un nouvel itinéraire."
+        ]
+      ]
+    },
+    "flying-kong": {
+      "category": "Vol sans fin dans la jungle",
+      "summary": "Pilotez un gorille volant entre les obstacles de la jungle, ramassez des bananes et traversez les anneaux pour accélérer.",
+      "aboutTitle": "Repérez un passage dégagé avant de viser les bananes",
+      "about": [
+        "Flying Kong fait avancer le gorille à travers la jungle. Faites glisser votre doigt vers la gauche ou la droite avec la souris pour changer de direction. Observez les animaux et les obstacles plus loin pendant que vous décidez quel côté du chemin a le plus d'espace.",
+        "Les bananes ajoutent à votre score, tandis que les anneaux lumineux peuvent vous donner un boost de vitesse. Un anneau vaut la peine d'être essayé lorsque vous pouvez également atteindre un espace au-delà. Si un obstacle bloque la sortie de l’anneau, restez sur le parcours le plus dégagé et continuez la course.",
+        "Le rythme augmente à mesure que vous volez plus loin. De petits changements de direction vous donnent plus de temps pour atteindre le prochain écart. Collectez des récompenses en cours de route et essayez de nouvelles apparences de gorilles lorsque vous les débloquez."
+      ],
+      "steps": [
+        [
+          "Volez à gauche ou à droite",
+          "Faites glisser la souris dans la direction souhaitée."
+        ],
+        [
+          "Ramassez les bananes sur votre passage",
+          "Prenez les bananes que vous pouvez atteindre sans heurter un animal ou un obstacle."
+        ],
+        [
+          "Passez dans un anneau lumineux",
+          "Traversez-le pour augmenter votre vitesse lorsque le prochain tronçon est dégagé."
+        ],
+        [
+          "Regardez plus loin quand la vitesse augmente",
+          "Choisissez la prochaine ouverture avant d’atteindre l’obstacle devant elle."
+        ]
+      ],
+      "faq": [
+        [
+          "A quoi servent les anneaux lumineux ?",
+          "Ils accélèrent le gorille lorsque vous les survolez."
+        ],
+        [
+          "A quoi servent les bananes ?",
+          "Ils s'ajoutent à votre score et vous aident à gagner des récompenses."
+        ],
+        [
+          "Comment puis-je éviter les obstacles à une vitesse plus élevée ?",
+          "Regardez devant vous et effectuez de petits mouvements de direction avant d'atteindre chaque écart."
+        ]
+      ]
     }
   }
 }
