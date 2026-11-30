@@ -25,17 +25,20 @@ assert.deepEqual(
   'Publish partner games in all supported languages',
 );
 const gamePages = new Set();
-const retiredGamePaths = new Set(['/games/coming-soon']);
+const legacyGameRedirects = new Map();
 for (const code of languageCodes) {
   for (const slug of ['mahjong', 'marble-sort', 'screw-sort']) {
     gamePages.add(localPath(code, '/' + slug));
-    retiredGamePaths.add(localPath(code, '/games/' + slug));
+    legacyGameRedirects.set(localPath(code, '/games/' + slug), localPath(code, '/' + slug));
   }
   for (const game of partnerGamesFor(code)) {
     gamePages.add(localPath(code, '/' + game.id));
-    retiredGamePaths.add(localPath(code, `/play/${game.provider}/${game.id}`));
+    legacyGameRedirects.set(localPath(code, `/play/${game.provider}/${game.id}`), partnerGamePath(code, game));
   }
 }
+const workerRedirects = JSON.parse(await readFile(path.join(dist, 'legacy-game-redirects.json'), 'utf8'));
+assert.deepEqual(workerRedirects, Object.fromEntries(legacyGameRedirects), 'Legacy game redirect destinations');
+const retiredGamePaths = new Set([...legacyGameRedirects.keys(), '/games/coming-soon']);
 for (const code of retiredLanguageCodes) {
   for (const file of [code, `assets/game-search-${code}.json`, `assets/game-recommendations-${code}.json`]) {
     await assert.rejects(stat(path.join(dist, file)), { code: 'ENOENT' }, `Retired locale asset: ${file}`);
@@ -48,7 +51,7 @@ for (const line of redirects.split('\n')) {
   if (!rule || rule.startsWith('#')) continue;
   const [source, , status = '302'] = rule.split(/\s+/);
   assert.ok(!retiredLanguageCodes.includes(source.split('/')[1]), `Retired locale redirect: ${source}`);
-  assert.ok(!retiredGamePaths.has(source.replace(/\/(?:index\.html)?$/, '')), `Retired game redirect: ${source}`);
+  assert.ok(!retiredGamePaths.has(source.replace(/\/(?:index\.html)?$/, '')), `Retired game path in static redirects: ${source}`);
   if (status.startsWith('3')) redirectSources.add(source);
 }
 const runtimePaths = new Set(['/play/mahjong/', '/play/marble-sort/', '/play/screw-sort/']);
@@ -73,7 +76,7 @@ async function localTarget(value, page) {
   const key = url.pathname + url.hash;
   if (checkedTargets.has(key)) return;
   let target = path.join(dist, decodeURIComponent(url.pathname));
-  assert.ok(!retiredGamePaths.has(url.pathname.replace(/\/(?:index\.html)?$/, '')), `Retired game link: ${value} on ${page}`);
+  assert.ok(!retiredGamePaths.has(url.pathname.replace(/\/(?:index\.html)?$/, '')), `Legacy game link: ${value} on ${page}`);
   if (gamePages.has(url.pathname)) {
     target += '.html';
   } else if (url.pathname.endsWith('/')) {
@@ -117,7 +120,7 @@ for (const file of htmlFiles) {
     assert.match(html, /name="robots" content="noindex, follow"/);
     continue;
   }
-  assert.ok(!retiredGamePaths.has(page.replace(/\/$/, '')), `Retired game HTML: ${page}`);
+  assert.ok(!retiredGamePaths.has(page.replace(/\/$/, '')), `Legacy game HTML: ${page}`);
   assert.match(html, /class="discovery-nav"/, `Shared navigation: ${page}`);
   assert.match(html, /<details class="language-picker">/, `Language picker: ${page}`);
   if (historyPaths.has(page)) {

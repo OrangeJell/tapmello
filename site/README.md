@@ -98,7 +98,7 @@ Playgama 游戏的目录数据维护在 `src/playgama-games.json`。在数组末
 
 原有十个可索引页面：`/`、`/games/screw-sort/`、`/hi/`、`/hi/games/screw-sort/`、`/guides/glass-twist-level-2/`、`/hi/guides/glass-twist-level-2/`、`/about/`、`/contact/`、`/privacy/`、`/terms/`。每页有自身 canonical；两种语言的首页和游戏页有双向 `en`、`hi`、`x-default` hreflang。默认英语，不按地区自动跳转。
 
-游戏页结构化数据包含 `WebPage`、免费游戏／Web 应用和面包屑，分享图尺寸与实际 PNG 一致。不加入虚构评分或评论。`/play/screw-sort/` 保持 `noindex, follow`。游戏详情页使用 `/{slug}` 及对应的语言前缀地址。原 `/games/{slug}/`、`/play/{provider}/{slug}/` 游戏详情页和 `/games/coming-soon/` 返回 404。
+游戏页结构化数据包含 `WebPage`、免费游戏／Web 应用和面包屑，分享图尺寸与实际 PNG 一致。不加入虚构评分或评论。`/play/screw-sort/` 保持 `noindex, follow`。游戏详情页使用 `/{slug}` 及对应的语言前缀地址。原 `/games/{slug}/` 和 `/play/{provider}/{slug}/` 游戏详情地址由 `worker.mjs` 直接 301 到对应的短地址，保留语言和查询参数。站点地图使用短地址。`/games/coming-soon/` 返回 404。
 
 ## 嵌入与统计
 
@@ -118,7 +118,7 @@ AdSense 网站验证仅保留 `ads.txt`，奖励行为采用上述试玩确认�
 
 使用 Cloudflare Workers 的 Git 构建时，根目录设为仓库根目录，构建命令设为 `npm --prefix site ci && npm --prefix site run build`，部署命令设为 `npx wrangler deploy`。Wrangler 通过仓库根目录的 `wrangler.toml` 读取兼容日期并发布 `site/dist/`。
 
-手动发布时，在仓库根目录构建后运行 `npx wrangler@4.164.0 deploy`。上线后验证短地址 200、旧游戏详情页 404、canonical、语言关联和 sitemap。
+手动发布时，在仓库根目录构建后运行 `npx wrangler@4.164.0 deploy`。上线后验证短地址 200、旧游戏详情地址 301、canonical、语言关联和 sitemap。
 
 ## 2026-10-09 搜索页面与游戏改名
 
