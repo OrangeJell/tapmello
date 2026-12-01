@@ -21177,5 +21177,443 @@
         ]
       }
     }
+  },
+  {
+    "id": "mars-jump",
+    "localizedOn": "2026-12-01",
+    "title": "Mars Jump",
+    "category": {
+      "en": "Low-gravity landing platformer"
+    },
+    "source": "https://1games.io/mars-jump",
+    "url": "https://1games.io/game/mars-jump/",
+    "width": 512,
+    "height": 384,
+    "media": {
+      "icon": "/assets/1games/mars-jump-icon.png",
+      "artwork": "/assets/1games/mars-jump-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/mars-jump-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/mars-jump/mars-jump-512x384.png",
+        "artwork": "https://1games.io/data/image/game/mars-jump/banner/mars-jump-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/mars-jump/mars-jump.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-04-17",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "jumping-games",
+        "timing-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide an astronaut between pads on Mars. Use the thrusters to control the flight and line up a safe landing.",
+        "aboutTitle": "Correct your path before the astronaut starts to fall",
+        "about": [
+          "Mars Jump sends an astronaut between landing pads on the Martian surface. Watch the position of the next pad before leaving the current one. You will have more time to correct your path while the astronaut is still high in the air.",
+          "Use the left and right arrow keys to activate the corresponding thrusters. Try short presses to see how each side changes the flight. Press both keys when you need to balance the astronaut.",
+          "A small landing area gives you little room for a late correction. Aim for the middle of the pad and approach with as little sideways movement as you can manage. If you keep overshooting a gap, try a shorter push on the next attempt."
+        ],
+        "steps": [
+          [
+            "Find the next pad",
+            "Look at the gap and the position of the landing surface."
+          ],
+          [
+            "Use a thruster in short bursts",
+            "Hold the left or right arrow key to activate its thruster."
+          ],
+          [
+            "Balance in the air",
+            "Hold both arrow keys when you need to steady the astronaut."
+          ],
+          [
+            "Land on a pad",
+            "Aim for the center and prepare for the next jump."
+          ]
+        ],
+        "faq": [
+          [
+            "What do the arrow keys control?",
+            "Each key activates the thruster on the corresponding side."
+          ],
+          [
+            "How do I steady the astronaut?",
+            "Hold both arrow keys together."
+          ],
+          [
+            "Why do I keep missing a small pad?",
+            "Start correcting earlier so you can line up with the landing area before descending."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "ski-frenzy",
+    "localizedOn": "2026-12-01",
+    "title": "Ski Frenzy",
+    "category": {
+      "en": "Downhill skiing and tricks"
+    },
+    "source": "https://1games.io/ski-frenzy",
+    "url": "https://1games.io/game/ski-frenzy/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/ski-frenzy-icon.png",
+      "artwork": "/assets/1games/ski-frenzy-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/ski-frenzy-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/ski-frenzy/ski-frenzy.png",
+        "artwork": "https://1games.io/data/image/game/ski-frenzy/banner/ski-frenzy-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/ski-frenzy/ski-frenzy.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-04-17",
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "snow-games",
+        "stunt-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Ski down a snowy slope, jump over obstacles, and perform tricks while staying ahead of an avalanche.",
+        "aboutTitle": "Pick a landing spot before doing a trick",
+        "about": [
+          "In Ski Frenzy, you guide Sven or Evana down a snowy slope. Look ahead at the terrain while you steer with the arrow keys. A clear landing area gives you time to recover before the next obstacle.",
+          "Press Space to jump. Hold Shift in the air to perform a trick and increase your score. Try your first tricks over open stretches so that a rock or a change in the slope does not interrupt the landing.",
+          "Animal companions and power-ups can give you more ways to maintain speed. Use an animal's ability when there is room to take advantage of it. If the avalanche is close, focus on a clear route downhill and save the next trick for an easier jump."
+        ],
+        "steps": [
+          [
+            "Steer downhill",
+            "Use the left and right arrow keys to lean and change your route."
+          ],
+          [
+            "Jump over an obstacle",
+            "Press Space when you are close enough to clear it."
+          ],
+          [
+            "Perform an aerial trick",
+            "Hold Shift in the air when you see a safe place to land."
+          ],
+          [
+            "Use an animal ability",
+            "Press Z while riding an animal companion."
+          ]
+        ],
+        "faq": [
+          [
+            "Which key starts a trick?",
+            "Hold Shift during a jump."
+          ],
+          [
+            "What do animal companions do?",
+            "They can help you move faster and have special abilities that you activate with Z."
+          ],
+          [
+            "When should I skip a trick?",
+            "Skip it if there is little room to land or you need to focus on escaping the avalanche."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bottle-jump",
+    "localizedOn": "2026-12-01",
+    "title": "Bottle Jump",
+    "category": {
+      "en": "Bottle-flipping platformer"
+    },
+    "source": "https://1games.io/bottle-jump",
+    "url": "https://1games.io/game/bottle-jump/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/bottle-jump-icon.png",
+      "artwork": "/assets/1games/bottle-jump-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/bottle-jump-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/bottle-jump/bottle-jump.png",
+        "artwork": "https://1games.io/data/image/game/bottle-jump/banner/bottle-jump-1200x1200-.png",
+        "preview": "https://cdn.1games.io/file/game/bottle-jump/bottle-jump.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-04-10",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "flip-games",
+        "timing-games",
+        "one-button-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Hold and release to flip a bottle between surfaces. Judge each gap and land upright as you collect diamonds.",
+        "aboutTitle": "Match the strength of the flip to the gap",
+        "about": [
+          "Bottle Jump sends a bottle across tables, chairs, and other landing surfaces. Hold the mouse button to build momentum and release to flip. Check the distance to the next surface before deciding how long to hold.",
+          "A short gap can need only a brief press, while a longer gap gives you a reason to hold longer. Aim for the middle of the next surface when possible. If you keep falling past the edge, try releasing a little earlier at that spot.",
+          "Diamonds along the route count toward rewards, including new bottle appearances. Look at the landing first if reaching a diamond requires a stronger flip. A safe landing keeps you moving and gives you another chance to collect diamonds farther along."
+        ],
+        "steps": [
+          [
+            "Check the next landing",
+            "Look at the distance and the width of the next surface."
+          ],
+          [
+            "Set the strength",
+            "Hold the mouse button to build momentum for the flip."
+          ],
+          [
+            "Release to flip",
+            "Let go of the button and watch where the bottle lands."
+          ],
+          [
+            "Collect diamonds when the landing is clear",
+            "Go for reachable diamonds while keeping a safe landing in view."
+          ]
+        ],
+        "faq": [
+          [
+            "What happens when I hold the button longer?",
+            "The bottle builds more momentum before the flip."
+          ],
+          [
+            "What are diamonds for?",
+            "You can use them to unlock rewards such as different bottle appearances."
+          ],
+          [
+            "How do I stop overshooting short gaps?",
+            "Release the mouse button earlier and aim for the middle of the landing surface."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "blocky-hunter",
+    "localizedOn": "2026-12-01",
+    "title": "Blocky Hunter",
+    "category": {
+      "en": "Voxel zombie shooter"
+    },
+    "source": "https://1games.io/blocky-hunter",
+    "url": "https://1games.io/game/blocky-hunter/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/blocky-hunter-icon.png",
+      "artwork": "/assets/1games/blocky-hunter-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/blocky-hunter-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/blocky-hunter/blocky-hunter.png",
+        "artwork": "https://1games.io/data/image/game/blocky-hunter/banner/blocky-hunter-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/blocky-hunter/blocky-hunter.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-04-10",
+      "genres": [
+        "shooting"
+      ],
+      "tags": [
+        "voxel-games",
+        "horde-survival-games",
+        "shoot-em-up-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Survive waves of voxel zombies, handle boss encounters, and choose equipment and upgrade cards between missions.",
+        "aboutTitle": "Use the breaks between missions to prepare",
+        "about": [
+          "Blocky Hunter pits you against waves of zombies in blocky arenas. Use WASD to move and the mouse to aim and shoot. Keep track of where the next wave is appearing so you can choose a clear route through the arena.",
+          "Boss zombies put different pressure on your equipment than a group of weaker enemies. Check which weapons you have before a tougher encounter. The number keys let you switch equipment, and G uses an in-game grenade.",
+          "Between missions, review the upgrades and cards you have earned. If the last wave left your character low on health, look for a defensive improvement. When tougher enemies take too long to stop, consider a card that improves damage."
+        ],
+        "steps": [
+          [
+            "Move around the arena",
+            "Use WASD to move to open space as enemies approach."
+          ],
+          [
+            "Aim and fire",
+            "Use the mouse to aim at the zombies and shoot."
+          ],
+          [
+            "Switch equipment",
+            "Press a number key to select another weapon or G to use a grenade."
+          ],
+          [
+            "Review your upgrade cards",
+            "Check your options between missions and choose a card that addresses the last wave's difficulty."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I change weapons?",
+            "Use the number keys to switch between available weapons."
+          ],
+          [
+            "When should I review my cards?",
+            "Look through them between missions."
+          ],
+          [
+            "Are all waves the same?",
+            "The game includes ordinary zombie groups and boss encounters."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "ragdoll-playground",
+    "localizedOn": "2026-12-01",
+    "title": "Ragdoll Playground",
+    "category": {
+      "en": "Physics sandbox"
+    },
+    "source": "https://1games.io/ragdoll-playground",
+    "url": "https://1games.io/game/ragdoll-playground/",
+    "width": 402,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/ragdoll-playground-icon.png",
+      "artwork": "/assets/1games/ragdoll-playground-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/ragdoll-playground-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/ragdoll-playground/ragdoll-playground.png",
+        "artwork": "https://1games.io/data/image/game/ragdoll-playground/banner/ragdoll-playground-1200x1200.png",
+        "preview": "https://1games.io/data/file/game/ragdoll-playground/ragdoll-playground.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games.IO",
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "sandbox-games",
+        "creativity-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Place ragdolls and props in a physics sandbox, set objects in motion, and see how changes affect the outcome.",
+        "aboutTitle": "Change one part of your scene at a time",
+        "about": [
+          "Ragdoll Playground gives you objects to place in a sandbox. Drag a ragdoll and a prop onto the map to make a simple scene. Leave some space between them so you can follow what happens when one object moves.",
+          "Use an item's available function to set it in motion and observe how the objects interact. Try the same setup twice with the prop at a different height. That makes it easier to see how the starting position changes where objects fall.",
+          "You can add more props once you understand the first interaction. If several things start moving at once, return to a smaller setup and change one placement before trying again. Each scene gives you another way to explore the game's physics."
+        ],
+        "steps": [
+          [
+            "Choose objects",
+            "Pick a ragdoll and a prop from the available items."
+          ],
+          [
+            "Place them on the map",
+            "Drag each object into position with the mouse."
+          ],
+          [
+            "Use a function",
+            "Click the available function button and watch how the objects react."
+          ],
+          [
+            "Try a different arrangement",
+            "Move one prop before running the scene again."
+          ]
+        ],
+        "faq": [
+          [
+            "Do I have to complete missions?",
+            "You can set up your own scenes in the sandbox."
+          ],
+          [
+            "How do I place objects?",
+            "Drag them onto the map with the mouse."
+          ],
+          [
+            "How can I see what caused a different result?",
+            "Start with a few objects and change only one position between attempts."
+          ]
+        ]
+      }
+    }
   }
 ]

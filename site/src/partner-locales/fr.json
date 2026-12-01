@@ -12446,6 +12446,216 @@
           "Regardez devant vous et effectuez de petits mouvements de direction avant d'atteindre chaque écart."
         ]
       ]
+    },
+    "mars-jump": {
+      "category": "Plateformes en faible gravité",
+      "summary": "Guidez un astronaute entre les zones d’atterrissage de Mars. Utilisez les propulseurs pour ajuster son vol et vous poser en douceur.",
+      "aboutTitle": "Corrigez la trajectoire avant la descente",
+      "about": [
+        "Mars Jump envoie un astronaute entre les pistes d'atterrissage sur la surface martienne. Surveillez la position de la plateforme suivant avant de quitter celui en cours. Vous aurez plus de temps pour corriger votre trajectoire pendant que l'astronaute est encore en haut dans les airs.",
+        "Utilisez les touches fléchées gauche et droite pour activer les propulseurs correspondants. Essayez des pressions courtes pour voir comment chaque côté modifie le vol. Appuyez sur les deux touches lorsque vous devez équilibrer l'astronaute.",
+        "Une petite zone d'atterrissage vous laisse peu de place pour une correction tardive. Visez le milieu du tapis et approchez-vous avec le moins de mouvements latéraux possible. Si vous continuez à dépasser un écart, essayez une poussée plus courte lors de la prochaine tentative."
+      ],
+      "steps": [
+        [
+          "Repérez la prochaine plateforme",
+          "Regardez l'écart et la position de la surface d'atterrissage."
+        ],
+        [
+          "Actionnez un propulseur par à-coups",
+          "Maintenez la touche fléchée gauche ou droite pour activer son propulseur."
+        ],
+        [
+          "Stabilisez l’astronaute en vol",
+          "Maintenez les deux touches fléchées lorsque vous devez stabiliser l'astronaute."
+        ],
+        [
+          "Posez-vous sur la plateforme",
+          "Visez le centre et préparez-vous pour le prochain saut."
+        ]
+      ],
+      "faq": [
+        [
+          "Que contrôlent les touches fléchées ?",
+          "Chaque touche active le propulseur du côté correspondant."
+        ],
+        [
+          "Comment puis-je stabiliser l’astronaute ?",
+          "Maintenez les deux touches fléchées ensemble."
+        ],
+        [
+          "Pourquoi est-ce qu'il me manque toujours un petit pad ?",
+          "Commencez à corriger plus tôt afin de pouvoir vous aligner sur la zone d'atterrissage avant de descendre."
+        ]
+      ]
+    },
+    "ski-frenzy": {
+      "category": "Ski de descente et figures",
+      "summary": "Dévalez une pente enneigée, sautez par-dessus les obstacles et réalisez des figures en gardant une longueur d’avance sur l’avalanche.",
+      "aboutTitle": "Repérez la zone de réception avant une figure",
+      "about": [
+        "Dans Ski Frenzy, vous guidez Sven ou Evana sur une pente enneigée. Regardez le terrain devant vous pendant que vous dirigez avec les touches fléchées. Une zone d'réception dégagée vous laisse le temps de récupérer avant le prochain obstacle.",
+        "Appuyez sur Espace pour sauter. Maintenez Shift en l'air pour effectuer une figure et augmenter votre score. Essayez vos premiers tricks sur des parcours ouverts afin qu'un rocher ou un changement de pente n'interrompe pas la réception.",
+        "Les compagnons animaux et les bonus peuvent vous offrir davantage de moyens de maintenir votre vitesse. Utilisez les capacités d'un animal lorsqu'il est possible d'en profiter. Si l’avalanche est proche, concentrez-vous sur un itinéraire dégagé en descente et conservez le tour suivant pour un saut plus facile."
+      ],
+      "steps": [
+        [
+          "Dirigez vos skis",
+          "Utilisez les touches fléchées gauche et droite pour vous pencher et modifier votre itinéraire."
+        ],
+        [
+          "Sautez par-dessus un obstacle",
+          "Appuyez sur Espace lorsque vous êtes suffisamment proche pour l'effacer."
+        ],
+        [
+          "Réalisez une figure en l’air",
+          "Maintenez Shift en l’air lorsque vous voyez un endroit sûr pour atterrir."
+        ],
+        [
+          "Utilisez la capacité d’un compagnon animal",
+          "Appuyez sur Z tout en chevauchant un animal de compagnie."
+        ]
+      ],
+      "faq": [
+        [
+          "Quelle touche lance une figure ?",
+          "Maintenez Shift pendant un saut."
+        ],
+        [
+          "Que font les compagnons animaux ?",
+          "Ils peuvent vous aider à vous déplacer plus rapidement et disposent de capacités spéciales que vous activez avec Z."
+        ],
+        [
+          "Quand dois-je sauter une figure ?",
+          "Sautez-le s'il y a peu de place pour atterrir ou si vous devez vous concentrer sur l'évasion de l'avalanche."
+        ]
+      ]
+    },
+    "bottle-jump": {
+      "category": "Jeu de plateforme avec une bouteille",
+      "summary": "Maintenez le bouton de la souris, puis relâchez-le pour faire sauter la bouteille. Posez-la debout et ramassez les diamants sur votre passage.",
+      "aboutTitle": "Adaptez la puissance du saut à la distance",
+      "about": [
+        "Bottle Jump envoie une bouteille sur des tables, des chaises et d'autres surfaces d'réception. Maintenez le bouton de la souris enfoncé pour créer un élan et relâchez-le pour retourner. Vérifiez la distance jusqu'à la surface suivante avant de décider combien de temps tenir.",
+        "Un intervalle court ne nécessite qu'une brève pression, tandis qu'un intervalle plus long vous donne une raison de tenir plus longtemps. Visez le milieu de la surface suivante lorsque cela est possible. Si vous continuez à dépasser le bord, essayez de relâcher un peu plus tôt à cet endroit.",
+        "Les diamants le long du parcours comptent pour les récompenses, y compris l'apparition de nouvelles bouteilles. Regardez d'abord l'réception si atteindre un diamant nécessite un saut plus fort. Un réception en toute sécurité vous permet de rester en mouvement et vous donne une autre chance de collecter des diamants plus loin."
+      ],
+      "steps": [
+        [
+          "Repérez la prochaine surface",
+          "Regardez la distance et la largeur de la surface suivante."
+        ],
+        [
+          "Dosez la puissance",
+          "Maintenez le bouton de la souris enfoncé pour créer un élan pour le saut."
+        ],
+        [
+          "Relâchez pour faire sauter la bouteille",
+          "Lâchez le bouton et regardez où la bouteille atterrit."
+        ],
+        [
+          "Ramassez les diamants à votre portée",
+          "Optez pour des diamants accessibles tout en gardant en vue un réception en toute sécurité."
+        ]
+      ],
+      "faq": [
+        [
+          "Que se passe-t-il lorsque je maintiens le bouton enfoncé plus longtemps ?",
+          "La bouteille prend plus d'élan avant le retournement."
+        ],
+        [
+          "A quoi servent les diamants ?",
+          "Vous pouvez les utiliser pour débloquer des récompenses telles que différentes apparences de bouteilles."
+        ],
+        [
+          "Comment puis-je arrêter de dépasser les écarts courts ?",
+          "Relâchez le bouton de la souris plus tôt et visez le milieu de la surface d'réception."
+        ]
+      ]
+    },
+    "blocky-hunter": {
+      "category": "Jeu de tir contre des zombies en voxels",
+      "summary": "Repoussez les vagues de zombies et affrontez les boss. Choisissez votre équipement et vos cartes d’amélioration entre les missions.",
+      "aboutTitle": "Préparez la prochaine mission",
+      "about": [
+        "Blocky Hunter vous oppose à des vagues de zombies dans des arènes en blocs. Utilisez WASD pour vous déplacer et la souris pour viser et tirer. Gardez une trace de l'endroit où la prochaine vague apparaîtra afin de pouvoir choisir un itinéraire clair à travers l'arène.",
+        "Les boss zombies exercent une pression différente sur votre équipement qu'un groupe d'ennemis plus faibles. Vérifiez quelles armes vous possédez avant une rencontre plus difficile. Les touches numériques vous permettent de changer d'équipement et G utilise une grenade dans le jeu.",
+        "Entre les missions, passez en revue les améliorations et les cartes que vous avez gagnées. Si la dernière vague a laissé votre personnage en mauvaise santé, recherchez une amélioration défensive. Lorsque des ennemis plus coriaces mettent trop de temps à s’arrêter, envisagez une carte qui améliore les dégâts."
+      ],
+      "steps": [
+        [
+          "Déplacez-vous dans l’arène",
+          "Utilisez WASD pour vous déplacer vers un espace ouvert à l'approche des ennemis."
+        ],
+        [
+          "Visez et tirez",
+          "Utilisez la souris pour viser les zombies et tirer."
+        ],
+        [
+          "Changez d’équipement",
+          "Appuyez sur une touche numérique pour sélectionner une autre arme ou sur G pour utiliser une grenade."
+        ],
+        [
+          "Consultez vos cartes d’amélioration",
+          "Vérifiez vos options entre les missions et choisissez une carte qui vous aide à surmonter à la difficulté de la dernière vague."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment changer d'arme ?",
+          "Utilisez les touches numériques pour basculer entre les armes disponibles."
+        ],
+        [
+          "Quand dois-je vérifier mes cartes ?",
+          "Parcourez-les entre les missions."
+        ],
+        [
+          "Toutes les vagues sont-elles identiques ?",
+          "Le jeu comprend des groupes de zombies ordinaires et des rencontres avec des boss."
+        ]
+      ]
+    },
+    "ragdoll-playground": {
+      "category": "Bac à sable physique",
+      "summary": "Placez des pantins et des accessoires dans le bac à sable. Mettez-les en mouvement et comparez le résultat en changeant leur position.",
+      "aboutTitle": "Modifiez un seul élément à la fois",
+      "about": [
+        "Ragdoll Playground vous donne des objets à placer dans un bac à sable. Faites glisser une poupée de pantin et un accessoire sur la décor pour créer une scène simple. Laissez un peu d'espace entre eux pour pouvoir suivre ce qui se passe lorsqu'un objet se déplace.",
+        "Utilisez la fonction disponible d'un objet pour le mettre en mouvement et observer comment les objets interagissent. Essayez la même configuration deux fois avec l'hélice à une hauteur différente. Cela permet de voir plus facilement comment la position de départ change là où les objets tombent.",
+        "Vous pouvez ajouter d'autres accessoires une fois que vous avez compris la première interaction. Si plusieurs éléments commencent à bouger en même temps, revenez à une configuration plus petite et modifiez un emplacement avant de réessayer. Chaque scène vous offre une autre façon d'explorer la physique du jeu."
+      ],
+      "steps": [
+        [
+          "Choisissez des objets",
+          "Choisissez un pantin et un accessoire parmi les éléments disponibles."
+        ],
+        [
+          "Placez-les dans le décor",
+          "Faites glisser chaque objet en position avec la souris."
+        ],
+        [
+          "Activez une fonction",
+          "Cliquez sur le bouton de fonction disponible et observez la réaction des objets."
+        ],
+        [
+          "Essayez une autre disposition",
+          "Déplacez un accessoire avant de relancer la scène."
+        ]
+      ],
+      "faq": [
+        [
+          "Dois-je accomplir des missions ?",
+          "Vous pouvez créer vos propres scènes dans le bac à sable."
+        ],
+        [
+          "Comment placer des objets ?",
+          "Faites-les glisser sur la décor avec la souris."
+        ],
+        [
+          "Comment puis-je voir ce qui a causé un résultat différent ?",
+          "Commencez avec quelques objets et ne changez qu’une seule position entre les tentatives."
+        ]
+      ]
     }
   }
 }
