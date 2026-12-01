@@ -21615,5 +21615,884 @@
         ]
       }
     }
+  },
+  {
+    "id": "stellar-burner",
+    "localizedOn": "2026-12-01",
+    "title": "Stellar Burner",
+    "category": {
+      "en": "High-speed spacecraft piloting"
+    },
+    "source": "https://1games.io/stellar-burner",
+    "url": "https://1games.io/game/stellar-burner/",
+    "width": 512,
+    "height": 384,
+    "media": {
+      "icon": "/assets/1games/stellar-burner-icon.png",
+      "artwork": "/assets/1games/stellar-burner-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/stellar-burner-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/stellar-burner/stellar-burner-512x384.png",
+        "artwork": "https://1games.io/data/image/game/stellar-burner/banner/stellar-burner-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/stellar-burner/stellar-burner.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-04-09",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "flight-games",
+        "obstacles-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Hold and drag to pilot a spacecraft through fast obstacle courses, clear stages, and unlock more ships.",
+        "aboutTitle": "Line up with the next gap before it reaches you",
+        "about": [
+          "Stellar Burner sends a spacecraft through narrow openings at high speed. Hold the mouse button and drag to steer. Look beyond the nearest obstacle, because the position you choose now affects how much room you have for the next turn.",
+          "Some stretches put one opening on the opposite side from the one before it. Cross early when the space is clear. If a last-second turn keeps ending in a crash, try starting the same move sooner on the next attempt.",
+          "The game gives you stages to clear and goals to pursue. Learn the shape of a difficult section before trying to improve your score there. Progress also opens up different ships, so you can revisit a familiar stage after unlocking one."
+        ],
+        "steps": [
+          [
+            "Steer the spacecraft",
+            "Hold the mouse button and drag toward the opening."
+          ],
+          [
+            "Look ahead",
+            "Check where the following opening is before flying through the current one."
+          ],
+          [
+            "Start difficult turns early",
+            "Begin moving across a clear stretch before the next wall is close."
+          ],
+          [
+            "Clear stages",
+            "Use repeat attempts to learn the course and unlock more ships."
+          ]
+        ],
+        "faq": [
+          [
+            "Do I need a keyboard to steer?",
+            "Hold and drag the mouse to steer the spacecraft."
+          ],
+          [
+            "Why do I keep hitting the wall after a turn?",
+            "You may be entering the opening too late to line up for the following barrier."
+          ],
+          [
+            "What can I unlock by progressing?",
+            "The game lets you unlock additional spacecraft as you advance."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "wing-smash",
+    "localizedOn": "2026-12-01",
+    "title": "Wing Smash",
+    "category": {
+      "en": "Arcade airplane action"
+    },
+    "source": "https://1games.io/wing-smash",
+    "url": "https://1games.io/game/wing-smash/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/wing-smash-icon.png",
+      "artwork": "/assets/1games/wing-smash-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/wing-smash-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/wings-smash/wings-smash.png",
+        "artwork": "https://1games.io/data/image/game/wings-smash/banner/wings-smash-1200x1200.png",
+        "preview": "https://1games.io/data/file/game/wings-smash/wings-smash.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-04-09",
+      "genres": [
+        "shooting"
+      ],
+      "tags": [
+        "aviation-games",
+        "flight-games",
+        "arcade-shooter"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Fly through obstacles, use the plane's attack, and collect resources for improvements to fuel, armor, or handling.",
+        "aboutTitle": "Choose upgrades that fix the problem in your last flight",
+        "about": [
+          "Wing Smash puts you in control of an aircraft. Use the arrow keys to climb, descend, and turn. Look for a clear route before pursuing a reward, especially when an obstacle is near the same part of the screen.",
+          "Press Space or click for the plane's attack. Give yourself a moment to reposition after an action. If the plane is near an obstacle, clear that obstacle before moving toward another pickup or target.",
+          "After a flight, look at the upgrades. Armor can help if the aircraft often takes damage. Fuel is worth considering when the fuel supply limits your run. Handling is another option if you have trouble steering through gaps."
+        ],
+        "steps": [
+          [
+            "Change altitude",
+            "Use the up and down arrows to fly higher or lower."
+          ],
+          [
+            "Turn the plane",
+            "Use the left and right arrows to change direction."
+          ],
+          [
+            "Use the plane's attack",
+            "Press Space or click when the aircraft is lined up."
+          ],
+          [
+            "Review the flight",
+            "Choose a fuel, armor, or handling improvement based on what ended the run."
+          ]
+        ],
+        "faq": [
+          [
+            "Which keys change altitude?",
+            "Use the up and down arrow keys."
+          ],
+          [
+            "How do I use the aircraft's attack?",
+            "Press Space or click."
+          ],
+          [
+            "What can I improve between flights?",
+            "The game offers upgrades for fuel, armor, handling, and other aircraft stats."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "highway-heat",
+    "localizedOn": "2026-12-01",
+    "title": "Highway Heat",
+    "category": {
+      "en": "Highway traffic racing"
+    },
+    "source": "https://1games.io/highway-heat",
+    "url": "https://1games.io/game/highway-heat/",
+    "width": 462,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/highway-heat-icon.png",
+      "artwork": "/assets/1games/highway-heat-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/highway-heat-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/highway-heat/highway-heat.png",
+        "artwork": "https://1games.io/data/image/game/highway-heat/banner/highway-heat-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/highway-heat/highway-heat.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-04-04",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "traffic-games",
+        "arcade-car",
+        "vehicles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive through highway traffic in several modes, collect rewards from races, and unlock and upgrade cars.",
+        "aboutTitle": "Pick a clear lane before using Nitro",
+        "about": [
+          "Highway Heat puts you on a road with traffic moving at different speeds. Watch beyond the nearest vehicle before changing lanes. An opening can close when a slower vehicle is traveling just ahead.",
+          "The garage gives you a place to choose and improve your car. Start in One Way or Free Ride to see how your vehicle responds at speed. Move on to Two Way or Time Attack when you want to change the traffic or time pressure.",
+          "Nitro helps you pick up speed, but it is easier to use when several car lengths are clear. If a truck blocks your view, reposition first. You can change the camera to find a view that gives you a better look at the traffic ahead."
+        ],
+        "steps": [
+          [
+            "Drive and steer",
+            "Use WASD or the arrow keys to accelerate, slow down, and steer."
+          ],
+          [
+            "Choose a mode",
+            "Try One Way, Two Way, Time Attack, or Free Ride from the menu."
+          ],
+          [
+            "Change the view",
+            "Press C to switch cameras."
+          ],
+          [
+            "Use Nitro on an open stretch",
+            "Press N when traffic leaves room to accelerate."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I practise without a timed run?",
+            "Choose Free Ride to get familiar with the car and traffic."
+          ],
+          [
+            "Which key uses Nitro?",
+            "Press N to activate Nitro."
+          ],
+          [
+            "What are race rewards for?",
+            "Use earnings in the garage to unlock and improve cars."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fury-chase",
+    "localizedOn": "2026-12-01",
+    "title": "Fury Chase",
+    "category": {
+      "en": "Arcade pursuit driving"
+    },
+    "source": "https://1games.io/fury-chase",
+    "url": "https://1games.io/game/fury-chase/",
+    "width": 400,
+    "height": 260,
+    "media": {
+      "icon": "/assets/1games/fury-chase-icon.png",
+      "artwork": "/assets/1games/fury-chase-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/fury-chase-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/fury-chase/fury-chase.png",
+        "artwork": "https://1games.io/data/image/game/fury-chase/banner/fury-chase.png",
+        "preview": "https://cdn.1games.io/file/game/fury-chase/fury-chase.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-04-04",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "arcade-car",
+        "vehicles-games",
+        "quests-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Pick up your crew, finish arcade pursuit missions, and use mission rewards to improve your vehicle.",
+        "aboutTitle": "Learn the car before taking on a harder mission",
+        "about": [
+          "A Fury Chase mission starts with a crew pickup and continues as an arcade driving pursuit. Follow the mission prompts and learn how the vehicle responds to the arrow keys. Entering a turn at a manageable speed leaves room to react if an obstacle appears.",
+          "Traffic and obstacles change what you can see on the route. Use the camera view that makes the next bend or roadblock easiest to spot. If a mission ends in a crash at the same point, try approaching that area at a lower speed.",
+          "Between missions, check the vehicle upgrades. Speed is useful on an open stretch, while handling may help more if you keep missing turns. Use the mission that gave you trouble as a way to judge whether an upgrade improved your next attempt."
+        ],
+        "steps": [
+          [
+            "Accelerate and slow down",
+            "Use W or Up to accelerate and S or Down to slow down."
+          ],
+          [
+            "Steer the vehicle",
+            "Use A and D or the left and right arrow keys."
+          ],
+          [
+            "Use the action control",
+            "Press Space when the game calls for an action."
+          ],
+          [
+            "Review upgrades between missions",
+            "Choose a change after seeing how the vehicle handled the last route."
+          ]
+        ],
+        "faq": [
+          [
+            "What starts a mission?",
+            "You begin by picking up the crew."
+          ],
+          [
+            "What does Space do?",
+            "It activates the action control in the game."
+          ],
+          [
+            "How can I improve my vehicle?",
+            "Spend mission rewards on available upgrades such as speed and handling."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "orbit-dash",
+    "localizedOn": "2026-12-01",
+    "title": "Orbit Dash",
+    "category": {
+      "en": "One-button hook swinging"
+    },
+    "source": "https://1games.io/orbit-dash",
+    "url": "https://1games.io/game/orbit-dash/",
+    "width": 1200,
+    "height": 800,
+    "media": {
+      "icon": "/assets/1games/orbit-dash-icon.webp",
+      "artwork": "/assets/1games/orbit-dash-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/orbit-dash-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/orbit-dash/orbit-dash-1-png.webp",
+        "artwork": "https://1games.io/data/image/game/orbit-dash/banner/orbit-dash-2.png",
+        "preview": "https://cdn.1games.io/file/game/orbit-dash/orbit-dash.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-03-27",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "one-button-games",
+        "timing-games",
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Grab hooks, swing around anchors, and release at the right angle to travel farther without hitting the walls.",
+        "aboutTitle": "Look where the swing will send you",
+        "about": [
+          "Orbit Dash moves your character forward after the first click. When a hook is within reach, hold the left mouse button to attach and swing. Let go once the swing is taking you toward the open part of the course.",
+          "The release angle changes the direction of travel. If you release as the character is moving toward a wall, the character can hit it even if the hook was easy to reach. Look first at the direction you need after leaving the anchor.",
+          "You can skip a hook when you already have a clear route. Use hooks when they help you get around a bend or reach the next safe stretch. Longer runs can unlock appearances and effects, giving you another reason to practise hard turns."
+        ],
+        "steps": [
+          [
+            "Start the run",
+            "Click the screen to move forward."
+          ],
+          [
+            "Attach to a hook",
+            "Hold the left mouse button when a hook is close."
+          ],
+          [
+            "Release toward a clear route",
+            "Let go when the character is moving toward the next opening."
+          ],
+          [
+            "Skip an unnecessary hook",
+            "Keep moving when your current direction already leads through the safe part of the course."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I attach to an anchor?",
+            "Hold the left mouse button when your character is near a hook."
+          ],
+          [
+            "When should I let go?",
+            "Release when your movement points toward the next opening."
+          ],
+          [
+            "Do I have to use every hook?",
+            "You can pass a hook if you already have room to continue."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "ziggy-road",
+    "localizedOn": "2026-12-01",
+    "title": "Ziggy Road",
+    "category": {
+      "en": "One-click zigzag runner"
+    },
+    "source": "https://1games.io/ziggy-road",
+    "url": "https://1games.io/game/ziggy-road/",
+    "width": 1200,
+    "height": 750,
+    "media": {
+      "icon": "/assets/1games/ziggy-road-icon.webp",
+      "artwork": "/assets/1games/ziggy-road-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/ziggy-road-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/ziggy-road/ziggy-road-game-png.webp",
+        "artwork": "https://1games.io/data/image/game/ziggy-road/banner/ziggy-road.png",
+        "preview": "https://cdn.1games.io/file/game/ziggy-road/ziggy-road.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-03-25",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "one-button-games",
+        "reaction-games",
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Turn a rolling ball with one click, stay on a narrow zigzag road, and collect diamonds to unlock skins.",
+        "aboutTitle": "Click when the ball reaches the bend",
+        "about": [
+          "Ziggy Road keeps the ball rolling along a narrow road. Each click changes its direction by 90 degrees. Watch the front edge of the next turn so you know when the ball is far enough along the current stretch to change direction.",
+          "A late click can send the ball over the outer edge. An early click can turn it before the next part of the road begins. When two corners are close together, wait for the ball to reach each one before clicking again.",
+          "You can collect diamonds on the road to unlock new looks for the ball. If a diamond is close to a tricky corner, put your attention on the turn first. Keeping the ball on the road lets you reach more diamonds later."
+        ],
+        "steps": [
+          [
+            "Watch the next corner",
+            "Keep your attention slightly ahead of the ball."
+          ],
+          [
+            "Click once to turn",
+            "Click when the ball is at the corner and can reach the next stretch."
+          ],
+          [
+            "Check the following bend",
+            "Prepare the next click as soon as you see how long the straight section is."
+          ],
+          [
+            "Collect diamonds",
+            "Stay on the road and pick up diamonds that lie along your route."
+          ]
+        ],
+        "faq": [
+          [
+            "How far does one click turn the ball?",
+            "A click changes the direction by 90 degrees."
+          ],
+          [
+            "What ends a run?",
+            "The run ends if the ball rolls off the road."
+          ],
+          [
+            "What do diamonds unlock?",
+            "They can unlock different appearances for the ball."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "idle-gold-miner",
+    "localizedOn": "2026-12-01",
+    "title": "Idle Gold Miner",
+    "category": {
+      "en": "Incremental mine management"
+    },
+    "source": "https://1games.io/idle-gold-miner",
+    "url": "https://1games.io/game/idle-gold-miner/",
+    "width": 512,
+    "height": 384,
+    "media": {
+      "icon": "/assets/1games/idle-gold-miner-icon.png",
+      "artwork": "/assets/1games/idle-gold-miner-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/idle-gold-miner-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/idle-gold-miner/idle-gold-miner.png",
+        "artwork": "https://1games.io/data/image/game/idle-gold-miner/banner/idle-gold-miner-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/idle-gold-miner/idle-gold-miner.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-03-21",
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "incremental-games",
+        "mining-games",
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Start a gold mine with clicks, hire workers, and reinvest income in tools and mine expansion.",
+        "aboutTitle": "Use early income to keep the mine working",
+        "about": [
+          "In Idle Gold Miner, click the mine to collect your first earnings. Check what it costs to hire or upgrade a miner. A worker lets production continue while you decide what to save for next.",
+          "Once miners are working, compare worker and equipment upgrades. Pay attention to the production rate after each purchase. If a tool costs much more than the next worker improvement, check what it adds before spending your reserve.",
+          "Expansion gives you access to more mining opportunities. Save toward a clear target and compare it with improvements at your current mine. A smaller upgrade may be worthwhile if it gets you to your expansion goal sooner."
+        ],
+        "steps": [
+          [
+            "Collect the first gold",
+            "Click the mine and watch your balance."
+          ],
+          [
+            "Hire a worker",
+            "Use your earnings to automate part of the work."
+          ],
+          [
+            "Improve production",
+            "Compare the cost of upgrading workers and tools."
+          ],
+          [
+            "Save for expansion",
+            "Check what the next area costs before spending all your earnings."
+          ]
+        ],
+        "faq": [
+          [
+            "Can workers mine automatically?",
+            "Yes. Workers help the mine earn money without constant clicks."
+          ],
+          [
+            "What can I upgrade?",
+            "The game lets you improve workers and mining equipment."
+          ],
+          [
+            "When should I expand?",
+            "Compare the expansion cost with the next improvements at your current mine."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "dark-loop",
+    "localizedOn": "2026-12-01",
+    "title": "Dark Loop",
+    "category": {
+      "en": "Repeat-room puzzle platformer"
+    },
+    "source": "https://1games.io/dark-loop",
+    "url": "https://1games.io/game/dark-loop/",
+    "width": 512,
+    "height": 384,
+    "media": {
+      "icon": "/assets/1games/dark-loop-icon.png",
+      "artwork": "/assets/1games/dark-loop-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/dark-loop-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/dark-loop/dark-loop.png",
+        "artwork": "https://1games.io/data/image/game/dark-loop/banner/dark-loop.png",
+        "preview": "https://cdn.1games.io/file/game/dark-loop/dark-loop.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic",
+        "jumping-games",
+        "brain-training-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Find a different way out of the same-looking room by reading clues, testing objects, and changing how you move.",
+        "aboutTitle": "Check what changed when you enter the room again",
+        "about": [
+          "Dark Loop presents a familiar room with a door, a button, platforms, and traps. The goal is to get through the exit. Look at the room and any new hints before repeating the move that solved the last stage.",
+          "Use the left and right arrow keys to move and Space to jump. Try one action at a time when a solution is unclear. If pressing a button did nothing, see whether a different part of the room responds or whether the hint asks you to approach the puzzle differently.",
+          "Some stages depend on interpreting a clue rather than jumping at the right moment. Pay attention to the game's own prompts and change one variable each attempt. If a route fails, the result can tell you where to look next."
+        ],
+        "steps": [
+          [
+            "Read the room",
+            "Check the door, button, and displayed clue before moving."
+          ],
+          [
+            "Move and jump",
+            "Use the left and right arrow keys to move and Space to jump."
+          ],
+          [
+            "Test an object",
+            "See whether the button or another part of the room changes the exit."
+          ],
+          [
+            "Try a different approach",
+            "Use the clue and change one action when the previous attempt fails."
+          ]
+        ],
+        "faq": [
+          [
+            "Is the exit in a different room every time?",
+            "The layout looks familiar, but the way you open the exit changes."
+          ],
+          [
+            "What controls the character?",
+            "Use the left and right arrow keys and Space to jump."
+          ],
+          [
+            "What should I check if I am stuck?",
+            "Read any new clue and see which part of the room responds to your actions."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "zombie-strike",
+    "localizedOn": "2026-12-01",
+    "title": "Zombie Strike",
+    "category": {
+      "en": "Zombie base-defense shooter"
+    },
+    "source": "https://1games.io/zombie-strike",
+    "url": "https://1games.io/game/zombie-strike/",
+    "width": 512,
+    "height": 384,
+    "media": {
+      "icon": "/assets/1games/zombie-strike-icon.png",
+      "artwork": "/assets/1games/zombie-strike-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/zombie-strike-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/zombie-strike/zombie-strike.png",
+        "artwork": "https://1games.io/data/image/game/zombie-strike/banner/zombie-strike-1200x1200-.png",
+        "preview": "https://cdn.1games.io/file/game/zombie-strike/zombie-strike.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-03-12",
+      "genres": [
+        "shooting"
+      ],
+      "tags": [
+        "horde-survival-games",
+        "defense-games",
+        "collecting-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Defend an in-game base against zombie waves, use doors and pickups, and gather resources between encounters.",
+        "aboutTitle": "Use quiet moments to check the base",
+        "about": [
+          "Zombie Strike puts you in a base where zombies can enter from several directions. Watch doors and passages as you move, and use the on-screen inventory to check what you have before another wave reaches your room.",
+          "Press E to open doors and pick up items. When a room is quiet, check whether it has useful supplies before moving on. Doors can change the paths through the base, so remember which ones you have opened while exploring.",
+          "More difficult waves include boss enemies. Use the gaps between encounters to prepare and collect resources for crafting in the game. The number keys switch inventory items, which helps when you need to select something without stopping to search the whole inventory."
+        ],
+        "steps": [
+          [
+            "Move and look around",
+            "Use WASD or the arrow keys to move and use the mouse to look and aim."
+          ],
+          [
+            "Use a door or pick up an item",
+            "Press E near a door or usable object."
+          ],
+          [
+            "Switch inventory items",
+            "Press a number from 1 to 9 to select another item."
+          ],
+          [
+            "Check for supplies between waves",
+            "Explore nearby rooms and collect useful resources when there is time."
+          ]
+        ],
+        "faq": [
+          [
+            "What does E do?",
+            "It interacts with doors, items, and other usable objects."
+          ],
+          [
+            "How do I change the selected item?",
+            "Use the number keys from 1 to 9."
+          ],
+          [
+            "Are all waves alike?",
+            "The game includes regular zombie waves and boss encounters."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "zombie-rising",
+    "localizedOn": "2026-12-01",
+    "title": "Zombie Rising",
+    "category": {
+      "en": "Radar-guided zombie action"
+    },
+    "source": "https://1games.io/zombie-rising",
+    "url": "https://1games.io/game/zombie-rising/",
+    "width": 512,
+    "height": 384,
+    "media": {
+      "icon": "/assets/1games/zombie-rising-icon.png",
+      "artwork": "/assets/1games/zombie-rising-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/zombie-rising-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/zombie-rising/zombie-rising.png",
+        "artwork": "https://1games.io/data/image/game/zombie-rising/banner/zombie-rising-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/zombie-rising/zombie-rising.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-03-21",
+      "genres": [
+        "shooting"
+      ],
+      "tags": [
+        "horde-survival-games",
+        "reaction-games",
+        "shoot-em-up-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Use the radar to spot approaching zombies, earn experience, and improve your equipment across different maps.",
+        "aboutTitle": "Check the radar before moving into a new area",
+        "about": [
+          "Zombie Rising gives you a weapon and a map to explore. Look at the radar in the corner to see where zombies are approaching. The radar helps you decide where to move if enemies are outside the part of the map you can see.",
+          "Use the arrow keys to move and the mouse to aim and fire. After clearing a group, take a moment to check your surroundings. If enemies are coming from more than one direction, choose an open route where you can keep moving.",
+          "You earn experience and rewards as you defeat zombies. Use them to progress and unlock stronger equipment. If an upgrade changes how your weapon handles, try it in a familiar area before moving into a denser group."
+        ],
+        "steps": [
+          [
+            "Move through the map",
+            "Use the arrow keys to walk to a clear area."
+          ],
+          [
+            "Watch the radar",
+            "Look for markers that show where zombies are approaching."
+          ],
+          [
+            "Aim and fire",
+            "Use the mouse to aim at the game's zombies and shoot."
+          ],
+          [
+            "Review progress",
+            "Check the experience and rewards earned and see what equipment you can unlock."
+          ]
+        ],
+        "faq": [
+          [
+            "What is the radar for?",
+            "It shows approaching enemies, including those outside your immediate view."
+          ],
+          [
+            "How do I move?",
+            "Use the arrow keys to control the character."
+          ],
+          [
+            "How do I get stronger equipment?",
+            "Earn experience and rewards by defeating zombies and use them to progress."
+          ]
+        ]
+      }
+    }
   }
 ]

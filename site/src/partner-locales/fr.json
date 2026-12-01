@@ -12656,6 +12656,426 @@
           "Commencez avec quelques objets et ne changez qu’une seule position entre les tentatives."
         ]
       ]
+    },
+    "stellar-burner": {
+      "category": "Pilotage spatial à grande vitesse",
+      "summary": "Pilotez un vaisseau dans des parcours rapides et semés d’obstacles. Terminez les niveaux pour débloquer de nouveaux appareils.",
+      "aboutTitle": "Visez la prochaine ouverture avant de l’atteindre",
+      "about": [
+        "Stellar Burner envoie un vaisseau spatial à travers des ouvertures étroites à grande vitesse. Maintenez le bouton de la souris et faites glisser pour diriger. Regardez au-delà de l'obstacle le plus proche, car la position que vous choisissez affecte désormais l'espace dont vous disposez pour le prochain tour.",
+        "Certains tronçons placent une ouverture du côté opposé à celui qui le précède. Traversez tôt lorsque l’espace est libre. Si un tour de dernière seconde se termine par un crash, essayez de recommencer le même mouvement plus tôt lors de la prochaine tentative.",
+        "Le jeu vous propose des étapes à franchir et des objectifs à poursuivre. Apprenez la forme d’une section difficile avant d’essayer d’y améliorer votre score. La progression ouvre également différents vaisseaux, afin que vous puissiez revisiter une étape familière après en avoir déverrouillé une."
+      ],
+      "steps": [
+        [
+          "Pilotez le vaisseau",
+          "Maintenez le bouton de la souris enfoncé et faites glisser vers l'ouverture."
+        ],
+        [
+          "Regardez plus loin",
+          "Vérifiez où se trouve l’ouverture suivante avant de survoler celle actuelle."
+        ],
+        [
+          "Anticipez les virages difficiles",
+          "Commencez à vous déplacer sur un tronçon dégagé avant que le mur suivant ne soit proche."
+        ],
+        [
+          "Terminez les niveaux",
+          "Utilisez des tentatives répétées pour apprendre le cours et débloquer plus de vaisseaus."
+        ]
+      ],
+      "faq": [
+        [
+          "Ai-je besoin d’un clavier pour diriger ?",
+          "Maintenez et faites glisser la souris pour diriger le vaisseau spatial."
+        ],
+        [
+          "Pourquoi est-ce que je continue de heurter le mur après un tour ?",
+          "Vous entrez peut-être dans l’ouverture trop tard pour faire la queue pour la barrière suivante."
+        ],
+        [
+          "Que puis-je débloquer en progressant ?",
+          "Le jeu vous permet de débloquer des vaisseaux spatiaux supplémentaires à mesure que vous avancez."
+        ]
+      ]
+    },
+    "wing-smash": {
+      "category": "Action aérienne arcade",
+      "summary": "Pilotez un avion, évitez les obstacles et collectez de quoi améliorer le carburant, le blindage ou la maniabilité.",
+      "aboutTitle": "Choisissez une amélioration en fonction de votre dernier vol",
+      "about": [
+        "Wing Smash vous permet de contrôler un avion. Utilisez les touches fléchées pour monter, descendre et tourner. Recherchez un itinéraire dégagé avant de poursuivre une récompense, surtout lorsqu'un obstacle se trouve à proximité de la même partie de l'écran.",
+        "Appuyez sur Espace ou cliquez pour l'attaque de l'avion. Accordez-vous un moment pour vous repositionner après une action. Si l'avion est proche d'un obstacle, franchissez cet obstacle avant de vous déplacer vers un autre pick-up ou une autre cible.",
+        "Après un vol, regardez les améliorations. Le blindage peut être utile si l'avion subit souvent des dégâts. Le carburant mérite d'être pris en compte lorsque l'approvisionnement en carburant limite votre course. La manipulation est une autre option si vous avez du mal à passer à travers les interstices."
+      ],
+      "steps": [
+        [
+          "Changez d’altitude",
+          "Utilisez les flèches haut et bas pour voler plus haut ou plus bas."
+        ],
+        [
+          "Tournez",
+          "Utilisez les flèches gauche et droite pour changer de direction."
+        ],
+        [
+          "Utilisez l’attaque de l’avion",
+          "Appuyez sur Espace ou cliquez lorsque l'avion est aligné."
+        ],
+        [
+          "Faites le bilan du vol",
+          "Choisissez une amélioration du carburant, du blindage ou de la maniabilité en fonction de la fin de la course."
+        ]
+      ],
+      "faq": [
+        [
+          "Quelles touches changent d'altitude ?",
+          "Utilisez les touches fléchées haut et bas."
+        ],
+        [
+          "Comment utiliser l'attaque de l'avion ?",
+          "Appuyez sur Espace ou cliquez."
+        ],
+        [
+          "Que puis-je améliorer entre les vols ?",
+          "Le jeu propose des améliorations pour le carburant, le blindage, la maniabilité et d'autres statistiques de l'avion."
+        ]
+      ]
+    },
+    "highway-heat": {
+      "category": "Course sur autoroute",
+      "summary": "Faufilez-vous dans la circulation et gagnez des récompenses pour débloquer et améliorer des voitures dans le garage.",
+      "aboutTitle": "Choisissez une voie dégagée avant d’activer le Nitro",
+      "about": [
+        "Highway Heat vous met sur une route avec un trafic circulant à différentes vitesses. Regardez au-delà du véhicule le plus proche avant de changer de voie. Une ouverture peut se fermer lorsqu'un véhicule plus lent circule juste devant.",
+        "Le garage vous offre un endroit pour choisir et améliorer votre voiture. Commencez en One Way ou Free Ride pour voir comment votre véhicule réagit à grande vitesse. Passez à Two Way ou Time Attack lorsque vous souhaitez modifier le trafic ou la pression temporelle.",
+        "Nitro vous aide à prendre de la vitesse, mais il est plus facile à utiliser lorsque plusieurs longueurs de voiture sont dégagées. Si un camion bloque votre vue, repositionnez-vous d’abord. Vous pouvez changer la caméra pour trouver une vue qui vous donne un meilleur aperçu du trafic à venir."
+      ],
+      "steps": [
+        [
+          "Accélérez, freinez et tournez",
+          "Utilisez WASD ou les touches fléchées pour accélérer, ralentir et tourner."
+        ],
+        [
+          "Choisissez un mode",
+          "Essayez One Way, Two Way, Time Attack ou Free Ride dans le menu."
+        ],
+        [
+          "Changez de caméra",
+          "Appuyez sur C pour changer de caméra."
+        ],
+        [
+          "Utilisez le Nitro sur un tronçon dégagé",
+          "Appuyez sur N lorsque la circulation laisse de la place pour accélérer."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je m'entraîner sans course chronométrée ?",
+          "Choisissez Free Ride pour vous familiariser avec la voiture et la circulation."
+        ],
+        [
+          "Quelle clé utilise Nitro ?",
+          "Appuyez sur N pour activer Nitro."
+        ],
+        [
+          "A quoi servent les récompenses de course ?",
+          "Utilisez les gains du garage pour débloquer et améliorer les voitures."
+        ]
+      ]
+    },
+    "fury-chase": {
+      "category": "Jeu de conduite et de poursuite",
+      "summary": "Récupérez votre équipe, terminez les missions et utilisez vos gains pour améliorer votre véhicule.",
+      "aboutTitle": "Prenez en main le véhicule avant une mission difficile",
+      "about": [
+        "Une mission Fury Chase commence par un ramassage de l'équipe et se poursuit sous la forme d'une poursuite de conduite arcade. Suivez les invites de mission et découvrez comment le véhicule répond aux touches fléchées. Entamer un virage à une vitesse gérable laisse la possibilité de réagir si un obstacle apparaît.",
+        "La circulation et les obstacles modifient ce que vous pouvez voir sur l'itinéraire. Utilisez la vue de la caméra qui permet de repérer le prochain virage ou barrage routier plus facilement. Si une mission se termine par un crash au même endroit, essayez de vous approcher de cette zone à une vitesse inférieure.",
+        "Entre les missions, vérifiez les améliorations des véhicules. La vitesse est utile sur un tronçon ouvert, tandis que la maniabilité peut être plus utile si vous continuez à manquer des virages. Utilisez la mission qui vous a posé des problèmes pour juger si une mise à niveau a amélioré votre prochaine tentative."
+      ],
+      "steps": [
+        [
+          "Accélérez et ralentissez",
+          "Utilisez W ou Up pour accélérer et S ou Down pour ralentir."
+        ],
+        [
+          "Dirigez le véhicule",
+          "Utilisez A et D ou les touches fléchées gauche et droite."
+        ],
+        [
+          "Utilisez la commande d’action",
+          "Appuyez sur Espace lorsque le jeu demande une action."
+        ],
+        [
+          "Consultez les améliorations entre les missions",
+          "Choisissez un changement après avoir vu comment le véhicule a géré le dernier itinéraire."
+        ]
+      ],
+      "faq": [
+        [
+          "Par quoi commence une mission ?",
+          "Vous commencez par récupérer l’équipe."
+        ],
+        [
+          "Que fait l'Espace ?",
+          "Il active le contrôle des actions dans le jeu."
+        ],
+        [
+          "Comment puis-je améliorer mon véhicule ?",
+          "Dépensez les récompenses de mission sur les améliorations disponibles telles que la vitesse et la maniabilité."
+        ]
+      ]
+    },
+    "orbit-dash": {
+      "category": "Jeu de grappin à un bouton",
+      "summary": "Accrochez-vous aux points d’ancrage, puis lâchez au bon moment pour vous élancer entre les murs.",
+      "aboutTitle": "Regardez dans quelle direction le balancement vous emmène",
+      "about": [
+        "Orbit Dash fait avancer votre personnage après le premier clic. Lorsqu'un crochet est à portée de main, maintenez le bouton gauche de la souris enfoncé pour l'attacher et le balancer. Lâchez prise une fois que le swing vous emmène vers la partie ouverte du parcours.",
+        "L'angle de déclenchement change la direction du déplacement. Si vous relâchez alors que le personnage se dirige vers un mur, il peut le frapper même si le crochet était facile à atteindre. Regardez d’abord la direction dont vous avez besoin après avoir quitté l’ancre.",
+        "Vous pouvez sauter un crochet lorsque vous avez déjà un itinéraire clair. Utilisez des crochets lorsqu’ils vous aident à contourner un virage ou à atteindre le prochain tronçon sûr. Des courses plus longues peuvent débloquer des apparences et des effets, vous donnant une autre raison de pratiquer des virages difficiles."
+      ],
+      "steps": [
+        [
+          "Démarrez la partie",
+          "Cliquez sur l'écran pour avancer."
+        ],
+        [
+          "Accrochez-vous à un point d’ancrage",
+          "Maintenez le bouton gauche de la souris lorsqu'un crochet est fermé."
+        ],
+        [
+          "Lâchez vers le passage",
+          "Lâchez prise lorsque le personnage se dirige vers la prochaine ouverture."
+        ],
+        [
+          "Passez un point d’ancrage si la voie est libre",
+          "Continuez à avancer lorsque votre direction actuelle traverse déjà la partie sûre du parcours."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment puis-je m'attacher à une ancre ?",
+          "Maintenez le bouton gauche de la souris lorsque votre personnage est près d'un crochet."
+        ],
+        [
+          "Quand dois-je lâcher prise ?",
+          "Relâchez lorsque votre mouvement pointe vers la prochaine ouverture."
+        ],
+        [
+          "Dois-je utiliser tous les crochets ?",
+          "Vous pouvez passer un crochet si vous avez déjà de la place pour continuer."
+        ]
+      ]
+    },
+    "ziggy-road": {
+      "category": "Parcours en zigzag à un clic",
+      "summary": "Faites tourner la balle d’un clic pour la garder sur la route. Ramassez des diamants pour débloquer de nouvelles apparences.",
+      "aboutTitle": "Cliquez quand la balle atteint le virage",
+      "about": [
+        "Ziggy Road fait rouler le ballon sur une route étroite. Chaque clic change sa direction de 90 degrés. Surveillez le bord avant du prochain virage afin de savoir quand la balle est suffisamment loin le long du tronçon en cours pour changer de direction.",
+        "Un clic tardif peut envoyer la balle par-dessus le bord extérieur. Un clic précoce peut le faire tourner avant le début de la prochaine partie de la route. Lorsque deux coins sont rapprochés, attendez que la balle atteigne chacun d'eux avant de cliquer à nouveau.",
+        "Vous pouvez collecter des diamants sur la route pour débloquer de nouveaux looks pour le ballon. Si un carreau est proche d’un virage difficile, concentrez d’abord votre attention sur le virage. Garder la balle sur la route vous permet d'atteindre plus de diamants plus tard."
+      ],
+      "steps": [
+        [
+          "Repérez le prochain virage",
+          "Gardez votre attention légèrement en avant du ballon."
+        ],
+        [
+          "Cliquez une fois pour tourner",
+          "Cliquez lorsque la balle est dans le coin et peut atteindre le prochain tronçon."
+        ],
+        [
+          "Anticipez le virage suivant",
+          "Préparez le prochain clic dès que vous voyez la longueur de la section droite."
+        ],
+        [
+          "Ramassez des diamants",
+          "Restez sur la route et ramassez les diamants qui se trouvent le long de votre parcours."
+        ]
+      ],
+      "faq": [
+        [
+          "Jusqu'où un clic fait-il tourner la balle ?",
+          "Un clic change la direction de 90 degrés."
+        ],
+        [
+          "Qu'est-ce qui termine une course ?",
+          "La course se termine si le ballon sort de la route."
+        ],
+        [
+          "Que débloquent les diamants ?",
+          "Ils peuvent débloquer différentes apparences pour le ballon."
+        ]
+      ]
+    },
+    "idle-gold-miner": {
+      "category": "Gestion de mine d’or",
+      "summary": "Lancez l’extraction d’un clic, embauchez des mineurs et réinvestissez les gains dans les outils et l’agrandissement de la mine.",
+      "aboutTitle": "Investissez vos premiers gains pour faire tourner la mine",
+      "about": [
+        "Dans Idle Gold Miner, cliquez sur la mine pour récupérer vos premiers gains. Vérifiez ce qu'il en coûte pour embaucher ou mettre à niveau un mineur. Un mineur laisse la production se poursuivre pendant que vous décidez pour quoi économiser ensuite.",
+        "Une fois que les mineurs travaillent, comparez les améliorations apportées aux mineurs et aux équipements. Faites attention au rythme de production après chaque achat. Si un outil coûte beaucoup plus cher que la prochaine amélioration d'ouvrier, vérifiez ce qu'il ajoute avant de dépenser votre réserve.",
+        "L’expansion vous donne accès à plus d’opportunités minières. Économisez vers un objectif clair et comparez-le aux améliorations apportées à votre mine actuelle. Une mise à niveau plus petite peut être intéressante si elle vous permet d'atteindre votre objectif d'expansion plus tôt."
+      ],
+      "steps": [
+        [
+          "Collectez le premier or",
+          "Cliquez sur la mine et surveillez votre solde."
+        ],
+        [
+          "Embauchez un mineur",
+          "Utilisez vos gains pour automatiser une partie du travail."
+        ],
+        [
+          "Améliorez la production",
+          "Comparez le coût de la mise à niveau des mineurs et des outils."
+        ],
+        [
+          "Économisez pour agrandir la mine",
+          "Vérifiez combien coûte la zone suivante avant de dépenser tous vos gains."
+        ]
+      ],
+      "faq": [
+        [
+          "Les mineurs peuvent-ils exploiter automatiquement ?",
+          "Oui. Les mineurs aident la mine à gagner de l'argent sans clics constants."
+        ],
+        [
+          "Que puis-je mettre à niveau ?",
+          "Le jeu vous permet d'améliorer les ouvriers et l'équipement minier."
+        ],
+        [
+          "Quand dois-je agrandir ?",
+          "Comparez le coût de l'agrandissement avec les prochaines améliorations de votre mine actuelle."
+        ]
+      ]
+    },
+    "dark-loop": {
+      "category": "Casse-tête de la salle répétée",
+      "summary": "Lisez les indices et testez les objets pour trouver différentes sorties dans une pièce qui paraît toujours identique.",
+      "aboutTitle": "Repérez ce qui a changé dans la pièce",
+      "about": [
+        "Dark Loop présente une pièce familière avec une porte, un bouton, des plates-formes et des pièges. Le but est de passer la sortie. Regardez la pièce et tous les nouveaux indices avant de répéter le mouvement qui a résolu la dernière étape.",
+        "Utilisez les touches fléchées gauche et droite pour vous déplacer et Espace pour sauter. Essayez une action à la fois lorsqu’une solution n’est pas claire. Si appuyer sur un bouton ne fait rien, voyez si une autre partie de la pièce répond ou si l'indice vous demande d'aborder le puzzle différemment.",
+        "Certaines étapes dépendent de l'interprétation d'un indice plutôt que du saut au bon moment. Faites attention aux propres invites du jeu et modifiez une variable à chaque tentative. Si un itinéraire échoue, le résultat peut vous indiquer où chercher ensuite."
+      ],
+      "steps": [
+        [
+          "Observez la pièce",
+          "Vérifiez la porte, le bouton et l’indice affiché avant de vous déplacer."
+        ],
+        [
+          "Déplacez-vous et sautez",
+          "Utilisez les touches fléchées gauche et droite pour vous déplacer et Espace pour sauter."
+        ],
+        [
+          "Testez un objet",
+          "Voyez si le bouton ou une autre partie de la pièce modifie la sortie."
+        ],
+        [
+          "Essayez une autre méthode",
+          "Utilisez l'indice et modifiez une action lorsque la tentative précédente échoue."
+        ]
+      ],
+      "faq": [
+        [
+          "La sortie se fait-elle dans une pièce différente à chaque fois ?",
+          "La disposition semble familière, mais la façon dont vous ouvrez la sortie change."
+        ],
+        [
+          "Qu'est-ce qui contrôle le personnage ?",
+          "Utilisez les touches fléchées gauche et droite et Espace pour sauter."
+        ],
+        [
+          "Que dois-je vérifier si je suis bloqué ?",
+          "Lisez tout nouvel indice et voyez quelle partie de la pièce répond à vos actions."
+        ]
+      ]
+    },
+    "zombie-strike": {
+      "category": "Défense de base contre les zombies",
+      "summary": "Défendez une base contre des vagues de zombies. Utilisez les portes et ramassez des ressources entre les vagues.",
+      "aboutTitle": "Profitez des accalmies pour inspecter la base",
+      "about": [
+        "Zombie Strike vous place dans une base où les zombies peuvent entrer de plusieurs directions. Surveillez les portes et les passages pendant que vous vous déplacez et utilisez l'inventaire à l'écran pour vérifier ce que vous avez avant qu'une autre vague n'atteigne votre chambre.",
+        "Appuyez sur E pour ouvrir les portes et récupérer des objets. Lorsqu'une pièce est calme, vérifiez si elle contient des fournitures utiles avant de continuer. Les portes peuvent modifier les chemins à travers la base, alors rappelez-vous celles que vous avez ouvertes en explorant.",
+        "Les vagues plus difficiles incluent les boss ennemis. Utilisez les intervalles entre les rencontres pour préparer et collecter des ressources à fabriquer dans le jeu. Les touches numériques changent d'éléments d'inventaire, ce qui est utile lorsque vous devez sélectionner quelque chose sans vous arrêter pour rechercher dans tout l'inventaire."
+      ],
+      "steps": [
+        [
+          "Déplacez-vous et regardez autour de vous",
+          "Utilisez WASD ou les touches fléchées pour vous déplacer et utilisez la souris pour regarder et viser."
+        ],
+        [
+          "Ouvrez une porte ou ramassez un objet",
+          "Appuyez sur E près d’une porte ou d’un objet utilisable."
+        ],
+        [
+          "Changez d’objet dans l’inventaire",
+          "Appuyez sur un chiffre de 1 à 9 pour sélectionner un autre élément."
+        ],
+        [
+          "Cherchez des ressources entre les vagues",
+          "Explorez les pièces à proximité et collectez des ressources utiles quand vous en avez le temps."
+        ]
+      ],
+      "faq": [
+        [
+          "Que fait E ?",
+          "Il interagit avec les portes, les objets et autres objets utilisables."
+        ],
+        [
+          "Comment puis-je modifier l'élément sélectionné ?",
+          "Utilisez les touches numériques de 1 à 9."
+        ],
+        [
+          "Toutes les vagues se ressemblent-elles ?",
+          "Le jeu comprend des vagues de zombies régulières et des rencontres de boss."
+        ]
+      ]
+    },
+    "zombie-rising": {
+      "category": "Action zombie avec radar",
+      "summary": "Repérez les zombies qui approchent sur le radar, gagnez de l’expérience et améliorez votre équipement au fil des cartes.",
+      "aboutTitle": "Consultez le radar avant de changer de zone",
+      "about": [
+        "Zombie Rising vous donne une arme et une carte à explorer. Regardez le radar dans le coin pour voir où les zombies s'approchent. Le radar vous aide à décider où vous déplacer si les ennemis se trouvent en dehors de la partie de la carte que vous pouvez voir.",
+        "Utilisez les touches fléchées pour vous déplacer et la souris pour viser et tirer. Après avoir éliminé un groupe, prenez un moment pour vérifier votre environnement. Si les ennemis viennent de plusieurs directions, choisissez un itinéraire ouvert où vous pouvez continuer à avancer.",
+        "Vous gagnez de l'expérience et des récompenses en vainquant les zombies. Utilisez-les pour progresser et débloquer des équipements plus puissants. Si une mise à niveau modifie le comportement de votre arme, essayez-la dans une zone familière avant de passer à un groupe plus dense."
+      ],
+      "steps": [
+        [
+          "Déplacez-vous sur la carte",
+          "Utilisez les touches fléchées pour marcher vers une zone dégagée."
+        ],
+        [
+          "Surveillez le radar",
+          "Recherchez des marqueurs indiquant où les zombies s’approchent."
+        ],
+        [
+          "Visez et tirez",
+          "Utilisez la souris pour viser les zombies du jeu et tirer."
+        ],
+        [
+          "Consultez votre progression",
+          "Vérifiez l'expérience et les récompenses gagnées et voyez quel équipement vous pouvez débloquer."
+        ]
+      ],
+      "faq": [
+        [
+          "A quoi sert le radar ?",
+          "Il montre les ennemis qui s'approchent, y compris ceux qui se trouvent hors de votre champ de vision immédiat."
+        ],
+        [
+          "Comment puis-je déménager ?",
+          "Utilisez les touches fléchées pour contrôler le personnage."
+        ],
+        [
+          "Comment obtenir un équipement plus puissant ?",
+          "Gagnez de l'expérience et des récompenses en battant des zombies et utilisez-les pour progresser."
+        ]
+      ]
     }
   }
 }
