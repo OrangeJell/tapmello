@@ -13076,6 +13076,426 @@
           "Gagnez de l'expérience et des récompenses en battant des zombies et utilisez-les pour progresser."
         ]
       ]
+    },
+    "turbo-street": {
+      "category": "Course de moto dans la circulation",
+      "summary": "Faufilez-vous à moto dans le trafic. Réussissez des défis et améliorez votre moto grâce aux récompenses.",
+      "aboutTitle": "Gardez de la place pour tourner avant d’accélérer",
+      "about": [
+        "Turbo Street met votre moto sur une route très fréquentée. Utilisez les touches fléchées pour diriger et gérer la vitesse. Regardez au-delà du véhicule le plus proche de vous pour voir si une voie ouverte continue devant vous.",
+        "Une petite correction est plus facile à contrôler qu’un mouvement brusque sur la route. Si vous continuez à heurter la circulation après avoir accéléré, essayez de ralentir avant de changer de voie. Augmentez la vitesse une fois que vous pouvez voir un tronçon clair.",
+        "Essayez le bonus quotidien pour un défi changeant ou le mode privé pour choisir des conditions telles qu'un trafic intense ou une nuit pluvieuse. Les mises à niveau du vélo vous offrent une autre façon d'améliorer votre prochaine tentative. Choisissez une mise à niveau après avoir vu où vous perdez le plus de temps."
+      ],
+      "steps": [
+        [
+          "Pilotez la moto",
+          "Utilisez les touches fléchées pour diriger et changer de vitesse."
+        ],
+        [
+          "Regardez la route devant vous",
+          "Cherchez de l'espace au-delà du véhicule le plus proche avant de changer de voie."
+        ],
+        [
+          "Accélérez sur un tronçon dégagé",
+          "Attendez d'avoir la possibilité de réagir au prochain véhicule."
+        ],
+        [
+          "Essayez un autre mode",
+          "Utilisez le menu Mode pour trouver un défi quotidien ou modifier les conditions de conduite."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment contrôler le vélo ?",
+          "Utilisez les touches fléchées."
+        ],
+        [
+          "Puis-je choisir les conditions routières ?",
+          "Le mode privé vous permet d'essayer différentes conditions, notamment la pluie et la circulation dense."
+        ],
+        [
+          "A quoi servent les bonus de course ?",
+          "Utilisez-les pour améliorer votre vélo pour les courses ultérieures."
+        ]
+      ]
+    },
+    "block-slide": {
+      "category": "Puzzle de blocs par couleur",
+      "summary": "Faites glisser les blocs sur un plateau encombré et guidez chacun vers la sortie de la même couleur.",
+      "aboutTitle": "Libérez le passage devant les sorties",
+      "about": [
+        "Block Slide vous demande de guider les blocs vers des portes de la même couleur. Faites glisser un bloc dans la direction dans laquelle vous souhaitez qu'il se déplace. S'il y a un obstacle sur son chemin, cherchez un autre bloc à déplacer en premier.",
+        "Un bloc à côté de sa porte est peut-être le plus simple à retirer, mais vérifiez l'espace qu'il laisse. Parfois, éloigner un pâté de maisons de sa porte ouvre d’abord un itinéraire pour une autre couleur. Les cases nouvellement ouvertes peuvent alors faciliter le retour du premier bloc.",
+        "Les pièces fixes et les barrières peuvent modifier les itinéraires possibles. Lorsqu'un niveau limite vos mouvements, déterminez quel bloc bloque le chemin le plus utile avant de le faire glisser. Dégager une porte peut vous donner de l'espace pour le reste du plateau."
+      ],
+      "steps": [
+        [
+          "Repérez la sortie de la même couleur",
+          "Comparez les couleurs des blocs et des portes avant de déménager."
+        ],
+        [
+          "Faites glisser un bloc",
+          "Faites-le glisser dans une direction ouverte avec la souris."
+        ],
+        [
+          "Déplacez le bloc qui gêne",
+          "Si un bloc ne peut pas atteindre sa porte, déplacez une autre pièce pour ouvrir sa route."
+        ],
+        [
+          "Utilisez les cases libérées",
+          "Après avoir effacé un bloc, utilisez son espace vide pour déplacer les autres."
+        ]
+      ],
+      "faq": [
+        [
+          "Un bloc peut-il passer par une porte de couleur différente ?",
+          "Déplacez-le vers la porte qui correspond à sa couleur."
+        ],
+        [
+          "Pourquoi un bloc ne bouge-t-il pas ?",
+          "Un obstacle fixe ou un autre bloc peut se trouver sur son chemin."
+        ],
+        [
+          "Que dois-je faire lorsqu'une limite de niveau bouge ?",
+          "Recherchez un mouvement qui ouvre un itinéraire sur plus d'un bloc."
+        ]
+      ]
+    },
+    "bricky-break": {
+      "category": "Casse-briques à rebonds",
+      "summary": "Faites rebondir les balles sur les briques numérotées avant qu’elles n’atteignent le bas. Ramassez des balles supplémentaires pour multiplier les impacts.",
+      "aboutTitle": "Cherchez les angles qui donnent plusieurs impacts",
+      "about": [
+        "Dans Bricky Break, le numéro sur chaque brique vous indique le nombre de frappes dont elle a encore besoin. Regardez d'abord les briques les plus proches du bas. Une brique basse avec un nombre élevé peut devenir un problème même s'il y a un groupe plus important à un niveau supérieur.",
+        "Visez le balle pour qu'il rebondisse à travers plusieurs briques. Un tir qui rebondit à travers une brèche peut atteindre des briques difficiles à toucher directement. Vérifiez l'angle de retour afin de pouvoir suivre le balle lorsqu'il redescend.",
+        "Des balles supplémentaires vous aident à gérer des groupes de briques nécessitant des coups répétés. Si deux tirs vous semblent utiles, préférez celui qui élimine une menace immédiate ou vous donne une autre balle. Le tour se termine lorsqu'une brique atteint le fond."
+      ],
+      "steps": [
+        [
+          "Lisez les nombres",
+          "Trouvez de combien de coups les briques les plus basses ont encore besoin."
+        ],
+        [
+          "Choisissez un angle de rebond",
+          "Visez un itinéraire qui peut produire plusieurs coups sûrs."
+        ],
+        [
+          "Suivez le retour de la balle",
+          "Observez où la balle revient avant de viser à nouveau."
+        ],
+        [
+          "Ramassez des balles supplémentaires",
+          "Profitez-en pour ajouter une balle lorsque les briques les plus basses sont sous contrôle."
+        ]
+      ],
+      "faq": [
+        [
+          "Que signifient les chiffres sur les briques ?",
+          "Chaque chiffre indique le nombre de frappes supplémentaires dont la brique a besoin."
+        ],
+        [
+          "Qu'est-ce qui arrête un tour ?",
+          "Le tour se termine lorsqu'une brique atteint le fond."
+        ],
+        [
+          "Pourquoi collecter plus de balles ?",
+          "Plus de balles vous donnent plus de chances de toucher plusieurs briques."
+        ]
+      ]
+    },
+    "rebound-shooter": {
+      "category": "Puzzle de tir à ricochets",
+      "summary": "Éliminez les cibles zombies avec un nombre de tirs limité en vous servant des rebonds sur le décor.",
+      "aboutTitle": "Observez le niveau entier avant de tirer",
+      "about": [
+        "Rebound Shooter vous donne une petite réserve de tirs pour effacer les cibles à chaque niveau. Regardez quels zombies sont visibles et lesquels sont bloqués. Si une ligne directe s'arrête devant un obstacle, vérifiez les murs disponibles pour un rebond dans le jeu.",
+        "Un rebond peut atteindre une cible cachée depuis la position de départ. Regardez comment le projectile se déplace après avoir touché un mur. Utilisez ce résultat pour décider si le prochain objectif doit être plus haut ou plus bas dans le niveau.",
+        "Utiliser moins de clichés peut améliorer le résultat. Avant de dépenser un autre tir sur une cible visible, vérifiez si le même chemin peut atteindre une deuxième cible ou déclencher un objet dans le niveau. Lorsqu'un puzzle tourne mal, utilisez la tentative suivante pour tester un seul changement."
+      ],
+      "steps": [
+        [
+          "Examinez le niveau",
+          "Recherchez des cibles, des murs et des objets avant de viser."
+        ],
+        [
+          "Visez dans le jeu",
+          "Dirigez le tir vers une cible ou un mur qui peut le rediriger."
+        ],
+        [
+          "Observez le rebond",
+          "Voyez où se déplace le projectile avant de choisir la prochaine cible."
+        ],
+        [
+          "Économisez vos tirs",
+          "Vérifiez si un tir peut affecter plusieurs cibles."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment puis-je atteindre une cible bloquée ?",
+          "Utilisez un mur dans le niveau pour rediriger le projectile."
+        ],
+        [
+          "Les munitions sont-elles limitées ?",
+          "Chaque puzzle vous offre une quantité limitée."
+        ],
+        [
+          "Qu'est-ce qui améliore le score d'un niveau ?",
+          "Effacer toutes les cibles avec moins de tirs peut améliorer le résultat."
+        ]
+      ]
+    },
+    "breakout-racing": {
+      "category": "Conduite pixel à un clic",
+      "summary": "Dirigez d’un clic une voiture qui avance toute seule. Évitez de perdre de l’énergie et ramassez des bonus sur la route.",
+      "aboutTitle": "Préparez le clic avant le virage",
+      "about": [
+        "Dans Breakout Racing, la voiture se déplace toute seule. Cliquez pour changer de direction tout en regardant les rues devant vous. Si vous attendez que la voiture atteigne un obstacle, il se peut qu'il n'y ait que peu de place pour diriger.",
+        "Le contact avec une autre voiture peut modifier votre trajectoire ou vous ralentir, mais un accident coûte également de l'énergie. Observez l'affichage de l'énergie après le contact. Utilisez un chemin clair pour économiser de l'énergie plutôt que d'essayer de rebondir sur chaque véhicule que vous voyez.",
+        "La route a des bonus tels que le carburant et l'accélération. Choisissez un bonus que vous pouvez atteindre sans dépenser plus d’énergie dans le processus. Une course plus longue améliore votre score et vous permet de progresser vers les apparitions en voiture."
+      ],
+      "steps": [
+        [
+          "Changez de direction",
+          "Cliquez lorsque la voiture a de la place pour tourner."
+        ],
+        [
+          "Surveillez l’énergie",
+          "Vérifiez l'affichage après un crash."
+        ],
+        [
+          "Ramassez les bonus sur la route",
+          "Visez du carburant accessible ou d’autres bonus utiles."
+        ],
+        [
+          "Cherchez une voie dégagée",
+          "Regardez au-delà du véhicule le plus proche à mesure que la scène change."
+        ]
+      ],
+      "faq": [
+        [
+          "La voiture bouge-t-elle toute seule ?",
+          "Oui. Cliquez pour changer où il va."
+        ],
+        [
+          "Que se passe-t-il après un crash ?",
+          "La voiture perd de l'énergie. La course se termine si son énergie est épuisée."
+        ],
+        [
+          "Qu'est-ce que les meilleures courses débloquent ?",
+          "Les progrès peuvent vous aider à obtenir de nouvelles apparences de voitures."
+        ]
+      ]
+    },
+    "scary-wheels": {
+      "category": "Conduite d’obstacles avec physique",
+      "summary": "Franchissez des rampes et des plateformes instables. Inclinez le véhicule pour garder l’équilibre pendant les sauts.",
+      "aboutTitle": "Ajustez votre angle avant de vous poser",
+      "about": [
+        "Scary Wheels vous emmène à travers des pentes abruptes, des dénivelés et des pièges avec un véhicule piloté par la physique. Utilisez Haut pour avancer et Bas pour reculer. Lorsqu'une plate-forme étroite apparaît, vérifiez l'espace dont vous disposez avant de vous y lancer à toute vitesse.",
+        "La gauche et la droite changent votre inclinaison. En haut d'une rampe, une petite correction peut orienter le véhicule vers la surface d'atterrissage. Si vous continuez à atterrir sur une extrémité du véhicule, ajustez votre inclinaison plus tôt lors de la prochaine tentative.",
+        "Différents véhicules peuvent réagir différemment à la même pente. Habituez-vous à la façon dont on atterrit avant de tenter un saut plus difficile. Si une course ratée se termine au même piège, approchez-le à une vitesse différente et comparez ce qui se passe."
+      ],
+      "steps": [
+        [
+          "Avancez ou reculez",
+          "Appuyez sur Haut pour avancer et Bas pour reculer."
+        ],
+        [
+          "Inclinez le véhicule",
+          "Utilisez Gauche et Droite pour ajuster sa balance."
+        ],
+        [
+          "Repérez la prochaine réception",
+          "Recherchez un espace ou un obstacle avant de quitter une rampe."
+        ],
+        [
+          "Modifiez votre approche",
+          "Essayez une entrée plus lente ou une inclinaison plus précoce lorsque le même saut continue d'échouer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment puis-je arrêter de basculer lors d'un saut ?",
+          "Faites un petit ajustement avec Gauche ou Droite pendant que vous êtes dans les airs."
+        ],
+        [
+          "A quoi sert la flèche vers le bas ?",
+          "Cela fait reculer le véhicule."
+        ],
+        [
+          "Pourquoi tenter une piste familière après avoir changé de véhicule ?",
+          "Un itinéraire familier facilite la comparaison de la manipulation et des atterrissages."
+        ]
+      ]
+    },
+    "blocky-overtake-x": {
+      "category": "Conduite sans fin dans un monde cubique",
+      "summary": "Faufilez-vous dans la circulation en blocs. Prenez les voies dégagées et utilisez les pièces pour débloquer d’autres voitures.",
+      "aboutTitle": "Regardez au-delà de la voiture qui vous précède",
+      "about": [
+        "Blocky Overtake X vous envoie sur une autoroute sans fin remplie de véhicules. Utilisez WASD ou les touches fléchées pour conduire. Recherchez la circulation plus loin avant de vous engager dans une voie qui semble vide en ce moment.",
+        "Les ponts et autres paysages peuvent bloquer brièvement la vue de la circulation. Un écart important vous laisse le temps de réagir après en avoir dépassé un. Si vous devez contourner une voiture plus lente, ralentissez jusqu'à ce que vous puissiez voir où se trouve le prochain véhicule.",
+        "Des collisions mineures peuvent ralentir la voiture et interrompre une bonne course. Utilisez une section claire pour reprendre de la vitesse après le contact. Les pièces que vous gagnez au fil des courses vous permettent d'essayer de nouvelles voitures, alors comparez ce qu'elles ressentent sur un tronçon de route familier."
+      ],
+      "steps": [
+        [
+          "Conduisez la voiture",
+          "Utilisez WASD ou les touches fléchées pour contrôler la vitesse et la direction."
+        ],
+        [
+          "Anticipez les zones masquées par les ponts",
+          "Laissez un peu d’espace lorsqu’une partie de la route est difficile à voir."
+        ],
+        [
+          "Choisissez une voie dégagée",
+          "Vérifiez que le trafic devant laisse de l'espace après le premier passage."
+        ],
+        [
+          "Utilisez vos pièces",
+          "Débloquez une nouvelle voiture et comparez sa conduite."
+        ]
+      ],
+      "faq": [
+        [
+          "Une collision mineure mettra-t-elle toujours fin à la course ?",
+          "Un petit coup peut ralentir le véhicule sans mettre fin immédiatement à la course."
+        ],
+        [
+          "Que débloquent les pièces ?",
+          "Ils vous aident à acheter d'autres voitures en blocs."
+        ],
+        [
+          "Pourquoi ralentir près d’un pont ?",
+          "Le pont peut masquer la circulation jusqu'à ce que vous soyez plus proche."
+        ]
+      ]
+    },
+    "dino-dash-3d": {
+      "category": "Course de dinosaure dans un désert en 3D",
+      "summary": "Guidez le T. rex dans le désert. Sautez par-dessus les obstacles au sol et baissez-vous sous ceux qui volent bas.",
+      "aboutTitle": "Décidez tôt s’il faut sauter ou se baisser",
+      "about": [
+        "Dino Dash 3D envoie le dinosaure courir à travers un désert qui devient de plus en plus rapide à mesure que vous avancez. Regardez la hauteur du prochain obstacle. Un cactus ou une brèche nécessite un saut, tandis qu'un obstacle volant à basse altitude peut laisser de l'espace en dessous.",
+        "Sautez avec Espace, W ou Haut. Accroupissez-vous avec S ou Down. Si deux obstacles sont proches, concentrez-vous sur l'endroit où vous atterrirez après le premier saut afin d'avoir le temps de choisir le mouvement suivant.",
+        "L'éclairage et l'arrière-plan changent à mesure que vous courez plus loin. Gardez votre attention sur le contour de l'obstacle devant vous lorsque la scène devient plus sombre. Un rythme régulier de regarder vers l'avenir et de choisir le bon mouvement peut vous aider à parcourir la distance précédente."
+      ],
+      "steps": [
+        [
+          "Sautez par-dessus les obstacles au sol",
+          "Appuyez sur Espace, W ou sur la flèche vers le haut."
+        ],
+        [
+          "Baissez-vous si le passage est libre en dessous",
+          "Appuyez sur S ou sur la flèche vers le bas pour vous accroupir."
+        ],
+        [
+          "Vérifiez la prochaine réception",
+          "Recherchez un deuxième obstacle à l'approche d'un écart."
+        ],
+        [
+          "Adaptez-vous à la vitesse",
+          "Regardez plus loin si le dernier obstacle vous a atteint avant que vous puissiez réagir."
+        ]
+      ],
+      "faq": [
+        [
+          "Quelles commandes font sauter le dinosaure ?",
+          "Espace, W ou flèche vers le haut."
+        ],
+        [
+          "Comment puis-je m'accroupir ?",
+          "Appuyez sur S ou sur la flèche vers le bas."
+        ],
+        [
+          "Que dois-je surveiller dans les airs ?",
+          "Recherchez les dangers volant à basse altitude et décidez s'il y a suffisamment d'espace pour vous cacher."
+        ]
+      ]
+    },
+    "snake-arena": {
+      "category": "Arène de survie entre serpents",
+      "summary": "Dirigez votre serpent vers la nourriture, évitez les autres serpents en grandissant et essayez plusieurs modes.",
+      "aboutTitle": "Gardez de la place pour tourner quand votre serpent grandit",
+      "about": [
+        "Snake Arena vous permet de piloter avec la souris. Collectez de la nourriture le long des routes ouvertes pour grandir. Vérifiez où se déplacent les autres serpents avant de vous transformer dans une zone bondée, surtout si votre serpent est petit.",
+        "Le contact avec un autre serpent peut mettre fin à votre course. Si un rival perd et laisse de la nourriture derrière lui, cherchez une issue avant de vous approcher de la récompense. Grandir en prenant de la nourriture sur un itinéraire ouvert peut être plus sûr que de rejoindre plusieurs serpents dans un espace restreint.",
+        "Quick Play propose un défi chronométré, tandis qu'Infinity vous permet de continuer sans minuterie. D'autres modes ajoutent différents objectifs ou dispositions d'arène. Essayez les mêmes habitudes de direction dans chaque mode, puis ajustez l'espace que vous laissez avant de tourner."
+      ],
+      "steps": [
+        [
+          "Dirigez le serpent",
+          "Déplacez la souris dans la direction dans laquelle vous souhaitez voyager."
+        ],
+        [
+          "Ramassez de la nourriture",
+          "Suivez un itinéraire ouvert avec de la nourriture pour augmenter la taille du serpent."
+        ],
+        [
+          "Gardez vos distances avec les rivaux",
+          "Cherchez une direction ouverte avant de vous tourner vers une partie bondée de l’arène."
+        ],
+        [
+          "Choisissez un mode",
+          "Essayez Quick Play pour une partie chronométrée ou Infinity pour jouer sans limite de temps."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu'est-ce qui fait grandir le serpent ?",
+          "La collecte de nourriture augmente sa taille."
+        ],
+        [
+          "Pourquoi la course s'est-elle terminée après une collision ?",
+          "Toucher un autre serpent peut éliminer votre serpent."
+        ],
+        [
+          "Quel mode n'a pas de minuterie ?",
+          "Infinity vous permet d'essayer de survivre sans limite de temps."
+        ]
+      ]
+    },
+    "overtake-x": {
+      "category": "Dépassements et amélioration de voitures",
+      "summary": "Dépassez les autres véhicules dans cinq modes de conduite. Réglez la vitesse, la maniabilité et le freinage dans le garage.",
+      "aboutTitle": "Prenez en main la voiture en conduite libre",
+      "about": [
+        "Overtake X propose plusieurs façons de conduire, notamment sans fin, bidirectionnel, contre-la-montre, poursuite policière et trajet gratuit. Commencez par Free Ride pour voir à quelle vitesse la voiture change de voie. Essayez une course chronométrée une fois que vous savez de combien d’espace vous avez besoin pour tourner et ralentir.",
+        "Passer à proximité de la circulation peut augmenter votre score. Regardez au-delà de la prochaine voiture avant de tenter un dépassement rapproché afin de savoir où le véhicule finira. Une sortie dégagée du col facilite l'alignement pour le tronçon qui le suit.",
+        "Le garage a des améliorations pour la vitesse, la maniabilité et le freinage. Si les changements de voie continuent de vous perturber, essayez de gérer votre véhicule. S'il est difficile de ralentir la voiture à temps, examinez le freinage avant d'augmenter la vitesse."
+      ],
+      "steps": [
+        [
+          "Choisissez un mode de conduite",
+          "Sélectionnez Free Ride pour vous entraîner ou essayer un mode avec un objectif de score ou de temps."
+        ],
+        [
+          "Observez le trafic devant vous",
+          "Regardez au-delà de la première voiture avant de commencer un dépassement."
+        ],
+        [
+          "Prévoyez la place après le dépassement",
+          "Choisissez un espace qui vous permet de revenir sur la route ouverte."
+        ],
+        [
+          "Améliorez la voiture",
+          "Comparez la vitesse, la maniabilité et le freinage dans le garage."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je m'entraîner sans objectif chronométré ?",
+          "Choisissez Free Ride dans le menu Mode."
+        ],
+        [
+          "Que peut faire un dépassement rapproché ?",
+          "Cela peut augmenter les points que vous gagnez en dépassant un véhicule."
+        ],
+        [
+          "Quelles sont les trois statistiques puis-je améliorer ?",
+          "Le garage propose des améliorations de vitesse, de maniabilité et de freinage."
+        ]
+      ]
     }
   }
 }

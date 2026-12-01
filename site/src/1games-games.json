@@ -22494,5 +22494,884 @@
         ]
       }
     }
+  },
+  {
+    "id": "turbo-street",
+    "localizedOn": "2026-12-01",
+    "title": "Turbo Street",
+    "category": {
+      "en": "Motorcycle traffic racing"
+    },
+    "source": "https://1games.io/turbo-street",
+    "url": "https://1games.io/game/turbo-street/",
+    "width": 1200,
+    "height": 757,
+    "media": {
+      "icon": "/assets/1games/turbo-street-icon.webp",
+      "artwork": "/assets/1games/turbo-street-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/turbo-street-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/turbo-street/turbo-street-1920x10801-png.webp",
+        "artwork": "https://1games.io/data/image/game/turbo-street/banner/turbo-street-1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/turbo-street/turbo-street.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-03-21",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "traffic-games",
+        "speed-games",
+        "vehicles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Ride a motorcycle through traffic, complete racing challenges, and spend your rewards on bike upgrades.",
+        "aboutTitle": "Leave room to steer before accelerating",
+        "about": [
+          "Turbo Street puts your motorcycle on a busy road. Use the arrow keys to steer and manage speed. Look past the vehicle closest to you so you can see whether an open lane continues ahead.",
+          "A small correction is easier to control than a sudden move across the road. If you keep hitting traffic after accelerating, try slowing before changing lanes. Build speed once you can see a clear stretch.",
+          "Try Daily Bonus for a changing challenge or Private Mode to choose conditions such as heavy traffic or a rainy night. The bike upgrades give you another way to improve your next attempt. Pick an upgrade after seeing where you lose the most time."
+        ],
+        "steps": [
+          [
+            "Control the motorcycle",
+            "Use the arrow keys to steer and change speed."
+          ],
+          [
+            "Check the road ahead",
+            "Look for space beyond the nearest vehicle before changing lanes."
+          ],
+          [
+            "Accelerate on a clear stretch",
+            "Wait until you have room to react to the next vehicle."
+          ],
+          [
+            "Try a different mode",
+            "Use the mode menu to find a daily challenge or change riding conditions."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I control the bike?",
+            "Use the arrow keys."
+          ],
+          [
+            "Can I choose the road conditions?",
+            "Private Mode lets you try different conditions, including rain and heavy traffic."
+          ],
+          [
+            "What are race bonuses for?",
+            "Use them to improve your bike for later races."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "block-slide",
+    "localizedOn": "2026-12-01",
+    "title": "Block Slide",
+    "category": {
+      "en": "Color-matched sliding blocks"
+    },
+    "source": "https://1games.io/block-slide",
+    "url": "https://1games.io/game/block-slide/",
+    "width": 512,
+    "height": 384,
+    "media": {
+      "icon": "/assets/1games/block-slide-icon.png",
+      "artwork": "/assets/1games/block-slide-cover.png",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": "/assets/1games/block-slide-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/block-slide/block-slide.png",
+        "artwork": "https://1games.io/data/image/game/block-slide/banner/block-slide-banner.png",
+        "preview": "https://cdn.1games.io/file/game/block-slide/block-slide.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-03-13",
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "sliding-games",
+        "color-matching-games",
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Slide colored blocks across a crowded board and move each one through the matching door.",
+        "aboutTitle": "Make room in front of each colored door",
+        "about": [
+          "Block Slide asks you to guide blocks to doors of the same color. Drag a block in the direction you want it to move. If there is an obstacle in its path, look for a different block to move first.",
+          "A block next to its door may be the easiest one to remove, but check the space it leaves. Sometimes moving a block away from its door first opens a route for another color. The newly open squares can then make the first block easier to bring back.",
+          "Fixed pieces and barriers can change which routes are possible. When a level limits your moves, work out which block is blocking the most useful path before you drag it. Clearing one door can give you space for the rest of the board."
+        ],
+        "steps": [
+          [
+            "Find the matching door",
+            "Compare the block and door colors before moving."
+          ],
+          [
+            "Drag a block",
+            "Slide it in an open direction with the mouse."
+          ],
+          [
+            "Move the blocker first",
+            "If a block cannot reach its door, move another piece to open its route."
+          ],
+          [
+            "Check the remaining space",
+            "After clearing a block, use its empty space to move the others."
+          ]
+        ],
+        "faq": [
+          [
+            "Can a block go through a different color door?",
+            "Move it to the door that matches its color."
+          ],
+          [
+            "Why will a block not move?",
+            "A fixed obstacle or another block may be in its path."
+          ],
+          [
+            "What should I do when a level limits moves?",
+            "Look for a move that opens a route for more than one block."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bricky-break",
+    "localizedOn": "2026-12-01",
+    "title": "Bricky Break",
+    "category": {
+      "en": "Numbered brick bounce arcade"
+    },
+    "source": "https://1games.io/bricky-break",
+    "url": "https://1games.io/game/bricky-break/",
+    "width": 512,
+    "height": 384,
+    "media": {
+      "icon": "/assets/1games/bricky-break-icon.png",
+      "artwork": "/assets/1games/bricky-break-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/bricky-break-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/bricky-break/bricky-break.png",
+        "artwork": "https://1games.io/data/image/game/bricky-break/banner/bricky-break1.png",
+        "preview": "https://cdn.1games.io/file/game/bricky-break/bricky-break.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-03-07",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games",
+        "timing-games",
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Bounce balls into numbered bricks before they reach the bottom. Collect more balls and aim for repeated hits.",
+        "aboutTitle": "Give the ball a chance to hit the same area twice",
+        "about": [
+          "In Bricky Break, the number on each brick tells you how many hits it still needs. Watch the bricks nearest the bottom first. A low brick with a high number can become a problem even if there is a larger group higher up.",
+          "Aim the ball to bounce through several bricks. A shot that rebounds through a gap can reach bricks that are hard to hit directly. Check the angle of the return so you can follow the ball when it comes back down.",
+          "Extra balls help you deal with groups of bricks that need repeated hits. If two shots look useful, prefer the one that clears an immediate threat or gives you another ball. The round ends when a brick reaches the bottom."
+        ],
+        "steps": [
+          [
+            "Read the numbers",
+            "Find how many hits the lowest bricks still need."
+          ],
+          [
+            "Choose a bounce angle",
+            "Aim for a route that can produce several hits."
+          ],
+          [
+            "Watch the returning ball",
+            "Watch where the ball comes back before aiming the next shot."
+          ],
+          [
+            "Collect extra balls",
+            "Take the chance to add a ball when the lowest bricks are under control."
+          ]
+        ],
+        "faq": [
+          [
+            "What do the numbers on the bricks mean?",
+            "Each number shows how many more hits the brick needs."
+          ],
+          [
+            "What stops a round?",
+            "The round ends when a brick reaches the bottom."
+          ],
+          [
+            "Why collect more balls?",
+            "More balls give you more chances to hit several bricks."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "rebound-shooter",
+    "localizedOn": "2026-12-01",
+    "title": "Rebound Shooter",
+    "category": {
+      "en": "Ricochet puzzle shooter"
+    },
+    "source": "https://1games.io/rebound-shooter",
+    "url": "https://1games.io/game/rebound-shooter/",
+    "width": 512,
+    "height": 384,
+    "media": {
+      "icon": "/assets/1games/rebound-shooter-icon.png",
+      "artwork": "/assets/1games/rebound-shooter-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/rebound-shooter-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/rebound-shooter/rebound-shooter.png",
+        "artwork": "https://1games.io/data/image/game/rebound-shooter/banner/rebound-shooter.png",
+        "preview": "https://cdn.1games.io/file/game/rebound-shooter/rebound-shooter.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-03-06",
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic",
+        "brain-training-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Clear cartoon zombie targets with limited shots by using the level's walls and obstacles to redirect projectiles.",
+        "aboutTitle": "Read the whole puzzle before using a shot",
+        "about": [
+          "Rebound Shooter gives you a small supply of shots to clear the targets on each level. Look at which zombies are visible and which are blocked. If a direct line stops at an obstacle, check the walls available for an in-game rebound.",
+          "A rebound can reach a target that is hidden from the starting position. Watch how the projectile moves after it touches a wall. Use that result to decide whether the next aim needs to be higher or lower within the level.",
+          "Using fewer shots can improve the result. Before spending another shot on a visible target, check whether the same path can reach a second target or trigger an object in the level. When a puzzle goes wrong, use the next attempt to test a single change."
+        ],
+        "steps": [
+          [
+            "Survey the level",
+            "Look for targets, walls, and objects before you aim."
+          ],
+          [
+            "Aim in the game",
+            "Direct the shot toward a target or a wall that can redirect it."
+          ],
+          [
+            "Observe the rebound",
+            "See where the projectile travels before choosing the next aim."
+          ],
+          [
+            "Save shots where you can",
+            "Check whether one shot can affect more than one target."
+          ]
+        ],
+        "faq": [
+          [
+            "How can I reach a blocked target?",
+            "Use a wall in the level to redirect the projectile."
+          ],
+          [
+            "Is ammunition limited?",
+            "Each puzzle gives you a limited supply."
+          ],
+          [
+            "What improves the score for a level?",
+            "Clearing all the targets with fewer shots can improve the result."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "breakout-racing",
+    "localizedOn": "2026-12-01",
+    "title": "Breakout Racing",
+    "category": {
+      "en": "One-click pixel driving"
+    },
+    "source": "https://1games.io/breakout-racing",
+    "url": "https://1games.io/game/breakout-racing/",
+    "width": 512,
+    "height": 384,
+    "media": {
+      "icon": "/assets/1games/breakout-racing-icon.png",
+      "artwork": "/assets/1games/breakout-racing-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/breakout-racing-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/breakout-racing/breakout-racing.png",
+        "artwork": "https://1games.io/data/image/game/breakout-racing/banner/breakout-racing.png",
+        "preview": "https://cdn.1games.io/file/game/breakout-racing/breakout-racing.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-03-06",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "pixel-games",
+        "traffic-games",
+        "one-button-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide an automatically moving car through a pixel city, manage collision damage, and collect road bonuses.",
+        "aboutTitle": "Time the click before the next turn",
+        "about": [
+          "In Breakout Racing, the car moves on its own. Click to change direction while watching the streets ahead. If you wait until the car reaches an obstruction, there may be little room to steer.",
+          "Contact with another car can change your line or slow you down, but a crash also costs energy. Watch the energy display after contact. Use a clear path to save energy rather than trying to bounce off every vehicle you see.",
+          "The road has bonuses such as fuel and acceleration. Choose a bonus you can reach without spending more energy in the process. A longer run improves your score and gives you progress toward car appearances."
+        ],
+        "steps": [
+          [
+            "Change direction",
+            "Click when the car has room to turn."
+          ],
+          [
+            "Keep an eye on energy",
+            "Check the display after a crash."
+          ],
+          [
+            "Pick up road bonuses",
+            "Aim for reachable fuel or other useful bonuses."
+          ],
+          [
+            "Stay on a clear route",
+            "Look past the closest vehicle as the scene changes."
+          ]
+        ],
+        "faq": [
+          [
+            "Does the car move by itself?",
+            "Yes. Click to change where it goes."
+          ],
+          [
+            "What happens after a crash?",
+            "The car loses energy. The run ends if its energy runs out."
+          ],
+          [
+            "What do better runs unlock?",
+            "Progress can help you obtain new car appearances."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "scary-wheels",
+    "localizedOn": "2026-12-01",
+    "title": "Scary Wheels",
+    "category": {
+      "en": "Airborne balance driving"
+    },
+    "source": "https://1games.io/scary-wheels",
+    "url": "https://1games.io/game/scary-wheels/",
+    "width": 1200,
+    "height": 675,
+    "media": {
+      "icon": "/assets/1games/scary-wheels-icon.webp",
+      "artwork": "/assets/1games/scary-wheels-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/scary-wheels-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/scary-wheels/scary-wheels-1280x720-png.webp",
+        "artwork": "https://1games.io/data/image/game/scary-wheels/banner/scary-wheel.png",
+        "preview": "https://cdn.1games.io/file/game/scary-wheels/scary-wheels.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-03-06",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "stunt-games",
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive across steep ramps and unstable platforms. Use the lean controls to balance your vehicle through jumps.",
+        "aboutTitle": "Set your landing angle while you are still in the air",
+        "about": [
+          "Scary Wheels takes you across steep slopes, drops, and traps with a physics-driven vehicle. Use Up to go forward and Down to reverse. When a narrow platform comes into view, check how much space you have before carrying full speed onto it.",
+          "Left and Right change your lean. At the top of a ramp, a small correction can point the vehicle toward the landing surface. If you keep landing on one end of the vehicle, adjust your lean sooner on the next attempt.",
+          "Different vehicles can respond differently to the same slope. Get used to the way one lands before testing a harder jump. If a failed run ends at the same trap, approach it at a different speed and compare what happens."
+        ],
+        "steps": [
+          [
+            "Drive forward or reverse",
+            "Press Up to go forward and Down to reverse."
+          ],
+          [
+            "Lean the vehicle",
+            "Use Left and Right to adjust its balance."
+          ],
+          [
+            "Read the next landing",
+            "Check for a gap or obstacle before leaving a ramp."
+          ],
+          [
+            "Change one part of the approach",
+            "Try a slower entry or an earlier lean when the same jump keeps failing."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I stop tipping on a jump?",
+            "Make a small adjustment with Left or Right while you are in the air."
+          ],
+          [
+            "What does the down arrow do?",
+            "It makes the vehicle reverse."
+          ],
+          [
+            "Why try a familiar track after changing vehicles?",
+            "A familiar route makes it easier to compare handling and landings."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "blocky-overtake-x",
+    "localizedOn": "2026-12-01",
+    "title": "Blocky Overtake X",
+    "category": {
+      "en": "Endless blocky traffic driving"
+    },
+    "source": "https://1games.io/blocky-overtake-x",
+    "url": "https://1games.io/game/blocky-overtake-x/",
+    "width": 512,
+    "height": 384,
+    "media": {
+      "icon": "/assets/1games/blocky-overtake-x-icon.png",
+      "artwork": "/assets/1games/blocky-overtake-x-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/blocky-overtake-x-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/blocky-overtake-x/blocky-overtake-x.png",
+        "artwork": "https://1games.io/data/image/game/blocky-overtake-x/banner/blocky-overtake-x.png",
+        "preview": "https://cdn.1games.io/file/game/blocky-overtake-x/blocky_overtake_x.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-03-05",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "traffic-games",
+        "arcade-car",
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive through blocky highway traffic, take open lanes, and use rewards to unlock more cars.",
+        "aboutTitle": "Look beyond the next vehicle before picking a lane",
+        "about": [
+          "Blocky Overtake X sends you down an endless highway filled with vehicles. Use WASD or the arrow keys to drive. Look for traffic farther ahead before you move into a lane that seems empty right now.",
+          "Bridges and other scenery can briefly block the view of traffic. A wide gap gives you time to react after passing one. If you have to squeeze around a slower car, slow down until you can see where the next vehicle is.",
+          "Minor collisions can slow the car and interrupt a good run. Use a clear section to build speed again after contact. The coins you earn across runs let you try new cars, so compare how they feel on a familiar stretch of road."
+        ],
+        "steps": [
+          [
+            "Drive the car",
+            "Use WASD or the arrow keys to control speed and steering."
+          ],
+          [
+            "Look past bridges",
+            "Leave some room when part of the road is hard to see."
+          ],
+          [
+            "Pick a clear lane",
+            "Check that the traffic ahead leaves space after the first pass."
+          ],
+          [
+            "Use your coins",
+            "Unlock a new car and compare how it drives."
+          ]
+        ],
+        "faq": [
+          [
+            "Will one minor collision always end the run?",
+            "A small hit can slow the vehicle without ending the run immediately."
+          ],
+          [
+            "What do coins unlock?",
+            "They help you buy other blocky cars."
+          ],
+          [
+            "Why slow down near a bridge?",
+            "The bridge can hide traffic until you are closer."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "dino-dash-3d",
+    "localizedOn": "2026-12-01",
+    "title": "Dino Dash 3D",
+    "category": {
+      "en": "3D desert dinosaur runner"
+    },
+    "source": "https://1games.io/dino-dash-3d",
+    "url": "https://1games.io/game/dino-dash-3d/",
+    "width": 1024,
+    "height": 768,
+    "media": {
+      "icon": "/assets/1games/dino-dash-3d-icon.webp",
+      "artwork": "/assets/1games/dino-dash-3d-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/dino-dash-3d-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/dino-dash-3d/dino-dash-3d-1024x768.webp",
+        "artwork": "https://1games.io/data/image/game/dino-dash-3d/banner/dino-dash-3d.png",
+        "preview": "https://cdn.1games.io/file/game/dino-dash-3d/dino-dash-3do.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games.IO",
+      "releaseDate": "2025-02-27",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "jumping-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a running T. rex through a 3D desert. Jump over ground obstacles and duck under low-flying hazards.",
+        "aboutTitle": "Decide early whether to jump or duck",
+        "about": [
+          "Dino Dash 3D sends the dinosaur running through a desert that gets faster as you go. Look at the height of the next obstacle. A cactus or a gap calls for a jump, while a low-flying obstacle may leave space underneath.",
+          "Jump with Space, W, or Up. Crouch with S or Down. If two obstacles are close, focus on where you will land after the first jump so you have time to choose the next move.",
+          "The lighting and background change as you run farther. Keep your attention on the outline of the obstacle ahead when the scene gets darker. A steady rhythm of looking ahead and choosing the correct movement can help you pass your previous distance."
+        ],
+        "steps": [
+          [
+            "Jump over ground hazards",
+            "Press Space, W, or the up arrow."
+          ],
+          [
+            "Duck when there is room below",
+            "Press S or the down arrow to crouch."
+          ],
+          [
+            "Look at the next landing",
+            "Check for a second obstacle as you approach a gap."
+          ],
+          [
+            "Adjust as the pace rises",
+            "Look farther ahead if the last obstacle reached you before you could react."
+          ]
+        ],
+        "faq": [
+          [
+            "Which controls make the dinosaur jump?",
+            "Space, W, or the up arrow."
+          ],
+          [
+            "How do I crouch?",
+            "Press S or the down arrow."
+          ],
+          [
+            "What should I watch for in the air?",
+            "Look for low-flying hazards and decide whether there is enough room to duck under them."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "snake-arena",
+    "localizedOn": "2026-12-01",
+    "title": "Snake Arena",
+    "category": {
+      "en": "Snake growth and survival arena"
+    },
+    "source": "https://1games.io/snake-arena",
+    "url": "https://1games.io/game/snake-arena/",
+    "width": 512,
+    "height": 384,
+    "media": {
+      "icon": "/assets/1games/snake-arena-icon.png",
+      "artwork": "/assets/1games/snake-arena-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/snake-arena-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/snake-arena/snake-arena.png",
+        "artwork": "https://1games.io/data/image/game/snake-arena/banner/snake-arena.png",
+        "preview": "https://cdn.1games.io/file/game/snake-arena/snake-arena.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-02-21",
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "snake-io",
+        "arena-games",
+        "collecting-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a snake toward food, grow while avoiding other snakes, and try different arena modes.",
+        "aboutTitle": "Leave enough space to turn as your snake grows",
+        "about": [
+          "Snake Arena lets you steer with the mouse. Collect food along open routes to grow. Check where other snakes are moving before turning into a crowded area, especially while your snake is small.",
+          "Contact with another snake can end your run. If a rival loses and leaves food behind, look for a way out before you approach the reward. Growing by taking food on an open route can be safer than joining several snakes in a tight space.",
+          "Quick Play gives a timed challenge, while Infinity lets you keep going without a timer. Other modes add different goals or arena layouts. Try the same steering habits in each mode, then adjust how much space you leave before turning."
+        ],
+        "steps": [
+          [
+            "Steer the snake",
+            "Move the mouse in the direction you want to travel."
+          ],
+          [
+            "Collect food",
+            "Follow an open route with food to increase the snake's size."
+          ],
+          [
+            "Leave room around rivals",
+            "Look for an open direction before turning toward a crowded part of the arena."
+          ],
+          [
+            "Choose an arena mode",
+            "Try Quick Play for a timed round or Infinity to play without a time limit."
+          ]
+        ],
+        "faq": [
+          [
+            "What makes the snake grow?",
+            "Collecting food increases its size."
+          ],
+          [
+            "Why did the run end after a collision?",
+            "Touching another snake can eliminate your snake."
+          ],
+          [
+            "Which mode has no timer?",
+            "Infinity lets you try to survive without a time limit."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "overtake-x",
+    "localizedOn": "2026-12-01",
+    "title": "Overtake X",
+    "category": {
+      "en": "Overtaking and car upgrades"
+    },
+    "source": "https://1games.io/overtake-x",
+    "url": "https://1games.io/game/overtake-x/",
+    "width": 1200,
+    "height": 675,
+    "media": {
+      "icon": "/assets/1games/overtake-x-icon.webp",
+      "artwork": "/assets/1games/overtake-x-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/overtake-x-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/overtake-x/overtake-x-1280x720-png.webp",
+        "artwork": "https://1games.io/data/image/game/overtake-x/banner/overtake-x.png",
+        "preview": "https://cdn.1games.io/file/game/overtake-x/overtake-x.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-02-27",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "traffic-games",
+        "arcade-car",
+        "vehicles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Overtake traffic across five driving modes and upgrade speed, handling, and braking to suit the routes you play.",
+        "aboutTitle": "Learn the car in Free Ride before chasing a score",
+        "about": [
+          "Overtake X offers several ways to drive, including Endless, Two-Way, Time Trial, Police Chase, and Free Ride. Start with Free Ride to see how quickly the car changes lanes. Try a timed run once you know how much space you need to turn and slow down.",
+          "Passing close to traffic can increase your score. Look beyond the next car before attempting a close pass so you know where the vehicle will end up. A clear exit from the pass makes it easier to line up for the section after it.",
+          "The garage has upgrades for speed, handling, and braking. If lane changes keep throwing you off, try handling. If the car is hard to slow down in time, look at braking before you add more speed."
+        ],
+        "steps": [
+          [
+            "Choose a driving mode",
+            "Select Free Ride to practise or try a mode with a score or time goal."
+          ],
+          [
+            "Watch the traffic ahead",
+            "Look beyond the first car before starting an overtake."
+          ],
+          [
+            "Leave room after the pass",
+            "Choose a gap that gives you a path back into open road."
+          ],
+          [
+            "Upgrade the car",
+            "Compare speed, handling, and braking in the garage."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I practise without a timed objective?",
+            "Choose Free Ride in the mode menu."
+          ],
+          [
+            "What can a close overtake do?",
+            "It can increase the points you earn for passing a vehicle."
+          ],
+          [
+            "Which three stats can I upgrade?",
+            "The garage offers speed, handling, and braking upgrades."
+          ]
+        ]
+      }
+    }
   }
 ]
