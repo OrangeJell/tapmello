@@ -23373,5 +23373,450 @@
         ]
       }
     }
+  },
+  {
+    "id": "chill-guy-clicker-3d",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Chill Guy Clicker 3D",
+    "category": {
+      "en": "3D coin clicker"
+    },
+    "source": "https://1games.io/chill-guy-clicker-3d",
+    "url": "https://1games.io/game/chill-guy-clicker-3d/",
+    "width": 1080,
+    "height": 720,
+    "media": {
+      "icon": "/assets/1games/chill-guy-clicker-3d-icon.webp",
+      "artwork": "/assets/1games/chill-guy-clicker-3d-cover.png",
+      "artworkWidth": 1080,
+      "artworkHeight": 720,
+      "preview": "/assets/1games/chill-guy-clicker-3d-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/chill-guy-clicker-3d/chill-guy-clicker-3d-1080x720.webp",
+        "artwork": "https://1games.io/data/image/game/chill-guy-clicker-3d/chill-guy-clicker-3d-1080x720.png",
+        "preview": "https://cdn.1games.io/file/game/chill-guy-clicker-3d/chill-guy-clicker-3d.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-02-24",
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "incremental-games",
+        "one-button-games",
+        "customization-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Click Chill Guy to earn Chill Coins, buy automatic producers, and unlock new appearances and weather.",
+        "aboutTitle": "Turn the first coins into steady income",
+        "about": [
+          "Chill Guy Clicker 3D begins with Chill Guy on a bridge. Click the character and watch the Chill Coin balance. Check the shop after your first few clicks so you know what you are saving for.",
+          "Some upgrades make clicks more valuable, while others add coins automatically. If you plan to keep clicking, compare the price of a click upgrade with the extra coins it adds. An automatic producer is useful when you want the balance to keep growing between clicks.",
+          "Watch the 2x effect when you click repeatedly. Check which upgrades you can afford before and after it appears. As you progress, you can also change the character's accessories and the weather in the scene."
+        ],
+        "steps": [
+          [
+            "Earn your first coins",
+            "Click Chill Guy in the scene."
+          ],
+          [
+            "Check the upgrade list",
+            "Compare the cost of stronger clicks and automatic producers."
+          ],
+          [
+            "Watch the 2x effect",
+            "Click repeatedly and look for the multiplier."
+          ],
+          [
+            "Try customization",
+            "Open appearance or weather options as they become available."
+          ]
+        ],
+        "faq": [
+          [
+            "What are Chill Coins used for?",
+            "Spend them on upgrades that increase how quickly you earn more coins."
+          ],
+          [
+            "Can I earn coins automatically?",
+            "Yes. Buy a producer that adds coins without individual clicks."
+          ],
+          [
+            "Can I change the scene?",
+            "Progress can unlock accessories for Chill Guy and different weather options."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "sprunki-jump",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Sprunki Jump",
+    "category": {
+      "en": "Music-school crossing runner"
+    },
+    "source": "https://1games.io/sprunki-jump",
+    "url": "https://1games.io/game/sprunki-jump/",
+    "width": 1200,
+    "height": 675,
+    "media": {
+      "icon": "/assets/1games/sprunki-jump-icon.webp",
+      "artwork": "/assets/1games/sprunki-jump-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/sprunki-jump-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/sprunki-jump/sprunki-jump-1280x720-png.webp",
+        "artwork": "https://1games.io/data/image/game/sprunki-jump/banner/sprunki-jump.png",
+        "preview": "https://cdn.1games.io/file/game/sprunki-jump/sprunki-jump.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-02-20",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "jumping-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide Orange through a changing music school, dodge obstacles, and move forward before the floor behind disappears.",
+        "aboutTitle": "Pick the next spot before the floor gives way",
+        "about": [
+          "Sprunki Jump sends Orange through a music school full of desks, pianos, lockers, and oversized notes. Use the arrow keys or drag with the mouse to move. Look for a route between objects before taking the next step.",
+          "The ground behind Orange gradually disappears. Give yourself time to read the row ahead, then move before the safe ground gets too narrow. If an object blocks your first choice, check whether the next open tile still gives you a way forward.",
+          "Coins along the route help unlock abilities. Pick one up if you can continue out of that spot. Leave it for another run when getting there would trap Orange between an obstacle and the disappearing edge."
+        ],
+        "steps": [
+          [
+            "Move Orange",
+            "Use the arrow keys or drag with the mouse."
+          ],
+          [
+            "Read the next row",
+            "Look for a gap between the musical objects."
+          ],
+          [
+            "Keep progressing",
+            "Move before the floor behind catches up with you."
+          ],
+          [
+            "Collect coins on open routes",
+            "Take coins that leave you somewhere to move afterward."
+          ]
+        ],
+        "faq": [
+          [
+            "What makes the route harder over time?",
+            "The floor behind Orange disappears and leaves less time to pause."
+          ],
+          [
+            "How do I move on a keyboard?",
+            "Use the arrow keys to guide Orange."
+          ],
+          [
+            "What are coins for?",
+            "They help you unlock abilities as you progress."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "2048-drop",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "2048 Drop",
+    "category": {
+      "en": "Falling-number chip puzzle"
+    },
+    "source": "https://1games.io/2048-drop",
+    "url": "https://1games.io/game/2048-drop/",
+    "width": 512,
+    "height": 348,
+    "media": {
+      "icon": "/assets/1games/2048-drop-icon.png",
+      "artwork": "/assets/1games/2048-drop-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/2048-drop-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/2048-drop/2048-drop.png",
+        "artwork": "https://1games.io/data/image/game/2048-drop/banner/2048-drop.png",
+        "preview": "https://1games.io/data/file/game/2048-drop/2048-drop.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-02-20",
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic",
+        "stacking-games",
+        "brain-training-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drop numbered chips into a container, merge equal values, and keep the pile below the top white line.",
+        "aboutTitle": "Leave a path for equal chips to touch",
+        "about": [
+          "2048 Drop uses numbered chips that combine when two of the same value touch. Before dropping a chip, look for a matching one that has room above it. A match on the side can be easier to reach than one buried under the middle of the pile.",
+          "The chips move when they land. A chip can roll into a match or push a smaller chip out of reach. Watch where the pile settles before choosing the next drop. If two larger chips sit against each other, think about where the next smaller chip can fit.",
+          "The white line marks the top of the usable space. When the pile gets high, look for a low pocket instead of dropping directly on the tallest stack. A merge that clears room now may be worth more than saving that chip for a later match."
+        ],
+        "steps": [
+          [
+            "Find an equal number",
+            "Look through the pile before choosing where to drop the chip."
+          ],
+          [
+            "Drop above the match",
+            "Choose a landing spot that gives the chip room to roll into contact."
+          ],
+          [
+            "Let the pile settle",
+            "Notice where the chips stop moving before choosing the next position."
+          ],
+          [
+            "Watch the white line",
+            "Move your attention to a lower part of the container when the stack gets high."
+          ]
+        ],
+        "faq": [
+          [
+            "Which chips merge?",
+            "Two chips merge when they touch and have the same number."
+          ],
+          [
+            "What ends the game?",
+            "The run ends if a chip touches the white line at the top."
+          ],
+          [
+            "Can one drop lead to several merges?",
+            "Yes. A merged chip can roll into another chip with the same new value."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "escape-jump",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Escape Jump",
+    "category": {
+      "en": "Pixel road-crossing runner"
+    },
+    "source": "https://1games.io/escape-jump",
+    "url": "https://1games.io/game/escape-jump/",
+    "width": 512,
+    "height": 384,
+    "media": {
+      "icon": "/assets/1games/escape-jump-icon.png",
+      "artwork": "/assets/1games/escape-jump-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/escape-jump-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/escape-jump/escape-jump.png",
+        "artwork": "https://1games.io/data/image/game/escape-jump/banner/escape-jump1.png",
+        "preview": "https://cdn.1games.io/file/game/escape-jump/escape-jump.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2024-02-17",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "jumping-games",
+        "traffic-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a pixel character across streets and tracks. Avoid moving vehicles and stay ahead of the disappearing route.",
+        "aboutTitle": "Look one crossing farther ahead",
+        "about": [
+          "Escape Jump asks you to move one jump at a time through a pixel city. Use WASD or the arrow keys to line up with a safe tile. Look both at the next traffic lane and at the spot where you will land.",
+          "Cars and trains pass through different parts of the route. If you see a vehicle approaching, wait in a safe spot long enough for it to pass, then cross when the path is clear. A jump into the next row is only useful if you have space on the other side.",
+          "The route behind the character keeps disappearing. Plan ahead so you can spend less time stopped at each crossing. When two safe routes are available, take the one that gives you a clear next move."
+        ],
+        "steps": [
+          [
+            "Jump between tiles",
+            "Use WASD or the arrow keys."
+          ],
+          [
+            "Watch moving traffic",
+            "Cross a lane or track after the vehicle has passed."
+          ],
+          [
+            "Look for solid ground",
+            "Check the landing before jumping near water or a broken bridge."
+          ],
+          [
+            "Keep moving forward",
+            "Choose the next safe crossing before the route behind disappears."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I guide the character?",
+            "Use the arrow keys or WASD to move in steps."
+          ],
+          [
+            "Can I take as long as I want at a crossing?",
+            "The route behind disappears, so watch how much time you spend waiting."
+          ],
+          [
+            "What ends the run?",
+            "Colliding with traffic or falling into water can end the run."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "duck-clicker",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Duck Clicker",
+    "category": {
+      "en": "Duck farm clicker"
+    },
+    "source": "https://1games.io/duck-clicker",
+    "url": "https://1games.io/game/duck-clicker/",
+    "width": 512,
+    "height": 384,
+    "media": {
+      "icon": "/assets/1games/duck-clicker-icon.png",
+      "artwork": "/assets/1games/duck-clicker-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/duck-clicker-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/duck-clicker/duck-clicker.png",
+        "artwork": "https://1games.io/data/image/game/duck-clicker/banner/duck-clicker.png",
+        "preview": "https://cdn.1games.io/file/game/duck-clicker/duck-clicker.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2024-02-14",
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "animal-clicker",
+        "incremental-games",
+        "customization-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Click the duck to grow your flock, improve production, and unlock farm upgrades and accessories.",
+        "aboutTitle": "Use your first earnings to get the farm working",
+        "about": [
+          "Duck Clicker starts with a duck in the middle of the screen. Click it to begin growing the flock. Watch the balance rise and check the prices in the upgrade list as soon as you can afford a purchase.",
+          "Automatic production keeps progress going between clicks. Look at what a farm or breeding upgrade adds before spending the entire balance. If the next large purchase is still expensive, a smaller upgrade can improve the rate while you save.",
+          "A larger flock opens up more purchase options and milestones. Try the appearance choices as they become available. Use the time it takes to reach a new milestone as a way to compare upgrades, especially once the list gets longer."
+        ],
+        "steps": [
+          [
+            "Start the flock",
+            "Click the duck in the middle of the screen."
+          ],
+          [
+            "Check available upgrades",
+            "Review their cost and what they add to production."
+          ],
+          [
+            "Buy automatic production",
+            "Choose an upgrade that keeps the farm earning between clicks."
+          ],
+          [
+            "Save for the next milestone",
+            "Pick a purchase and watch the balance before spending it elsewhere."
+          ]
+        ],
+        "faq": [
+          [
+            "Can the farm make progress without each click?",
+            "Yes. Automatic production upgrades can help the farm earn between clicks."
+          ],
+          [
+            "Are there appearance options?",
+            "Yes. The game offers duck accessories and interface themes."
+          ],
+          [
+            "What should I upgrade first?",
+            "Compare the prices and choose an upgrade that increases the production you expect to use most."
+          ]
+        ]
+      }
+    }
   }
 ]

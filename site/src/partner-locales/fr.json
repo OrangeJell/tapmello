@@ -13496,6 +13496,216 @@
           "Le garage propose des améliorations de vitesse, de maniabilité et de freinage."
         ]
       ]
+    },
+    "chill-guy-clicker-3d": {
+      "category": "Jeu de clic en 3D",
+      "summary": "Cliquez sur Chill Guy pour gagner des Chill Coins. Achetez des améliorations qui produisent des pièces et débloquez de nouveaux accessoires ou effets météo.",
+      "aboutTitle": "Transformez vos premières pièces en revenus réguliers",
+      "about": [
+        "Chill Guy Clicker 3D commence avec Chill Guy sur un pont. Cliquez sur le personnage et observez le solde de Chill Coin. Vérifiez la boutique après vos premiers clics pour savoir pourquoi vous économisez.",
+        "Certaines mises à niveau rendent les clics plus précieux, tandis que d'autres ajoutent automatiquement des pièces. Si vous envisagez de continuer à cliquer, comparez le prix d'une amélioration par clic avec les pièces supplémentaires qu'elle ajoute. Un producteur automatique est utile lorsque vous souhaitez que le solde continue de croître entre les clics.",
+        "Observez l'effet 2x lorsque vous cliquez à plusieurs reprises. Vérifiez quelles mises à niveau vous pouvez vous permettre avant et après son apparition. Au fur et à mesure de votre progression, vous pourrez également modifier les accessoires du personnage et la météo de la scène."
+      ],
+      "steps": [
+        [
+          "Gagnez vos premières pièces",
+          "Cliquez sur Chill Guy dans la scène."
+        ],
+        [
+          "Consultez les améliorations",
+          "Comparez le coût des clics plus forts et des améliorations automatiques."
+        ],
+        [
+          "Surveillez le multiplicateur 2x",
+          "Cliquez à plusieurs reprises et recherchez le multiplicateur."
+        ],
+        [
+          "Essayez les options de personnalisation",
+          "Ouvrez les options d’apparence ou de météo dès qu’elles deviennent disponibles."
+        ]
+      ],
+      "faq": [
+        [
+          "À quoi servent les Chill Coins ?",
+          "Dépensez-les pour des améliorations qui augmentent la rapidité avec laquelle vous gagnez plus de pièces."
+        ],
+        [
+          "Puis-je gagner des pièces automatiquement ?",
+          "Oui. Achetez un producteur qui ajoute des pièces sans clics individuels."
+        ],
+        [
+          "Puis-je changer de scène ?",
+          "La progression peut débloquer des accessoires pour Chill Guy et différentes options météorologiques."
+        ]
+      ]
+    },
+    "sprunki-jump": {
+      "category": "Parcours dans une école de musique",
+      "summary": "Guidez Orange entre les obstacles d’une école qui change sans cesse. Avancez avant que le sol ne disparaisse derrière vous.",
+      "aboutTitle": "Repérez la prochaine case avant que le sol ne cède",
+      "about": [
+        "Sprunki Jump envoie Orange dans une école de musique pleine de bureaux, de pianos, de casiers et de notes surdimensionnées. Utilisez les touches fléchées ou faites glisser avec la souris pour vous déplacer. Recherchez un itinéraire entre les objets avant de passer à l'étape suivante.",
+        "Le terrain derrière Orange disparaît progressivement. Donnez-vous le temps de lire la rangée devant vous, puis avancez avant que le terrain sûr ne devienne trop étroit. Si un objet bloque votre premier choix, vérifiez si la prochaine tuile ouverte vous donne toujours une voie à suivre.",
+        "Les pièces le long du parcours aident à débloquer des capacités. Prenez-en un si vous pouvez continuer hors de cet endroit. Laissez-le pour une autre course car y arriver coincerait Orange entre un obstacle et le bord qui disparaît."
+      ],
+      "steps": [
+        [
+          "Déplacez Orange",
+          "Utilisez les touches fléchées ou faites glisser avec la souris."
+        ],
+        [
+          "Examinez la rangée suivante",
+          "Cherchez un espace entre les objets musicaux."
+        ],
+        [
+          "Continuez à avancer",
+          "Déplacez-vous avant que le sol derrière vous ne vous rattrape."
+        ],
+        [
+          "Ramassez les pièces sur un passage dégagé",
+          "Prenez des pièces qui vous laissent quelque part pour vous déplacer ensuite."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu’est-ce qui rend le parcours plus difficile au fil du temps ?",
+          "Le sol derrière Orange disparaît et laisse moins de temps pour faire une pause."
+        ],
+        [
+          "Comment se déplacer sur un clavier ?",
+          "Utilisez les touches fléchées pour guider Orange."
+        ],
+        [
+          "A quoi servent les pièces ?",
+          "Ils vous aident à débloquer des capacités au fur et à mesure de votre progression."
+        ]
+      ]
+    },
+    "2048-drop": {
+      "category": "Puzzle de jetons à fusionner",
+      "summary": "Faites tomber des jetons numérotés. Fusionnez ceux de même valeur et gardez la pile sous la ligne blanche.",
+      "aboutTitle": "Laissez de la place pour rapprocher les jetons identiques",
+      "about": [
+        "2048 Drop utilise des jetons numérotées qui se combinent lorsque deux de même valeur se touchent. Avant de laisser tomber une puce, recherchez-en une correspondante qui a de la place au-dessus. Une allumette sur le côté peut être plus facile à atteindre qu’une allumette enfouie sous le milieu de la pile.",
+        "Les jetons bougent lorsqu'ils atterrissent. Un jeton peut rouler dans une allumette ou pousser un jeton plus petit hors de portée. Regardez où la pile se dépose avant de choisir la prochaine goutte. Si deux jetons plus gros se trouvent l’un contre l’autre, réfléchissez à l’emplacement du prochain jeton plus petit.",
+        "La ligne blanche marque le haut de l'espace utilisable. Lorsque la pile devient haute, recherchez une poche basse au lieu de la déposer directement sur la pile la plus haute. Une fusion qui libère de la place maintenant peut valoir plus que de conserver ce jeton pour un match ultérieur."
+      ],
+      "steps": [
+        [
+          "Repérez le même nombre",
+          "Parcourez la pile avant de choisir où déposer le jeton."
+        ],
+        [
+          "Déposez le jeton au-dessus de son équivalent",
+          "Choisissez un point d'atterrissage qui donne aux copeaux de l'espace pour rouler en contact."
+        ],
+        [
+          "Laissez les jetons s’immobiliser",
+          "Remarquez où les jetons s'arrêtent de bouger avant de choisir la position suivante."
+        ],
+        [
+          "Surveillez la ligne blanche",
+          "Déplacez votre attention vers une partie inférieure du bac lorsque la pile devient haute."
+        ]
+      ],
+      "faq": [
+        [
+          "Quels jetons fusionnent ?",
+          "Deux jetons fusionnent lorsqu'ils se touchent et portent le même numéro."
+        ],
+        [
+          "Qu'est-ce qui termine le jeu ?",
+          "La course se termine si un jeton touche la ligne blanche en haut."
+        ],
+        [
+          "Un drop peut-il conduire à plusieurs fusions ?",
+          "Oui. Un jeton fusionné peut être transféré dans un autre jeton avec la même nouvelle valeur."
+        ]
+      ]
+    },
+    "escape-jump": {
+      "category": "Traversée de rues en pixels",
+      "summary": "Faites traverser des rues et des voies ferrées à votre personnage. Évitez les véhicules et avancez avant que le chemin ne disparaisse.",
+      "aboutTitle": "Regardez au-delà de la prochaine traversée",
+      "about": [
+        "Escape Jump vous demande de vous déplacer un saut à la fois dans une ville de pixels. Utilisez WASD ou les touches fléchées pour vous aligner sur une tuile sécurisée. Regardez à la fois la prochaine voie de circulation et l'endroit où vous atterrirez.",
+        "Les voitures et les trains traversent différentes parties du parcours. Si vous voyez un véhicule approcher, attendez sur une case sûre suffisamment longtemps pour qu'il passe, puis traversez lorsque la voie est libre. Un saut à la rangée suivante n’est utile que si vous avez de la place de l’autre côté.",
+        "L'itinéraire derrière le personnage ne cesse de disparaître. Planifiez à l'avance pour passer moins de temps à vous arrêter à chaque passage à niveau. Lorsque deux itinéraires sûrs sont disponibles, prenez celui qui vous indique clairement le prochain mouvement."
+      ],
+      "steps": [
+        [
+          "Sautez de case en case",
+          "Utilisez WASD ou les touches fléchées."
+        ],
+        [
+          "Surveillez les véhicules",
+          "Traversez une voie ou une piste après le passage du véhicule."
+        ],
+        [
+          "Repérez un appui sûr",
+          "Vérifiez l'atterrissage avant de sauter près de l'eau ou d'un pont cassé."
+        ],
+        [
+          "Continuez à avancer",
+          "Choisissez le prochain passage sûr avant que l'itinéraire derrière ne disparaisse."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment guider le personnage ?",
+          "Utilisez les touches fléchées ou WASD pour vous déplacer par étapes."
+        ],
+        [
+          "Puis-je prendre le temps que je veux à un passage à niveau ?",
+          "L'itinéraire derrière disparaît, alors faites attention au temps que vous passez à attendre."
+        ],
+        [
+          "Qu'est-ce qui termine la course ?",
+          "Une collision avec la circulation ou une chute dans l'eau peuvent mettre fin à la course."
+        ]
+      ]
+    },
+    "duck-clicker": {
+      "category": "Jeu de clic dans une ferme de canards",
+      "summary": "Cliquez sur le canard pour agrandir le groupe, améliorer la production et débloquer des accessoires.",
+      "aboutTitle": "Utilisez les premiers gains pour automatiser la ferme",
+      "about": [
+        "Duck Clicker commence par un canard au milieu de l'écran. Cliquez dessus pour commencer à faire croître le groupe de canards. Regardez le solde augmenter et vérifiez les prix dans la liste de amélioration dès que vous pouvez vous permettre un achat.",
+        "La production automatique maintient la progression entre les clics. Regardez ce qu'une amélioration de ferme ou d'élevage ajoute avant de dépenser la totalité du solde. Si le prochain achat important reste coûteux, une amélioration plus petite peut améliorer le tarif tout en économisant.",
+        "Un groupe de canards plus grand ouvre plus d’options d’achat et de jalons. Essayez les choix d’apparence dès qu’ils deviennent disponibles. Utilisez le temps nécessaire pour atteindre une nouvelle étape comme moyen de comparer les améliorations, surtout lorsque la liste s'allonge."
+      ],
+      "steps": [
+        [
+          "Faites grandir le groupe de canards",
+          "Cliquez sur le canard au milieu de l'écran."
+        ],
+        [
+          "Consultez les améliorations disponibles",
+          "Examinez leur coût et ce qu’ils ajoutent à la production."
+        ],
+        [
+          "Automatisez la production",
+          "Choisissez une amélioration qui permet à la ferme de gagner entre les clics."
+        ],
+        [
+          "Économisez jusqu’au prochain achat",
+          "Choisissez un achat et surveillez le solde avant de le dépenser ailleurs."
+        ]
+      ],
+      "faq": [
+        [
+          "La ferme peut-elle progresser sans chaque clic ?",
+          "Oui. Les améliorations automatiques de la production peuvent aider la ferme à gagner entre deux clics."
+        ],
+        [
+          "Existe-t-il des options d'apparence ?",
+          "Oui. Le jeu propose des accessoires de canard et des thèmes d'interface."
+        ],
+        [
+          "Que dois-je mettre à niveau en premier ?",
+          "Comparez les prix et choisissez une amélioration qui augmente la production que vous comptez utiliser le plus."
+        ]
+      ]
     }
   }
 }
