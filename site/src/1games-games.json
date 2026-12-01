@@ -23818,5 +23818,447 @@
         ]
       }
     }
+  },
+  {
+    "id": "speed-shooter",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Speed Shooter",
+    "category": {
+      "en": "Timed target stages"
+    },
+    "source": "https://1games.io/speed-shooter",
+    "url": "https://1games.io/game/speed-shooter/",
+    "width": 512,
+    "height": 348,
+    "media": {
+      "icon": "/assets/1games/speed-shooter-icon.png",
+      "artwork": "/assets/1games/speed-shooter-cover.png",
+      "artworkWidth": 1080,
+      "artworkHeight": 1080,
+      "preview": "/assets/1games/speed-shooter-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/speed-shooter/speed-shooter.png",
+        "artwork": "https://1games.io/data/image/game/speed-shooter/banner/speed-shooter.png",
+        "preview": "https://cdn.1games.io/file/game/speed-shooter/speed-shooter.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "shooting"
+      ],
+      "tags": [
+        "reaction-games",
+        "timing-games",
+        "fast-paced-action"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Clear short arcade stages before the countdown runs out. Use the level's interaction controls and restart to improve your result.",
+        "aboutTitle": "Check the timer and the remaining shots",
+        "about": [
+          "Speed Shooter gives you compact stages with a timer and a limited number of shots. Check the game's display when the countdown begins. The remaining time and the shots left tell you how much room you have to finish the stage.",
+          "Use WASD to move and the mouse to aim in the game. The right mouse button interacts with available objects. If a stage introduces an object you have not used before, pay attention to how it responds before trying to rush through the same section again.",
+          "You can press R to restart an unfinished stage. Use a repeated attempt to learn where the timer starts or how the interaction changes the room. After completing the stage, press Space to continue."
+        ],
+        "steps": [
+          [
+            "Move in the stage",
+            "Use WASD to move."
+          ],
+          [
+            "Use the mouse",
+            "Use the left button to shoot at game targets and the right button to interact with objects."
+          ],
+          [
+            "Check the display",
+            "Watch the countdown and the number of remaining shots."
+          ],
+          [
+            "Advance or retry",
+            "Press Space after completing a stage or R to restart."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I restart a stage?",
+            "Press R."
+          ],
+          [
+            "How do I move to the next stage?",
+            "Press Space after finishing the current stage."
+          ],
+          [
+            "Are shots limited?",
+            "Yes, each stage gives you a limited number of shots."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "battle-karts",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Battle Karts",
+    "category": {
+      "en": "Kart arena battles"
+    },
+    "source": "https://1games.io/battle-karts",
+    "url": "https://1games.io/game/battle-karts/",
+    "width": 435,
+    "height": 270,
+    "media": {
+      "icon": "/assets/1games/battle-karts-icon.png",
+      "artwork": "/assets/1games/battle-karts-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/battle-karts-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/battle-karts/battle-karts.png",
+        "artwork": "https://1games.io/data/image/game/battle-karts/banner/battle-karts.png",
+        "preview": "https://cdn.1games.io/file/game/battle-karts/battle-karts.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "arena-games",
+        "vehicles-games",
+        "competitive-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive a kart through short arena matches, collect items, and use the rewards to unlock new looks.",
+        "aboutTitle": "Keep moving after you collect an item",
+        "about": [
+          "Battle Karts puts you in an arena where you steer a kart and pick up items as you drive. Use WASD or the arrow keys to learn how quickly the kart turns. Before moving toward a pickup, look past it for a route you can continue along.",
+          "The game separates the item and ability controls. Space or Enter uses the item attack, while Shift activates the ability. Check what you have collected so you can tell which action is available during the round.",
+          "If your kart is knocked out, you can respawn and rejoin the match. Use the next few seconds to see where other karts are moving before driving toward another pickup. Experience from matches helps unlock new hats, wheels, and characters."
+        ],
+        "steps": [
+          [
+            "Drive the kart",
+            "Use WASD or the arrow keys."
+          ],
+          [
+            "Collect an item",
+            "Drive through a pickup while leaving space to turn."
+          ],
+          [
+            "Use the item or ability",
+            "Press Space or Enter for an item attack, or Shift for the ability."
+          ],
+          [
+            "Rejoin after a knockout",
+            "Find a clear line and look for another pickup when you respawn."
+          ]
+        ],
+        "faq": [
+          [
+            "What are the driving controls?",
+            "Use WASD or the arrow keys to move."
+          ],
+          [
+            "Can I return to the same match after a knockout?",
+            "Yes. The game lets you respawn during the match."
+          ],
+          [
+            "What can I unlock by playing?",
+            "You can unlock looks such as hats and wheels, as well as characters."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "unchill-guy-clicker",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Unchill Guy Clicker",
+    "category": {
+      "en": "Clicker with ascension resets"
+    },
+    "source": "https://1games.io/unchill-guy-clicker",
+    "url": "https://1games.io/game/unchill-guy-clicker/",
+    "width": 1024,
+    "height": 768,
+    "media": {
+      "icon": "/assets/1games/unchill-guy-clicker-icon.webp",
+      "artwork": "/assets/1games/unchill-guy-clicker-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/unchill-guy-clicker-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/unchill-guy-clicker/unchill-guy-clicker-1024x768.webp",
+        "artwork": "https://1games.io/data/image/game/unchill-guy-clicker/banner/unchill-guy-clicker-1.png",
+        "preview": "https://cdn.1games.io/file/game/unchill-guy-clicker/unchill-guy-clicker-preview.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "incremental-games",
+        "one-button-games",
+        "customization-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Click Unchill Guy or press Space, buy automatic point upgrades, and build an Ascension Multiplier over resets.",
+        "aboutTitle": "Decide what to upgrade before your next reset",
+        "about": [
+          "Unchill Guy Clicker lets you start earning points by clicking the character or pressing Space. Look through the upgrade list as the points come in. Some upgrades improve each manual action, and others keep adding points between clicks.",
+          "Check your rate after an automatic upgrade. If points are coming in fast enough to reach a larger purchase soon, save for it. If the amount barely moves between clicks, a smaller automatic producer can be worth buying first.",
+          "The Ascension Multiplier lets you reset progress with a multiplier. Check the available reset option before starting over. Unlocked skins and weather carry over, so you can keep the scene you chose while building your production again."
+        ],
+        "steps": [
+          [
+            "Earn the first points",
+            "Click Unchill Guy or press Space."
+          ],
+          [
+            "Compare the upgrades",
+            "Check how much the next purchase adds to clicking or automatic income."
+          ],
+          [
+            "Watch your point rate",
+            "See how the total changes between clicks after an upgrade."
+          ],
+          [
+            "Check the reset option",
+            "Review the Ascension Multiplier before starting over."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I earn points with the keyboard?",
+            "Yes. Press Space instead of clicking the character."
+          ],
+          [
+            "Do the weather and skins reset?",
+            "Unlocked weather and skins carry over when you ascend."
+          ],
+          [
+            "What does an automatic upgrade do?",
+            "It earns points between clicks."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "hockey-random",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Hockey Random",
+    "category": {
+      "en": "Physics hockey matches"
+    },
+    "source": "https://1games.io/hockey-random",
+    "url": "https://1games.io/game/hockey-random/",
+    "width": 1280,
+    "height": 720,
+    "media": {
+      "icon": "/assets/1games/hockey-random-icon.png",
+      "artwork": "/assets/1games/hockey-random-cover.png",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": "/assets/1games/hockey-random-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/hockey-random/hockey-random-1280x7201.png",
+        "artwork": "https://1games.io/data/image/game/hockey-random/banner/hockey-random.png",
+        "preview": "https://1games.io/data/file/game/hockey-random/hockey-random.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-01-20",
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "reaction-games",
+        "timing-games",
+        "competitive-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play physics-driven hockey against the computer or a friend and time your moves around the puck's bounces.",
+        "aboutTitle": "Watch the puck after it hits the wall",
+        "about": [
+          "Hockey Random lets you choose a match against the computer or another player. Start by watching how the players and puck move after contact. The physics can produce a different result when you use the same move from a different position.",
+          "A puck headed toward a wall can return at a different angle. Look at where it is moving after the bounce before chasing it. If it comes back toward your goal, focus on reaching the path of the puck before trying to send it up the rink.",
+          "Try a few matches to get a feel for the timing. When the puck is slow, give yourself room to meet it cleanly. When it is moving fast, use its direction to decide whether to close in or wait for it to come to you."
+        ],
+        "steps": [
+          [
+            "Choose your opponent",
+            "Select the computer or the two-player option from the menu."
+          ],
+          [
+            "Watch the first bounce",
+            "Follow the puck after it hits a wall or a player."
+          ],
+          [
+            "Meet the puck's path",
+            "Move when you can see where it is going next."
+          ],
+          [
+            "Practise in another match",
+            "Notice how a different starting position changes the result."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I play alone?",
+            "Yes. Choose the computer opponent."
+          ],
+          [
+            "Can two people play?",
+            "Yes. The game offers an option to play against a friend."
+          ],
+          [
+            "Why do similar hits send the puck in different directions?",
+            "Contact angle, momentum, and the rink affect how the puck moves."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "omnom-jump",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Omnom Jump",
+    "category": {
+      "en": "One-click moving-rock climb"
+    },
+    "source": "https://1games.io/omnom-jump",
+    "url": "https://1games.io/game/om-nom-jump/",
+    "width": 432,
+    "height": 270,
+    "media": {
+      "icon": "/assets/1games/omnom-jump-icon.png",
+      "artwork": "/assets/1games/omnom-jump-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/omnom-jump-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/omnom-jump/omnom-jump.png",
+        "artwork": "https://1games.io/data/image/game/omnom-jump/banner/1200x1200.png",
+        "preview": "https://1games.io/data/file/game/om-nom-jump/om-nom-jump.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-01-20",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "jumping-games",
+        "timing-games",
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Click to make Om Nom jump onto moving rocks. Keep climbing by timing each landing to the incoming platform.",
+        "aboutTitle": "Jump when the rock is about to pass underneath",
+        "about": [
+          "Omnom Jump gives you a character and a series of moving rocks to land on. Click the screen to jump. Watch the approaching rock to see how long it will take to reach the space below the character.",
+          "A jump made too early can finish before the platform reaches you. A late jump can leave the rock already moving away. Use the nearest rock to judge timing, then look for the next one as soon as you land.",
+          "The arrangement can vary when you restart. Use the movement you see in the current run instead of repeating an old click pattern. Successful landings take you higher and let you keep building your score."
+        ],
+        "steps": [
+          [
+            "Jump",
+            "Click the screen to make the character jump."
+          ],
+          [
+            "Watch the approaching rock",
+            "Check how quickly it is moving toward you."
+          ],
+          [
+            "Time the landing",
+            "Jump early enough that the rock is below you when you come down."
+          ],
+          [
+            "Look for the next platform",
+            "After landing, follow the next rock before clicking again."
+          ]
+        ],
+        "faq": [
+          [
+            "What controls the jump?",
+            "Click anywhere on the game screen."
+          ],
+          [
+            "Do rocks follow the same pattern each time?",
+            "Platform arrangements can change on a new attempt."
+          ],
+          [
+            "What helps improve the score?",
+            "Land on successive rocks to climb higher."
+          ]
+        ]
+      }
+    }
   }
 ]

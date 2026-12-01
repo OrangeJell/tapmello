@@ -13706,6 +13706,216 @@
           "Comparez les prix et choisissez une amélioration qui augmente la production que vous comptez utiliser le plus."
         ]
       ]
+    },
+    "speed-shooter": {
+      "category": "Tir arcade chronométré",
+      "summary": "Terminez des niveaux courts avant la fin du compte à rebours. Utilisez les objets du décor et recommencez pour améliorer votre résultat.",
+      "aboutTitle": "Surveillez le temps et les tirs restants",
+      "about": [
+        "Speed Shooter vous propose des scènes compactes avec une minuterie et un nombre limité de prises de vue. Vérifiez l'affichage du jeu lorsque le compte à rebours commence. Le temps restant et les tirs restants vous indiquent la marge dont vous disposez pour terminer l'étape.",
+        "Utilisez WASD pour vous déplacer et la souris pour viser dans le jeu. Le bouton droit de la souris interagit avec les objets disponibles. Si une étape introduit un objet que vous n’avez jamais utilisé auparavant, faites attention à la façon dont il réagit avant d’essayer de parcourir à nouveau la même section.",
+        "Vous pouvez appuyer sur R pour redémarrer une étape inachevée. Utilisez une tentative répétée pour savoir où démarre le minuteur ou comment l'interaction modifie la pièce. Après avoir terminé l'étape, appuyez sur Espace pour continuer."
+      ],
+      "steps": [
+        [
+          "Déplacez-vous dans le niveau",
+          "Utilisez WASD pour vous déplacer."
+        ],
+        [
+          "Utilisez la souris",
+          "Utilisez le bouton gauche pour tirer sur les cibles du jeu et le bouton droit pour interagir avec les objets."
+        ],
+        [
+          "Vérifiez le compteur",
+          "Regardez le compte à rebours et le nombre de tirs restants."
+        ],
+        [
+          "Continuez ou recommencez",
+          "Appuyez sur Espace après avoir terminé une étape ou sur R pour redémarrer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment redémarrer une étape ?",
+          "Appuyez sur R."
+        ],
+        [
+          "Comment passer à l'étape suivante ?",
+          "Appuyez sur Espace après avoir terminé l'étape en cours."
+        ],
+        [
+          "Les tirs sont-ils limités ?",
+          "Oui, chaque étape vous donne un nombre limité de clichés."
+        ]
+      ]
+    },
+    "battle-karts": {
+      "category": "Combat de karts en arène",
+      "summary": "Pilotez un kart dans des parties courtes, ramassez des objets et débloquez de nouvelles apparences avec vos récompenses.",
+      "aboutTitle": "Continuez à rouler après avoir ramassé un objet",
+      "about": [
+        "Battle Karts vous place dans une arène où vous dirigez un kart et ramassez des objets pendant que vous conduisez. Utilisez WASD ou les touches fléchées pour savoir à quelle vitesse le kart tourne. Avant de vous diriger vers une camionnette, regardez au-delà pour trouver un itinéraire que vous pouvez suivre.",
+        "Le jeu sépare les contrôles des objets et des capacités. Space ou Enter utilise l'attaque d'objet, tandis que Shift active la capacité. Vérifiez ce que vous avez collecté afin de savoir quelle action est disponible pendant le tour.",
+        "Si votre kart est mis hors service, vous pouvez réapparaître et rejoindre le match. Utilisez les prochaines secondes pour voir où se déplacent les autres karts avant de vous diriger vers un autre pick-up. L'expérience des matchs permet de débloquer de nouveaux chapeaux, roues et personnages."
+      ],
+      "steps": [
+        [
+          "Pilotez le kart",
+          "Utilisez WASD ou les touches fléchées."
+        ],
+        [
+          "Ramassez un objet",
+          "Traversez un pick-up tout en laissant de l'espace pour tourner."
+        ],
+        [
+          "Utilisez un objet ou une capacité",
+          "Appuyez sur Espace ou Entrée pour une attaque d'objet, ou sur Maj pour la capacité."
+        ],
+        [
+          "Revenez dans la partie après une élimination",
+          "Trouvez une ligne claire et cherchez un autre pick-up lorsque vous réapparaissez."
+        ]
+      ],
+      "faq": [
+        [
+          "Quelles sont les commandes de conduite ?",
+          "Utilisez WASD ou les touches fléchées pour vous déplacer."
+        ],
+        [
+          "Puis-je revenir sur le même match après un KO ?",
+          "Oui. Le jeu vous permet de réapparaître pendant le match."
+        ],
+        [
+          "Que puis-je débloquer en jouant ?",
+          "Vous pouvez débloquer des looks tels que des chapeaux et des roues, ainsi que des personnages."
+        ]
+      ]
+    },
+    "unchill-guy-clicker": {
+      "category": "Jeu de clic avec ascension",
+      "summary": "Cliquez sur Unchill Guy ou appuyez sur Espace. Automatisez les gains de points et progressez avec le multiplicateur d’ascension.",
+      "aboutTitle": "Choisissez vos améliorations avant une ascension",
+      "about": [
+        "Unchill Guy Clicker vous permet de commencer à gagner des points en cliquant sur le personnage ou en appuyant sur Espace. Parcourez la liste des améliorations au fur et à mesure que les points arrivent. Certaines améliorations améliorent chaque action manuelle, et d'autres continuent d'ajouter des points entre les clics.",
+        "Vérifiez votre tarif après une amélioration automatique. Si les points arrivent assez rapidement pour atteindre rapidement un achat plus important, économisez pour cela. Si le montant bouge à peine entre les clics, un producteur automatique plus petit peut valoir la peine d'être acheté en premier.",
+        "L'Ascension Multiplier vous permet de réinitialiser la progression avec un multiplicateur. Vérifiez l’option de réinitialisation disponible avant de recommencer. Les apparences débloqués et la météo sont conservés, afin que vous puissiez conserver la scène que vous avez choisie tout en reconstruisant votre production."
+      ],
+      "steps": [
+        [
+          "Gagnez vos premiers points",
+          "Cliquez sur Unchill Guy ou appuyez sur Espace."
+        ],
+        [
+          "Comparez les améliorations",
+          "Vérifiez combien le prochain achat ajoute au clic ou au revenu automatique."
+        ],
+        [
+          "Surveillez le rythme des gains",
+          "Découvrez comment le total change entre les clics après une amélioration."
+        ],
+        [
+          "Vérifiez le multiplicateur avant de recommencer",
+          "Passez en revue le multiplicateur d’ascension avant de recommencer."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je gagner des points avec le clavier ?",
+          "Oui. Appuyez sur Espace au lieu de cliquer sur le caractère."
+        ],
+        [
+          "La météo et les apparences sont-ils réinitialisés ?",
+          "La météo et les apparences débloqués sont conservés lorsque vous montez."
+        ],
+        [
+          "À quoi sert une amélioration automatique ?",
+          "Il gagne des points entre les clics."
+        ]
+      ]
+    },
+    "hockey-random": {
+      "category": "Hockey avec physique",
+      "summary": "Affrontez l’ordinateur ou un ami et réagissez aux rebonds du palet.",
+      "aboutTitle": "Suivez le palet après son rebond",
+      "about": [
+        "Hockey Random vous permet de choisir un match contre l'ordinateur ou un autre joueur. Commencez par observer comment les joueurs et la palet bougent après le contact. La physique peut produire un résultat différent lorsque vous utilisez le même mouvement depuis une position différente.",
+        "Une palet dirigée vers un mur peut revenir sous un angle différent. Regardez où il se déplace après le rebond avant de le poursuivre. S'il revient vers votre objectif, concentrez-vous sur la trajectoire de la palet avant d'essayer de l'envoyer vers la patinoire.",
+        "Essayez quelques matchs pour avoir une idée du timing. Lorsque la palet est lente, donnez-vous de la place pour la rencontrer proprement. Lorsqu'il se déplace rapidement, utilisez sa direction pour décider si vous devez vous rapprocher ou attendre qu'il vienne à vous."
+      ],
+      "steps": [
+        [
+          "Choisissez votre adversaire",
+          "Sélectionnez l'ordinateur ou l'option à deux joueurs dans le menu."
+        ],
+        [
+          "Observez le premier rebond",
+          "Suivez la palet après qu'elle ait heurté un mur ou un joueur."
+        ],
+        [
+          "Interceptez le palet",
+          "Déplacez-vous lorsque vous pouvez voir où il va ensuite."
+        ],
+        [
+          "Entraînez-vous sur un autre match",
+          "Remarquez comment une position de départ différente modifie le résultat."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je jouer seul ?",
+          "Oui. Choisissez l'adversaire informatique."
+        ],
+        [
+          "Deux personnes peuvent-elles jouer ?",
+          "Oui. Le jeu offre la possibilité de jouer contre un ami."
+        ],
+        [
+          "Pourquoi des coups similaires envoient-ils la palet dans des directions différentes ?",
+          "L'angle de contact, l'élan et la patinoire affectent la façon dont la palet se déplace."
+        ]
+      ]
+    },
+    "omnom-jump": {
+      "category": "Ascension à un clic",
+      "summary": "Cliquez pour faire sauter Om Nom sur des rochers en mouvement. Enchaînez les réceptions pour monter plus haut.",
+      "aboutTitle": "Sautez quand le rocher arrive sous Om Nom",
+      "about": [
+        "Omnom Jump vous offre un personnage et une série de rochers en mouvement sur lesquels atterrir. Cliquez sur l'écran pour sauter. Observez le rocher qui s'approche pour voir combien de temps il faudra pour atteindre l'espace situé sous le personnage.",
+        "Un saut effectué trop tôt peut se terminer avant que la plateforme ne vous atteigne. Un saut tardif peut laisser le rocher déjà s'éloigner. Utilisez le rocher le plus proche pour juger du timing, puis cherchez le suivant dès que vous atterrissez.",
+        "La disposition peut varier lorsque vous redémarrez. Utilisez le mouvement que vous voyez dans l'exécution en cours au lieu de répéter un ancien modèle de clic. Des réceptions réussis vous amènent plus haut et vous permettent de continuer à augmenter votre score."
+      ],
+      "steps": [
+        [
+          "Sautez",
+          "Cliquez sur l'écran pour faire sauter le personnage."
+        ],
+        [
+          "Observez le rocher qui approche",
+          "Vérifiez à quelle vitesse il se déplace vers vous."
+        ],
+        [
+          "Calculez le moment de la réception",
+          "Sautez suffisamment tôt pour que le rocher soit en dessous de vous lorsque vous descendez."
+        ],
+        [
+          "Repérez la prochaine plateforme",
+          "Après l'réception, suivez le prochain rocher avant de cliquer à nouveau."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu'est-ce qui contrôle le saut ?",
+          "Cliquez n'importe où sur l'écran de jeu."
+        ],
+        [
+          "Les roches suivent-elles le même schéma à chaque fois ?",
+          "Les dispositions de la plate-forme peuvent changer lors d'une nouvelle tentative."
+        ],
+        [
+          "Qu’est-ce qui contribue à améliorer le score ?",
+          "Atterrissez sur des rochers successifs pour monter plus haut."
+        ]
+      ]
     }
   }
 }
