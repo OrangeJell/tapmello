@@ -14126,6 +14126,216 @@
           "Ils peuvent être échangés contre d'autres voitures."
         ]
       ]
+    },
+    "tube-fall": {
+      "category": "Descente en tube à la souris",
+      "summary": "Maintenez le bouton de la souris et dirigez le personnage à travers les obstacles du tube. Ramassez des objets pour débloquer d’autres personnages.",
+      "aboutTitle": "Alignez-vous sur l’ouverture avant de l’atteindre",
+      "about": [
+        "Tube Fall déplace votre personnage à travers un tunnel d'obstacles. Maintenez le bouton de la souris enfoncé et déplacez la souris pour diriger. Regardez au-delà de l’obstacle le plus proche pour savoir vers quel côté du tube vous diriger ensuite.",
+        "Le déplacement des pièges peut modifier la partie du tube qui est ouverte. Si l'espace suivant se trouve de l'autre côté, commencez à diriger pendant qu'il vous reste de la place. Évitez un objet de collection lorsqu'il mène trop près d'un piège.",
+        "Les objets que vous récupérez peuvent vous aider à marquer ou à débloquer plus de personnages. Choisissez un objet de collection qui vous laisse un chemin jusqu'à la prochaine ouverture. Si vous continuez à rester coincé sur le même type d’obstacle, faites une course pour vous entraîner à savoir à quelle heure commencer à diriger."
+      ],
+      "steps": [
+        [
+          "Dirigez le personnage",
+          "Maintenez le bouton de la souris enfoncé et faites glisser vers une partie dégagée du tube."
+        ],
+        [
+          "Observez les pièges mobiles",
+          "Cherchez l'espace qui sera encore ouvert lorsque vous l'atteindrez."
+        ],
+        [
+          "Préparez le passage suivant",
+          "Commencez à vous aligner pendant que vous avez de l'espace pour diriger."
+        ],
+        [
+          "Ramassez les objets en chemin",
+          "Optez pour un objet de collection lorsque vous pouvez encore atteindre la prochaine ouverture."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment changer de direction ?",
+          "Maintenez le bouton de la souris enfoncé et déplacez la souris."
+        ],
+        [
+          "A quoi servent les objets de collection ?",
+          "Ils peuvent améliorer votre score et vous aider à débloquer de nouveaux personnages."
+        ],
+        [
+          "Pourquoi est-ce que je continue de heurter le prochain obstacle ?",
+          "Recherchez la prochaine ouverture pendant que vous êtes encore en train d'effacer celle en cours."
+        ]
+      ]
+    },
+    "stickman-racing": {
+      "category": "Course à pied avec sauts muraux",
+      "summary": "Cliquez pour sauter et changez de direction en vous accrochant aux murs. Gagnez pour débloquer la course suivante.",
+      "aboutTitle": "Repérez la direction après le mur",
+      "about": [
+        "Stickman Racing est une course à pied où un clic fait sauter votre coureur. Regardez le mur devant vous lorsque vous vous en approchez. Le coureur change de direction après s’être accroché à un mur, alors vérifiez où commence le prochain tronçon de piste.",
+        "Si vous sautez trop tôt, vous risquez d’atteindre le mur trop haut ou trop bas. Si vous perdez des places dans un virage, cliquez un peu plus tard à la tentative suivante. Observez la prochaine portion de piste pour choisir le moment du saut.",
+        "La première place débloque la course suivante. Si un saut continue de vous coûter l'avance, utilisez une rediffusion pour vous entraîner à ce saut. Une approche que vous pouvez répéter est plus utile qu’une ouverture rapide que vous ne pouvez pas poursuivre dans les virages ultérieurs."
+      ],
+      "steps": [
+        [
+          "Approchez du mur",
+          "Regardez la pente et la section suivante de la piste."
+        ],
+        [
+          "Sautez d’un clic",
+          "Cliquez lorsque votre coureur est suffisamment proche pour rencontrer le mur."
+        ],
+        [
+          "Suivez la nouvelle direction",
+          "Regardez où ira le coureur après avoir touché le mur."
+        ],
+        [
+          "Visez la première place",
+          "Rejouez une piste difficile pour améliorer votre timing et atteindre la prochaine course."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu'est-ce qui fait sauter le stickman ?",
+          "Cliquez sur l'écran de jeu."
+        ],
+        [
+          "Pourquoi mon coureur change-t-il de direction face à un mur ?",
+          "Toucher et s'accrocher à un mur change la direction de la course."
+        ],
+        [
+          "Comment débloquer la prochaine course ?",
+          "Terminez la course en cours à la première place."
+        ]
+      ]
+    },
+    "tunnel-ball": {
+      "category": "Balle dans un tunnel en spirale",
+      "summary": "Dirigez la balle dans le tunnel, évitez les obstacles mobiles et ramassez des diamants pour débloquer d’autres balles.",
+      "aboutTitle": "Regardez plus loin à mesure que la balle accélère",
+      "about": [
+        "Tunnel Ball envoie une bille roulante le long d'un tube torsadé. Utilisez les touches fléchées gauche et droite pour diriger. Vérifiez la section suivante avant de vous déplacer, car un obstacle peut changer à mesure que la balle s'en approche.",
+        "La distance compte pour votre résultat. À mesure que le rythme augmente, de petits mouvements vous donnent le temps de voir si vous devez aller plus loin. Si un objet de collection vous oblige à franchir plusieurs obstacles, empruntez le chemin le plus clair et cherchez un autre diamant plus tard.",
+        "Le mode Défi vous propose des itinéraires fixes pour vous entraîner. Utilisez ces itinéraires pour savoir quels virages sont difficiles, puis appliquez les mêmes habitudes aux courses plus rapides. Les diamants que vous collectez peuvent débloquer différentes boules."
+      ],
+      "steps": [
+        [
+          "Dirigez la balle à gauche ou à droite",
+          "Utilisez les touches fléchées gauche et droite pour vous déplacer dans le tunnel."
+        ],
+        [
+          "Anticipez l’obstacle suivant",
+          "Vérifiez quelle partie du tube restera dégagée."
+        ],
+        [
+          "Ramassez les diamants sur un passage dégagé",
+          "Prenez un diamant alors que vous pouvez encore contourner ce qui vient après."
+        ],
+        [
+          "Entraînez-vous sur un parcours fixe",
+          "Essayez le mode Challenge lorsque vous souhaitez répéter le même itinéraire."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment mon résultat est-il mesuré ?",
+          "La distance parcourue contribue au score."
+        ],
+        [
+          "Comment débloquer différentes balles ?",
+          "Collectez des diamants pendant que vous courez."
+        ],
+        [
+          "Puis-je répéter un cours fixe ?",
+          "Oui. Le mode Défi propose des dispositions fixes pour s'entraîner."
+        ]
+      ]
+    },
+    "chill-girl-clicker": {
+      "category": "Jeu de clic aux couleurs pastel",
+      "summary": "Cliquez sur Chill Girl pour gagner des pièces. Améliorez vos clics ou automatisez les gains, puis débloquez des fonds pastel.",
+      "aboutTitle": "Choisissez entre des clics plus efficaces et Auto Click",
+      "about": [
+        "Chill Girl Clicker commence par des pièces gagnées en cliquant sur le personnage. Vérifiez la liste de amélioration une fois que votre total commence à augmenter. Click Power augmente ce que vous obtenez pour chaque clic, tandis qu'Auto Click ajoute des ressources entre les clics.",
+        "Comparez le prochain achat avec la façon dont vous jouez. Si vous souhaitez continuer à cliquer, plusieurs clics plus forts peuvent vous aider à atteindre une cible plus rapidement. Si vous envisagez de faire une pause, une amélioration automatique permet d'augmenter votre total sans autre action manuelle.",
+        "Le jeu propose également des arrière-plans de différentes couleurs. Essayez un thème pastel lorsque vous y avez accès. Choisissez une amélioration que vous souhaitez atteindre ensuite, puis utilisez le compteur de pièces pour voir à quelle vitesse votre combinaison actuelle y parvient."
+      ],
+      "steps": [
+        [
+          "Gagnez vos premières pièces",
+          "Cliquez sur Chill Girl dans le jeu."
+        ],
+        [
+          "Comparez les améliorations",
+          "Vérifiez ce que Click Power et Auto Click ajoutent avant de dépenser."
+        ],
+        [
+          "Achetez l’amélioration qui vous convient",
+          "Choisissez selon que vous souhaitez des clics plus forts ou des gains automatiques."
+        ],
+        [
+          "Essayez un autre fond",
+          "Parcourez les thèmes disponibles au fur et à mesure de votre progression."
+        ]
+      ],
+      "faq": [
+        [
+          "Que fait Click Power ?",
+          "Cela augmente les ressources que vous gagnez par clic."
+        ],
+        [
+          "Le jeu peut-il collecter des ressources automatiquement ?",
+          "Oui. Achetez une amélioration Auto Click."
+        ],
+        [
+          "Puis-je changer l'arrière-plan ?",
+          "Le jeu propose des couleurs de fond telles que le rose et la lavande."
+        ]
+      ]
+    },
+    "chill-clicker": {
+      "category": "Jeu de collecte par clic",
+      "summary": "Cliquez pour obtenir des ressources, automatisez la collecte et débloquez des récompenses sans limite de temps.",
+      "aboutTitle": "Utilisez les premières ressources pour financer une collecte régulière",
+      "about": [
+        "Chill Clicker commence par un clic et un compteur de ressources. Cliquez pour gagner les premières ressources, puis vérifiez les mises à niveau que vous pouvez vous permettre. Choisissez un achat en fonction de ce qu'il ajoute à votre taux de collecte.",
+        "La production automatique permet au total d'augmenter entre les clics. Vérifiez le comptoir après avoir acheté une amélioration afin de voir si vous souhaitez un autre petit achat ou si vous pouvez économiser pour un plus gros. Un objectif clair facilite cette décision.",
+        "Les événements spéciaux peuvent offrir des bonus, tandis qu'une production régulière vous aide à obtenir des récompenses selon votre propre calendrier. Vérifiez ce que propose un événement lorsqu'il apparaît. Entre les événements, utilisez vos revenus actuels et les prix du magasin pour choisir le prochain objectif."
+      ],
+      "steps": [
+        [
+          "Commencez la collecte",
+          "Cliquez sur l'écran principal du jeu et regardez le compteur de ressources."
+        ],
+        [
+          "Comparez les améliorations",
+          "Comparez le coût et l’effet des mises à niveau que vous pouvez vous permettre."
+        ],
+        [
+          "Automatisez la collecte",
+          "Achetez une amélioration qui continue de collecter entre les clics."
+        ],
+        [
+          "Cherchez des bonus",
+          "Vérifiez les événements et les récompenses disponibles au fur et à mesure de votre progression."
+        ]
+      ],
+      "faq": [
+        [
+          "Y a-t-il un compte à rebours pour terminer le jeu ?",
+          "Non. Vous pouvez constituer des ressources à votre rythme."
+        ],
+        [
+          "Comment puis-je collecter des ressources plus rapidement ?",
+          "Investissez dans une production automatique ou utilisez un bonus événementiel disponible."
+        ],
+        [
+          "Dois-je cliquer constamment ?",
+          "Les mises à niveau automatiques peuvent continuer à collecter des ressources entre les clics."
+        ]
+      ]
     }
   }
 }

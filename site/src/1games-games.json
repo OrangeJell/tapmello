@@ -24704,5 +24704,446 @@
         ]
       }
     }
+  },
+  {
+    "id": "tube-fall",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Tube Fall",
+    "category": {
+      "en": "Drag-to-steer tube descent"
+    },
+    "source": "https://1games.io/tube-fall",
+    "url": "https://1games.io/game/tube-fall/",
+    "width": 432,
+    "height": 270,
+    "media": {
+      "icon": "/assets/1games/tube-fall-icon.png",
+      "artwork": "/assets/1games/tube-fall-cover.png",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": "/assets/1games/tube-fall-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/tube-fall/tube-fall.png",
+        "artwork": "https://1games.io/data/image/game/tube-fall/banner/tube-fall-512x512_logo.png",
+        "preview": "https://1games.io/data/file/game/tube-fall/tube-fall.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-01-20",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "obstacles-games",
+        "reaction-games",
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Hold and move the mouse to guide a fluffy character through moving gaps in a tube. Collect items to unlock other characters.",
+        "aboutTitle": "Line up with the opening before you reach it",
+        "about": [
+          "Tube Fall moves your character through a tunnel of obstacles. Hold the mouse button and move the mouse to steer. Look beyond the closest obstacle so you know which side of the tube to move toward next.",
+          "Moving traps can change which part of the tube is open. If the next gap is on the other side, start steering while you still have space. Skip a collectible when it leads too close to a trap.",
+          "Items you pick up can help your score or unlock more characters. Choose a collectible that leaves you a path through the next opening. If you keep getting stuck on the same kind of obstacle, spend a run practising how early to start steering."
+        ],
+        "steps": [
+          [
+            "Guide the character",
+            "Hold the mouse button and drag toward a clear part of the tube."
+          ],
+          [
+            "Watch moving traps",
+            "Look for the gap that will still be open when you reach it."
+          ],
+          [
+            "Prepare for the next gap",
+            "Start lining up while you have space to steer."
+          ],
+          [
+            "Collect items on clear routes",
+            "Go for a collectible when you can still reach the next opening."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I change direction?",
+            "Hold down the mouse button and move the mouse."
+          ],
+          [
+            "What are collectibles for?",
+            "They can improve your score and help unlock new characters."
+          ],
+          [
+            "Why do I keep hitting the next obstacle?",
+            "Look for the next opening while you are still clearing the current one."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "stickman-racing",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Stickman Racing",
+    "category": {
+      "en": "Wall-jump foot racing"
+    },
+    "source": "https://1games.io/stickman-racing",
+    "url": "https://1games.io/game/stickman-racing/",
+    "width": 432,
+    "height": 270,
+    "media": {
+      "icon": "/assets/1games/stickman-racing-icon.png",
+      "artwork": "/assets/1games/stickman-racing-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/stickman-racing-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/stickman-racing/stickman-racing.png",
+        "artwork": "https://1games.io/data/image/game/stickman-racing/banner/stickman-racing.png",
+        "preview": "https://cdn.1games.io/file/game/stickman-racing/stickman-racing.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "jumping-games",
+        "timing-games",
+        "race-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Time one-click wall jumps, change direction at the walls, and finish first to unlock the next race.",
+        "aboutTitle": "Check the direction you will run after the wall",
+        "about": [
+          "Stickman Racing is a race on foot where a click makes your runner jump. Look at the wall ahead as you approach it. The runner changes direction after clinging to a wall, so check where the next stretch of track begins.",
+          "Jumping early may leave you at the wrong height when you reach the wall. If your runner gets out of position after a turn, try a slightly later click on the next attempt. Use the next section of track to judge when to jump.",
+          "First place unlocks the next race. If one jump keeps costing you the lead, use a replay to practise that jump. An approach you can repeat is more useful than a fast opening that you cannot carry into the later turns."
+        ],
+        "steps": [
+          [
+            "Approach the wall",
+            "Look at the slope and the next section of the track."
+          ],
+          [
+            "Jump with a click",
+            "Click when your runner is close enough to meet the wall."
+          ],
+          [
+            "Follow the new direction",
+            "Look where the runner will go after touching the wall."
+          ],
+          [
+            "Finish first",
+            "Replay a tricky track to improve your timing and reach the next race."
+          ]
+        ],
+        "faq": [
+          [
+            "What makes the stickman jump?",
+            "Click the game screen."
+          ],
+          [
+            "Why does my runner change direction at a wall?",
+            "Touching and clinging to a wall changes the direction of the race."
+          ],
+          [
+            "How do I unlock the next race?",
+            "Finish the current race in first place."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "tunnel-ball",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Tunnel Ball",
+    "category": {
+      "en": "Arrow-key spiral tunnel runner"
+    },
+    "source": "https://1games.io/tunnel-ball",
+    "url": "https://1games.io/game/tunnel-ball/",
+    "width": 1200,
+    "height": 800,
+    "media": {
+      "icon": "/assets/1games/tunnel-ball-icon.webp",
+      "artwork": "/assets/1games/tunnel-ball-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/tunnel-ball-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/tunnel-ball/tunnel-ball-1-png.webp",
+        "artwork": "https://1games.io/data/image/game/tunnel-ball/banner/1200x1200.png",
+        "preview": "https://1games.io/data/file/game/tunnel-ball/tunnel-ball.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games",
+        "obstacles-games",
+        "collecting-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer a rolling ball around a spiral tunnel, avoid moving obstacles, and collect diamonds to unlock more balls.",
+        "aboutTitle": "Look beyond the nearest obstacle as the ball speeds up",
+        "about": [
+          "Tunnel Ball sends a rolling ball along a twisted tube. Use the left and right arrow keys to steer. Check the next section before moving, because an obstacle can change as the ball approaches it.",
+          "Distance counts toward your result. As the pace rises, small moves give you time to see whether you need to steer farther. If a collectible forces you across several obstacles, take the clearer path and look for another diamond later.",
+          "Challenge mode gives you fixed routes to practise. Use those routes to learn which turns are difficult, then apply the same habits to faster runs. Diamonds you collect can unlock different balls."
+        ],
+        "steps": [
+          [
+            "Steer left or right",
+            "Use the left and right arrow keys to move around the tunnel."
+          ],
+          [
+            "Look for a route past the next obstacle",
+            "Check which part of the tube will stay clear."
+          ],
+          [
+            "Collect diamonds on an open path",
+            "Take a diamond when you can still steer around what comes after it."
+          ],
+          [
+            "Practise a fixed course",
+            "Try Challenge mode when you want to repeat the same route."
+          ]
+        ],
+        "faq": [
+          [
+            "How is my result measured?",
+            "Distance travelled contributes to the score."
+          ],
+          [
+            "How do I unlock different balls?",
+            "Collect diamonds as you run."
+          ],
+          [
+            "Can I repeat a fixed course?",
+            "Yes. Challenge mode offers fixed layouts to practise."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "chill-girl-clicker",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Chill Girl Clicker",
+    "category": {
+      "en": "Coin clicker with pastel themes"
+    },
+    "source": "https://1games.io/chill-girl-clicker",
+    "url": "https://1games.io/game/chill-girl-clicker/",
+    "width": 1200,
+    "height": 675,
+    "media": {
+      "icon": "/assets/1games/chill-girl-clicker-icon.webp",
+      "artwork": "/assets/1games/chill-girl-clicker-cover.jpg",
+      "artworkWidth": 1024,
+      "artworkHeight": 1024,
+      "preview": "/assets/1games/chill-girl-clicker-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/chill-girl-clicker/chill-girl-clicker-1280x720-png.webp",
+        "artwork": "https://1games.io/data/image/game/chill-girl-clicker/banner/chill-girl-clicker.jpeg",
+        "preview": "https://1games.io/data/file/game/chill-girl-clicker/chill-girl-clicker.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "incremental-games",
+        "one-button-games",
+        "customization-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Click Chill Girl to collect coins, buy Auto Click and click-power upgrades, and unlock pastel backgrounds.",
+        "aboutTitle": "Choose between stronger clicks and Auto Click",
+        "about": [
+          "Chill Girl Clicker begins with coins earned by clicking the character. Check the upgrade list once your total starts rising. Click Power increases what you get for each click, while Auto Click adds resources between clicks.",
+          "Compare the next purchase with the way you are playing. If you want to keep clicking, several stronger clicks can help you reach a target sooner. If you plan to pause, an automatic upgrade helps your total grow without another manual action.",
+          "The game also offers backgrounds in different colors. Try a pastel theme when you have access to it. Pick an upgrade you want to reach next, then use the coin counter to see how quickly your current combination gets there."
+        ],
+        "steps": [
+          [
+            "Earn the first coins",
+            "Click Chill Girl in the game."
+          ],
+          [
+            "Compare upgrade types",
+            "Check what Click Power and Auto Click add before you spend."
+          ],
+          [
+            "Buy the upgrade you need",
+            "Choose based on whether you want stronger clicks or automatic earnings."
+          ],
+          [
+            "Try a new background",
+            "Look through the available themes as you progress."
+          ]
+        ],
+        "faq": [
+          [
+            "What does Click Power do?",
+            "It increases the resources you earn per click."
+          ],
+          [
+            "Can the game collect resources automatically?",
+            "Yes. Buy an Auto Click upgrade."
+          ],
+          [
+            "Can I change the background?",
+            "The game offers background colors such as pink and lavender."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "chill-clicker",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Chill Clicker",
+    "category": {
+      "en": "Relaxed resource clicker"
+    },
+    "source": "https://1games.io/chill-clicker",
+    "url": "https://1games.io/game/chill-clicker/",
+    "width": 432,
+    "height": 270,
+    "media": {
+      "icon": "/assets/1games/chill-clicker-icon.png",
+      "artwork": "/assets/1games/chill-clicker-cover.png",
+      "artworkWidth": 1080,
+      "artworkHeight": 1080,
+      "preview": "/assets/1games/chill-clicker-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/chill-clicker/chill-clicker.png",
+        "artwork": "https://1games.io/data/image/game/chill-clicker/banner/chill-clicker.png",
+        "preview": "https://1games.io/data/file/game/chill-clicker/chill-clicker.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "incremental-games",
+        "one-button-games",
+        "relaxing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Collect resources by clicking, improve automatic production, and work toward new rewards without a countdown.",
+        "aboutTitle": "Put your first resources into a repeatable source of income",
+        "about": [
+          "Chill Clicker starts with a click and a resource counter. Click to earn the first resources, then check the upgrades you can afford. Choose a purchase based on what it adds to your collection rate.",
+          "Automatic production helps the total grow between clicks. Check the counter after buying an upgrade so you can see whether you want another small purchase or whether you can save for a bigger one. A clear target makes that decision easier.",
+          "Special events can offer bonuses, while steady production helps you reach rewards on your own schedule. Check what an event offers when it appears. Between events, use your current income and the shop prices to pick the next goal."
+        ],
+        "steps": [
+          [
+            "Start collecting resources",
+            "Click the main game screen and watch the resource counter."
+          ],
+          [
+            "Check the upgrade choices",
+            "Compare the cost and effect of the upgrades you can afford."
+          ],
+          [
+            "Increase automatic production",
+            "Buy an upgrade that continues collecting between clicks."
+          ],
+          [
+            "Look for bonuses",
+            "Check available events and rewards as you progress."
+          ]
+        ],
+        "faq": [
+          [
+            "Is there a countdown to finish the game?",
+            "No. You can build up resources at your own pace."
+          ],
+          [
+            "How can I collect resources faster?",
+            "Invest in automatic production or use an available event bonus."
+          ],
+          [
+            "Do I have to click constantly?",
+            "Automatic upgrades can keep collecting resources between clicks."
+          ]
+        ]
+      }
+    }
   }
 ]
