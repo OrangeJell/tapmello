@@ -24260,5 +24260,449 @@
         ]
       }
     }
+  },
+  {
+    "id": "traffic-rally",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Traffic Rally",
+    "category": {
+      "en": "Traffic driving missions"
+    },
+    "source": "https://1games.io/traffic-rally",
+    "url": "https://1games.io/game/traffic-rally/",
+    "width": 432,
+    "height": 270,
+    "media": {
+      "icon": "/assets/1games/traffic-rally-icon.png",
+      "artwork": "/assets/1games/traffic-rally-cover.png",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": "/assets/1games/traffic-rally-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/traffic-rally/traffic-rally.png",
+        "artwork": "https://1games.io/data/image/game/traffic-rally/banner/traffic-rally.png",
+        "preview": "https://cdn.1games.io/file/game/traffic-rally/traffic-rally.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-11-16",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "traffic-games",
+        "quests-games",
+        "vehicles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a car through traffic, complete mode-specific driving missions, and use the garage to improve your vehicle.",
+        "aboutTitle": "Read the mission before choosing your pace",
+        "about": [
+          "Traffic Rally sets different goals across its driving modes. Check the current objective before moving into traffic. A timed run and an achievement challenge can reward different decisions on the same stretch of road.",
+          "Use the up and down arrows to adjust your speed and the left and right arrows to steer. Look beyond the nearest vehicle before changing lanes. If the next lane leads straight into a slow car, wait until the space ahead opens.",
+          "After a run, use the results to decide what to practise or change in the garage. If collisions keep interrupting an objective, practise smoother changes of direction before you try to go faster."
+        ],
+        "steps": [
+          [
+            "Choose a mode",
+            "Read the current mission or goal before driving."
+          ],
+          [
+            "Adjust speed",
+            "Use the up and down arrow keys to change your pace."
+          ],
+          [
+            "Steer around traffic",
+            "Use the left and right arrows when there is room to change lanes."
+          ],
+          [
+            "Review the result",
+            "Check the completed objectives and consider the available garage options."
+          ]
+        ],
+        "faq": [
+          [
+            "Do all modes have the same goal?",
+            "No. Objectives vary, including timed challenges and achievements."
+          ],
+          [
+            "How do I steer?",
+            "Use the left and right arrow keys."
+          ],
+          [
+            "What can I do in the garage?",
+            "Use the available options to customize and improve the car."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "power-surfer",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Power Surfer",
+    "category": {
+      "en": "Desert electric skateboarding"
+    },
+    "source": "https://1games.io/power-surfer",
+    "url": "https://1games.io/game/power-surfer/",
+    "width": 432,
+    "height": 270,
+    "media": {
+      "icon": "/assets/1games/power-surfer-icon.png",
+      "artwork": "/assets/1games/power-surfer-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/power-surfer-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/power-surfer/power-surfer.png",
+        "artwork": "https://1games.io/data/image/game/power-surfer/banner/1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/power-surfer/power-surfer.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-01-16",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "obstacles-games",
+        "collecting-games",
+        "stunt-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Ride an electric skateboard across desert routes, collect energy cells, and take on tunnels and pipes in Challenge mode.",
+        "aboutTitle": "Look for an open line before collecting energy",
+        "about": [
+          "Power Surfer sends you across desert routes on an electric skateboard. Energy cells help you keep moving, but some are placed near sandpits or barriers. Look at the space beyond the pickup before you change direction to collect it.",
+          "Use clear stretches to approach jumps. Check where the board will come down, especially when a barrier sits close to the edge of a landing. If a route keeps ending at the same obstacle, spend the next attempt learning the approach before trying a trick.",
+          "Challenge mode offers different terrain, including tunnels and pipes. Try the basic routes first if you want to learn how the board responds. Check available board upgrades when you want to change how it performs on a route."
+        ],
+        "steps": [
+          [
+            "Read the route",
+            "Locate the sandpits and barriers before they get close."
+          ],
+          [
+            "Collect energy cells",
+            "Choose cells that are on a route you can continue along."
+          ],
+          [
+            "Plan the landing",
+            "Look beyond a jump for an open place to land."
+          ],
+          [
+            "Try Challenge mode",
+            "Choose a route with tunnels or pipes when you are ready for different obstacles."
+          ]
+        ],
+        "faq": [
+          [
+            "What are energy cells for?",
+            "They help maintain speed during a ride."
+          ],
+          [
+            "What is different in Challenge mode?",
+            "It offers routes with features such as tunnels and pipes."
+          ],
+          [
+            "Can I upgrade the board?",
+            "The game offers upgrades that affect the board's speed and performance."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "shooter-sky",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Shooter Sky",
+    "category": {
+      "en": "Mouse-controlled aerial shooter"
+    },
+    "source": "https://1games.io/shooter-sky",
+    "url": "https://1games.io/game/shooter-sky/",
+    "width": 432,
+    "height": 270,
+    "media": {
+      "icon": "/assets/1games/shooter-sky-icon.png",
+      "artwork": "/assets/1games/shooter-sky-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/shooter-sky-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/shooter-sky/shooter-sky.png",
+        "artwork": "https://1games.io/data/image/game/shooter-sky/banner/1200x1200.png",
+        "preview": "https://cdn.1games.io/file/game/shooter-sky/shooter-sky-preview.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-01-16",
+      "genres": [
+        "shooting"
+      ],
+      "tags": [
+        "aviation-games",
+        "arcade-shooter",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Hold and move the mouse to fly, avoid incoming hazards, and earn coins for aircraft upgrades.",
+        "aboutTitle": "Keep an open route near your aircraft",
+        "about": [
+          "Shooter Sky moves your aircraft through waves of arcade opponents. Hold and move the mouse to change its position. Watch more than one part of the screen so you can see where the next hazards are coming from.",
+          "As the screen gets busier, choose a space you can move out of again. A small move into an open strip leaves time for another correction. If you cross the whole screen at once, you may miss the hazards appearing on the other side.",
+          "Defeating opponents earns coins for aircraft upgrades. Check the shop after a flight and compare what you can buy. Daily missions offer additional rewards when you want a different goal."
+        ],
+        "steps": [
+          [
+            "Steer the aircraft",
+            "Hold the mouse button and move the mouse."
+          ],
+          [
+            "Watch for hazards",
+            "Look ahead of your aircraft as new opponents enter."
+          ],
+          [
+            "Move toward open space",
+            "Choose a clear route that leaves room for another move."
+          ],
+          [
+            "Spend coins on upgrades",
+            "Review your options after a flight."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I move the aircraft?",
+            "Hold and move the mouse to guide it."
+          ],
+          [
+            "What are coins used for?",
+            "Use them to buy aircraft upgrades."
+          ],
+          [
+            "Where can I find more rewards?",
+            "Check the available daily missions."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "jelly-hop",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Jelly Hop",
+    "category": {
+      "en": "Rising-water platform jumper"
+    },
+    "source": "https://1games.io/jelly-hop",
+    "url": "https://1games.io/game/jelly-hop/",
+    "width": 432,
+    "height": 270,
+    "media": {
+      "icon": "/assets/1games/jelly-hop-icon.png",
+      "artwork": "/assets/1games/jelly-hop-cover.png",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": "/assets/1games/jelly-hop-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/jelly-hop/jelly-hope.png",
+        "artwork": "https://1games.io/data/image/game/jelly-hop/banner/jelly-hop.png",
+        "preview": "https://1games.io/data/file/game/jelly-hop/jelly-hop.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "releaseDate": "2025-01-16",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "jumping-games",
+        "timing-games",
+        "jelly-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Jump through moving floors before the water catches up. Collect special jellies to unlock colors and effects.",
+        "aboutTitle": "Jump as the floor opens",
+        "about": [
+          "Jelly Hop asks you to guide a jelly blob upward while the water rises below. Click to jump. Watch the floor above before you click, because the opening moves or closes as you approach it.",
+          "When the gap is moving, decide when it will be open as the jelly reaches it. Jumping too early can leave you under a closed floor, while waiting too long gives the water time to rise. After landing, start reading the next floor.",
+          "Special jellies can unlock colors and effects. Try to collect them when the next jump is still possible. When a floor is already closing, make the safe jump first and look for another collectible farther up."
+        ],
+        "steps": [
+          [
+            "Jump",
+            "Click the screen to make the jelly jump."
+          ],
+          [
+            "Read the opening",
+            "Watch the floor above and time the jump as a passage appears."
+          ],
+          [
+            "Keep climbing",
+            "Start preparing the next jump before the water gets close."
+          ],
+          [
+            "Collect special jellies",
+            "Pick them up when they fit a safe route upward."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I make the jelly jump?",
+            "Click the game screen."
+          ],
+          [
+            "Why do I get stuck on a floor?",
+            "Moving platforms open and close, so the passage may have closed before you reached it."
+          ],
+          [
+            "What do special jellies unlock?",
+            "They can unlock additional colors and effects."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "egg-race",
+    "addedOn": "2026-12-01",
+    "localizedOn": "2026-12-01",
+    "title": "Egg Race",
+    "category": {
+      "en": "Hill driving with a roof egg"
+    },
+    "source": "https://1games.io/egg-race",
+    "url": "https://1games.io/game/egg-race/",
+    "width": 1200,
+    "height": 675,
+    "media": {
+      "icon": "/assets/1games/egg-race-icon.webp",
+      "artwork": "/assets/1games/egg-race-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/egg-race-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/egg-race/egg-race_1280x720.webp",
+        "artwork": "https://1games.io/data/image/game/egg-race/banner/1200x1200.png",
+        "preview": "https://1games.io/data/file/game/egg-race/egg-race-preview.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "timing-games",
+        "vehicles-games",
+        "collecting-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive a car carrying an egg over hills and rough roads. Keep the egg on board and collect coins for new cars.",
+        "aboutTitle": "Slow down before the slope changes",
+        "about": [
+          "Egg Race puts a fragile egg on top of your car. Use the left and right arrow keys to drive. Watch the slope in front of the car, because a sharp change in the road can make the egg move even when the car stays on track.",
+          "A short push can be enough on a small hill. If the egg keeps sliding on a steep section, ease off before reaching the crest. On a jump, leave room for the egg to settle after the car lands before you try another change in speed.",
+          "There are coins along the route that you can exchange for cars in the shop. Pick up coins when the egg is stable. Testing a new car on a section you already know helps you judge how its movement affects the egg."
+        ],
+        "steps": [
+          [
+            "Control the car",
+            "Use the left and right arrow keys."
+          ],
+          [
+            "Read the slope",
+            "Watch for a crest or rough patch just ahead."
+          ],
+          [
+            "Let the egg settle",
+            "After a jump or sudden slope change, give the egg time to stop moving before changing speed again."
+          ],
+          [
+            "Collect coins",
+            "Pick them up along a safe route and use them in the shop."
+          ]
+        ],
+        "faq": [
+          [
+            "Which keys control the car?",
+            "The left and right arrow keys."
+          ],
+          [
+            "What is the goal?",
+            "Carry the egg over the course without dropping or breaking it."
+          ],
+          [
+            "What are coins for?",
+            "They can be exchanged for other cars."
+          ]
+        ]
+      }
+    }
   }
 ]

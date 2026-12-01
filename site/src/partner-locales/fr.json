@@ -13916,6 +13916,216 @@
           "Atterrissez sur des rochers successifs pour monter plus haut."
         ]
       ]
+    },
+    "traffic-rally": {
+      "category": "Missions de conduite dans le trafic",
+      "summary": "Faufilez-vous entre les véhicules, relevez les défis de chaque mode et améliorez votre voiture au garage.",
+      "aboutTitle": "Lisez l’objectif avant de choisir votre allure",
+      "about": [
+        "Traffic Rally fixe différents objectifs selon ses modes de conduite. Vérifiez l'objectif actuel avant de vous lancer dans la circulation. Une course chronométrée et un défi de réussite peuvent récompenser différentes décisions sur le même tronçon de route.",
+        "Utilisez les flèches haut et bas pour régler votre vitesse et les flèches gauche et droite pour diriger. Regardez au-delà du véhicule le plus proche avant de changer de voie. Si la voie suivante mène directement à une voiture lente, attendez que l'espace devant s'ouvre.",
+        "Après une course, utilisez les résultats pour décider quoi pratiquer ou changer dans le garage. Si les collisions continuent d'interrompre un objectif, entraînez-vous à des changements de direction plus fluides avant d'essayer d'aller plus vite."
+      ],
+      "steps": [
+        [
+          "Choisissez un mode",
+          "Lisez la mission ou l'objectif actuel avant de conduire."
+        ],
+        [
+          "Ajustez la vitesse",
+          "Utilisez les touches fléchées haut et bas pour modifier votre rythme."
+        ],
+        [
+          "Contournez les véhicules",
+          "Utilisez les flèches gauche et droite lorsqu'il y a de la place pour changer de voie."
+        ],
+        [
+          "Examinez le résultat",
+          "Vérifiez les objectifs atteints et considérez les options de garage disponibles."
+        ]
+      ],
+      "faq": [
+        [
+          "Tous les modes ont-ils le même objectif ?",
+          "Non. Les objectifs varient, y compris les défis et les réalisations chronométrés."
+        ],
+        [
+          "Comment piloter ?",
+          "Utilisez les touches fléchées gauche et droite."
+        ],
+        [
+          "Que puis-je faire dans le garage ?",
+          "Utilisez les options disponibles pour personnaliser et améliorer la voiture."
+        ]
+      ]
+    },
+    "power-surfer": {
+      "category": "Skateboard électrique dans le désert",
+      "summary": "Roulez dans le désert, ramassez des batteries et essayez les tunnels et les tuyaux du mode Défi.",
+      "aboutTitle": "Repérez un passage dégagé avant de ramasser une batterie",
+      "about": [
+        "Power Surfer vous fait parcourir des routes désertiques sur un skateboard électrique. Les batteries vous aident à continuer de bouger, mais certaines sont placées à proximité de bacs à sable ou de barrières. Regardez l'espace au-delà du pick-up avant de changer de direction pour le récupérer.",
+        "Utilisez des étirements clairs pour aborder les sauts. Vérifiez où la planche descendra, surtout lorsqu'une barrière se trouve près du bord d'un palier. Si un itinéraire continue de se terminer au même obstacle, passez la prochaine tentative à apprendre l'approche avant d'essayer une figure.",
+        "Le mode Défi propose différents terrains, notamment des tunnels et des tuyaux. Essayez d'abord les itinéraires de base si vous souhaitez savoir comment la planche réagit. Vérifiez les mises à niveau disponibles du tableau lorsque vous souhaitez modifier ses performances sur un itinéraire."
+      ],
+      "steps": [
+        [
+          "Observez le parcours",
+          "Localisez les bacs à sable et les barrières avant qu'ils ne se rapprochent."
+        ],
+        [
+          "Ramassez les batteries",
+          "Choisissez des cellules qui se trouvent sur un itinéraire que vous pouvez suivre."
+        ],
+        [
+          "Préparez la réception",
+          "Cherchez au-delà d’un saut un endroit ouvert pour atterrir."
+        ],
+        [
+          "Essayez le mode Défi",
+          "Choisissez un itinéraire avec des tunnels ou des tuyaux lorsque vous êtes prêt à affronter différents obstacles."
+        ]
+      ],
+      "faq": [
+        [
+          "A quoi servent les batteries ?",
+          "Ils aident à maintenir la vitesse pendant un trajet."
+        ],
+        [
+          "Qu'est-ce qui est différent en mode Défi ?",
+          "Il propose des itinéraires avec des fonctionnalités telles que des tunnels et des canalisations."
+        ],
+        [
+          "Puis-je mettre à niveau la carte ?",
+          "Le jeu propose des améliorations qui affectent la vitesse et les performances du plateau."
+        ]
+      ]
+    },
+    "shooter-sky": {
+      "category": "Jeu de tir aérien à la souris",
+      "summary": "Maintenez le bouton et déplacez la souris pour piloter. Évitez les obstacles et améliorez l’avion avec vos pièces.",
+      "aboutTitle": "Gardez une issue près de votre avion",
+      "about": [
+        "Shooter Sky déplace votre avion à travers des vagues d'adversaires d'arcade. Maintenez le bouton et déplacez la souris pour changer sa position. Regardez plus d'une partie de l'écran pour voir d'où viennent les prochains dangers.",
+        "Au fur et à mesure que l’écran devient de plus en plus occupé, choisissez un espace dont vous pouvez à nouveau vous déplacer. Un petit mouvement dans une bande ouverte laisse le temps pour une autre correction. Si vous traversez tout l'écran d'un coup, vous risquez de manquer les dangers apparaissant de l'autre côté.",
+        "Vaincre des adversaires rapporte des pièces pour améliorer les avions. Visitez le magasin après un vol et comparez ce que vous pouvez acheter. Les missions quotidiennes offrent des récompenses supplémentaires lorsque vous souhaitez atteindre un objectif différent."
+      ],
+      "steps": [
+        [
+          "Pilotez l’avion",
+          "Maintenez le bouton de la souris enfoncé et déplacez la souris."
+        ],
+        [
+          "Surveillez les obstacles",
+          "Regardez devant votre avion à mesure que de nouveaux adversaires entrent."
+        ],
+        [
+          "Dirigez-vous vers une zone dégagée",
+          "Choisissez un itinéraire clair qui laisse la place à un autre mouvement."
+        ],
+        [
+          "Achetez des améliorations",
+          "Passez en revue vos options après un vol."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment déplacer l'avion ?",
+          "Maintenez le bouton et déplacez la souris pour la guider."
+        ],
+        [
+          "A quoi servent les pièces ?",
+          "Utilisez-les pour acheter des améliorations d'avions."
+        ],
+        [
+          "Où puis-je trouver plus de récompenses ?",
+          "Vérifiez les missions quotidiennes disponibles."
+        ]
+      ]
+    },
+    "jelly-hop": {
+      "category": "Sauts au-dessus de l’eau montante",
+      "summary": "Traversez les ouvertures avant que l’eau ne vous rattrape. Ramassez des gelées spéciales pour débloquer des couleurs et des effets.",
+      "aboutTitle": "Sautez quand le passage s’ouvre",
+      "about": [
+        "Jelly Hop vous demande de guider une goutte de gelée vers le haut pendant que l'eau monte en dessous. Cliquez pour sauter. Surveillez l'étage au-dessus avant de cliquer, car l'ouverture bouge ou se ferme à mesure que vous vous en approchez.",
+        "Lorsque l’espace bouge, décidez quand il sera ouvert lorsque la gelée l’atteindra. Sauter trop tôt peut vous laisser sous un sol fermé, tandis qu'attendre trop longtemps donne le temps à l'eau de monter. Après l'atterrissage, commencez à lire l'étage suivant.",
+        "Des gelées spéciales peuvent débloquer des couleurs et des effets. Essayez de les récupérer lorsque le prochain saut est encore possible. Lorsqu'un étage est déjà en train de se fermer, faites d'abord le saut sécurisé et cherchez un autre objet de collection plus haut."
+      ],
+      "steps": [
+        [
+          "Sautez",
+          "Cliquez sur l'écran pour faire sauter la gelée."
+        ],
+        [
+          "Observez l’ouverture",
+          "Observez l'étage au-dessus et chronométrez le saut lorsqu'un passage apparaît."
+        ],
+        [
+          "Continuez à monter",
+          "Commencez à préparer le prochain saut avant que l’eau ne se rapproche."
+        ],
+        [
+          "Ramassez les gelées spéciales",
+          "Récupérez-les lorsqu’ils trouvent un itinéraire sûr vers le haut."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment faire sauter la gelée ?",
+          "Cliquez sur l'écran de jeu."
+        ],
+        [
+          "Pourquoi est-ce que je reste coincé sur un sol ?",
+          "Les plates-formes mobiles s'ouvrent et se ferment, le passage peut donc s'être fermé avant que vous l'atteigniez."
+        ],
+        [
+          "Que débloquent les gelées spéciales ?",
+          "Ils peuvent débloquer des couleurs et des effets supplémentaires."
+        ]
+      ]
+    },
+    "egg-race": {
+      "category": "Voiture à équilibrer avec un œuf",
+      "summary": "Roulez sur des routes vallonnées avec un œuf sur le toit. Gardez-le en place et ramassez des pièces pour changer de voiture.",
+      "aboutTitle": "Ralentissez avant le changement de pente",
+      "about": [
+        "Egg Race met un œuf fragile sur votre voiture. Utilisez les touches fléchées gauche et droite pour conduire. Surveillez la pente devant la voiture, car un changement brusque de la route peut faire bouger l'œuf même lorsque la voiture reste sur la bonne voie.",
+        "Une courte poussée peut suffire sur une petite côte. Si l'œuf continue de glisser sur une section raide, ralentissez avant d'atteindre la crête. Lors d'un saut, laissez de la place à l'œuf pour qu'il se dépose après l'atterrissage de la voiture avant d'essayer un autre changement de vitesse.",
+        "Il y a des pièces le long du parcours que vous pouvez échanger contre des voitures dans le magasin. Ramassez les pièces lorsque l'œuf est stable. Tester une nouvelle voiture sur une section que vous connaissez déjà vous aide à juger de la manière dont son mouvement affecte l'œuf."
+      ],
+      "steps": [
+        [
+          "Conduisez la voiture",
+          "Utilisez les touches fléchées gauche et droite."
+        ],
+        [
+          "Observez la pente",
+          "Surveillez une crête ou une zone difficile juste devant."
+        ],
+        [
+          "Laissez l’œuf se stabiliser",
+          "Après un saut ou un changement brusque de pente, laissez à l’œuf le temps de s’arrêter avant de changer à nouveau de vitesse."
+        ],
+        [
+          "Ramassez des pièces",
+          "Récupérez-les par un itinéraire sécurisé et utilisez-les dans le magasin."
+        ]
+      ],
+      "faq": [
+        [
+          "Quelles clés contrôlent la voiture ?",
+          "Les touches fléchées gauche et droite."
+        ],
+        [
+          "Quel est le but ?",
+          "Transportez l'œuf tout au long du parcours sans le faire tomber ni le casser."
+        ],
+        [
+          "A quoi servent les pièces ?",
+          "Ils peuvent être échangés contre d'autres voitures."
+        ]
+      ]
     }
   }
 }
