@@ -25145,5 +25145,445 @@
         ]
       }
     }
+  },
+  {
+    "id": "sprunki-clicker",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Sprunki Clicker",
+    "category": {
+      "en": "Music-themed character clicker"
+    },
+    "source": "https://1games.io/sprunki-clicker",
+    "url": "https://1games.io/game/sprunki-clicker/",
+    "width": 432,
+    "height": 270,
+    "media": {
+      "icon": "/assets/1games/sprunki-clicker-icon.png",
+      "artwork": "/assets/1games/sprunki-clicker-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/sprunki-clicker-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/sprunki-clicker/sprunki-clicker.png",
+        "artwork": "https://1games.io/data/image/game/sprunki-clicker/banner/sprunki-clicker.png",
+        "preview": "https://cdn.1games.io/file/game/sprunki-clicker/sprunki-clicker.mp4?v1"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "incremental-games",
+        "rhythm-games",
+        "characters-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Tap a Sprunki character to earn points, build passive income, and unlock new scenes and characters in this music-themed clicker.",
+        "aboutTitle": "Grow a music-themed point counter",
+        "about": [
+          "Start by clicking the character in the center to build up your point total. The character and animated scene give the counter a musical backdrop while you work toward the first affordable upgrade. You can pause between clicks and look through the shop before choosing what to buy.",
+          "Two kinds of upgrades change the pace in different ways. Increased click power pays off when you plan to keep tapping, while automatic earnings can keep the counter moving as you browse the shop. Check the price and effect before you spend points on either type.",
+          "As the counter grows, you can unlock scenes, accessories, and more characters. If a particular unlock is your goal, check the gap between its cost and your current total. A small income upgrade can make the wait shorter, especially if the next unlock is still far away."
+        ],
+        "steps": [
+          [
+            "Build the first balance",
+            "Click or tap the character repeatedly until you can afford an upgrade."
+          ],
+          [
+            "Compare shop effects",
+            "Check whether a purchase raises points per click or adds automatic earnings."
+          ],
+          [
+            "Let passive points build",
+            "Once automatic earnings are active, watch the counter while you decide what to buy next."
+          ],
+          [
+            "Save for a scene",
+            "Leave some points unspent when your next character, scene, or accessory is nearly affordable."
+          ]
+        ],
+        "faq": [
+          [
+            "Can the counter rise without tapping?",
+            "Yes. Buy an automatic earnings upgrade first, then it can add points while you leave the character alone during play."
+          ],
+          [
+            "Do I have to tap to the beat?",
+            "You earn points by clicking the character. No rhythm input is required for a basic click."
+          ],
+          [
+            "What can I unlock besides point upgrades?",
+            "As you progress, you can unlock scenes, accessories, and new characters."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "chill-guy-clicker",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Chill Guy Clicker",
+    "category": {
+      "en": "Meme character idle clicker"
+    },
+    "source": "https://1games.io/chill-guy-clicker",
+    "url": "https://1games.io/game/chill-guy-clicker/",
+    "width": 1024,
+    "height": 768,
+    "media": {
+      "icon": "/assets/1games/chill-guy-clicker-icon.webp",
+      "artwork": "/assets/1games/chill-guy-clicker-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/chill-guy-clicker-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/chill-guy-clicker/chill-guy-clicker.webp",
+        "artwork": "https://1games.io/data/image/game/chill-guy-clicker/banner/chill-guy-clicker.png",
+        "preview": "https://1games.io/data/file/undefined/chill-guy-clicker/chillguy-clicker.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "incremental-games",
+        "relaxing-games",
+        "customization-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Click the Chill Guy character for coins, choose between active and passive upgrades, and unlock backgrounds and accessories as you progress.",
+        "aboutTitle": "Build coins and change the scene",
+        "about": [
+          "Click or tap Chill Guy in the main scene to earn your first coins. The shop on the right shows what you can buy as the balance grows. A click upgrade is especially easy to notice if you keep tapping immediately after buying it.",
+          "Automatic earnings give you a second way to grow the balance. If an upgrade you want is several purchases away, try investing in steady earnings early. When the next item is almost affordable, saving your current balance lets you reach it without rebuilding from a lower total.",
+          "The game opens more settings and accessories as you make progress. Check the collection when a new option appears to see how it changes the scene. There is room to choose your own pace while working toward the next unlock."
+        ],
+        "steps": [
+          [
+            "Earn the first coins",
+            "Click Chill Guy in the center to start building a balance."
+          ],
+          [
+            "Choose a shop upgrade",
+            "Compare its price and the gain it gives to your clicks or automatic earnings."
+          ],
+          [
+            "Watch your income",
+            "Let the upgraded counter run during play and see how quickly it approaches the next item."
+          ],
+          [
+            "Change the look",
+            "Open your unlocked collection to try a new background or accessory when it becomes available."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I earn coins without clicking?",
+            "Yes. Shop upgrades for automatic earnings can add coins without clicks while the game is running."
+          ],
+          [
+            "Where do I buy upgrades?",
+            "Use the shop on the right of the main game screen."
+          ],
+          [
+            "Do scene changes have to stay in place?",
+            "You can choose from what you have unlocked in your collection."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "subway-santa",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Subway Santa",
+    "category": {
+      "en": "Holiday rail runner"
+    },
+    "source": "https://1games.io/subway-santa",
+    "url": "https://azgames.io/game/subway-santa/",
+    "width": 1200,
+    "height": 801,
+    "media": {
+      "icon": "/assets/1games/subway-santa-icon.webp",
+      "artwork": "/assets/1games/subway-santa-cover.png",
+      "artworkWidth": 720,
+      "artworkHeight": 720,
+      "preview": "/assets/1games/subway-santa-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/subway-santa/subway-santa-1-png.webp",
+        "artwork": "https://1games.io/data/image/game/subway-santa/banner/subway-santa.png",
+        "preview": "https://1games.io/data/file/game/subway-santa.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "obstacles-games",
+        "santa-claus-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Run from Santa along snowy rails and across bridges, switch lanes around obstacles, and collect coins for upgrades and new characters.",
+        "aboutTitle": "Find clear lanes through the holiday town",
+        "about": [
+          "Subway Santa puts you on a snowy route with tracks, busy streets, and bridge sections. Keep moving to stay ahead of Santa. The farther you run, the more important it becomes to look beyond the barrier directly in front of you.",
+          "Use the arrow keys or WASD to steer. When the next lane is open, change lanes early so you have time to read what comes after it. As you approach a bridge, keep an eye on where the route narrows before following a line of coins.",
+          "Coins and boosters give you extra goals during each run. Save coins for a character, a board, or an upgrade and check the Tasks and Daily Rewards screens for other objectives. A clean run through a crowded stretch can be worth more than reaching for a coin beside an obstacle."
+        ],
+        "steps": [
+          [
+            "Start the chase",
+            "Use the arrow keys or WASD as your runner heads through town."
+          ],
+          [
+            "Check the next lane",
+            "Look past the closest barrier before moving into the lane beside it."
+          ],
+          [
+            "Collect coins on clear paths",
+            "Follow a line of coins when the route ahead leaves enough room to avoid obstacles."
+          ],
+          [
+            "Check rewards after a run",
+            "Review your tasks and available purchases before starting again."
+          ]
+        ],
+        "faq": [
+          [
+            "Who are you running from?",
+            "Santa chases the runner through the snowy town."
+          ],
+          [
+            "Which keys control the runner?",
+            "Use either the arrow keys or WASD."
+          ],
+          [
+            "What can coins buy?",
+            "The shop offers new characters, boards, and upgrades."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "wave-road",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Wave Road",
+    "category": {
+      "en": "Hold-and-release wave flight"
+    },
+    "source": "https://1games.io/wave-road",
+    "url": "https://1games.io/game/wave-road/",
+    "width": 1200,
+    "height": 801,
+    "media": {
+      "icon": "/assets/1games/wave-road-icon.webp",
+      "artwork": "/assets/1games/wave-road-cover.png",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": "/assets/1games/wave-road-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/wave-road/wave-road-1-png.webp",
+        "artwork": "https://1games.io/data/image/game/wave-road/banner/wave-road.png",
+        "preview": "https://1games.io/data/file/game/wave-road.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "one-button-games",
+        "reaction-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Hold to climb and release to descend in Wave Road. Guide an energy wave between walls and through gates on a changing space course.",
+        "aboutTitle": "Fly through the next gate",
+        "about": [
+          "The wave moves forward on its own, and you control how it climbs and drops. Hold the left mouse button to rise, then release it to descend. In a narrow part of the course, short holds give you more opportunities to adjust before you meet a wall.",
+          "Aim through the center of a gate when there is enough space to line up with it. The next obstacle can be close behind, so start your climb or descent while you still have room. The layout changes between runs, which makes watching the next gap more useful than remembering a fixed sequence.",
+          "An obstacle section can award half a point if you clear it after missing its gate. Prioritize getting through safely if the gate is out of reach. You can also collect energy spheres and spend them on waves with different appearances or visual effects."
+        ],
+        "steps": [
+          [
+            "Learn the two movements",
+            "Hold the left mouse button to climb and release it to drop."
+          ],
+          [
+            "Adjust in short bursts",
+            "Use brief holds to make small changes in narrow stretches."
+          ],
+          [
+            "Line up with a gate early",
+            "Start climbing or dropping toward the opening while you still have room."
+          ],
+          [
+            "Use collected energy",
+            "Spend earned spheres to unlock a different wave."
+          ]
+        ],
+        "faq": [
+          [
+            "Is the course the same every time?",
+            "The layout changes between runs."
+          ],
+          [
+            "Can I score if I miss a gate?",
+            "Clearing the obstacle section without a crash can still give you half a point."
+          ],
+          [
+            "What are the energy spheres for?",
+            "Collect them to unlock new wave appearances and effects."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "escape-road-winter",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Escape Road Winter",
+    "category": {
+      "en": "Snowy pixel driving chase"
+    },
+    "source": "https://1games.io/escape-road-winter",
+    "url": "https://1games.io/game/escape-road-winter/",
+    "width": 1200,
+    "height": 801,
+    "media": {
+      "icon": "/assets/1games/escape-road-winter-icon.webp",
+      "artwork": "/assets/1games/escape-road-winter-cover.png",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": "/assets/1games/escape-road-winter-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/escape-road-winter/escape-road-winter-1-png.webp",
+        "artwork": "https://1games.io/data/image/game/escape-road-winter/banner/escape-road-winter.png",
+        "preview": "https://1games.io/data/file/game/escape-road-winter_.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "arcade-car",
+        "vehicles-games",
+        "snow-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer a festive cart through snowy pixel streets, drift around corners, and collect gifts to help unlock winter vehicles.",
+        "aboutTitle": "Take the festive cart through the city",
+        "about": [
+          "A pine-tree cart starts the chase through snowy streets. Keep it moving through intersections and time your turns around crowded spots. Snow, lights, and roadside decorations make it worth looking farther up the road to see where the next clear lane begins.",
+          "Use the left and right arrow keys or A and D to turn. Hold a steering key to drift for longer around a wider bend. In a narrow area, shorter presses make it easier to straighten the cart as soon as it faces the exit.",
+          "Gift boxes are scattered along the route, and progress can earn chances to unlock more vehicles. Pick up gifts that sit near a clear path out of the corner. Once you get a different vehicle, try its steering response on an open road before taking it through tight turns."
+        ],
+        "steps": [
+          [
+            "Steer the cart",
+            "Turn with the Left and Right arrows or A and D."
+          ],
+          [
+            "Try a drift",
+            "Hold a steering key through a wider bend and release when the cart lines up with the next street."
+          ],
+          [
+            "Choose reachable gifts",
+            "Go for boxes you can collect without leaving yourself trapped at the end of a turn."
+          ],
+          [
+            "Try your unlocks",
+            "Check the lottery and drive different vehicles as they become available."
+          ]
+        ],
+        "faq": [
+          [
+            "What do you drive at the start?",
+            "You begin in a festive pine-tree cart."
+          ],
+          [
+            "How do I make a longer drift?",
+            "Hold one of the steering keys through the turn."
+          ],
+          [
+            "How do I get other vehicles?",
+            "Progress and gifts can help you earn chances in the vehicle lottery."
+          ]
+        ]
+      }
+    }
   }
 ]

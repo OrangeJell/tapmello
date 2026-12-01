@@ -14336,6 +14336,216 @@
           "Les mises à niveau automatiques peuvent continuer à collecter des ressources entre les clics."
         ]
       ]
+    },
+    "sprunki-clicker": {
+      "category": "Clicker musical",
+      "summary": "Appuyez sur un personnage Sprunki pour gagner des points, générer des revenus passifs et débloquer de nouvelles scènes et personnages dans ce clicker sur le thème de la musique.",
+      "aboutTitle": "Faites grimper le compteur au son de la musique",
+      "about": [
+        "Commencez par cliquer sur le personnage au centre pour augmenter votre total de points. Le personnage et la scène animée donnent au compteur une toile de fond musicale pendant que vous travaillez à la première mise à niveau abordable. Vous pouvez faire une pause entre les clics et parcourir la boutique avant de choisir quoi acheter.",
+        "Deux types de mises à niveau modifient le rythme de différentes manières. Une puissance de clic accrue est payante lorsque vous envisagez de continuer à cliquer, tandis que les gains automatiques peuvent maintenir le compteur en mouvement pendant que vous parcourez la boutique. Vérifiez le prix et l’effet avant de dépenser des points sur l’un ou l’autre type.",
+        "Au fur et à mesure que le compteur grandit, vous pouvez débloquer des scènes, des accessoires et plus de personnages. Si un déverrouillage particulier est votre objectif, vérifiez l'écart entre son coût et votre total actuel. Une petite augmentation de revenu peut réduire l’attente, surtout si le prochain déverrouillage est encore loin."
+      ],
+      "steps": [
+        [
+          "Gagnez vos premiers points",
+          "Cliquez ou appuyez sur le personnage à plusieurs reprises jusqu'à ce que vous puissiez vous permettre une mise à niveau."
+        ],
+        [
+          "Comparez les améliorations",
+          "Vérifiez si un achat génère des points par clic ou ajoute des gains automatiques."
+        ],
+        [
+          "Laissez les gains automatiques s’accumuler",
+          "Une fois les gains automatiques actifs, surveillez le compteur pendant que vous décidez quoi acheter ensuite."
+        ],
+        [
+          "Économisez pour une nouvelle scène",
+          "Laissez certains points inutilisés lorsque votre prochain personnage, scène ou accessoire est presque abordable."
+        ]
+      ],
+      "faq": [
+        [
+          "Le compteur peut-il monter sans taper ?",
+          "Oui. Achetez d'abord une mise à niveau automatique des gains, puis elle pourra ajouter des points pendant que vous laissez le personnage tranquille pendant le jeu."
+        ],
+        [
+          "Dois-je taper au rythme ?",
+          "Vous gagnez des points en cliquant sur le personnage. Aucune entrée de rythme n’est requise pour un clic de base."
+        ],
+        [
+          "Que puis-je débloquer à part les améliorations de points ?",
+          "Au fur et à mesure de votre progression, vous pouvez débloquer des scènes, des accessoires et de nouveaux personnages."
+        ]
+      ]
+    },
+    "chill-guy-clicker": {
+      "category": "Clicker incrémental avec Chill Guy",
+      "summary": "Cliquez sur le personnage Chill Guy pour obtenir des pièces, choisissez entre des améliorations actives et passives et débloquez des arrière-plans et des accessoires au fur et à mesure de votre progression.",
+      "aboutTitle": "Gagnez des pièces et changez de décor",
+      "about": [
+        "Cliquez ou appuyez sur Chill Guy dans la scène principale pour gagner vos premières pièces. La boutique de droite montre ce que vous pouvez acheter à mesure que le solde augmente. Une mise à niveau par clic est particulièrement facile à remarquer si vous continuez à appuyer immédiatement après l'avoir achetée.",
+        "Les gains automatiques vous offrent une deuxième façon d’augmenter votre solde. Si une mise à niveau que vous souhaitez nécessite plusieurs achats, essayez d’investir tôt dans des revenus stables. Lorsque l’article suivant est presque abordable, sauvegarder votre solde actuel vous permet de l’atteindre sans reconstruire à partir d’un total inférieur.",
+        "Le jeu ouvre plus de paramètres et d'accessoires à mesure que vous progressez. Vérifiez la collection lorsqu'une nouvelle option apparaît pour voir comment elle change la scène. Vous avez la possibilité de choisir votre propre rythme tout en travaillant vers le prochain déverrouillage."
+      ],
+      "steps": [
+        [
+          "Gagnez vos premières pièces",
+          "Cliquez sur Chill Guy au centre pour commencer à créer un équilibre."
+        ],
+        [
+          "Choisissez une amélioration",
+          "Comparez son prix et le gain qu'il donne à vos clics ou gains automatiques."
+        ],
+        [
+          "Suivez vos gains",
+          "Laissez le compteur amélioré fonctionner pendant le jeu et voyez à quelle vitesse il s'approche de l'élément suivant."
+        ],
+        [
+          "Changez de décor",
+          "Ouvrez votre collection déverrouillée pour essayer un nouvel arrière-plan ou un nouvel accessoire lorsqu'il sera disponible."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je gagner des pièces sans cliquer ?",
+          "Oui. Les mises à niveau de la boutique pour les gains automatiques peuvent ajouter des pièces sans clic pendant que le jeu est en cours d'exécution."
+        ],
+        [
+          "Où puis-je acheter des mises à niveau ?",
+          "Utilisez la boutique à droite de l’écran de jeu principal."
+        ],
+        [
+          "Les changements de scène doivent-ils rester en place ?",
+          "Vous pouvez choisir parmi ce que vous avez débloqué dans votre collection."
+        ]
+      ]
+    },
+    "subway-santa": {
+      "category": "Course sur des rails enneigés",
+      "summary": "Échappez au Père Noël sur des rails enneigés et sur des ponts, changez de voie pour contourner les obstacles et collectez des pièces pour des améliorations et de nouveaux personnages.",
+      "aboutTitle": "Repérez les voies libres dans la ville enneigée",
+      "about": [
+        "Subway Santa vous met sur un itinéraire enneigé avec des pistes, des rues animées et des sections de ponts. Continuez à avancer pour garder une longueur d'avance sur le Père Noël. Plus vous courez loin, plus il devient important de regarder au-delà de la barrière directement devant vous.",
+        "Utilisez les touches fléchées ou WASD pour diriger. Lorsque la voie suivante est ouverte, changez de voie tôt pour avoir le temps de repérer l’obstacle suivant. À l'approche d'un pont, gardez un œil sur le rétrécissement de la route avant de suivre une ligne de pièces de monnaie.",
+        "Les pièces et les boosters vous donnent des objectifs supplémentaires à chaque course. Économisez des pièces pour un personnage, une planche ou une mise à niveau et consultez les écrans Tâches et Récompenses quotidiennes pour d'autres objectifs. Une course propre sur un tronçon bondé peut valoir plus que chercher une pièce de monnaie à côté d’un obstacle."
+      ],
+      "steps": [
+        [
+          "Lancez la course",
+          "Utilisez les touches fléchées ou WASD pendant que votre coureur se dirige vers la ville."
+        ],
+        [
+          "Observez la voie voisine",
+          "Regardez au-delà de la barrière la plus proche avant de vous engager dans la voie à côté."
+        ],
+        [
+          "Ramassez les pièces en lieu sûr",
+          "Suivez une ligne de pièces lorsque l'itinéraire à suivre laisse suffisamment de place pour éviter les obstacles."
+        ],
+        [
+          "Consultez les récompenses",
+          "Passez en revue vos tâches et vos achats disponibles avant de recommencer."
+        ]
+      ],
+      "faq": [
+        [
+          "De qui fuis-tu ?",
+          "Le Père Noël poursuit le coureur à travers la ville enneigée."
+        ],
+        [
+          "Quelles touches contrôlent le coureur ?",
+          "Utilisez les touches fléchées ou WASD."
+        ],
+        [
+          "Que peuvent acheter les pièces ?",
+          "La boutique propose de nouveaux personnages, planches et améliorations."
+        ]
+      ]
+    },
+    "wave-road": {
+      "category": "Vol en zigzag à une commande",
+      "summary": "Maintenez enfoncé pour monter et relâchez pour descendre dans Wave Road. Guidez une vague d'énergie entre les murs et à travers les portes sur un parcours spatial changeant.",
+      "aboutTitle": "Visez la prochaine porte",
+      "about": [
+        "La vague avance d’elle-même et vous contrôlez la façon dont elle monte et descend. Maintenez le bouton gauche de la souris pour monter, puis relâchez-le pour descendre. Dans une partie étroite du parcours, les pressions brèves vous offrent plus de possibilités de vous ajuster avant de rencontrer un mur.",
+        "Visez le centre d’une porte lorsqu’il y a suffisamment d’espace pour vous y aligner. Le prochain obstacle peut être proche, alors commencez votre montée ou votre descente pendant qu'il vous reste de la place. La disposition change entre les courses, ce qui rend la surveillance de l'écart suivant plus utile que la mémorisation d'une séquence fixe.",
+        "Une section d'obstacles peut rapporter un demi-point si vous la franchissez après avoir raté sa porte. Donnez la priorité au passage en toute sécurité si la porte est hors de portée. Vous pouvez également collecter des sphères d'énergie et les dépenser sur des vagues avec différentes apparences ou effets visuels."
+      ],
+      "steps": [
+        [
+          "Apprenez à monter et à descendre",
+          "Maintenez le bouton gauche de la souris pour grimper et relâchez-le pour descendre."
+        ],
+        [
+          "Ajustez par pressions brèves",
+          "Utilisez de brèves prises pour effectuer de petits changements sur des tronçons étroits."
+        ],
+        [
+          "Alignez-vous tôt sur la porte",
+          "Commencez à grimper ou à descendre vers l’ouverture pendant qu’il vous reste de la place."
+        ],
+        [
+          "Dépensez les sphères d’énergie",
+          "Dépensez les sphères gagnées pour débloquer une vague différente."
+        ]
+      ],
+      "faq": [
+        [
+          "Le parcours est-il le même à chaque fois ?",
+          "La disposition change entre les courses."
+        ],
+        [
+          "Puis-je marquer si je rate une porte ?",
+          "Franchir la section d'obstacles sans collision peut toujours vous donner un demi-point."
+        ],
+        [
+          "A quoi servent les sphères énergétiques ?",
+          "Collectionnez-les pour débloquer des apparences et des effets de nouvelle vague."
+        ]
+      ]
+    },
+    "escape-road-winter": {
+      "category": "Poursuite automobile sur la neige",
+      "summary": "Conduisez un chariot festif dans les rues enneigées, dérivez dans les coins et collectez des cadeaux pour aider à débloquer des véhicules d'hiver.",
+      "aboutTitle": "Traversez la ville à bord d’un véhicule de fête",
+      "about": [
+        "Une charrette en pin démarre la course-poursuite dans les rues enneigées. Continuez à vous déplacer aux intersections et chronométrez vos virages dans les endroits très fréquentés. La neige, les lumières et les décorations en bordure de route valent la peine de regarder plus loin pour voir où commence la prochaine voie dégagée.",
+        "Utilisez les touches fléchées gauche et droite ou A et D pour tourner. Maintenez une clé de direction pour dériver plus longtemps dans un virage plus large. Dans une zone étroite, des pressions plus courtes permettent de redresser plus facilement le chariot dès qu'il fait face à la sortie.",
+        "Des coffrets cadeaux sont dispersés le long du parcours et la progression peut donner lieu à des chances de débloquer plus de véhicules. Ramassez les cadeaux qui se trouvent près d’un chemin dégagé hors du coin. Une fois que vous avez acheté un autre véhicule, essayez sa réponse de direction sur une route ouverte avant de l'engager dans des virages serrés."
+      ],
+      "steps": [
+        [
+          "Dirigez le véhicule",
+          "Tournez avec les flèches Gauche et Droite ou A et D."
+        ],
+        [
+          "Essayez de déraper",
+          "Maintenez une clé de direction dans un virage plus large et relâchez-la lorsque le chariot s'aligne sur la rue suivante."
+        ],
+        [
+          "Ramassez les cadeaux accessibles",
+          "Optez pour des boîtes que vous pourrez récupérer sans vous retrouver coincé à la fin d'un tour."
+        ],
+        [
+          "Essayez les nouveaux véhicules",
+          "Vérifiez la loterie et conduisez différents véhicules dès qu'ils deviennent disponibles."
+        ]
+      ],
+      "faq": [
+        [
+          "Que conduis-tu au départ ?",
+          "Vous commencez dans une charrette festive en pin."
+        ],
+        [
+          "Comment faire une dérive plus longue ?",
+          "Maintenez l'une des clés de direction pendant le virage."
+        ],
+        [
+          "Comment puis-je obtenir d'autres véhicules ?",
+          "Les progrès et les cadeaux peuvent vous aider à gagner des chances à la loterie des véhicules."
+        ]
+      ]
     }
   }
 }
