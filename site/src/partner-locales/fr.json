@@ -14546,6 +14546,636 @@
           "Les progrès et les cadeaux peuvent vous aider à gagner des chances à la loterie des véhicules."
         ]
       ]
+    },
+    "cuby-road-halloween": {
+      "category": "Course de cubes en forêt hantée",
+      "summary": "Guidez un crâne à travers une forêt hantée, récupérez des bonbons et sauvez des cubes pendant que le sol s'enfonce derrière vous.",
+      "aboutTitle": "Gardez votre chaîne de cubes en sécurité",
+      "about": [
+        "La course commence avec un crâne sur un chemin à travers une forêt sombre. Utilisez les touches fléchées pour choisir un terrain sûr pendant que le terrain derrière vous s'enfonce. Laissez de la place pour contourner les serpents, les pièges lumineux et les trous lorsqu’ils apparaissent.",
+        "Les cubes que vous sauvez peuvent rejoindre votre chaîne. Le cube à l'avant détermine les capacités de la chaîne, alors voyez comment elle se déplace avant de la tester sur un itinéraire étroit. Choisissez d’abord un terrain solide lorsqu’un sauvetage ne vous laisserait aucune issue sûre.",
+        "Votre distance détermine le score de la course. Ramassez des bonbons lorsqu'ils se trouvent sur un itinéraire que vous pouvez suivre en toute sécurité, puis utilisez-les pour débloquer des personnages. Vérifiez les tâches quotidiennes entre les courses pour découvrir des moyens supplémentaires de gagner des récompenses."
+      ],
+      "steps": [
+        [
+          "Déplacez le crâne",
+          "Utilisez les touches fléchées pour vous tourner vers un terrain sûr."
+        ],
+        [
+          "Lisez les dangers à venir",
+          "Recherchez les pièges et les fosses lumineux avant de choisir le prochain tour."
+        ],
+        [
+          "Sauver un cube",
+          "Traversez la position d'un allié lorsque vous pouvez encore atteindre un terrain dégagé par la suite."
+        ],
+        [
+          "Collectez des bonbons accessibles",
+          "Prenez des bonbons sur une ligne sûre et conservez-les pour le déverrouillage des personnages."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu'est-ce qui détermine le score ?",
+          "La distance que vous parcourez dans la course en cours détermine votre score."
+        ],
+        [
+          "Quel cube détermine les capacités de la chaîne ?",
+          "Le cube leader détermine ses capacités."
+        ],
+        [
+          "Que puis-je faire avec des bonbons ?",
+          "Utilisez-le pour débloquer de nouveaux personnages."
+        ]
+      ]
+    },
+    "escape-road-halloween": {
+      "category": "Poursuite pixelisée d’Halloween",
+      "summary": "Traversez une ville de pixels la nuit tombée, ramassez des citrouilles et continuez à avancer pendant que la poursuite se rapproche.",
+      "aboutTitle": "Trouvez une issue dans les rues de nuit",
+      "about": [
+        "Cette version d'Escape Road se déroule sous des lampadaires tamisés, avec des citrouilles lumineuses et une circulation dans les mêmes rues étroites. Surveillez la prochaine intersection afin de pouvoir choisir une voie dégagée avant que la voiture ne l'atteigne.",
+        "Utilisez Gauche et Droite pour diriger. Si vous vous retrouvez nez en premier dans une impasse et que la voie derrière est ouverte, appuyez sur Bas pour faire marche arrière et revenir sur la route. Un virage serré peut coûter plus de temps qu’une citrouille manquée n’en vaut la peine.",
+        "Des poursuites plus longues rapportent de plus grandes récompenses. Ramassez des citrouilles sur des sentiers qui laissent de la place pour vous éloigner, puis cherchez la loterie des véhicules entre les courses. Essayez de conduire votre voiture dans une rue ouverte avant de prendre un virage serré."
+      ],
+      "steps": [
+        [
+          "Commencez à tourner",
+          "Utilisez les touches fléchées gauche et droite pour contourner la circulation."
+        ],
+        [
+          "Planifiez la prochaine intersection",
+          "Choisissez une rue ouverte pendant que vous avez encore de la place pour tourner."
+        ],
+        [
+          "Sortir d'une impasse",
+          "Appuyez sur la flèche vers le bas lorsque la route derrière la voiture est dégagée."
+        ],
+        [
+          "Ramassez des citrouilles sur votre itinéraire",
+          "Tracez une ligne claire à travers un objet de collection et laissez de la place pour le tour suivant."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment puis-je inverser ?",
+          "Utilisez la touche fléchée vers le bas."
+        ],
+        [
+          "Qu'est-ce qui récompense une poursuite plus longue ?",
+          "Le jeu attribue des récompenses plus importantes pour rester plus longtemps dans la chasse."
+        ],
+        [
+          "Comment puis-je obtenir différentes voitures ?",
+          "Utilisez les bonus gagnés à la loterie des véhicules."
+        ]
+      ]
+    },
+    "escape-road": {
+      "category": "Poursuite dans une ville pixelisée",
+      "summary": "Guidez une voiture qui se déplace automatiquement à travers une ville de pixels, poursuivez la poursuite et constituez une collection de véhicules.",
+      "aboutTitle": "Anticipez le prochain carrefour",
+      "about": [
+        "La voiture avance toute seule. Votre travail consiste à le diriger entre la circulation, les bâtiments et les bords de la route. Identifiez une intersection suffisamment tôt pour choisir une voie offrant de la place pour terminer le virage.",
+        "Direction des poignées gauche et droite pendant la poursuite. S'il y a une foule de véhicules devant vous, choisissez une rue latérale avant de l'atteindre. Un virage sur une route dégagée vous donne également un moment pour vérifier où se trouve la prochaine ouverture.",
+        "De l'argent et d'autres bonus peuvent apparaître tout au long de votre parcours. Des courses plus longues vous donnent plus de possibilités de construire le garage. Apprenez à connaître une nouvelle voiture sur un tronçon ouvert avant de la conduire dans les rues étroites."
+      ],
+      "steps": [
+        [
+          "Dirigez-vous pendant que la voiture bouge",
+          "Utilisez les touches fléchées gauche et droite pour changer de direction."
+        ],
+        [
+          "Regardez au-delà de la première voiture",
+          "Choisissez un itinéraire qui laisse également une ouverture à la prochaine intersection."
+        ],
+        [
+          "Collectez des bonus sur des routes dégagées",
+          "Laissez-vous de la place pour éviter le trafic après avoir récupéré une récompense."
+        ],
+        [
+          "Essayez un autre véhicule",
+          "Vérifiez le garage pour les options une fois que vous avez gagné suffisamment."
+        ]
+      ],
+      "faq": [
+        [
+          "Ai-je besoin d’une clé d’accélérateur ?",
+          "La voiture avance automatiquement."
+        ],
+        [
+          "Comment puis-je me tourner ?",
+          "Utilisez les touches fléchées gauche et droite."
+        ],
+        [
+          "A quoi sert le garage ?",
+          "C'est ici que vous pouvez vous procurer et essayer d'autres véhicules avec une maniabilité différente."
+        ]
+      ]
+    },
+    "knock-balls": {
+      "category": "Démolition de blocs à tirs limités",
+      "summary": "Dirigez un canon vers des structures de blocage et utilisez un nombre limité de tirs pour nettoyer chaque plate-forme.",
+      "aboutTitle": "Visez les blocs qui soutiennent la pile",
+      "about": [
+        "Chaque structure repose sur une plate-forme et vous obtenez un nombre limité de plans. Cliquez sur le point que vous souhaitez que le canon atteigne. Un tir près de la base peut déplacer plusieurs blocs à la fois lorsqu'ils s'appuient sur le même support.",
+        "Regardez ce qui reste une fois les blocs réglés. Un bloc isolé près du bord prend un tir différent d'une pile au milieu. Lorsqu'un baril est disponible, vérifiez s'il peut faire tomber plusieurs pièces à la fois.",
+        "Les niveaux comprennent des structures plus petites et un tour de boss. Enregistrez les tirs partout où vous le pouvez afin qu'un blocage restant maladroit ne mette pas fin à la tentative. Les points gagnés peuvent acheter d'autres canons et arrière-plans dans la boutique."
+      ],
+      "steps": [
+        [
+          "Choisissez un point d'impact",
+          "Cliquez sur la partie de la structure que vous souhaitez toucher."
+        ],
+        [
+          "Visez d’abord un support",
+          "Essayez un bloc bas qui supporte le poids de plusieurs pièces."
+        ],
+        [
+          "Attendez que les débris s'arrêtent",
+          "Voyez quels blocs sont encore sur la plate-forme avant de tirer à nouveau."
+        ],
+        [
+          "Utiliser des barils lorsqu'ils sont disponibles",
+          "Visez un baril si son explosion peut aider à dégager plusieurs blocs."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu'est-ce qui complète une structure ?",
+          "Faites tomber les blocs de la plate-forme plutôt que de simplement faire basculer la tour."
+        ],
+        [
+          "Les munitions sont-elles limitées ?",
+          "Oui. Choisissez des points d'impact qui déplacent plusieurs blocs d'un seul coup lorsque cela est possible."
+        ],
+        [
+          "Que puis-je débloquer ?",
+          "La boutique propose différents canons et fonds."
+        ]
+      ]
+    },
+    "town-run": {
+      "category": "Course d’un chiot en ville",
+      "summary": "Poursuivez un raton laveur dans une ville en 3D, évitez la circulation et les clôtures et récupérez des pièces et des boosters en cours de route.",
+      "aboutTitle": "Gardez le chiot sur une voie dégagée",
+      "about": [
+        "Le chiot suit un raton laveur dans des rues remplies de voitures, de clôtures et de buissons. Regardez un obstacle devant vous avant de quitter votre itinéraire actuel afin que le prochain changement de direction soit plus facile à effectuer.",
+        "Le rythme augmente et les routes larges cèdent la place à des écarts plus serrés. Lorsqu’une file de pièces mène à la circulation, restez sur l’itinéraire qui vous donne une sortie claire. Il est plus facile de récupérer une pièce manquée qu’une collision.",
+        "Un aimant vous permet de collecter des pièces à proximité sans suivre leur ligne exacte. Utilisez cette fenêtre pour rester à l’écart des obstacles. Passez en revue les choix de personnages et de mises à niveau entre les courses et essayez une nouvelle configuration sur un tronçon que vous connaissez bien."
+      ],
+      "steps": [
+        [
+          "Suivez le raton laveur",
+          "Choisissez la partie dégagée de la rue au début de la course."
+        ],
+        [
+          "Lire l'écart avant de déménager",
+          "Assurez-vous que la voie suivante reste ouverte au-delà du premier obstacle."
+        ],
+        [
+          "Utilisez un aimant en toute sécurité",
+          "Laissez-le collecter les pièces à proximité pendant que vous gardez un chemin dégagé."
+        ],
+        [
+          "Vérifiez vos mises à niveau",
+          "Dépensez les pièces collectées pour des déverrouillages utiles entre les courses."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu'est-ce qui termine une course ?",
+          "Frapper un obstacle met fin à la poursuite."
+        ],
+        [
+          "A quoi sert l'aimant ?",
+          "Il attire les pièces à proximité pendant une durée limitée."
+        ],
+        [
+          "Qu’est-ce qui rend la poursuite plus difficile ?",
+          "Le coureur accélère et les espaces entre les obstacles se resserrent."
+        ]
+      ]
+    },
+    "run-3d": {
+      "category": "Course dans un tunnel spatial à deux modes",
+      "summary": "Sautez des espaces et déplacez-vous dans un tunnel spatial dans des niveaux d'exploration fixes ou empruntez des itinéraires Infinity en constante évolution.",
+      "aboutTitle": "Repérez la prochaine zone où atterrir",
+      "about": [
+        "Un extraterrestre se précipite dans un tunnel bordé de trous. Utilisez les touches fléchées pour vous déplacer vers la gauche ou la droite et sauter les espaces. Observez la section solide au-delà d'un trou pour savoir où l'extraterrestre va atterrir.",
+        "Le mode Explorer donne à chaque niveau une disposition fixe. Après un échec, redémarrez le niveau et essayez la section délicate d'une manière différente. Si un saut continue d’échouer, alignez-vous plus tôt avec la surface d’atterrissage.",
+        "Le mode Infinity modifie l'itinéraire entre les tentatives. Donnez-vous de la marge pour vous adapter en restant sur une grande distance lorsque vous le pouvez. Une chute met fin à la course et votre prochaine tentative vous donne un autre itinéraire à apprendre."
+      ],
+      "steps": [
+        [
+          "Choisissez un mode",
+          "Démarrez Explore pour les mises en page fixes ou Infinity pour les mises en page changeantes."
+        ],
+        [
+          "Avancez vers un terrain solide",
+          "Utilisez les touches fléchées gauche et droite pour éviter les trous."
+        ],
+        [
+          "Sauter vers un atterrissage",
+          "Regardez au-delà de l'écart avant de sauter."
+        ],
+        [
+          "Réessayez un niveau d'exploration difficile",
+          "Utilisez la même disposition pour tester un mouvement antérieur ou un saut plus droit."
+        ]
+      ],
+      "faq": [
+        [
+          "Les itinéraires Explore changent-ils lorsque je redémarre ?",
+          "Un niveau en mode Exploration conserve le même terrain et les mêmes dangers lorsque vous le redémarrez."
+        ],
+        [
+          "Qu'est-ce qui change dans le mode Infini ?",
+          "Le parcours varie d'une course à l'autre et une chute met fin à la tentative en cours."
+        ],
+        [
+          "Qu'est-ce qui contrôle l'extraterrestre ?",
+          "Utilisez les touches fléchées pour vous déplacer vers la gauche ou la droite et sauter."
+        ]
+      ]
+    },
+    "perfect-hotel": {
+      "category": "Gestion d’un hôtel sur le terrain",
+      "summary": "Enregistrez les clients, nettoyez les chambres et dépensez les revenus de l'hôtel pour davantage de chambres, de rénovations et de personnel.",
+      "aboutTitle": "Servez les clients avant d’agrandir l’hôtel",
+      "about": [
+        "Commencez par un petit hôtel et quelques chambres. Guider le responsable vers les gares balisées pour enregistrer les invités et préparer les places pour les prochains arrivants. Une pièce qui a encore besoin d’être nettoyée ne peut pas contribuer à réduire la file d’attente.",
+        "Déplacez-vous avec les touches fléchées et placez-vous dans le cercle marqué pour une tâche. Lorsque plusieurs tâches s'accumulent, terminez en premier celle qui préparera une salle disponible. Retournez ensuite au bureau ou occupez-vous de la pièce voisine.",
+        "Dépensez vos gains en chambres, en rénovations ou en personnel. Faites attention à l'endroit où le travail est sauvegardé avant de l'étendre. Si vous passez la plupart de votre temps à nettoyer, y ajouter de l'aide peut vous libérer de la gestion des arrivées."
+      ],
+      "steps": [
+        [
+          "Accueillir les premiers invités",
+          "Déplacez le responsable vers le bon poste marqué au bureau."
+        ],
+        [
+          "Préparez une pièce vide",
+          "Accédez au cercle de tâches de la salle après le départ d'un invité."
+        ],
+        [
+          "Trouver le goulot d'étranglement",
+          "Vérifiez si les arrivées ou la rotation des chambres retardent l'hôtel."
+        ],
+        [
+          "Investissez les gains",
+          "Choisissez plus de chambres, de rénovations ou de personnel en fonction de ce qui nécessite une attention particulière."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment démarrer une tâche hôtelière ?",
+          "Placez-vous dans le cercle marqué pour cette activité."
+        ],
+        [
+          "Puis-je embaucher de l'aide ?",
+          "Oui. Au fur et à mesure que la propriété s'agrandit, vous pouvez embaucher du personnel pour vous aider dans les travaux de l'hôtel."
+        ],
+        [
+          "Que dois-je mettre à niveau en premier ?",
+          "Choisissez une mise à niveau qui répond à la tâche qui ralentit votre hôtel."
+        ]
+      ]
+    },
+    "cuby-road": {
+      "category": "Course en chaîne de cubes dans la jungle",
+      "summary": "Échappez-vous du sol de la jungle en train de couler, évitez les trous et les animaux et reliez les cubes sauvés en une chaîne.",
+      "aboutTitle": "Guidez le premier cube vers un sol sûr",
+      "about": [
+        "Un petit cube se déplace dans une jungle où le sol s'enfonce derrière vous. Appuyez sur les touches fléchées pour changer de direction autour des trous, des blocs et des animaux. Recherchez des parcelles connectées de terrain solide à mesure que vous avancez.",
+        "Vous pouvez sauver d'autres cubes en vous rapprochant d'eux. Ils rejoignent une chaîne dirigée par le cube avant, dont les capacités façonnent ce que l'ensemble du groupe peut faire. Laissez suffisamment de place pour découvrir comment se comporte un nouveau leader.",
+        "Le jeu vous marque à distance. Lorsque l’itinéraire bifurque, choisissez le côté offrant la possibilité de vous éloigner d’un danger. Utilisez les points et les récompenses que vous gagnez grâce à votre progression pour débloquer plus de cubes dans la boutique."
+      ],
+      "steps": [
+        [
+          "Trouvez la première ligne claire",
+          "Utilisez les touches fléchées pour vous éloigner du sol en train de couler."
+        ],
+        [
+          "Lire le prochain patch",
+          "Choisissez un itinéraire autour des trous et des dangers avant de tourner."
+        ],
+        [
+          "Sauvez un cube à proximité",
+          "Ajoutez un compagnon lorsque vous pouvez l'atteindre sans piéger la chaîne."
+        ],
+        [
+          "Explorez la boutique",
+          "Vérifiez quels cubes jouables sont disponibles après une course."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu’est-ce qui contrôle le mouvement de la chaîne ?",
+          "Le cube à l'avant détermine ses capacités."
+        ],
+        [
+          "Comment mon score est-il mesuré ?",
+          "Votre score dépend de la distance parcourue lors de cette course."
+        ],
+        [
+          "Puis-je jouer comme d’autres cubes ?",
+          "Oui. La progression vous permet de débloquer plus de cubes dans la boutique."
+        ]
+      ]
+    },
+    "head-basketball": {
+      "category": "Basket-ball arcade en face-à-face",
+      "summary": "Essayez un match rapide, jouez en solo ou partagez le terrain pour tenter de surpasser votre rival au basket-ball d'arcade.",
+      "aboutTitle": "Créez de l’espace avant de tirer",
+      "about": [
+        "Head Basketball propose les modes Quick Match, Solo et Deux joueurs. Commencez par un match rapide pour avoir une idée du mouvement et des tirs avant de consacrer du temps à une compétition plus longue.",
+        "Les conseils de contrôle varient selon le lecteur sélectionné et la configuration. Ouvrez le point d'interrogation dans le jeu et examinez les commandes de mouvement et de score de votre camp. Entraînez-vous à tirer depuis un terrain ouvert avant d’en essayer un avec un défenseur à proximité.",
+        "Pour gagner, terminez avec plus de points que l’autre camp. Si vous êtes bondé en attaque, déplacez-vous dans un espace ouvert avant de tirer. Lorsque vous jouez avec un ami contre l'ordinateur, laissez de la place à un coéquipier pour qu'il puisse se déplacer vers le panier."
+      ],
+      "steps": [
+        [
+          "Choisissez un mode",
+          "Utilisez Quick Match pour apprendre ou choisissez une partie solo ou à deux joueurs."
+        ],
+        [
+          "Ouvrir les conseils de contrôle",
+          "Sélectionnez le point d'interrogation en haut à droite pour voir vos commandes."
+        ],
+        [
+          "Entraînement sur le terrain public",
+          "Soyez à l'aise pour bouger et tirer avant de tenter votre chance sous la pression."
+        ],
+        [
+          "Protéger la prochaine possession",
+          "Remettez-vous en position lorsque l’adversaire prend le ballon."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je jouer avec un ami ?",
+          "Le jeu dispose d'un mode à deux joueurs."
+        ],
+        [
+          "Où sont répertoriés les contrôles ?",
+          "Ouvrez le point d'interrogation dans le coin supérieur droit du jeu."
+        ],
+        [
+          "Comment gagner un match ?",
+          "Marquez plus de points que l’autre camp."
+        ]
+      ]
+    },
+    "kong-adventure": {
+      "category": "Course dans la jungle face à un éboulement",
+      "summary": "Gardez Kong avant un glissement de terrain en sautant par-dessus les trous, en vous balançant sur les feuilles et en ramassant des bananes pour obtenir de l'énergie.",
+      "aboutTitle": "Gardez Kong devant les rochers",
+      "about": [
+        "Kong court seul alors qu'un glissement de terrain se déplace dans la jungle. Faites attention aux terrains accidentés, aux arbres tombés et aux rochers. Planifiez un saut suffisamment tôt pour atterrir sur une surface dégagée au-delà de l'obstacle.",
+        "Appuyez sur Haut ou W pour sauter. Vous pouvez tenir la même clé pour vous balancer sur une feuille lorsqu'elle est disponible. Down ou S vous permet de passer, et Right ou D active une mise sous tension lorsque l'on est prêt.",
+        "Les bananes apportent de l'énergie et du score. Récupérez-en une ligne lorsque cela vous laisse suffisamment de place pour atterrir en toute sécurité. Gardez un coup de pouce prêt pour un tronçon difficile lorsque l'écart ou l'obstacle suivant est visible."
+      ],
+      "steps": [
+        [
+          "Sauter par-dessus une brèche",
+          "Appuyez sur Haut ou W lorsqu'il y a un atterrissage clair de l'autre côté."
+        ],
+        [
+          "Utilisez une feuille suspendue",
+          "Maintenez Up ou W pour vous balancer lorsque l'itinéraire vous donne une feuille."
+        ],
+        [
+          "Passez nous voir en cas de besoin",
+          "Appuyez sur Bas ou S pour descendre vers un itinéraire inférieur."
+        ],
+        [
+          "Activer un power-up",
+          "Appuyez sur Droite ou D lorsqu'une mise sous tension est prête."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je contrôler la vitesse de course de Kong ?",
+          "Kong s'exécute automatiquement. Utilisez des sauts, des chutes, des balançoires et des power-ups pour dégager la route."
+        ],
+        [
+          "A quoi servent les bananes ?",
+          "Ils s’ajoutent à votre score et aident à développer votre énergie."
+        ],
+        [
+          "Comment puis-je me balancer ?",
+          "Hold Up ou W lorsque vous atteignez une feuille que vous pouvez utiliser."
+        ]
+      ]
+    },
+    "1v1soccer-io": {
+      "category": "Duel de football en un contre un",
+      "summary": "Choisissez un joueur pour un match de football en tête-à-tête et utilisez des tirs chronométrés et des supershots pour surpasser votre rival.",
+      "aboutTitle": "Profitez d’un espace libre pour tirer",
+      "about": [
+        "Chaque camp a un personnage, donc celui qui avance doit également être prêt à revenir. Vérifiez les joueurs disponibles et choisissez-en un dont les atouts correspondent à la façon dont vous aimez aborder l’objectif.",
+        "Utilisez les flèches ou WASD pour vous déplacer. Z tire et X utilise le supershot. Essayez de vous déplacer vers un angle propre avant de tirer afin que le ballon ait un chemin clair devant le rival.",
+        "Un ballon perdu peut transformer une attaque en une opportunité pour l’autre camp. Après un tir bloqué, placez-vous entre le ballon et votre but avant de le poursuivre à nouveau. Avec une avance, choisissez des ouvertures qui laissent encore le temps de récupérer."
+      ],
+      "steps": [
+        [
+          "Choisissez un personnage",
+          "Comparez les joueurs disponibles et choisissez celui que vous souhaitez essayer."
+        ],
+        [
+          "Contrôlez votre position",
+          "Déplacez-vous avec les touches fléchées ou WASD."
+        ],
+        [
+          "Prends une photo",
+          "Appuyez sur Z pour un tir ou sur X pour le supershot."
+        ],
+        [
+          "Récupérer après un blocage",
+          "Revenez vers votre but avant de tenter à nouveau de récupérer le ballon."
+        ]
+      ],
+      "faq": [
+        [
+          "Quelles touches tirent ?",
+          "Utilisez Z pour tirer et X pour un supershot."
+        ],
+        [
+          "Comment puis-je déménager ?",
+          "Utilisez les touches fléchées ou WASD."
+        ],
+        [
+          "Qu'est-ce qui décide du gagnant ?",
+          "Terminez le match avec plus de buts que votre adversaire."
+        ]
+      ]
+    },
+    "drift-road": {
+      "category": "Drift d’Halloween à un bouton",
+      "summary": "Maintenez pour dériver à droite et relâchez pour dériver à gauche pendant que vous suivez une route étroite d'Halloween et ramassez des citrouilles.",
+      "aboutTitle": "Changez de direction avant le virage",
+      "about": [
+        "Une voiture citrouille sort du cimetière et suit une route étroite et pleine de virages. Maintenez le bouton de la souris enfoncé pour dériver vers la droite, puis relâchez-le pour dériver vers la gauche. La voiture continue de bouger lorsque vous changez de direction.",
+        "Surveillez le prochain virage avant d’en atteindre le bord. Une courte attente peut suffire pour dégager un virage rapide à droite. Relâchez tôt lorsqu'une gauche suit de près, afin que la voiture ait suffisamment de route pour changer de direction.",
+        "Une chute met fin à la course. Ramassez les citrouilles sur une ligne qui vous ramène vers le centre de la route. Dépensez ce que vous collectez en déblocages entre les tentatives."
+      ],
+      "steps": [
+        [
+          "Essayez les virages de départ",
+          "Maintenez enfoncé pour vous déplacer vers la droite et relâchez lorsque la route tourne à gauche."
+        ],
+        [
+          "Lisez le virage tôt",
+          "Regardez où commence la section suivante avant que la voiture n’atteigne son bord."
+        ],
+        [
+          "Changer avant une paire de virages serrés",
+          "Utilisez une courte attente pour pouvoir relâcher à temps pour le deuxième tour."
+        ],
+        [
+          "Ramassez des citrouilles en toute sécurité",
+          "Suivez une ligne qui vous laisse sur la route après avoir récupéré une citrouille."
+        ]
+      ],
+      "faq": [
+        [
+          "Que se passe-t-il si la voiture tombe ?",
+          "La course se termine et vous recommencez une nouvelle tentative."
+        ],
+        [
+          "Comment tourner à gauche ?",
+          "Relâchez le bouton de la souris."
+        ],
+        [
+          "A quoi servent les citrouilles ?",
+          "Ils vous aident à débloquer des récompenses et de nouveaux véhicules."
+        ]
+      ]
+    },
+    "slope-spooky": {
+      "category": "Descente en boule sur piste hantée",
+      "summary": "Guidez une balle qui roule sur les pentes sombres d'Halloween, réagissez aux obstacles soudains et rassemblez des citrouilles pour les débloquer.",
+      "aboutTitle": "Repérez le passage sûr dans le noir",
+      "about": [
+        "Sélectionnez Trick or Treat pour démarrer une descente à travers des chemins sombres avec des crânes et des décorations d'Halloween. Gardez la balle sur la piste et recherchez le prochain espace libre, surtout lorsque le paysage rend ses bords difficiles à voir.",
+        "Guidez la balle vers la gauche ou la droite à l'aide des commandes de mouvement indiquées sur le parcours. De petits ajustements suffisent lorsque le ballon est proche du milieu. Commencez à diriger plus tôt à proximité d’une section étroite afin d’avoir le temps de corriger à nouveau.",
+        "Ramassez les citrouilles le long d'un itinéraire dégagé et utilisez-les pour débloquer. Si une citrouille se trouve au bord avant une chute abrupte, laissez-la et poursuivez la course. Essayez de prolonger chaque course en lisant un obstacle plus loin."
+      ],
+      "steps": [
+        [
+          "Commencez la course",
+          "Sélectionnez Trick or Treat sur l’écran titre."
+        ],
+        [
+          "Trouver le centre",
+          "Éloignez la balle du bord lorsque vous entrez dans une piste étroite."
+        ],
+        [
+          "Surveillez les pièges dans le noir",
+          "Vérifiez où le chemin est ouvert avant de tourner brusquement."
+        ],
+        [
+          "Ramassez les citrouilles sur des lignes sûres",
+          "Prenez une citrouille lorsque vous pouvez l'atteindre et revenez au milieu."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment commencer ?",
+          "Choisissez des bonbons ou un sort."
+        ],
+        [
+          "Que font les citrouilles ?",
+          "Ils aident à débloquer des récompenses."
+        ],
+        [
+          "Puis-je choisir la vitesse du ballon ?",
+          "La balle roule toute seule. Vous le guidez d'un côté à l'autre."
+        ]
+      ]
+    },
+    "slope-gear": {
+      "category": "Descente à bille entre les machines",
+      "summary": "Dirigez une balle roulante dans des tunnels industriels, évitez les machines et collectez des diamants pour débloquer de nouvelles balles.",
+      "aboutTitle": "Guidez la bille entre les machines",
+      "about": [
+        "La balle roule toute seule dans un décor mêlant paysages urbains et machines industrielles. Utilisez Gauche et Droite pour le maintenir sur la piste lorsque l'itinéraire passe devant des machines, des robots et des tunnels étroits.",
+        "Approchez-vous d’un tunnel étroit en son centre. Si une machine bloque un côté, choisissez une ligne qui vous laisse de l'espace pour diriger à nouveau à la fin du passage. Effectuez de petits ajustements lorsque la balle se déplace déjà vers un bord fin.",
+        "Les diamants sur la piste peuvent débloquer plus de boules d'engrenage. Prenez-les lorsque l'approche et la sortie sont toutes deux ouvertes. L'itinéraire sans fin vous donne plus de chances d'améliorer votre distance et de trouver un autre objet de collection."
+      ],
+      "steps": [
+        [
+          "Utilisez les touches fléchées",
+          "Appuyez sur Gauche ou Droite pour modifier la ligne du ballon."
+        ],
+        [
+          "Entrez dans les tunnels au milieu",
+          "Mettez-vous en position avant que la piste ne se rétrécisse."
+        ],
+        [
+          "Regardez au-delà d'un obstacle en mouvement",
+          "Choisissez l'ouverture qui laisse de la place pour diriger après l'avoir dépassée."
+        ],
+        [
+          "Dépenser les diamants collectés",
+          "Utilisez des diamants pour débloquer d'autres boules d'engrenage."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je ralentir la balle ?",
+          "Vous contrôlez sa direction pendant qu'il roule automatiquement."
+        ],
+        [
+          "Que puis-je débloquer avec des diamants ?",
+          "La boutique propose d'autres boules d'engrenage."
+        ],
+        [
+          "Quel est le but ?",
+          "Restez sur la route et allez le plus loin possible sans vous écraser ni tomber."
+        ]
+      ]
+    },
+    "planet-clicker-idle": {
+      "category": "Clicker d’énergie planétaire",
+      "summary": "Appuyez sur Terre pour générer de l'énergie, dépensez-la en améliorations et surveillez les météorites dorées qui donnent un coup de pouce rapide.",
+      "aboutTitle": "Produisez de l’énergie en cliquant sur la Terre",
+      "about": [
+        "Le jeu commence avec la Terre à l'écran. Cliquez sur le globe pour générer de l'énergie et regardez le total augmenter. Une fois que vous en avez assez, comparez les mises à niveau disponibles avant de dépenser votre premier solde.",
+        "Chaque mise à niveau vous offre une autre façon de générer de l'énergie. Si vous êtes sur le point d’effectuer une mise à niveau particulière, laissez un peu d’énergie inutilisée afin de pouvoir l’acheter plus tôt. Le jeu vous permet également de vendre des power-ups lorsque vous préférez récupérer de l'énergie pour un autre achat.",
+        "Une météorite dorée apparaît parfois. Cliquez dessus lorsque vous le voyez pour une explosion d'énergie supplémentaire, puis vérifiez ce qu'il met à portée de main dans le menu de mise à niveau. Utilisez le plus grand solde pour travailler vers plus de fonctionnalités et d’objets spatiaux."
+      ],
+      "steps": [
+        [
+          "Construire le premier équilibre",
+          "Cliquez à plusieurs reprises sur le globe pour générer de l'énergie."
+        ],
+        [
+          "Comparez les effets de mise à niveau",
+          "Lisez le prix et l’effet avant d’acheter une mise à niveau."
+        ],
+        [
+          "Surveillez une météorite",
+          "Cliquez sur une météorite dorée lorsqu'elle apparaît pour une explosion d'énergie supplémentaire."
+        ],
+        [
+          "Réviser les anciens power-ups",
+          "Pensez à vendre un power-up si vous souhaitez consacrer votre énergie à un autre achat."
+        ]
+      ],
+      "faq": [
+        [
+          "Sur quoi dois-je cliquer en premier ?",
+          "Cliquez sur la Terre affichée sur l'écran principal."
+        ],
+        [
+          "A quoi servent les météorites dorées ?",
+          "Cliquer sur un donne de l'énergie supplémentaire."
+        ],
+        [
+          "Puis-je vendre un power-up ?",
+          "Oui. Vendre un power-up vous redonne de l'énergie pour d'autres achats."
+        ]
+      ]
     }
   }
 }

@@ -25585,5 +25585,1325 @@
         ]
       }
     }
+  },
+  {
+    "id": "cuby-road-halloween",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Cuby Road Halloween",
+    "category": {
+      "en": "Haunted jungle cube runner"
+    },
+    "source": "https://1games.io/cuby-road-halloween",
+    "url": "https://azgames.io/game/cuby-road-halloween/",
+    "width": 1200,
+    "height": 801,
+    "media": {
+      "icon": "/assets/1games/cuby-road-halloween-icon.webp",
+      "artwork": "/assets/1games/cuby-road-halloween-cover.png",
+      "artworkWidth": 1080,
+      "artworkHeight": 1080,
+      "preview": "/assets/1games/cuby-road-halloween-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/cuby-road-halloween/cuby-road-halloween-1-png.webp",
+        "artwork": "https://1games.io/data/image/game/cuby-road-halloween/banner/cuby-road-halloween.png",
+        "preview": "https://1games.io/data/file/game/cuby-road-halloween.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games.IO",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "obstacles-games",
+        "cube-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a skull through a haunted forest, collect candy, and rescue cubes while the ground sinks behind you.",
+        "aboutTitle": "Keep a chain of cubes out of trouble",
+        "about": [
+          "The run starts with a skull on a path through a dark forest. Use the arrow keys to pick safe ground while the terrain behind you sinks. Leave room to steer around snakes, light traps, and holes as they come into view.",
+          "Cubes you rescue can join your chain. The cube at the front determines the chain's abilities, so see how it moves before testing it on a narrow route. Choose solid ground first when a rescue would leave you with no safe way out.",
+          "Your distance sets the score for the run. Pick up candy when it sits on a route you can follow safely, then use it to unlock characters. Check daily tasks between runs for extra ways to earn rewards."
+        ],
+        "steps": [
+          [
+            "Move the skull",
+            "Use the arrow keys to turn toward safe ground."
+          ],
+          [
+            "Read the hazards ahead",
+            "Look for glowing traps and pits before choosing the next turn."
+          ],
+          [
+            "Rescue a cube",
+            "Pass through an ally's position when you can still reach clear ground afterward."
+          ],
+          [
+            "Collect reachable candy",
+            "Take candy on a safe line and save it for character unlocks."
+          ]
+        ],
+        "faq": [
+          [
+            "What sets the score?",
+            "The distance you cover in the current run sets your score."
+          ],
+          [
+            "Which cube determines the chain's abilities?",
+            "The leading cube determines its abilities."
+          ],
+          [
+            "What can I do with candy?",
+            "Use it to unlock new characters."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "escape-road-halloween",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Escape Road Halloween",
+    "category": {
+      "en": "Halloween pixel chase driving"
+    },
+    "source": "https://1games.io/escape-road-halloween",
+    "url": "https://1games.io/game/escape-road-halloween/",
+    "width": 1200,
+    "height": 801,
+    "media": {
+      "icon": "/assets/1games/escape-road-halloween-icon.webp",
+      "artwork": "/assets/1games/escape-road-halloween-cover.png",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": "/assets/1games/escape-road-halloween-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/escape-road-halloween/escape-road-halloween-1-png.webp",
+        "artwork": "https://1games.io/data/image/game/escape-road-halloween/banner/escape-road-halloween.png",
+        "preview": "https://1games.io/data/file/game/escape-road-halloween.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "arcade-car",
+        "vehicles-games",
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive through a pixel city after dark, pick up pumpkins, and keep moving as the chase closes in.",
+        "aboutTitle": "Find a way through the nighttime streets",
+        "about": [
+          "This version of Escape Road takes place under dim streetlights, with glowing pumpkins and traffic in the same narrow streets. Watch the next intersection so you can pick a clear lane before the car reaches it.",
+          "Use Left and Right to steer. If you end up nose-first in a dead end and the way behind is open, press Down to reverse and turn back onto the road. A cramped turn can cost more time than a missed pumpkin is worth.",
+          "Longer chases earn larger rewards. Collect pumpkins on paths that leave room to steer away, then look for the vehicle lottery between runs. Try car handling in an open street before taking a sharp turn."
+        ],
+        "steps": [
+          [
+            "Start turning",
+            "Use the left and right arrow keys to steer around traffic."
+          ],
+          [
+            "Plan the next intersection",
+            "Pick an open street while you still have space to turn."
+          ],
+          [
+            "Back out of a dead end",
+            "Press the down arrow when the road behind the car is clear."
+          ],
+          [
+            "Pick up pumpkins on your route",
+            "Take a clear line through a collectible and leave room for the following turn."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I reverse?",
+            "Use the down arrow key."
+          ],
+          [
+            "What rewards a longer chase?",
+            "The game awards larger rewards for staying in the chase longer."
+          ],
+          [
+            "How do I get different cars?",
+            "Use earned bonuses in the vehicle lottery."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "escape-road",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Escape Road",
+    "category": {
+      "en": "Original pixel city pursuit"
+    },
+    "source": "https://1games.io/escape-road",
+    "url": "https://escape-road.1games.io/",
+    "width": 1024,
+    "height": 768,
+    "media": {
+      "icon": "/assets/1games/escape-road-icon.webp",
+      "artwork": "/assets/1games/escape-road-cover.png",
+      "artworkWidth": 200,
+      "artworkHeight": 200,
+      "preview": "/assets/1games/escape-road-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/escape-road/1024-x-768.webp",
+        "artwork": "https://1games.io/data/image/game/escape-road/512-x-512-m200x200.png",
+        "preview": "https://1games.io/data/file/game/ecape-road-short.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games.IO",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "arcade-car",
+        "vehicles-games",
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide an automatically moving car through a pixel city, keep the chase going, and build up a collection of vehicles.",
+        "aboutTitle": "Keep moving through an open intersection",
+        "about": [
+          "The car moves forward on its own. Your job is to steer it between traffic, buildings, and the edges of the road. Read an intersection early enough to choose a lane with room to finish the turn.",
+          "Left and Right handle steering during the chase. If there is a crowd of vehicles ahead, choose a side street before you reach it. A turn into a clear road also gives you a moment to check where the next opening is.",
+          "Money and other bonuses can appear along your route. Longer runs give you more opportunities to build up the garage. Get to know a new car on an open stretch before taking it through the tight streets."
+        ],
+        "steps": [
+          [
+            "Steer as the car moves",
+            "Use the left and right arrow keys to change direction."
+          ],
+          [
+            "Look beyond the first car",
+            "Pick a route that also leaves an opening at the next intersection."
+          ],
+          [
+            "Collect bonuses on clear roads",
+            "Leave yourself room to pass traffic after picking up a reward."
+          ],
+          [
+            "Try another vehicle",
+            "Check the garage for options once you have earned enough."
+          ]
+        ],
+        "faq": [
+          [
+            "Do I need an accelerator key?",
+            "The car drives forward automatically."
+          ],
+          [
+            "How do I turn?",
+            "Use the left and right arrow keys."
+          ],
+          [
+            "What is the garage for?",
+            "It is where you can get and try other vehicles with different handling."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "knock-balls",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Knock Balls",
+    "category": {
+      "en": "Limited-shot block demolition"
+    },
+    "source": "https://1games.io/knock-balls",
+    "url": "https://azgames.io/game/knock-balls/",
+    "width": 1200,
+    "height": 801,
+    "media": {
+      "icon": "/assets/1games/knock-balls-icon.webp",
+      "artwork": "/assets/1games/knock-balls-cover.png",
+      "artworkWidth": 1080,
+      "artworkHeight": 1080,
+      "preview": "/assets/1games/knock-balls-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/knock-balls/knock-balls.webp",
+        "artwork": "https://1games.io/data/image/game/knock-balls/banner/knock-balls-2.png",
+        "preview": "https://1games.io/data/file/game/knock-ball.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "destruction-games",
+        "throwing-games",
+        "challenge-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Aim a cannon at block structures and use a limited supply of shots to clear each platform.",
+        "aboutTitle": "Find the block that holds up the stack",
+        "about": [
+          "Each structure sits on a platform and you get a limited number of shots. Click the point you want the cannon to hit. A shot near the base can move several blocks at once when they rely on the same support.",
+          "Look at what remains after the blocks settle. An isolated block near the edge takes a different shot from a stack in the middle. When a barrel is available, check whether it can knock away several pieces at once.",
+          "Levels include smaller structures and a boss round. Save shots wherever you can so an awkward leftover block does not end the attempt. Earned points can buy other cannons and backgrounds in the shop."
+        ],
+        "steps": [
+          [
+            "Pick an impact point",
+            "Click the part of the structure you want to hit."
+          ],
+          [
+            "Aim at a support first",
+            "Try a low block that carries the weight of several pieces."
+          ],
+          [
+            "Wait for the debris to stop",
+            "See which blocks are still on the platform before firing again."
+          ],
+          [
+            "Use barrels when available",
+            "Aim at a barrel if its blast can help clear several blocks."
+          ]
+        ],
+        "faq": [
+          [
+            "What completes a structure?",
+            "Knock the blocks off the platform rather than just tipping the tower."
+          ],
+          [
+            "Is ammunition limited?",
+            "Yes. Choose impact points that move several blocks with one shot when possible."
+          ],
+          [
+            "What can I unlock?",
+            "The shop offers different cannons and backgrounds."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "town-run",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Town Run",
+    "category": {
+      "en": "Puppy city runner"
+    },
+    "source": "https://1games.io/town-run",
+    "url": "https://azgames.io/game/town-run/",
+    "width": 1200,
+    "height": 671,
+    "media": {
+      "icon": "/assets/1games/town-run-icon.webp",
+      "artwork": "/assets/1games/town-run-cover.jpg",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": "/assets/1games/town-run-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/town-run/town-run-2.webp",
+        "artwork": "https://1games.io/data/image/game/town-run/banner/town-run.jpg",
+        "preview": "https://1games.io/data/file/game/town-run.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "obstacles-games",
+        "collecting-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Chase a raccoon through a 3D town, avoid traffic and fences, and grab coins and boosters along the way.",
+        "aboutTitle": "Keep the puppy on a clear route",
+        "about": [
+          "The puppy follows a raccoon through streets packed with cars, fences, and patches of bushes. Look one obstacle ahead before leaving your current route so the next change of direction is easier to make.",
+          "The pace increases, and broad roads give way to tighter gaps. When a line of coins leads toward traffic, stay with the route that gives you a clear exit. A missed coin is easier to recover from than a collision.",
+          "A magnet lets you collect nearby coins without following their exact line. Use that window to stay away from obstacles. Review character and upgrade choices between runs and try a new setup on a stretch you know well."
+        ],
+        "steps": [
+          [
+            "Follow the raccoon",
+            "Choose the clear part of the street as the run begins."
+          ],
+          [
+            "Read the gap before moving",
+            "Make sure the next lane stays open beyond the first obstacle."
+          ],
+          [
+            "Use a magnet safely",
+            "Let it collect nearby coins while you keep a clear path."
+          ],
+          [
+            "Review your upgrades",
+            "Spend collected coins on useful unlocks between runs."
+          ]
+        ],
+        "faq": [
+          [
+            "What ends a run?",
+            "Hitting an obstacle ends the chase."
+          ],
+          [
+            "What does the magnet do?",
+            "It attracts nearby coins for a limited time."
+          ],
+          [
+            "What makes the chase harder?",
+            "The runner speeds up and the spaces between obstacles get tighter."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-3d",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Run 3D",
+    "category": {
+      "en": "Space tunnel runner with two modes"
+    },
+    "source": "https://1games.io/run-3d",
+    "url": "https://azgames.io/game/run-3d/",
+    "width": 1200,
+    "height": 801,
+    "media": {
+      "icon": "/assets/1games/run-3d-icon.webp",
+      "artwork": "/assets/1games/run-3d-cover.png",
+      "artworkWidth": 1080,
+      "artworkHeight": 1080,
+      "preview": "/assets/1games/run-3d-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/run-3d/run-3d.webp",
+        "artwork": "https://1games.io/data/image/game/run-3d/banner/run-3d-1.png",
+        "preview": "https://1games.io/data/file/game/run-3d-1.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "jumping-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Jump gaps and move around a space tunnel in fixed Explore levels or take on constantly changing Infinity routes.",
+        "aboutTitle": "Choose the next solid surface",
+        "about": [
+          "An alien runs into a tunnel lined with holes. Use the arrow keys to move left or right and jump gaps. Watch the solid section beyond a hole so you know where the alien will land.",
+          "Explore Mode gives each level a fixed layout. After a miss, restart the level and try the tricky section in a different way. If a jump keeps failing, move into line with the landing surface earlier.",
+          "Infinity Mode changes the route between attempts. Give yourself room to adjust by staying on a wide stretch when you can. A fall ends the run and your next attempt gives you another route to learn."
+        ],
+        "steps": [
+          [
+            "Choose a mode",
+            "Start Explore for fixed layouts or Infinity for changing ones."
+          ],
+          [
+            "Move toward solid ground",
+            "Use the left and right arrow keys to avoid holes."
+          ],
+          [
+            "Jump toward a landing",
+            "Look beyond the gap before jumping."
+          ],
+          [
+            "Retry a difficult Explore level",
+            "Use the same layout to test an earlier move or a straighter jump."
+          ]
+        ],
+        "faq": [
+          [
+            "Do Explore routes change when I restart?",
+            "A level in Explore Mode keeps the same terrain and hazards when you restart it."
+          ],
+          [
+            "What changes in Infinity Mode?",
+            "The route varies between runs, and a fall ends the current attempt."
+          ],
+          [
+            "What controls the alien?",
+            "Use the arrow keys to move left or right and jump."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "perfect-hotel",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Perfect Hotel",
+    "category": {
+      "en": "Hands-on hotel management"
+    },
+    "source": "https://1games.io/perfect-hotel",
+    "url": "https://1games.io/game/perfect-hotel/",
+    "width": 1200,
+    "height": 720,
+    "media": {
+      "icon": "/assets/1games/perfect-hotel-icon.webp",
+      "artwork": "/assets/1games/perfect-hotel-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/perfect-hotel-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/perfect-hotel/perfect-hotel-1280x720.webp",
+        "artwork": "https://1games.io/data/image/game/perfect-hotel/banner/perfect-hotel-1200x1200.png",
+        "preview": "https://1games.io/data/file/game/perfect-hotel.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "business-games",
+        "time-management-games",
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Check in guests, clean rooms, and spend hotel earnings on more rooms, renovations, and staff.",
+        "aboutTitle": "Clear the queue before adding more rooms",
+        "about": [
+          "Begin with a small hotel and a few rooms. Guide the manager to the marked stations to check in guests and prepare places for the next arrivals. A room that still needs cleaning cannot help reduce the queue.",
+          "Move with the arrow keys and stand in the marked circle for a task. When several jobs pile up, finish the one that will get an available room ready first. Then go back to the desk or take care of the next room.",
+          "Spend earnings on rooms, renovations, or staff. Pay attention to where work backs up before expanding. If you spend most of your time cleaning, adding help there can free you to handle arrivals."
+        ],
+        "steps": [
+          [
+            "Welcome the first guests",
+            "Move the manager to the correct marked station at the desk."
+          ],
+          [
+            "Prepare an empty room",
+            "Go to the room's task circle after a guest leaves."
+          ],
+          [
+            "Find the bottleneck",
+            "See whether arrivals or room turnover are holding up the hotel."
+          ],
+          [
+            "Invest the earnings",
+            "Choose more rooms, renovations, or staff based on what needs attention."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I start a hotel task?",
+            "Stand in the circle marked for that activity."
+          ],
+          [
+            "Can I hire help?",
+            "Yes. As the property grows, you can hire staff to help with hotel work."
+          ],
+          [
+            "What should I upgrade first?",
+            "Choose an upgrade that addresses the task slowing down your hotel."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "cuby-road",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Cuby Road",
+    "category": {
+      "en": "Jungle cube-chain runner"
+    },
+    "source": "https://1games.io/cuby-road",
+    "url": "https://1games.io/game/cuby-road/",
+    "width": 870,
+    "height": 512,
+    "media": {
+      "icon": "/assets/1games/cuby-road-icon.png",
+      "artwork": "/assets/1games/cuby-road-cover.png",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": "/assets/1games/cuby-road-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/cuby-road/cuby-road-2.png",
+        "artwork": "https://1games.io/data/image/game/cuby-road/banner/cube-road.png",
+        "preview": "https://1games.io/data/file/game/cube-road.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "cube-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Escape sinking jungle ground, avoid holes and animals, and link rescued cubes into a chain.",
+        "aboutTitle": "Steer the lead cube toward solid ground",
+        "about": [
+          "A small cube moves through a jungle where the ground sinks behind you. Press the arrow keys to change direction around holes, blocks, and animals. Look for connected patches of solid ground as you advance.",
+          "You can rescue other cubes by moving close to them. They join a chain led by the front cube, whose abilities shape what the whole group can do. Leave enough room to find out how a new leader behaves.",
+          "The game scores you by distance. When the route forks, choose the side with room to turn away from a hazard. Use the points and rewards you earn from your progress to unlock more cubes in the shop."
+        ],
+        "steps": [
+          [
+            "Find the first clear line",
+            "Use the arrow keys to move away from sinking ground."
+          ],
+          [
+            "Read the next patch",
+            "Pick a route around holes and hazards before turning."
+          ],
+          [
+            "Rescue a nearby cube",
+            "Add a companion when you can reach it without trapping the chain."
+          ],
+          [
+            "Explore the shop",
+            "Check which playable cubes are available after a run."
+          ]
+        ],
+        "faq": [
+          [
+            "What controls how the chain moves?",
+            "The cube at the front determines its abilities."
+          ],
+          [
+            "How is my score measured?",
+            "Your score depends on how far you travel in that run."
+          ],
+          [
+            "Can I play as other cubes?",
+            "Yes. Progress lets you unlock more cubes in the shop."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "head-basketball",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Head Basketball",
+    "category": {
+      "en": "Arcade head-to-head basketball"
+    },
+    "source": "https://1games.io/head-basketball",
+    "url": "https://azgames.io/game/head-basketball/",
+    "width": 1280,
+    "height": 720,
+    "media": {
+      "icon": "/assets/1games/head-basketball-icon.jpg",
+      "artwork": "/assets/1games/head-basketball-cover.jpg",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": "/assets/1games/head-basketball-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/head-basketball/head-basketball-1.jpg",
+        "artwork": "https://1games.io/data/image/game/head-basketball/banner/head-basketball.jpg",
+        "preview": "https://1games.io/data/file/game/head-basketball.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "2-player-basketball",
+        "competitive-games",
+        "1-player-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Try a quick match, play solo, or share the court as you aim to outscore your rival in arcade basketball.",
+        "aboutTitle": "Make room before you go for the hoop",
+        "about": [
+          "Head Basketball offers Quick Match, Single-player, and Two-player modes. Start with a quick match to get a feel for movement and shots before spending time on a longer competition.",
+          "Control hints vary with the selected player and setup. Open the question mark in the game and look at the movement and scoring commands for your side. Practice a shot from open court before trying one with a defender nearby.",
+          "To win, finish with more points than the other side. If you are crowded on offense, move into open space before shooting. When playing with a friend against the computer, leave room for a teammate to move toward the hoop."
+        ],
+        "steps": [
+          [
+            "Pick a mode",
+            "Use Quick Match to learn, or pick a single-player or two-player game."
+          ],
+          [
+            "Open the control hints",
+            "Select the question mark in the upper right to see your commands."
+          ],
+          [
+            "Practice on the open court",
+            "Get comfortable moving and shooting before forcing a chance under pressure."
+          ],
+          [
+            "Protect the next possession",
+            "Get back into position when the opponent takes the ball."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I play with a friend?",
+            "The game has a Two-player mode."
+          ],
+          [
+            "Where are the controls listed?",
+            "Open the question mark in the upper-right corner of the game."
+          ],
+          [
+            "How do I win a match?",
+            "Score more points than the other side."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "kong-adventure",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Kong Adventure",
+    "category": {
+      "en": "Landslide jungle runner"
+    },
+    "source": "https://1games.io/kong-adventure",
+    "url": "https://azgames.io/game/kong-adventure/",
+    "width": 1200,
+    "height": 801,
+    "media": {
+      "icon": "/assets/1games/kong-adventure-icon.webp",
+      "artwork": "/assets/1games/kong-adventure-cover.png",
+      "artworkWidth": 1080,
+      "artworkHeight": 1080,
+      "preview": "/assets/1games/kong-adventure-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/kong-adventure/kong-adventure-png.webp",
+        "artwork": "https://1games.io/data/image/game/kong-adventure/banner/kong-adventure-1.png",
+        "preview": "https://1games.io/data/file/game/kong-adventure.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "adventure"
+      ],
+      "tags": [
+        "endless-games",
+        "jumping-games",
+        "collecting-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Keep Kong ahead of a landslide by jumping over gaps, swinging on leaves, and collecting bananas for energy.",
+        "aboutTitle": "Keep Kong ahead of the falling rocks",
+        "about": [
+          "Kong runs on his own as a landslide moves through the jungle. Watch for broken ground, fallen trees, and boulders. Time a jump early enough to land on a clear surface beyond the obstacle.",
+          "Press Up or W to jump. You can hold the same key to swing on a leaf when one is available. Down or S lets you drop through, and Right or D activates a power-up when one is ready.",
+          "Bananas contribute energy and score. Collect a line of them when it leaves you enough room to land safely. Save a ready boost for a difficult stretch when the following gap or obstacle is visible."
+        ],
+        "steps": [
+          [
+            "Jump over a gap",
+            "Press Up or W when there is a clear landing on the far side."
+          ],
+          [
+            "Use a hanging leaf",
+            "Hold Up or W to swing when the route gives you a leaf."
+          ],
+          [
+            "Drop through when needed",
+            "Press Down or S to descend to a lower route."
+          ],
+          [
+            "Activate a power-up",
+            "Press Right or D when a power-up is ready."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I control Kong's running speed?",
+            "Kong runs automatically. Use jumps, drops, swings, and power-ups to clear the route."
+          ],
+          [
+            "What are bananas for?",
+            "They add to your score and help build energy."
+          ],
+          [
+            "How do I swing?",
+            "Hold Up or W when you reach a leaf you can use."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "1v1soccer-io",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "1v1soccer.io",
+    "category": {
+      "en": "Solo duel soccer"
+    },
+    "source": "https://1games.io/1v1soccer-io",
+    "url": "https://azgames.io/game/1v1soccerio/",
+    "width": 1200,
+    "height": 801,
+    "media": {
+      "icon": "/assets/1games/1v1soccer-io-icon.webp",
+      "artwork": "/assets/1games/1v1soccer-io-cover.png",
+      "artworkWidth": 1080,
+      "artworkHeight": 1080,
+      "preview": "/assets/1games/1v1soccer-io-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/1v1soccer-io/1v1soccer-io-1-png.webp",
+        "artwork": "https://1games.io/data/image/game/1v1soccer-io/banner/1v1soccer-io-2.png",
+        "preview": "https://1games.io/data/file/game/1v1soccer.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "2-player-soccer",
+        "competitive-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Choose a player for a one-on-one soccer match and use timed shots and supershots to outscore your rival.",
+        "aboutTitle": "Make the most of a one-on-one opening",
+        "about": [
+          "Each side has one character, so whoever advances must also be ready to get back. Check the available players and choose one whose strengths fit how you like to approach the goal.",
+          "Use the arrows or WASD to move. Z shoots and X uses the supershot. Try moving to a clean angle before shooting so the ball has a clear path past the rival.",
+          "A loose ball can turn an attack into a chance for the other side. After a blocked shot, get between the ball and your goal before chasing it again. With a lead, choose openings that still leave time to recover."
+        ],
+        "steps": [
+          [
+            "Choose a character",
+            "Compare the available players and pick the one you want to try."
+          ],
+          [
+            "Control your position",
+            "Move with the arrow keys or WASD."
+          ],
+          [
+            "Take a shot",
+            "Press Z for a shot or X for the supershot."
+          ],
+          [
+            "Recover after a block",
+            "Move back toward your goal before trying to win the ball again."
+          ]
+        ],
+        "faq": [
+          [
+            "Which keys shoot?",
+            "Use Z to shoot and X for a supershot."
+          ],
+          [
+            "How do I move?",
+            "Use the arrow keys or WASD."
+          ],
+          [
+            "What decides the winner?",
+            "Finish the match with more goals than your opponent."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "drift-road",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Drift Road",
+    "category": {
+      "en": "One-button Halloween drifting"
+    },
+    "source": "https://1games.io/drift-road",
+    "url": "https://1games.io/game/drift-road/",
+    "width": 1200,
+    "height": 675,
+    "media": {
+      "icon": "/assets/1games/drift-road-icon.webp",
+      "artwork": "/assets/1games/drift-road-cover.png",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": "/assets/1games/drift-road-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/drift-road/drift-road-1-png.webp",
+        "artwork": "https://1games.io/data/image/game/drift-road/banner/drift-road.png",
+        "preview": "https://1games.io/data/file/game/drift-boss-pumpkin1.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "arcade-car",
+        "one-button-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Hold to drift right and release to drift left as you follow a narrow Halloween road and collect pumpkins.",
+        "aboutTitle": "Change drift direction before the bend",
+        "about": [
+          "A pumpkin car drives out of the cemetery and follows a narrow road full of turns. Hold the mouse button to drift right, then release it for a left drift. The car keeps moving as you switch directions.",
+          "Watch the next bend before reaching its edge. A short hold can be enough to clear a quick right turn. Release early when a left follows closely, so the car has enough road to change direction.",
+          "A fall ends the run. Pick up pumpkins on a line that brings you back toward the center of the road. Spend what you collect on unlocks between attempts."
+        ],
+        "steps": [
+          [
+            "Try the starting turns",
+            "Hold to move right and release when the road bends left."
+          ],
+          [
+            "Read the bend early",
+            "Watch where the next section begins before the car reaches its edge."
+          ],
+          [
+            "Switch before a tight pair of corners",
+            "Use a short hold so you can release in time for the second turn."
+          ],
+          [
+            "Pick up safe pumpkins",
+            "Follow a line that leaves you on the road after collecting a pumpkin."
+          ]
+        ],
+        "faq": [
+          [
+            "What happens if the car falls?",
+            "The run ends and you start a new attempt."
+          ],
+          [
+            "How do I turn left?",
+            "Release the mouse button."
+          ],
+          [
+            "What are pumpkins used for?",
+            "They help you unlock rewards and new vehicles."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "slope-spooky",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Slope Spooky",
+    "category": {
+      "en": "Haunted downhill ball runner"
+    },
+    "source": "https://1games.io/slope-spooky",
+    "url": "https://azgames.io/game/slope-spooky/",
+    "width": 1024,
+    "height": 768,
+    "media": {
+      "icon": "/assets/1games/slope-spooky-icon.webp",
+      "artwork": "/assets/1games/slope-spooky-cover.png",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": "/assets/1games/slope-spooky-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/slope-spooky/1024x768.webp",
+        "artwork": "https://1games.io/data/image/game/slope-spooky/banner/slope-spooky-512x512.png",
+        "preview": "https://1games.io/data/file/game/slope-spooky-1.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "obstacles-games",
+        "reaction-games",
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a rolling ball down dark Halloween slopes, react to sudden obstacles, and gather pumpkins for unlocks.",
+        "aboutTitle": "Read the safe line in the dark",
+        "about": [
+          "Select Trick or Treat to start a downhill run through dark paths with skulls and Halloween decorations. Keep the ball on the track and look for the next clear gap, especially when the scenery makes its edges hard to see.",
+          "Guide the ball left or right using the movement controls shown on the course. Small adjustments are enough when the ball is near the middle. Start steering earlier near a narrow section so you have time to correct again.",
+          "Pick up pumpkins along a clear route and use them toward unlocks. If a pumpkin sits at the edge before a steep drop, leave it and keep the run going. Try to extend each run by reading one obstacle farther ahead."
+        ],
+        "steps": [
+          [
+            "Start the run",
+            "Select Trick or Treat on the title screen."
+          ],
+          [
+            "Find the center",
+            "Move the ball away from the edge as you enter a narrow track."
+          ],
+          [
+            "Watch for traps in the dark",
+            "Check where the path is open before turning sharply."
+          ],
+          [
+            "Collect pumpkins on safe lines",
+            "Take a pumpkin when you can reach it and return to the middle."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I begin?",
+            "Choose Trick or Treat."
+          ],
+          [
+            "What do pumpkins do?",
+            "They help unlock rewards."
+          ],
+          [
+            "Can I choose the ball's speed?",
+            "The ball rolls on its own. You guide it from side to side."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "slope-gear",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Slope Gear",
+    "category": {
+      "en": "Factory gear-ball downhill run"
+    },
+    "source": "https://1games.io/slope-gear",
+    "url": "https://azgames.io/game/slope-gear/",
+    "width": 1200,
+    "height": 801,
+    "media": {
+      "icon": "/assets/1games/slope-gear-icon.webp",
+      "artwork": "/assets/1games/slope-gear-cover.png",
+      "artworkWidth": 1080,
+      "artworkHeight": 1080,
+      "preview": "/assets/1games/slope-gear-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/slope-gear/slope-gear.webp",
+        "artwork": "https://1games.io/data/image/game/slope-gear/banner/slope-gear.png",
+        "preview": "https://1games.io/data/file/game/slope-gear-1.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games",
+        "obstacles-games",
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer a rolling gear ball through industrial tunnels, dodge machines, and collect diamonds to unlock new balls.",
+        "aboutTitle": "Thread the gear ball through the factory",
+        "about": [
+          "The ball rolls on its own through a setting that combines city scenery and industrial machines. Use Left and Right to keep it on the track as the route passes machinery, robots, and narrow tunnels.",
+          "Approach a tight tunnel along its center. If a machine blocks one side, pick a line that gives you space to steer again when the passage ends. Use small adjustments when the ball is already moving toward a thin edge.",
+          "Diamonds on the track can unlock more gear balls. Take them when the approach and exit are both open. The endless route gives you more chances to improve your distance and find another collectible."
+        ],
+        "steps": [
+          [
+            "Use the arrow keys",
+            "Press Left or Right to change the ball's line."
+          ],
+          [
+            "Enter tunnels in the middle",
+            "Move into position before the track narrows."
+          ],
+          [
+            "Look past a moving obstacle",
+            "Choose the opening that leaves room to steer after passing it."
+          ],
+          [
+            "Spend collected diamonds",
+            "Use diamonds to unlock other gear balls."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I slow the ball down?",
+            "You control its direction while it rolls automatically."
+          ],
+          [
+            "What can I unlock with diamonds?",
+            "The shop offers other gear balls."
+          ],
+          [
+            "What is the goal?",
+            "Stay on the route and go as far as possible without crashing or falling."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "planet-clicker-idle",
+    "addedOn": "2026-12-02",
+    "localizedOn": "2026-12-02",
+    "title": "Planet Clicker Idle",
+    "category": {
+      "en": "Earth energy incremental game"
+    },
+    "source": "https://1games.io/planet-clicker-idle",
+    "url": "https://1games.io/game/planet-clicker-idle/",
+    "width": 1280,
+    "height": 720,
+    "media": {
+      "icon": "/assets/1games/planet-clicker-idle-icon.png",
+      "artwork": "/assets/1games/planet-clicker-idle-cover.png",
+      "artworkWidth": 1200,
+      "artworkHeight": 1200,
+      "preview": "/assets/1games/planet-clicker-idle-preview.mp4",
+      "artworkAsPosterOnly": true,
+      "sources": {
+        "icon": "https://1games.io/data/image/game/planet-clicker-idle/planet-clicker-idle-3.png",
+        "artwork": "https://1games.io/data/image/game/planet-clicker-idle/banner/planet-clicker-idle.png",
+        "preview": "https://1games.io/data/file/game/planet-clicker-idle.mp4"
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "incremental-games",
+        "relaxing-games",
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Tap Earth to generate energy, spend it on upgrades, and watch for golden meteorites that give a quick boost.",
+        "aboutTitle": "Build up an energy balance on Earth",
+        "about": [
+          "The game starts with Earth on the screen. Click the globe to generate energy and watch the total grow. Once you have enough, compare available upgrades before spending your first balance.",
+          "Each upgrade gives you another way to build energy. If you are close to a particular upgrade, leave some energy unspent so you can buy it sooner. The game also lets you sell power-ups when you would rather recover energy for a different purchase.",
+          "A golden meteorite sometimes appears. Click it when you see it for an extra burst of energy, then check what it puts within reach in the upgrade menu. Use the larger balance to work toward more features and space objects."
+        ],
+        "steps": [
+          [
+            "Build the first balance",
+            "Click the globe repeatedly to generate energy."
+          ],
+          [
+            "Compare upgrade effects",
+            "Read the price and effect before buying an upgrade."
+          ],
+          [
+            "Watch for a meteorite",
+            "Click a golden meteorite when it appears for an extra burst of energy."
+          ],
+          [
+            "Review old power-ups",
+            "Consider selling a power-up if you want to put the energy toward another purchase."
+          ]
+        ],
+        "faq": [
+          [
+            "What do I click first?",
+            "Click the Earth shown on the main screen."
+          ],
+          [
+            "What are golden meteorites for?",
+            "Clicking one awards extra energy."
+          ],
+          [
+            "Can I sell a power-up?",
+            "Yes. Selling a power-up gives you energy back for other purchases."
+          ]
+        ]
+      }
+    }
   }
 ]
