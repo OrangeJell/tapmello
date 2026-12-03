@@ -15176,6 +15176,246 @@
           "Oui. Vendre un power-up vous redonne de l'énergie pour d'autres achats."
         ]
       ]
+    },
+    "retro-hockey": {
+      "category": "Hockey sur glace arcade",
+      "summary": "Passez le palet et chargez vos tirs dans des matchs à quatre contre quatre en pixel art.",
+      "about": [
+        "Votre gardien agit seul. Quand un coéquipier récupère le palet, vous prenez son contrôle.",
+        "En défense, une mise en échec bien placée peut libérer le palet et lancer une contre-attaque."
+      ],
+      "steps": [
+        [
+          "Passer sous pression",
+          "Appuyez brièvement sur le bouton d’action pour servir un coéquipier devant vous."
+        ],
+        [
+          "Charger un tir",
+          "Maintenez le bouton et relâchez-le quand le repère de visée s’aligne sur le but."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment récupérer le palet ?",
+          "Patinez vers le porteur et tentez une interception avec la crosse ou une mise en échec à courte distance."
+        ]
+      ]
+    },
+    "retro-baseball": {
+      "category": "Baseball arcade",
+      "summary": "Orientez vos lancers, trouvez le bon moment pour frapper et jouez un match rapide ou une saison.",
+      "about": [
+        "Après le lancer, vous pouvez modifier la trajectoire de la balle. À la batte, le timing détermine le type de frappe.",
+        "Le match rapide dure trois manches. Le mode Saison enregistre vos résultats et envoie les équipes qualifiées en séries éliminatoires."
+      ],
+      "steps": [
+        [
+          "Varier un lancer",
+          "Lancez la balle, puis changez sa vitesse ou sa direction avant qu’elle n’atteigne le batteur."
+        ],
+        [
+          "Choisir une base",
+          "Après avoir récupéré la balle, relancez vers la base où vous pouvez éliminer un coureur."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on jouer à deux ?",
+          "Oui, le mode local à deux joueurs est disponible sur ordinateur."
+        ]
+      ]
+    },
+    "stickman-swing": {
+      "category": "Arcade de grappin",
+      "summary": "Accrochez-vous aux points d’ancrage, prenez de l’élan et lâchez la corde pour atteindre l’arrivée.",
+      "about": [
+        "Maintenir la commande attache la corde au point le plus proche. Le moment où vous lâchez détermine votre direction.",
+        "Les rebonds et les tremplins peuvent vous faire franchir un vide. Repérez un autre point d’ancrage avant de retomber."
+      ],
+      "steps": [
+        [
+          "Accrocher la corde",
+          "Maintenez la commande près d’un point d’ancrage pour vous balancer."
+        ],
+        [
+          "Lâcher en remontant",
+          "Relâchez pendant la remontée pour garder votre élan vers l’avant."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment franchir un grand vide ?",
+          "Lâchez la corde en avançant et accrochez-vous au point suivant avant de perdre trop de hauteur."
+        ]
+      ]
+    },
+    "squillion": {
+      "category": "Quiz de réponses rares",
+      "summary": "Trouvez des réponses valides et peu courantes avant la fin du chrono pour faire grimper votre écureuil.",
+      "about": [
+        "Vous avez 25 secondes par question. Une réponse correcte rapporte davantage de points si peu de joueurs la donnent.",
+        "La première réponse acceptée fixe le score de la question. Une ascension standard comprend sept questions."
+      ],
+      "steps": [
+        [
+          "Lire la question",
+          "Vérifiez la catégorie avant de chercher des réponses possibles."
+        ],
+        [
+          "Chercher une réponse originale",
+          "Proposez une réponse peu courante dont vous êtes sûr avant la fin du chrono."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on jouer plusieurs parties par jour ?",
+          "Oui. Free Climb propose des séries aléatoires en plus du défi quotidien."
+        ]
+      ]
+    },
+    "every-last-grain": {
+      "category": "Simulation de creusage de sable",
+      "summary": "Creusez, vendez le sable au poids et améliorez votre matériel pour explorer le désert.",
+      "about": [
+        "Vous commencez avec une cuillère. Rapportez le sable à la trémie du camp pour être payé au poids.",
+        "Un meilleur outil remplit votre sac plus vite. Augmentez sa capacité pour rapporter plus de sable à chaque trajet."
+      ],
+      "steps": [
+        [
+          "Commencer près du camp",
+          "Creusez dans le sable à proximité avec la cuillère et remplissez le sac."
+        ],
+        [
+          "Vendre et améliorer",
+          "Videz le sac dans la trémie et dépensez vos gains en outils ou en capacité de transport."
+        ]
+      ],
+      "faq": [
+        [
+          "Que trouve-t-on en creusant plus bas ?",
+          "En dégageant les dunes, vous pourrez découvrir des reliques enfouies et des zones cachées."
+        ]
+      ]
+    },
+    "cue-duel": {
+      "category": "Billard à huit",
+      "summary": "Ajustez la visée, la puissance et l’effet pour empocher votre groupe avant de jouer la boule 8.",
+      "about": [
+        "Vous jouez les pleines ou les rayées. Prévoyez où la blanche s’arrêtera pour faciliter le coup suivant.",
+        "Une fois votre groupe terminé, annoncez une poche pour la 8. L’empocher trop tôt vous fait perdre la manche."
+      ],
+      "steps": [
+        [
+          "Aligner le coup",
+          "Orientez la queue de façon à toucher le point voulu sur la boule cible."
+        ],
+        [
+          "Régler la puissance et l’effet",
+          "Dosez la force pour atteindre la poche et ajoutez de l’effet pour modifier la trajectoire de la blanche."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je jouer contre un ami ?",
+          "Oui, en mode sur le même écran ou en ligne dans un salon privé."
+        ]
+      ]
+    },
+    "motocross-race": {
+      "category": "Course de motocross",
+      "summary": "Franchissez les bosses et ajustez l’inclinaison de la moto en l’air pour bien retomber.",
+      "about": [
+        "La vitesse aide à sauter plus loin et l’angle de la moto détermine l’atterrissage. Penchez-vous vers l’avant ou l’arrière pour aligner les roues.",
+        "Les fusées donnent une accélération brève. Gardez-les pour une ligne droite où vous pourrez préparer le prochain saut."
+      ],
+      "steps": [
+        [
+          "Prendre de la vitesse avant la rampe",
+          "Accélérez vers le saut en gardant un peu de marge pour corriger votre trajectoire."
+        ],
+        [
+          "Préparer l’atterrissage",
+          "Inclinez la moto pour aligner les deux roues sur le sol."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je battre mon propre temps ?",
+          "Oui, Time Attack permet d’améliorer votre record."
+        ]
+      ]
+    },
+    "raftcraft": {
+      "category": "Survie et construction en mer",
+      "summary": "Récupérez des ressources en mer pour transformer un petit radeau en base flottante.",
+      "about": [
+        "Commencez par ramasser ce qui dérive à proximité. Utilisez les matériaux pour agrandir le radeau et fabriquer du matériel.",
+        "Une fois votre base installée, cherchez des ressources sur les îles voisines et essayez de pêcher pour vous nourrir."
+      ],
+      "steps": [
+        [
+          "Ramasser les ressources flottantes",
+          "Repérez les objets utiles qui dérivent à portée du radeau."
+        ],
+        [
+          "Agrandir le radeau",
+          "Utilisez vos matériaux pour gagner de la place et fabriquer de l’équipement."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on jouer en solo ?",
+          "Oui, vous pouvez développer votre propre monde de survie ou rejoindre les modes en ligne."
+        ]
+      ]
+    },
+    "blockcraft-racing-championship": {
+      "category": "Course de kart en voxels",
+      "summary": "Dérapez sur des circuits en blocs, brisez des obstacles et utilisez des bonus pour prendre l’avantage.",
+      "about": [
+        "Affrontez sept adversaires sur huit pistes. Des objets comme les caisses et les tonneaux se brisent à l’impact.",
+        "Un dérapage permet de préparer une courte accélération. Gardez un bonus pour un endroit où il peut vous aider à dépasser."
+      ],
+      "steps": [
+        [
+          "Déraper en virage",
+          "Maintenez Espace dans la courbe et relâchez en redressant le kart."
+        ],
+        [
+          "Utiliser un bonus",
+          "Après avoir ramassé un objet, appuyez sur E ou Maj."
+        ]
+      ],
+      "faq": [
+        [
+          "Que se passe-t-il si je percute une caisse ?",
+          "Les objets destructibles se dispersent en blocs au contact."
+        ]
+      ]
+    },
+    "golf-masters": {
+      "category": "Minigolf 3D",
+      "summary": "Observez les pentes et les surfaces, ajustez votre putt et terminez chaque trou en un minimum de coups.",
+      "about": [
+        "Tirez vers l’arrière depuis la balle pour régler la force et la direction. Repérez les murs et les rampes qui peuvent vous offrir un meilleur angle.",
+        "Le sable ralentit la balle, tandis que la glace la fait glisser plus loin. Dosez le tir selon la surface à traverser."
+      ],
+      "steps": [
+        [
+          "Examiner le trou",
+          "Utilisez la vue libre pour repérer les virages, les obstacles et les rebonds possibles."
+        ],
+        [
+          "Viser et relâcher",
+          "Tirez vers l’arrière depuis la balle, alignez le putt et relâchez à la puissance voulue."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je faire rebondir la balle contre un mur ?",
+          "Oui, les bordures en bois permettent de rediriger la balle dans un virage."
+        ]
+      ]
     }
   }
 }

@@ -26905,5 +26905,682 @@
         ]
       }
     }
+  },
+  {
+    "id": "retro-hockey",
+    "addedOn": "2026-12-03",
+    "localizedOn": "2026-12-03",
+    "title": "Retro Hockey",
+    "category": {
+      "en": "Arcade ice hockey"
+    },
+    "source": "https://1games.io/retro-hockey",
+    "url": "https://game.1games.io/retro-hockey/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/retro-hockey-icon.webp",
+      "artwork": "/assets/1games/retro-hockey-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/retro-hockey/retro-hockey/retro-hockey-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/retro-hockey/retro-hockey/retro-hockey.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "pixel-games",
+        "2-player-sports"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Pass the puck, charge shots, and play four-on-four hockey with pixel-art teams.",
+        "about": [
+          "Your goalie acts independently. When a teammate gets the puck, control switches to that skater.",
+          "On defense, a well-timed body check can knock the puck loose and give your team a chance to break away."
+        ],
+        "steps": [
+          [
+            "Pass in traffic",
+            "Tap the action button to pass to a teammate ahead."
+          ],
+          [
+            "Charge a shot",
+            "Hold the action button and release as the aiming marker lines up with the goal."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I regain possession?",
+            "Skate into the puck carrier with your stick or try a body check when you are close."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "retro-baseball",
+    "addedOn": "2026-12-03",
+    "localizedOn": "2026-12-03",
+    "title": "Retro Baseball",
+    "category": {
+      "en": "Arcade baseball"
+    },
+    "source": "https://1games.io/retro-baseball",
+    "url": "https://game.1games.io/retro-baseball/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/retro-baseball-icon.webp",
+      "artwork": "/assets/1games/retro-baseball-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/retro-baseball/retro-baseball-1920x1080-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/retro-baseball/retro-baseball-1920x1080.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "pixel-games",
+        "2-player-sports",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer pitches, time your swing, and make plays in quick games or a full season.",
+        "about": [
+          "When pitching, you can adjust the ball’s path after release. At bat, the timing of your swing affects the kind of hit you make.",
+          "Quick Game lasts three innings. Season mode tracks your results and takes qualifying teams into the playoffs."
+        ],
+        "steps": [
+          [
+            "Shape a pitch",
+            "Release the ball, then change its speed or direction before it reaches the batter."
+          ],
+          [
+            "Choose a base",
+            "After fielding the ball, throw to the base where you have a chance to get an out."
+          ]
+        ],
+        "faq": [
+          [
+            "Can two people play together?",
+            "Yes. The local two-player mode is available on computers."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "stickman-swing",
+    "addedOn": "2026-12-03",
+    "localizedOn": "2026-12-03",
+    "title": "Stickman Swing",
+    "category": {
+      "en": "Rope-swinging arcade"
+    },
+    "source": "https://1games.io/stickman-swing",
+    "url": "https://game.1games.io/stickman-swing/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/stickman-swing-icon.webp",
+      "artwork": "/assets/1games/stickman-swing-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/retro-hockey/stickman-swing-1280x720-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/retro-hockey/stickman-swing-1280x720.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Latch onto grapple points, build momentum, and release the rope to fly toward the finish.",
+        "about": [
+          "Holding the input attaches your rope to the nearest grapple point. The direction you fly depends on where you release during the swing.",
+          "Bumpers and launch pads can carry you through a gap. Look for another grapple point before you start to fall."
+        ],
+        "steps": [
+          [
+            "Attach the rope",
+            "Press and hold near a grapple point to swing from it."
+          ],
+          [
+            "Release on the upswing",
+            "Let go while you are rising to carry your momentum forward."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I cross a long gap?",
+            "Release while moving forward and grab the next point before you lose too much height."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "squillion",
+    "addedOn": "2026-12-03",
+    "localizedOn": "2026-12-03",
+    "title": "Squillion",
+    "category": {
+      "en": "Rare-answer trivia"
+    },
+    "source": "https://1games.io/squillion",
+    "url": "https://squillion.fun/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/squillion-icon.webp",
+      "artwork": "/assets/1games/squillion-cover.webp",
+      "artworkWidth": 889,
+      "artworkHeight": 532,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/squillion/squillion-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/squillion/squillion.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "word"
+      ],
+      "tags": [
+        "pixel-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Find unusual valid answers before time runs out and send your squirrel farther up the tree.",
+        "about": [
+          "Each question gives you 25 seconds. A correct answer earns more points when fewer players give the same response.",
+          "The first accepted answer locks in your score for that question. A standard climb contains seven questions."
+        ],
+        "steps": [
+          [
+            "Read the prompt",
+            "Check the category before thinking of answers that fit."
+          ],
+          [
+            "Look beyond the obvious",
+            "Choose a less common answer you are confident is valid and submit it before the timer ends."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I play more than one run per day?",
+            "Yes. Free Climb offers randomized rounds alongside the daily challenge."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "every-last-grain",
+    "addedOn": "2026-12-03",
+    "localizedOn": "2026-12-03",
+    "title": "Every Last Grain",
+    "category": {
+      "en": "Sand digging simulator"
+    },
+    "source": "https://1games.io/every-last-grain",
+    "url": "https://cdn.playbloo.net/games/every-last-grain/index.html",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/every-last-grain-icon.webp",
+      "artwork": "/assets/1games/every-last-grain-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 744,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/every-last-grain/every-last-grain_-cover-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/every-last-grain/every-last-grain_-cover.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "resource-management-games",
+        "relaxing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Dig up sand, sell it by weight, and upgrade the tools you use to uncover the desert.",
+        "about": [
+          "You start with a spoon. Bring sand back to the hopper at camp, where each delivery pays according to its weight.",
+          "A better digging tool fills your pack faster. Increasing pack capacity helps you make the most of each trip."
+        ],
+        "steps": [
+          [
+            "Start near camp",
+            "Use the spoon on nearby sand and fill your pack."
+          ],
+          [
+            "Sell and upgrade",
+            "Empty your pack into the hopper and spend the money on tools or carrying capacity."
+          ]
+        ],
+        "faq": [
+          [
+            "What can I find by digging deeper?",
+            "Clearing the dunes can reveal buried relics and hidden areas."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "cue-duel",
+    "addedOn": "2026-12-03",
+    "localizedOn": "2026-12-03",
+    "title": "Cue Duel",
+    "category": {
+      "en": "Eight-ball pool"
+    },
+    "source": "https://1games.io/cue-duel",
+    "url": "https://game.1games.io/cue-duel/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/cue-duel-icon.png",
+      "artwork": "/assets/1games/cue-duel-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/cue-duel/cue-duel-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/cue-duel/cue-duel.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "billiards-games",
+        "2-player-pool"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Aim the cue, control shot power and spin, and clear your group before playing the 8-ball.",
+        "about": [
+          "You play either solids or stripes. Plan where the cue ball will stop so your next shot is easier.",
+          "After clearing your group, call a pocket for the 8-ball. Pocketing it too early loses the rack."
+        ],
+        "steps": [
+          [
+            "Line up the shot",
+            "Point the cue at the contact point you want on the object ball."
+          ],
+          [
+            "Set power and spin",
+            "Use enough power to reach the pocket, and add spin when you want to change the cue ball’s path."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I play against a friend?",
+            "Yes. Cue Duel has a shared-screen mode and online matches with private rooms."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "motocross-race",
+    "addedOn": "2026-12-03",
+    "localizedOn": "2026-12-03",
+    "title": "Motocross Race",
+    "category": {
+      "en": "Dirt bike racing"
+    },
+    "source": "https://1games.io/motocross-race",
+    "url": "https://game.1games.io/motocross-race/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/motocross-race-icon.png",
+      "artwork": "/assets/1games/motocross-race-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/motocross-race/motocross-race-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/motocross-race/motocross-race.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "bike-racing-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Race over dirt jumps and adjust your bike in midair for a clean landing.",
+        "about": [
+          "Speed helps you clear jumps, but the angle of your bike decides how smoothly you land. Lean forward or back in the air to line up both wheels.",
+          "Rocket boosts give you a burst of speed. A straight section gives you room to use one before the next jump."
+        ],
+        "steps": [
+          [
+            "Build speed before a ramp",
+            "Accelerate toward the jump while leaving room to correct your approach."
+          ],
+          [
+            "Balance before landing",
+            "Lean until both wheels line up with the ground below."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I race against my best time?",
+            "Yes. Time Attack lets you try to improve your own record."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "raftcraft",
+    "addedOn": "2026-12-03",
+    "localizedOn": "2026-12-03",
+    "title": "Raftcraft",
+    "category": {
+      "en": "Ocean survival and building"
+    },
+    "source": "https://1games.io/raftcraft",
+    "url": "https://raftcraft.io/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/raftcraft-icon.jpg",
+      "artwork": "/assets/1games/raftcraft-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/raftcraft/raftcraft-cover-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/raftcraft/raftcraft-cover.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "survival"
+      ],
+      "tags": [
+        "building-games",
+        "sandbox-games",
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Collect supplies at sea and turn a small raft into a floating base.",
+        "about": [
+          "Start with the materials drifting around you. Use what you gather to expand the raft and craft equipment.",
+          "Once you have a place to return to, explore nearby islands for more materials and try fishing for food."
+        ],
+        "steps": [
+          [
+            "Gather floating supplies",
+            "Look around the raft for useful items drifting within reach."
+          ],
+          [
+            "Build out the raft",
+            "Spend the materials you collect on space for your base and on craftable equipment."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I play solo?",
+            "Yes. You can develop a personal survival world as well as play online modes."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "blockcraft-racing-championship",
+    "addedOn": "2026-12-03",
+    "localizedOn": "2026-12-03",
+    "title": "Blockcraft Racing Championship",
+    "category": {
+      "en": "Blocky kart racing"
+    },
+    "source": "https://1games.io/blockcraft-racing-championship",
+    "url": "https://html5.gamemonetize.co/wfg984rqwv16b54qs2g9xheif6lfm1by/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/blockcraft-racing-championship-icon.png",
+      "artwork": "/assets/1games/blockcraft-racing-championship-cover.png",
+      "artworkWidth": 352,
+      "artworkHeight": 218,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/blockcraft-racing-championship/blockcraft-racing-championship-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/blockcraft-racing-championship/blockcraft-racing-championship.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "arcade-car",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drift through voxel courses, break through obstacles, and use power-ups to get ahead.",
+        "about": [
+          "Eight tracks pit you against seven rivals. Objects such as crates and barrels break apart when you hit them.",
+          "Drifting gives you a chance to build a short boost. Save a collected power-up for a stretch where it can help you gain a place."
+        ],
+        "steps": [
+          [
+            "Drift into a corner",
+            "Hold Space through the turn and release it as you straighten out."
+          ],
+          [
+            "Use a power-up",
+            "Press E or Shift after collecting an item."
+          ]
+        ],
+        "faq": [
+          [
+            "What happens when I hit a crate?",
+            "Destructible objects scatter into blocks on contact."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "golf-masters",
+    "addedOn": "2026-12-03",
+    "localizedOn": "2026-12-03",
+    "title": "Golf Masters",
+    "category": {
+      "en": "3D mini golf"
+    },
+    "source": "https://1games.io/golf-masters",
+    "url": "https://game.1games.io/golf-masters/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/golf-masters-icon.png",
+      "artwork": "/assets/1games/golf-masters-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/golf-masters/golf-masters1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/golf-masters/golf-masters1.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "developer": "1Games",
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "2-player-sports",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Read slopes and surfaces, line up your putt, and finish each hole in as few strokes as possible.",
+        "about": [
+          "Pull back from the ball to set power and direction. Check the course before shooting, especially when a wall or ramp can give you a better line.",
+          "Sand slows the ball, while ice lets it roll farther. Adjust your power for the surface it will cross."
+        ],
+        "steps": [
+          [
+            "Survey the hole",
+            "Use free-look to inspect bends, hazards and possible bank shots."
+          ],
+          [
+            "Aim and release",
+            "Drag back from the ball, line up your putt, and release when the power feels right."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I bounce the ball off a wall?",
+            "Yes. Wooden borders can redirect the ball around corners."
+          ]
+        ]
+      }
+    }
   }
 ]
