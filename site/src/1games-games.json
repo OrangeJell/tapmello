@@ -28251,5 +28251,670 @@
         ]
       }
     }
+  },
+  {
+    "id": "happy-wheels",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Happy Wheels",
+    "category": {
+      "en": "Physics obstacle course"
+    },
+    "source": "https://1games.io/happy-wheels",
+    "url": "https://st.8games.net/7/igra-kheppi-vils/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/happy-wheels-icon.jpg",
+      "artwork": "/assets/1games/happy-wheels-cover.jpg",
+      "artworkWidth": 728,
+      "artworkHeight": 410,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/happy-wheels/happy-wheels-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/happy-wheels/happy-wheels.jpg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide an unusual vehicle through ramps, moving platforms, and obstacles to the finish.",
+        "about": [
+          "Each course asks you to balance speed with control. Slow down before a narrow landing or a moving platform.",
+          "Different characters ride different vehicles. Learn how yours tilts in the air and responds on a slope."
+        ],
+        "steps": [
+          [
+            "Approach a ramp",
+            "Use the arrow keys to accelerate or brake as you line up the jump."
+          ],
+          [
+            "Keep your balance",
+            "Adjust the vehicle in the air and aim for a clear landing."
+          ]
+        ],
+        "faq": [
+          [
+            "What should I do after a crash?",
+            "Restart the course and try a slower approach to the obstacle."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "dress-to-impress",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Dress To Impress",
+    "category": {
+      "en": "Fashion runway styling"
+    },
+    "source": "https://1games.io/dress-to-impress",
+    "url": "https://st.8games.net/12/8g/igra-odevatsya-napokaz",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/dress-to-impress-icon.png",
+      "artwork": "/assets/1games/dress-to-impress-cover.webp",
+      "artworkWidth": 1152,
+      "artworkHeight": 769,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/dress-to-impress/dress-to-impress-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/dress-to-impress/dress-to-impress.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "dress-up"
+      ],
+      "tags": [
+        "hairdressing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Build an outfit around the round’s theme and present it on the runway.",
+        "about": [
+          "Start with a main piece that fits the theme, then choose accessories and makeup to match.",
+          "Once you finish styling, show your model on the runway. The presentation earns a rating for the round."
+        ],
+        "steps": [
+          [
+            "Read the theme",
+            "Check what kind of outfit the round asks for before choosing clothes."
+          ],
+          [
+            "Put the look together",
+            "Select the clothes and accessories you want, then enter the show."
+          ]
+        ],
+        "faq": [
+          [
+            "How can I improve my rating?",
+            "Choose pieces that fit the theme and work together as a complete outfit."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "cookie-clicker",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Cookie Clicker",
+    "category": {
+      "en": "Cookie production clicker"
+    },
+    "source": "https://1games.io/cookie-clicker",
+    "url": "https://st.8games.net/7/igra-kuki-kliker/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/cookie-clicker-icon.jpg",
+      "artwork": "/assets/1games/cookie-clicker-cover.jpg",
+      "artworkWidth": 804,
+      "artworkHeight": 450,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/cookie-clicker/cookie-clicker-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/cookie-clicker/cookie-clicker.jpg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "incremental-games",
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Bake cookies with a click, then invest in buildings that raise your cookies per second.",
+        "about": [
+          "The large cookie gives you your first batch. Cookies are also what you spend to buy more production.",
+          "Cursors add automatic clicks. Grandmas and other buildings increase output, so compare their prices before expanding."
+        ],
+        "steps": [
+          [
+            "Bake a first batch",
+            "Click the large cookie until you can afford a purchase."
+          ],
+          [
+            "Start automatic production",
+            "Choose an affordable building in the store and watch the rate change."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I keep baking without clicking?",
+            "Yes. Buildings and other production upgrades generate cookies while you play."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "spacebar-clicker-2",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Spacebar Clicker 2",
+    "category": {
+      "en": "Automatic spacebar upgrades"
+    },
+    "source": "https://1games.io/spacebar-clicker-2",
+    "url": "https://1games.io/game/spacebar-clicker-2/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/spacebar-clicker-2-icon.png",
+      "artwork": "/assets/1games/spacebar-clicker-2-cover.png",
+      "artworkWidth": 1920,
+      "artworkHeight": 1080,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/spacebar-clicker-2/spacebar-clicker-2-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/spacebar-clicker-2/spacebar-clicker-2.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "incremental-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Build a score with the spacebar and buy upgrades that keep the counter moving.",
+        "about": [
+          "Press Space or use the on-screen control to earn points. The upgrade list shows what you can unlock as your score grows.",
+          "Buy automatic presses to keep earning while you pause, then spend the growing balance on another upgrade."
+        ],
+        "steps": [
+          [
+            "Start earning",
+            "Tap the on-screen button or press Space repeatedly."
+          ],
+          [
+            "Compare upgrades",
+            "Read what each unlocked upgrade does and choose one you can afford."
+          ]
+        ],
+        "faq": [
+          [
+            "Is there a time limit?",
+            "The counter keeps running as you buy upgrades. You can reset it to start over."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fireboy-and-watergirl-2",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Fireboy and Watergirl 2",
+    "category": {
+      "en": "Light and mirror puzzles"
+    },
+    "source": "https://1games.io/fireboy-and-watergirl-2",
+    "url": "https://html5.gamedistribution.com/383ad09b92c7446b9113cccc29630517/?gd_sdk_referrer_url=https://1games.io/fireboy-and-watergirl-2",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fireboy-and-watergirl-2-icon.png",
+      "artwork": "/assets/1games/fireboy-and-watergirl-2-cover.webp",
+      "artworkWidth": 1196,
+      "artworkHeight": 629,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fireboy-and-watergirl-2/fireboy-and-watergirl-2-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/fireboy-and-watergirl-2/fireboy-and-watergirl-2.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "2-player-puzzle",
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide both characters through the Light Temple by bouncing beams onto sensors.",
+        "about": [
+          "Mirrors redirect light. Trace a beam to its receiver to see which door or lift it controls.",
+          "Some passages need one character to stay at a switch while the other moves. Plan how both will reach their exits."
+        ],
+        "steps": [
+          [
+            "Follow the light",
+            "Find the receiver and line up the mirrors so the beam reaches it."
+          ],
+          [
+            "Advance as a pair",
+            "Use the newly opened route and bring both characters to their matching doors."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I play with a friend?",
+            "Yes. Share a keyboard, with one set of controls for each character."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fireboy-and-watergirl-4",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Fireboy and Watergirl 4",
+    "category": {
+      "en": "Crystal portal puzzles"
+    },
+    "source": "https://1games.io/fireboy-and-watergirl-4",
+    "url": "https://html5.gamedistribution.com/3790681b69584409b7f681a8e400102d/?gd_sdk_referrer_url=https://1games.io/fireboy-and-watergirl-4",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fireboy-and-watergirl-4-icon.png",
+      "artwork": "/assets/1games/fireboy-and-watergirl-4-cover.webp",
+      "artworkWidth": 1198,
+      "artworkHeight": 629,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fireboy-and-watergirl-4/fireboy-and-watergirl-4-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/fireboy-and-watergirl-4/fireboy-and-watergirl-4.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "2-player-puzzle",
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Use crystal portals to move characters and objects through the Crystal Temple.",
+        "about": [
+          "A portal can lead to another part of the room. Check the paired crystal before moving a character or object through it.",
+          "Combine portals with switches and platforms. Red and blue diamonds belong to their matching characters."
+        ],
+        "steps": [
+          [
+            "Check the exit portal",
+            "Look for the matching crystal and inspect where it will send you."
+          ],
+          [
+            "Build a route for both",
+            "Move each character through the room until both reach their own exit."
+          ]
+        ],
+        "faq": [
+          [
+            "Do I need every diamond?",
+            "Diamonds improve the stage rating. Reaching the two exits is what finishes the room."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "sprunki-phase-10",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Sprunki Phase 10",
+    "category": {
+      "en": "3D platform escape"
+    },
+    "source": "https://1games.io/sprunki-phase-10",
+    "url": "https://html5.gamedistribution.com/ca9c6fd4901141b5bbdb88eec1bee40a/?gd_sdk_referrer_url=https://1games.io/sprunki-phase-10",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/sprunki-phase-10-icon.png",
+      "artwork": "/assets/1games/sprunki-phase-10-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/sprunki-3d-escape/sprunki-phase-10-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/sprunki-3d-escape/sprunki-phase-10.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Cross illuminated platforms, time your jumps, and look for a way through the stage.",
+        "about": [
+          "Use the camera to inspect the route. Moving platforms can change the distance to the next landing.",
+          "Watch for timing cues as the stage changes. Pause before a tricky crossing and make sure you know where you will land."
+        ],
+        "steps": [
+          [
+            "Look around",
+            "Move the mouse to turn the camera and inspect nearby platforms."
+          ],
+          [
+            "Time a jump",
+            "Move with the arrow keys and use Space to jump."
+          ]
+        ],
+        "faq": [
+          [
+            "What if the next platform is moving?",
+            "Watch it move for a moment, then jump toward where it will be when you land."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "that-s-not-my-neighbor",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "That's Not My Neighbor",
+    "category": {
+      "en": "Horror identity inspection"
+    },
+    "source": "https://1games.io/that-s-not-my-neighbor",
+    "url": "https://html5.gamedistribution.com/3f4710f330d24af39b505127cc574138/?gd_sdk_referrer_url=https://1games.io/that-s-not-my-neighbor",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/that-s-not-my-neighbor-icon.png",
+      "artwork": "/assets/1games/that-s-not-my-neighbor-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/that-s-not-my-neighbor/that-s-not-my-neighbor-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/that-s-not-my-neighbor/that-s-not-my-neighbor-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Check visitors against the apartment records and decide who can enter.",
+        "about": [
+          "As the building’s doorman, compare each visitor’s appearance and paperwork with the information you have.",
+          "A convincing visitor can still have a detail that does not match. Take a second look before opening the door."
+        ],
+        "steps": [
+          [
+            "Compare the records",
+            "Check the documents and look for differences in the visitor’s appearance."
+          ],
+          [
+            "Make an entry decision",
+            "Use the desk controls to admit a visitor or flag a suspected impostor."
+          ]
+        ],
+        "faq": [
+          [
+            "When do I see how I did?",
+            "The game reviews your decisions at the end of the day."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "funny-shooter",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Funny Shooter",
+    "category": {
+      "en": "Cartoon arcade shooter"
+    },
+    "source": "https://1games.io/funny-shooter",
+    "url": "https://html5.gamedistribution.com/631448f9aa2847dbae10f0f03890424e/?gd_sdk_referrer_url=https://1games.io/funny-shooter",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/funny-shooter-icon.jpg",
+      "artwork": "/assets/1games/funny-shooter-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/funny-shooter/funny-shooter-3-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/funny-shooter/funny-shooter-3-jpeg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "shooting"
+      ],
+      "tags": [
+        "arcade-shooter"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore colorful arenas and clear waves of cartoon opponents.",
+        "about": [
+          "Each stage brings a new group of opponents. Move around the arena so you can keep track of characters coming from different sides.",
+          "Try different in-game equipment and watch for pickups as the next wave starts."
+        ],
+        "steps": [
+          [
+            "Move through the arena",
+            "Use the movement keys to keep the arena in view."
+          ],
+          [
+            "Aim at a cartoon opponent",
+            "Move the pointer to aim and click to fire."
+          ]
+        ],
+        "faq": [
+          [
+            "What should I look for between waves?",
+            "Check the arena for pickups and see what equipment is available."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "dumb-ways-to-die",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Dumb Ways To Die",
+    "category": {
+      "en": "Fast reaction minigames"
+    },
+    "source": "https://1games.io/dumb-ways-to-die",
+    "url": "https://html5.gamedistribution.com/c88fe584f7c0425facc05167283329cc/?gd_sdk_referrer_url=https://1games.io/dumb-ways-to-die",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/dumb-ways-to-die-icon.jpg",
+      "artwork": "/assets/1games/dumb-ways-to-die-cover.jpg",
+      "artworkWidth": 512,
+      "artworkHeight": 340,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/dumb-ways-to-die/dumb-ways-to-die-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/dumb-ways-to-die/dumb-ways-to-die.jpeg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Read each prompt and help the characters get through a series of quick minigames.",
+        "about": [
+          "Every new minigame gives you a different instruction. Read the action first so you can react before time runs out.",
+          "The challenges arrive in a changing order and get faster as the run continues. One round prepares you for the next time you see that prompt."
+        ],
+        "steps": [
+          [
+            "Read the prompt immediately",
+            "Look for the action the game asks you to perform."
+          ],
+          [
+            "Finish before time runs out",
+            "Use the mouse to complete the instruction as quickly as you can."
+          ]
+        ],
+        "faq": [
+          [
+            "Do the minigames always come in the same order?",
+            "No. The game mixes them up during a run."
+          ]
+        ]
+      }
+    }
   }
 ]

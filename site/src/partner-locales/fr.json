@@ -15656,6 +15656,246 @@
           "Le bouton SPACEBAR fonctionne aussi à la souris ou au toucher."
         ]
       ]
+    },
+    "happy-wheels": {
+      "category": "Parcours d’obstacles avec physique",
+      "summary": "Pilotez un véhicule insolite sur des rampes et plateformes mobiles jusqu’à l’arrivée.",
+      "about": [
+        "Chaque parcours demande de doser la vitesse. Ralentissez avant un atterrissage étroit ou une plateforme mobile.",
+        "Chaque personnage a son véhicule. Observez comment le vôtre s’incline en l’air et réagit sur une pente."
+      ],
+      "steps": [
+        [
+          "Aborder une rampe",
+          "Utilisez les flèches pour accélérer ou freiner en préparant le saut."
+        ],
+        [
+          "Garder l’équilibre",
+          "Ajustez le véhicule en l’air et visez une zone dégagée."
+        ]
+      ],
+      "faq": [
+        [
+          "Que faire après un accident ?",
+          "Recommencez le parcours et approchez l’obstacle plus lentement."
+        ]
+      ]
+    },
+    "dress-to-impress": {
+      "category": "Stylisme de défilé",
+      "summary": "Composez une tenue sur le thème de la manche et présentez-la sur le podium.",
+      "about": [
+        "Choisissez une pièce principale adaptée au thème, puis complétez-la avec des accessoires et du maquillage.",
+        "Quand la tenue est prête, faites défiler votre modèle. La présentation reçoit une note pour la manche."
+      ],
+      "steps": [
+        [
+          "Lire le thème",
+          "Vérifiez le style demandé avant de choisir les vêtements."
+        ],
+        [
+          "Composer la tenue",
+          "Sélectionnez vos vêtements et accessoires, puis participez au défilé."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment améliorer ma note ?",
+          "Choisissez des pièces qui conviennent au thème et forment une tenue cohérente."
+        ]
+      ]
+    },
+    "cookie-clicker": {
+      "category": "Clicker de production de cookies",
+      "summary": "Faites des cookies en cliquant, puis achetez des bâtiments pour augmenter la production par seconde.",
+      "about": [
+        "Le grand cookie vous donne vos premiers biscuits. Ils servent aussi à acheter de nouveaux moyens de production.",
+        "Les curseurs cliquent automatiquement. Les grands-mères et d’autres bâtiments augmentent la cadence. Comparez leurs prix avant d’agrandir votre production."
+      ],
+      "steps": [
+        [
+          "Préparer les premiers cookies",
+          "Cliquez sur le grand cookie jusqu’à pouvoir faire un achat."
+        ],
+        [
+          "Lancer la production automatique",
+          "Choisissez un bâtiment abordable dans la boutique et observez le nouveau rythme."
+        ]
+      ],
+      "faq": [
+        [
+          "Les cookies se font-ils sans cliquer ?",
+          "Oui, les bâtiments et certaines améliorations produisent des cookies pendant la partie."
+        ]
+      ]
+    },
+    "spacebar-clicker-2": {
+      "category": "Améliorations de la barre d’espace",
+      "summary": "Gagnez des points avec la barre d’espace et achetez des améliorations pour faire avancer le compteur.",
+      "about": [
+        "Appuyez sur Espace ou utilisez le bouton à l’écran. La liste indique les améliorations disponibles à mesure que le score augmente.",
+        "Achetez des pressions automatiques pour continuer à gagner des points pendant une pause. Utilisez ensuite ces points pour un nouvel achat."
+      ],
+      "steps": [
+        [
+          "Commencer à marquer",
+          "Appuyez plusieurs fois sur Espace ou touchez le bouton à l’écran."
+        ],
+        [
+          "Comparer les améliorations",
+          "Lisez l’effet des améliorations disponibles et choisissez-en une à votre portée."
+        ]
+      ],
+      "faq": [
+        [
+          "Y a-t-il une limite de temps ?",
+          "Le compteur continue pendant vos achats. Vous pouvez le remettre à zéro."
+        ]
+      ]
+    },
+    "fireboy-and-watergirl-2": {
+      "category": "Énigmes de lumière et de miroirs",
+      "summary": "Guidez les deux personnages dans le Temple de la lumière en réfléchissant des faisceaux vers les capteurs.",
+      "about": [
+        "Les miroirs changent la direction du faisceau. Suivez-le jusqu’au capteur qui commande une porte ou un ascenseur.",
+        "Parfois, un personnage doit rester sur un interrupteur pendant que l’autre avance. Prévoyez le chemin des deux jusqu’à leur sortie."
+      ],
+      "steps": [
+        [
+          "Suivre le faisceau",
+          "Repérez le capteur et alignez les miroirs pour que la lumière l’atteigne."
+        ],
+        [
+          "Avancer à deux",
+          "Empruntez le passage ouvert et amenez chaque personnage devant sa porte."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je jouer avec un ami ?",
+          "Oui, partagez un clavier en utilisant chacun les commandes de votre personnage."
+        ]
+      ]
+    },
+    "fireboy-and-watergirl-4": {
+      "category": "Énigmes de portails de cristal",
+      "summary": "Utilisez des portails pour déplacer personnages et objets dans le Temple de cristal.",
+      "about": [
+        "Un portail mène parfois à une autre partie de la salle. Repérez le cristal associé avant d’y faire passer un personnage ou un objet.",
+        "Combinez les portails avec les interrupteurs et les plateformes. Chaque personnage ramasse les diamants de sa couleur."
+      ],
+      "steps": [
+        [
+          "Vérifier le point d’arrivée",
+          "Trouvez le cristal associé et regardez où il vous enverra."
+        ],
+        [
+          "Préparer un chemin pour les deux",
+          "Faites avancer chaque personnage jusqu’à sa propre sortie."
+        ]
+      ],
+      "faq": [
+        [
+          "Faut-il tout ramasser ?",
+          "Les diamants améliorent la note. La salle se termine quand les deux personnages atteignent leur sortie."
+        ]
+      ]
+    },
+    "sprunki-phase-10": {
+      "category": "Plateforme 3D et évasion",
+      "summary": "Traversez des plateformes lumineuses et prenez le bon élan pour trouver la sortie.",
+      "about": [
+        "Faites tourner la caméra pour examiner le trajet. Une plateforme mobile peut changer la distance jusqu’au prochain appui.",
+        "Repérez le rythme des changements. Avant un passage délicat, faites une pause pour choisir votre point d’arrivée."
+      ],
+      "steps": [
+        [
+          "Regarder autour de vous",
+          "Déplacez la souris pour orienter la caméra et observer les plateformes voisines."
+        ],
+        [
+          "Sauter au bon moment",
+          "Déplacez-vous avec les flèches et appuyez sur Espace pour sauter."
+        ]
+      ],
+      "faq": [
+        [
+          "Que faire si la prochaine plateforme bouge ?",
+          "Observez son mouvement, puis visez l’endroit où elle sera quand vous retomberez."
+        ]
+      ]
+    },
+    "that-s-not-my-neighbor": {
+      "category": "Contrôle d’identité et horreur",
+      "summary": "Comparez les visiteurs aux dossiers de l’immeuble et décidez qui peut entrer.",
+      "about": [
+        "En tant que gardien, confrontez l’apparence et les papiers de chaque visiteur aux informations dont vous disposez.",
+        "Même un visiteur convaincant peut présenter un détail incohérent. Vérifiez une dernière fois avant d’ouvrir la porte."
+      ],
+      "steps": [
+        [
+          "Consulter les dossiers",
+          "Examinez les documents et cherchez les différences dans l’apparence du visiteur."
+        ],
+        [
+          "Autoriser ou signaler",
+          "Utilisez les commandes du bureau pour faire entrer un visiteur ou signaler un imposteur présumé."
+        ]
+      ],
+      "faq": [
+        [
+          "Quand connaît-on le résultat ?",
+          "Le jeu passe en revue vos décisions à la fin de la journée."
+        ]
+      ]
+    },
+    "funny-shooter": {
+      "category": "Tir arcade de style cartoon",
+      "summary": "Explorez des arènes colorées et repoussez des vagues d’adversaires caricaturaux.",
+      "about": [
+        "Chaque niveau fait intervenir un nouveau groupe d’adversaires. Déplacez-vous pour garder en vue ceux qui arrivent de plusieurs côtés.",
+        "Essayez différents équipements du jeu et repérez les objets à ramasser avant la prochaine vague."
+      ],
+      "steps": [
+        [
+          "Se déplacer dans l’arène",
+          "Utilisez les commandes de mouvement pour garder une bonne vue de l’arène."
+        ],
+        [
+          "Viser un adversaire cartoon",
+          "Orientez le pointeur et cliquez pour tirer."
+        ]
+      ],
+      "faq": [
+        [
+          "Que regarder entre deux vagues ?",
+          "Repérez les objets à ramasser et vérifiez quels équipements sont disponibles."
+        ]
+      ]
+    },
+    "dumb-ways-to-die": {
+      "category": "Mini-jeux de réflexes",
+      "summary": "Lisez chaque consigne et aidez les personnages à terminer une suite de défis rapides.",
+      "about": [
+        "Chaque mini-jeu demande une action différente. Identifiez-la dès qu’elle apparaît pour réagir avant la fin du temps.",
+        "L’ordre varie et le rythme s’accélère au fil de la partie. Retenez le geste pour la prochaine fois où la consigne revient."
+      ],
+      "steps": [
+        [
+          "Lire la consigne tout de suite",
+          "Repérez l’action demandée à l’écran."
+        ],
+        [
+          "Agir avant la fin du temps",
+          "Utilisez la souris pour exécuter la consigne aussi vite que possible."
+        ]
+      ],
+      "faq": [
+        [
+          "L’ordre des mini-jeux est-il toujours le même ?",
+          "Non, les défis peuvent se présenter dans un ordre différent."
+        ]
+      ]
     }
   }
 }
