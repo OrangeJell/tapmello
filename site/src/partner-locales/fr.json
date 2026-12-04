@@ -15896,6 +15896,246 @@
           "Non, les défis peuvent se présenter dans un ordre différent."
         ]
       ]
+    },
+    "traffic-jam-3d": {
+      "category": "Conduite 3D dans le trafic",
+      "summary": "Circulez entre les files, ajustez votre vitesse et relevez les défis d’autoroute.",
+      "about": [
+        "Regardez au-delà de la voiture devant vous pour repérer les ouvertures. Gardez assez de distance pour ralentir.",
+        "Certains défis sont chronométrés. Accélérez quand la route se libère et ralentissez avant une zone chargée."
+      ],
+      "steps": [
+        [
+          "Régler la vitesse",
+          "Utilisez Haut ou W pour accélérer, Bas ou S pour ralentir."
+        ],
+        [
+          "Changer de file",
+          "Utilisez Gauche ou Droite, ou A et D, quand une file se libère."
+        ]
+      ],
+      "faq": [
+        [
+          "Que faire sur un parcours chronométré ?",
+          "Repérez les portions dégagées pour accélérer et ralentissez avant de rattraper les voitures."
+        ]
+      ]
+    },
+    "perfect-tidy": {
+      "category": "Défis de rangement domestique",
+      "summary": "Remettez les objets en place et accomplissez les tâches de rangement de chaque pièce.",
+      "about": [
+        "Repérez d’abord les objets qui vont ensemble. L’usage de la pièce donne des indices sur leur place.",
+        "Certains niveaux sont chronométrés. Lisez l’objectif puis commencez par les placements évidents."
+      ],
+      "steps": [
+        [
+          "Observer la pièce",
+          "Repérez les objets à déplacer ou à regrouper."
+        ],
+        [
+          "Remettre de l’ordre",
+          "Glissez chaque objet à sa place ou dans le bon groupe."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi le niveau n’est-il pas terminé ?",
+          "Cherchez un petit objet oublié ou une tâche encore inachevée."
+        ]
+      ]
+    },
+    "slice-master-3d": {
+      "category": "Découpe arcade au bon moment",
+      "summary": "Faites bondir la lame le long du parcours, coupez les cibles et évitez les obstacles.",
+      "about": [
+        "Un clic fait sauter la lame. Utilisez sa trajectoire pour toucher les aliments et autres cibles au-dessus ou en dessous.",
+        "Les obstacles interrompent les rangées de cibles. Un saut anticipé peut vous aider à préparer la coupe suivante."
+      ],
+      "steps": [
+        [
+          "Choisir le moment du saut",
+          "Cliquez ou touchez juste avant une cible ou un vide."
+        ],
+        [
+          "Viser le bonus final",
+          "Regardez les marqueurs de bonus avant le dernier saut."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment marquer des points ?",
+          "Coupez les objets du parcours et essayez de toucher un bon bonus à l’arrivée."
+        ]
+      ]
+    },
+    "vex-x3m-2": {
+      "category": "Course de moto à obstacles",
+      "summary": "Franchissez des rampes et des obstacles mobiles à moto jusqu’à l’arrivée.",
+      "about": [
+        "La vitesse aide sur la rampe. Ajustez l’angle de la moto avant que les roues touchent le sol.",
+        "Le temps détermine les étoiles. Apprenez le parcours à un rythme régulier avant de chercher à aller plus vite."
+      ],
+      "steps": [
+        [
+          "Aborder la rampe",
+          "Accélérez quand la zone d’atterrissage est dégagée."
+        ],
+        [
+          "Stabiliser la moto",
+          "Penchez-la en avant ou en arrière pour suivre la pente à l’atterrissage."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment gagner plus d’étoiles ?",
+          "Terminez le parcours en moins de temps."
+        ]
+      ]
+    },
+    "ovo": {
+      "category": "Plateforme de parkour précis",
+      "summary": "Sautez, glissez et réalisez des mouvements aériens pour atteindre le drapeau.",
+      "about": [
+        "Certains passages sont trop bas pour courir debout. Glissez dessous pour continuer.",
+        "En l’air, la flèche bas permet de redescendre vite. Apprenez à combiner les mouvements avant d’accélérer."
+      ],
+      "steps": [
+        [
+          "Franchir un vide",
+          "Déplacez-vous avec les flèches latérales et sautez avec la flèche haut."
+        ],
+        [
+          "Glisser sous un obstacle bas",
+          "Appuyez sur la flèche bas pendant la course."
+        ]
+      ],
+      "faq": [
+        [
+          "Où se termine le niveau ?",
+          "Atteignez le drapeau pour terminer le parcours."
+        ]
+      ]
+    },
+    "parkour-block": {
+      "category": "Parkour de blocs à la première personne",
+      "summary": "Sautez de bloc en bloc jusqu’au portail violet à la fin du niveau.",
+      "about": [
+        "Regardez le bord avant un long saut. Corrigez votre direction pour atterrir loin de la lave ou du vide.",
+        "Avancez posément sur les plateformes étroites. Après un saut, arrêtez-vous si vous devez réaligner le suivant."
+      ],
+      "steps": [
+        [
+          "Aligner le point d’arrivée",
+          "Tournez la vue à la souris pour faire face au prochain bloc."
+        ],
+        [
+          "Franchir le vide",
+          "Avancez vers le bord et appuyez sur Espace au moment de sauter."
+        ]
+      ],
+      "faq": [
+        [
+          "Où se trouve la sortie ?",
+          "Trouvez le portail violet et atteignez-le sans tomber."
+        ]
+      ]
+    },
+    "freecell": {
+      "category": "Solitaire FreeCell à cartes visibles",
+      "summary": "Déplacez les cartes, utilisez les cases libres et rangez chaque couleur de l’as au roi.",
+      "about": [
+        "Toutes les cartes sont visibles dès le départ. Vous pouvez préparer plusieurs coups.",
+        "Une case libre accueille temporairement une carte. Gardez-en quelques-unes pour les déplacements suivants."
+      ],
+      "steps": [
+        [
+          "Dégager une petite carte",
+          "Empilez les cartes en ordre décroissant en alternant rouge et noir."
+        ],
+        [
+          "Construire les fondations",
+          "Commencez chaque couleur avec son as puis ajoutez les cartes dans l’ordre."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi garder une case libre ?",
+          "Elle vous donne de la marge quand les colonnes s’encombrent."
+        ]
+      ]
+    },
+    "four-colors": {
+      "category": "Jeu de défausse par couleur",
+      "summary": "Jouez une carte de la même couleur ou de la même valeur et videz votre main en premier.",
+      "about": [
+        "Les cartes d’action peuvent passer un tour, inverser l’ordre ou faire piocher un joueur.",
+        "Regardez la carte du dessus à votre tour. Piochez si vous n’avez aucun coup valide."
+      ],
+      "steps": [
+        [
+          "Trouver une correspondance",
+          "Cliquez sur une carte de même couleur ou valeur que celle du dessus."
+        ],
+        [
+          "Utiliser une carte d’action",
+          "Jouez-la si la défausse le permet et que son effet vous convient."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment gagner la manche ?",
+          "Défaussez-vous de toutes vos cartes avant vos adversaires."
+        ]
+      ]
+    },
+    "spades": {
+      "category": "Jeu de plis en équipe",
+      "summary": "Annoncez le nombre de plis que votre équipe peut remporter, puis jouez avec votre partenaire pour tenir l’annonce.",
+      "about": [
+        "Fournissez la couleur demandée si vous en avez. Le pique est l’atout.",
+        "Repérez les cartes fortes déjà jouées. Les plis de votre partenaire comptent dans le total de l’équipe."
+      ],
+      "steps": [
+        [
+          "Faire une annonce",
+          "Examinez votre main et estimez combien de plis vous pouvez prendre."
+        ],
+        [
+          "Jouer un pli",
+          "Choisissez une carte autorisée et suivez l’avancement de votre équipe par rapport à son annonce."
+        ]
+      ],
+      "faq": [
+        [
+          "Quelle carte remporte le pli ?",
+          "Le plus fort atout gagne s’il y en a. Sinon, c’est la plus forte carte de la couleur demandée."
+        ]
+      ]
+    },
+    "cursed-treasure": {
+      "category": "Stratégie de défense des gemmes",
+      "summary": "Construisez et améliorez des tours pour empêcher les pillards de prendre vos gemmes.",
+      "about": [
+        "Chaque type de tour a ses terrains. Regardez quelles tours peuvent se placer près des chemins.",
+        "Couvrez les trajets empruntés. Améliorez les tours dont la portée couvre longtemps le chemin."
+      ],
+      "steps": [
+        [
+          "Lire la carte",
+          "Suivez les chemins des entrées aux gemmes et repérez les cases constructibles."
+        ],
+        [
+          "Renforcer un passage fréquenté",
+          "Construisez ou améliorez une tour près d’un passage emprunté par plusieurs vagues."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment terminer un niveau ?",
+          "Repoussez les vagues en conservant au moins une gemme intacte."
+        ]
+      ]
     }
   }
 }

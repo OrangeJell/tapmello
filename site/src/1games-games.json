@@ -28916,5 +28916,671 @@
         ]
       }
     }
+  },
+  {
+    "id": "traffic-jam-3d",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Traffic Jam 3D",
+    "category": {
+      "en": "3D highway traffic driving"
+    },
+    "source": "https://1games.io/traffic-jam-3d",
+    "url": "https://html5.gamedistribution.com/337302b23b5943d8bcfc501d81d50cdb/?gd_sdk_referrer_url=https://1games.io/traffic-jam-3d",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/traffic-jam-3d-icon.png",
+      "artwork": "/assets/1games/traffic-jam-3d-cover.webp",
+      "artworkWidth": 744,
+      "artworkHeight": 558,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/traffic-jam-3d/traffic-jam-3d-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/traffic-jam-3d/traffic-jam-3d.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "arcade-car",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive through busy lanes, adjust your speed, and complete highway challenges.",
+        "about": [
+          "Look past the vehicle ahead to spot gaps. Leave room to slow down if the lane fills up.",
+          "Some challenges give you a time limit. Use open sections to build speed and slow down before crowded areas."
+        ],
+        "steps": [
+          [
+            "Control your speed",
+            "Use Up or W to accelerate and Down or S to slow."
+          ],
+          [
+            "Change lanes",
+            "Use Left or Right, or A and D, when the next lane has room."
+          ]
+        ],
+        "faq": [
+          [
+            "What helps on a timed run?",
+            "Look ahead so you can accelerate on clear stretches and brake before traffic closes in."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "perfect-tidy",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Perfect Tidy",
+    "category": {
+      "en": "Household organizing challenges"
+    },
+    "source": "https://1games.io/perfect-tidy",
+    "url": "https://html5.gamedistribution.com/c9d8c01e381549ccb12942b0e9e96c18/?gd_sdk_referrer_url=https://1games.io/perfect-tidy",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/perfect-tidy-icon.png",
+      "artwork": "/assets/1games/perfect-tidy-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/perfect-tidy/perfect-tidy-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/perfect-tidy/perfect-tidy-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "sorting-games",
+        "relaxing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Arrange misplaced items and complete the cleanup tasks in each room.",
+        "about": [
+          "Look at what belongs together before moving things. The purpose of a room can hint at where an object goes.",
+          "Some stages are timed, so check the objective early and tackle the most obvious placements first."
+        ],
+        "steps": [
+          [
+            "Check the room",
+            "Identify the items that need to be moved or grouped."
+          ],
+          [
+            "Put things in order",
+            "Drag each item to the spot or group where it belongs."
+          ]
+        ],
+        "faq": [
+          [
+            "Why hasn't the level ended?",
+            "Look for a small item that still needs to be moved or a task you have yet to finish."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "slice-master-3d",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Slice Master 3D",
+    "category": {
+      "en": "Timing-based slicing arcade"
+    },
+    "source": "https://1games.io/slice-master-3d",
+    "url": "https://1games.io/game/slice-master-3d/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/slice-master-3d-icon.png",
+      "artwork": "/assets/1games/slice-master-3d-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/slice-master-3d/banner_1280x7201-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/slice-master-3d/banner_1280x7201-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "timing-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Flip a blade along a track, slice targets, and stay clear of obstacles.",
+        "about": [
+          "A click makes the blade hop. Use the arc to reach food and other targets above or below it.",
+          "Obstacles break up the rows of targets. Sometimes an early hop gives you room to line up the next slice."
+        ],
+        "steps": [
+          [
+            "Time the flip",
+            "Click or tap just before a target or gap."
+          ],
+          [
+            "Aim for the finish bonus",
+            "Look at the bonus markers before the final jump."
+          ]
+        ],
+        "faq": [
+          [
+            "What earns points?",
+            "Slice the objects on the track and try to land on a good bonus marker at the end."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "vex-x3m-2",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Vex X3M 2",
+    "category": {
+      "en": "Physics bike obstacle racing"
+    },
+    "source": "https://1games.io/vex-x3m-2",
+    "url": "https://html5.gamedistribution.com/faf4cfc80f8049f78e1ade958e5332a4/?gd_sdk_referrer_url=https://1games.io/vex-x3m-2",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/vex-x3m-2-icon.jpg",
+      "artwork": "/assets/1games/vex-x3m-2-cover.jpg",
+      "artworkWidth": 1280,
+      "artworkHeight": 720,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/vex-x3m-2/vex-x3m-2-3-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/vex-x3m-2/vex-x3m-2-3.jpg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "bike-racing-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Ride a motorbike across tricky ramps and moving hazards to reach the finish.",
+        "about": [
+          "Speed helps on ramps, but the bike’s angle matters when landing. Adjust your tilt before the wheels touch down.",
+          "Course times affect your star rating. Learn each obstacle on a steady run before trying for a quicker time."
+        ],
+        "steps": [
+          [
+            "Approach the ramp",
+            "Accelerate when the landing area is clear."
+          ],
+          [
+            "Steady the bike",
+            "Tilt forward or backward in the air to match the landing slope."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I get more stars?",
+            "Complete the course in less time."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "ovo",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "OvO",
+    "category": {
+      "en": "Precision parkour platformer"
+    },
+    "source": "https://1games.io/ovo",
+    "url": "https://html5.gamedistribution.com/1377b99c10284c229423118a941af3b1/?gd_sdk_referrer_url=https://1games.io/ovo",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/ovo-icon.png",
+      "artwork": "/assets/1games/ovo-cover.png",
+      "artworkWidth": 806,
+      "artworkHeight": 396,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/ovo/ovo-game-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/ovo/ovo-game.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Jump, slide, and use aerial moves to reach the flag at the end of each course.",
+        "about": [
+          "Some passages are too low for a normal run. Slide underneath to keep moving.",
+          "Press down in the air to descend quickly. Learn how the moves combine before trying a faster run."
+        ],
+        "steps": [
+          [
+            "Cross a gap",
+            "Use the side arrows to move and the up arrow to jump."
+          ],
+          [
+            "Slide under a low obstacle",
+            "Press the down arrow while running."
+          ]
+        ],
+        "faq": [
+          [
+            "What marks the end of a level?",
+            "Reach the flag to finish the course."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "parkour-block",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Parkour Block 3",
+    "category": {
+      "en": "First-person block parkour"
+    },
+    "source": "https://1games.io/parkour-block",
+    "url": "https://html5.gamedistribution.com/32f2398303004cffa1983f574a9afeb8/?gd_sdk_referrer_url=https://1games.io/parkour-block",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/parkour-block-icon.jpg",
+      "artwork": "/assets/1games/parkour-block-cover.jpg",
+      "artworkWidth": 1280,
+      "artworkHeight": 720,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/parkour-block/parkour-block-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/parkour-block/parkour-block.jpg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Jump between block platforms and reach the purple portal at the end of a stage.",
+        "about": [
+          "Look down to check the edge before a long jump. A small adjustment can move your landing away from lava or a drop.",
+          "Narrow platforms reward a steady pace. Stop after landing if you need to line up the next jump."
+        ],
+        "steps": [
+          [
+            "Line up the landing",
+            "Use the mouse to turn the view and look directly at the next block."
+          ],
+          [
+            "Jump across the gap",
+            "Move toward the edge and press Space when ready to take off."
+          ]
+        ],
+        "faq": [
+          [
+            "Where is the level exit?",
+            "Find the purple portal and reach it without falling."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "freecell",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "FreeCell",
+    "category": {
+      "en": "Open-tableau FreeCell solitaire"
+    },
+    "source": "https://1games.io/freecell",
+    "url": "https://html5.gamedistribution.com/0e4a0810f7da40a79b01b4f040e7383b/?gd_sdk_referrer_url=https://1games.io/freecell",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/freecell-icon.png",
+      "artwork": "/assets/1games/freecell-cover.webp",
+      "artworkWidth": 886,
+      "artworkHeight": 448,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/freecell/freecell-game-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/freecell/freecell-game.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "solitaire"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Move visible cards between columns, use temporary cells, and build each suit from ace to king.",
+        "about": [
+          "The cards start face up so you can plan several moves ahead.",
+          "Free cells can hold individual cards while you uncover a card you need. Keep some cells open for later moves."
+        ],
+        "steps": [
+          [
+            "Uncover a low card",
+            "Build down in alternating colors to expose the card you need."
+          ],
+          [
+            "Build the foundations",
+            "Start each suit with its ace and add the next ranks in order."
+          ]
+        ],
+        "faq": [
+          [
+            "Why leave a free cell empty?",
+            "It gives you room to move cards when the columns get crowded."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "four-colors",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Four Colors",
+    "category": {
+      "en": "Color-matching discard cards"
+    },
+    "source": "https://1games.io/four-colors",
+    "url": "https://html5.gamedistribution.com/f2520bae00624e93a4f4614732fa259e/?gd_sdk_referrer_url=https://1games.io/four-colors",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/four-colors-icon.jpg",
+      "artwork": "/assets/1games/four-colors-cover.jpg",
+      "artworkWidth": 512,
+      "artworkHeight": 340,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/four-colors/four-colors-multiplayer-2-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/four-colors/four-colors-multiplayer-2.jpeg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "cards"
+      ],
+      "tags": [
+        "color-matching-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Match the top card by color or value and try to empty your hand first.",
+        "about": [
+          "Action cards can skip a turn, reverse the order, or make someone draw cards.",
+          "Keep track of the top card when your turn comes. If you cannot play a valid card, draw from the deck."
+        ],
+        "steps": [
+          [
+            "Choose a match",
+            "Click a card with the same color or value as the discard pile’s top card."
+          ],
+          [
+            "Use an action card",
+            "Play it when the current discard allows it and the effect suits your turn."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I win the round?",
+            "Play all the cards in your hand before your opponents do."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "spades",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Spades",
+    "category": {
+      "en": "Partnership trick-taking cards"
+    },
+    "source": "https://1games.io/spades",
+    "url": "https://html5.gamedistribution.com/fc6b4e70a4ab447cb9a0769565ea36d7/?gd_sdk_referrer_url=https://1games.io/spades",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/spades-icon.jpg",
+      "artwork": "/assets/1games/spades-cover.jpg",
+      "artworkWidth": 512,
+      "artworkHeight": 340,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/spades/spades-2-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/spades/spades-2.jpeg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "cards"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Bid on how many tricks your team will win, then work with your partner to meet the bid.",
+        "about": [
+          "Follow the suit that was led when you have a card of that suit. Spades are trump.",
+          "Watch which high cards have already appeared. Your partner’s tricks count toward the team bid."
+        ],
+        "steps": [
+          [
+            "Make a bid",
+            "Look at your hand and estimate how many tricks you can take."
+          ],
+          [
+            "Play the trick",
+            "Choose a card legally and keep track of whether your team is ahead of its bid."
+          ]
+        ],
+        "faq": [
+          [
+            "What wins a trick?",
+            "The highest trump wins if one is played. Otherwise the highest card of the led suit wins."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "cursed-treasure",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Cursed Treasure",
+    "category": {
+      "en": "Gem defense strategy"
+    },
+    "source": "https://1games.io/cursed-treasure",
+    "url": "https://html5.gamedistribution.com/22891cab98224f80a4405f7f0e53c8c1/?gd_sdk_referrer_url=https://1games.io/cursed-treasure",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/cursed-treasure-icon.jpg",
+      "artwork": "/assets/1games/cursed-treasure-cover.jpg",
+      "artworkWidth": 1280,
+      "artworkHeight": 720,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/cursed-treasure/cursed-treasure-3-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/cursed-treasure/cursed-treasure-3.jpeg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "tower-defense"
+      ],
+      "tags": [
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Place and upgrade towers to keep raiders away from your gems.",
+        "about": [
+          "Tower types require different terrain. Check which towers fit the land near each path.",
+          "Spread coverage across the routes your enemies use. Upgrade towers where waves spend the most time in range."
+        ],
+        "steps": [
+          [
+            "Read the map",
+            "Find paths from the entrances to the gems and look for suitable build tiles."
+          ],
+          [
+            "Strengthen a busy route",
+            "Place or upgrade a tower close to a path with repeated traffic."
+          ]
+        ],
+        "faq": [
+          [
+            "What counts as clearing a level?",
+            "Finish the waves with at least one gem intact."
+          ]
+        ]
+      }
+    }
   }
 ]
