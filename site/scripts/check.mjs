@@ -283,14 +283,15 @@ function checkDetailLayout(html, page, hasMedia = true) {
   assert.match(html, /class="detail-block detail-faq"[\s\S]*?<details><summary>/, 'Game has FAQs: ' + page);
 }
 
+const tileIds = html => [...html.matchAll(/class="collection-game" id="([^"]+)"/g)].map(match => match[1]);
+const batchTileIds = html => [...html.matchAll(/<template data-game-batch(?:="")?>([\s\S]*?)<\/template>/g)].map(match => tileIds(match[1]));
+const initialTileIds = html => tileIds(html.split(/<template data-game-batch(?:="")?>/)[0]);
+
 for (const lang of ['en']) {
   const prefix = '';
   const { games, byGenre, byTag } = catalogueFor(lang);
   const readPage = route => readFile(path.join(dist, route, 'index.html'), 'utf8');
-  const tileIds = html => [...html.matchAll(/class="collection-game" id="([^"]+)"/g)].map(match => match[1]);
   const tagIndex = await readPage(tagsPath(lang));
-  const batchTileIds = html => [...html.matchAll(/<template data-game-batch>([\s\S]*?)<\/template>/g)].map(match => tileIds(match[1]));
-  const initialTileIds = html => tileIds(html.split('<template data-game-batch>')[0]);
   const allGames = await readPage(gamesPath(lang));
   assert.deepEqual(initialTileIds(allGames), games.slice(0, 36).map(game => game.id));
   assert.deepEqual(batchTileIds(allGames).flat(), games.slice(36).map(game => game.id));
@@ -304,10 +305,6 @@ for (const lang of ['en']) {
   }
   const home = await readFile(path.join(dist, prefix, 'index.html'), 'utf8');
   assert.doesNotMatch(home, /discovery-hero|discovery-filters|home-questions/, 'Homepage only shows the game grid');
-  assert.deepEqual(initialTileIds(home), games.slice(0, 36).map(game => game.id));
-  const homeBatches = batchTileIds(home);
-  assert.ok(homeBatches.length <= 2 && homeBatches.every(batch => batch.length <= 18), 'Homepage has at most two game batches');
-  assert.deepEqual(homeBatches.flat(), games.slice(36, 72).map(game => game.id));
   assert.match(home, /href="\/games\/" data-all-games-link/, 'Homepage links to the full game catalogue');
   for (const game of partnerGames) {
     const gamePath = partnerGamePath(lang, game);
@@ -338,6 +335,14 @@ for (const code of languageCodes) {
   assert.doesNotMatch(home, /<iframe\b/, `Homepage does not start embedded games: ${code}`);
   assert.match(home, /class="home-catalogue-note">[^<]+<\/p>/, `Catalogue help: ${code}`);
   const catalogue = catalogueFor(code === 'hi' ? 'hi' : 'en', code !== 'en');
+  const expectedHome = [
+    'clock-out', 'glass-twist', 'mahjong',
+    ...catalogue.games.filter(game => game.provider === '1games').map(game => game.id),
+  ];
+  assert.deepEqual(initialTileIds(home), expectedHome.slice(0, 36), `Homepage prioritizes original and 1Games titles: ${code}`);
+  const homeBatches = batchTileIds(home);
+  assert.ok(homeBatches.length <= 2 && homeBatches.every(batch => batch.length <= 18), `Homepage has at most two game batches: ${code}`);
+  assert.deepEqual(homeBatches.flat(), expectedHome.slice(36, 72), `Homepage batches prioritize 1Games titles: ${code}`);
   for (const route of [gamesPath('en'), ...[...catalogue.byGenre.keys()].map(id => genrePath('en', id))]) {
     const listing = await readFile(path.join(dist, prefix, route, 'index.html'), 'utf8');
     assert.match(listing, /class="browse-intro">[^<]+<\/p>/, `Category introduction: ${code}/${route}`);

@@ -16136,6 +16136,726 @@
           "Repoussez les vagues en conservant au moins une gemme intacte."
         ]
       ]
+    },
+    "google-feud": {
+      "category": "Quiz de saisie automatique",
+      "summary": "Devinez la fin d’une recherche pour dévoiler les réponses du tableau.",
+      "about": [
+        "Choisissez une catégorie pour obtenir le début d’une recherche. Le tableau cache plusieurs fins possibles.",
+        "Une bonne réponse révèle sa place. La manche se termine après trois erreurs."
+      ],
+      "steps": [
+        [
+          "Choisir un thème",
+          "Sélectionnez une catégorie et lisez le début affiché."
+        ],
+        [
+          "Compléter la recherche",
+          "Saisissez une fin et validez pour vérifier la réponse."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je changer de catégorie ?",
+          "Oui, choisissez-en une autre à la fin de la manche."
+        ]
+      ]
+    },
+    "slope-emoji": {
+      "category": "Bille en descente sur piste emoji",
+      "summary": "Dirigez la bille sur des pistes à émojis en évitant les bords et les obstacles.",
+      "about": [
+        "La bille descend toute seule. Observez les virages et les vides devant vous.",
+        "Corrigez peu à peu votre trajectoire quand la vitesse monte. Recentrez-vous avant un passage étroit."
+      ],
+      "steps": [
+        [
+          "Guider la bille",
+          "Déplacez-vous à gauche ou à droite pour viser le prochain tronçon."
+        ],
+        [
+          "Contourner un obstacle",
+          "Évitez-le tôt puis revenez vers un passage dégagé."
+        ]
+      ],
+      "faq": [
+        [
+          "Quel est le but ?",
+          "Restez sur la piste et allez le plus loin possible."
+        ]
+      ]
+    },
+    "fast-food-simulator": {
+      "category": "Gestion d’une cuisine de restauration rapide",
+      "summary": "Prenez les commandes, préparez les repas et servez les clients d’un restaurant animé.",
+      "about": [
+        "Lisez chaque commande avant de cuisiner. Faites attention aux ingrédients et au temps de cuisson.",
+        "Dépensez vos recettes pour améliorer le restaurant à mesure que le rythme s’intensifie."
+      ],
+      "steps": [
+        [
+          "Prendre une commande",
+          "Approchez un client et vérifiez ce qu’il demande."
+        ],
+        [
+          "Préparer et servir",
+          "Utilisez E pour interagir avec le matériel, puis livrez la commande."
+        ]
+      ],
+      "faq": [
+        [
+          "Que peut-on améliorer ?",
+          "Réinvestissez vos gains dans le restaurant, par exemple dans le matériel."
+        ]
+      ]
+    },
+    "vex-x3m": {
+      "category": "Moto à plateformes et points de reprise",
+      "summary": "Franchissez rampes et pièges en moto et utilisez les points de reprise pour terminer chaque piste.",
+      "about": [
+        "Équilibrez la moto quand le terrain change. L’angle des roues influe sur l’atterrissage.",
+        "Les points de reprise permettent de repartir après une chute. Une fois la piste connue, essayez d’améliorer votre temps."
+      ],
+      "steps": [
+        [
+          "Doser la vitesse",
+          "Accélérez sur une rampe dégagée et levez le pied devant un obstacle étroit."
+        ],
+        [
+          "Ajuster l’inclinaison",
+          "Penchez la moto en avant ou en arrière pour préparer l’atterrissage."
+        ]
+      ],
+      "faq": [
+        [
+          "Où repart-on après une chute ?",
+          "Au dernier point de reprise atteint."
+        ]
+      ]
+    },
+    "space-road": {
+      "category": "Vol automatique dans un canyon spatial",
+      "summary": "Pilotez un vaisseau entre des parois mobiles et récupérez des fragments dans des canyons étroits.",
+      "about": [
+        "Le vaisseau avance seul. Regardez loin devant pour pouvoir réagir aux obstacles mobiles.",
+        "Les fragments lumineux servent à débloquer des vaisseaux et des effets visuels. Ramassez-les si le passage est libre."
+      ],
+      "steps": [
+        [
+          "Diriger le vaisseau",
+          "Maintenez et glissez vers la gauche ou la droite pour changer de direction."
+        ],
+        [
+          "Repérer la prochaine ouverture",
+          "Alignez-vous avant que les parois se déplacent sur votre trajectoire."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on ralentir ?",
+          "Le vaisseau avance tout seul. Corrigez tôt et par petits mouvements dans les passages étroits."
+        ]
+      ]
+    },
+    "drunken-boxing": {
+      "category": "Boxe chancelante à deux",
+      "summary": "Choisissez le bon moment pour agir pendant que les boxeurs vacillent sur le ring.",
+      "about": [
+        "Les boxeurs oscillent. Une même commande peut donc avoir un résultat différent selon leur équilibre.",
+        "Jouez contre l’ordinateur ou partagez la partie avec un ami."
+      ],
+      "steps": [
+        [
+          "Choisir un match",
+          "Sélectionnez le mode solo ou le duel local."
+        ],
+        [
+          "Observer les mouvements",
+          "Attendez que les personnages soient à portée avant d’attaquer."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on jouer seul ?",
+          "Oui, sélectionnez le mode contre l’ordinateur."
+        ]
+      ]
+    },
+    "bouncemasters": {
+      "category": "Lancement et rebonds de pingouin",
+      "summary": "Choisissez le moment du lancer puis faites rebondir le pingouin sur la neige pour aller plus loin.",
+      "about": [
+        "Suivez la chute du pingouin pour choisir le moment de le lancer.",
+        "Un bon rebond prolonge le trajet. Ramassez des récompenses pour améliorer les essais suivants."
+      ],
+      "steps": [
+        [
+          "Lancer le pingouin",
+          "Touchez l’écran quand le pingouin qui descend est à portée."
+        ],
+        [
+          "Enchaîner les rebonds",
+          "Repérez au sol ce qui peut faire rebondir le pingouin."
+        ]
+      ],
+      "faq": [
+        [
+          "Que peut-on améliorer ?",
+          "Dépensez les gains en équipement ou en capacités pour aller plus loin."
+        ]
+      ]
+    },
+    "block-breaker": {
+      "category": "Casse-briques à raquette et balle",
+      "summary": "Gardez la balle en jeu avec la raquette et détruisez les blocs colorés.",
+      "about": [
+        "Placez la raquette sous la balle pour la renvoyer. Le point de contact modifie l’angle du rebond.",
+        "Repérez les bonus qui peuvent changer la raquette ou ajouter des balles."
+      ],
+      "steps": [
+        [
+          "Rattraper la balle",
+          "Glissez la raquette jusqu’au point de chute."
+        ],
+        [
+          "Diriger le rebond",
+          "Recevez la balle sur différentes parties de la raquette pour varier sa trajectoire."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment terminer le niveau ?",
+          "Détruisez les blocs cassables en gardant une balle en jeu."
+        ]
+      ]
+    },
+    "x-trench-run": {
+      "category": "Vol arcade en tranchée spatiale",
+      "summary": "Pilotez un vaisseau sur un parcours étroit et évitez les barrières.",
+      "about": [
+        "Le parcours défile vite. Repérez les ouvertures avant que les obstacles remplissent l’écran.",
+        "Traitez les cibles du niveau quand le passage est libre et gardez le vaisseau loin des parois."
+      ],
+      "steps": [
+        [
+          "Piloter dans la tranchée",
+          "Utilisez les flèches ou WASD pour déplacer le vaisseau."
+        ],
+        [
+          "Atteindre une cible du jeu",
+          "Appuyez sur Espace ou cliquez lorsque la cible est alignée."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu’est-ce qui met fin à la partie ?",
+          "Heurter un obstacle peut interrompre votre vol."
+        ]
+      ]
+    },
+    "fireboy-and-watergirl-3": {
+      "category": "Énigmes coopératives du Temple de glace",
+      "summary": "Entraidez-vous sur des sols glissants pour faire sortir les deux personnages du Temple de glace.",
+      "about": [
+        "La glace change les déplacements de chacun. Testez votre approche avant un saut étroit.",
+        "Utilisez interrupteurs et plateformes pour ouvrir un passage aux deux personnages. Évitez les bassins qu’ils ne peuvent pas traverser."
+      ],
+      "steps": [
+        [
+          "Traverser une zone glacée",
+          "Prévoyez de la marge pour glisser, puis alignez le prochain saut."
+        ],
+        [
+          "Atteindre les deux sorties",
+          "Amenez Fireboy et Watergirl aux portes de leurs couleurs."
+        ]
+      ],
+      "faq": [
+        [
+          "Un personnage peut-il finir seul ?",
+          "Les deux doivent rejoindre leur propre sortie pour terminer la salle."
+        ]
+      ]
+    },
+    "fireboy-and-watergirl-5": {
+      "category": "Coopération dans les temples élémentaires",
+      "summary": "Résolvez des énigmes à deux dans des temples aux dangers variés.",
+      "about": [
+        "Chaque temple propose des obstacles et des mécanismes différents. Examinez la salle avant de bouger.",
+        "Souvent, l’un doit maintenir un interrupteur pendant que l’autre avance. Prévoyez comment atteindre les sorties."
+      ],
+      "steps": [
+        [
+          "Observer le terrain",
+          "Faites passer chaque personnage par les bassins qu’il peut traverser."
+        ],
+        [
+          "Actionner les interrupteurs",
+          "Maintenez-en un avec un personnage pendant que l’autre passe."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on jouer seul ?",
+          "Oui, une personne peut contrôler les deux avec le même clavier."
+        ]
+      ]
+    },
+    "fireboy-and-watergirl-6": {
+      "category": "Énigmes du temple avec des fées",
+      "summary": "Guidez les fées vers les interrupteurs pendant que les deux héros explorent le temple.",
+      "about": [
+        "Les fées peuvent accéder à des commandes difficiles à atteindre à pied.",
+        "Placez d’abord les héros, puis demandez à une fée d’ouvrir le passage."
+      ],
+      "steps": [
+        [
+          "Trouver une fée",
+          "Cherchez-en une près de l’interrupteur ou de l’ascenseur."
+        ],
+        [
+          "Guider la fée",
+          "Dirigez-la avec le pointeur vers la commande, puis faites passer les personnages."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment terminer une salle ?",
+          "Amenez les deux personnages à leurs portes respectives."
+        ]
+      ]
+    },
+    "spacebar-clicker-3": {
+      "category": "Clicker à superpouvoirs",
+      "summary": "Appuyez sur Espace pour gagner des points et acheter des pouvoirs de super-héros.",
+      "about": [
+        "Le bouton à l’écran rapporte aussi des points. Économisez pour le premier pouvoir abordable.",
+        "Certains pouvoirs produisent des points seuls. Comparez leur effet à leur prix quand les coûts augmentent."
+      ],
+      "steps": [
+        [
+          "Accumuler des points",
+          "Appuyez plusieurs fois sur Espace ou cliquez sur le bouton."
+        ],
+        [
+          "Acheter un pouvoir",
+          "Choisissez une amélioration abordable et observez le rythme des gains."
+        ]
+      ],
+      "faq": [
+        [
+          "Le score peut-il monter seul ?",
+          "Oui, certaines améliorations produisent des points automatiquement."
+        ]
+      ]
+    },
+    "love-tester": {
+      "category": "Compatibilité ludique des prénoms",
+      "summary": "Saisissez deux prénoms pour obtenir un score de compatibilité amusant.",
+      "about": [
+        "Le jeu affiche un pourcentage pour la paire. Essayez d’autres noms pour voir un nouveau résultat.",
+        "Prenez le score comme un divertissement. Le jeu se base sur les prénoms saisis."
+      ],
+      "steps": [
+        [
+          "Remplir les deux champs",
+          "Saisissez un prénom ou un surnom dans chaque case."
+        ],
+        [
+          "Lancer le test",
+          "Utilisez le bouton pour afficher le pourcentage."
+        ]
+      ],
+      "faq": [
+        [
+          "Est-ce une vraie prédiction ?",
+          "C’est un résultat ludique destiné à vous amuser."
+        ]
+      ]
+    },
+    "greenlight-redlight": {
+      "category": "Course de réflexes au feu vert",
+      "summary": "Courez au vert, arrêtez-vous au rouge et atteignez l’arrivée à temps.",
+      "about": [
+        "Vous pouvez avancer tant que le signal est vert.",
+        "Au rouge, arrêtez-vous aussitôt. Au prochain vert, choisissez un passage dégagé."
+      ],
+      "steps": [
+        [
+          "Surveiller le signal",
+          "Commencez à avancer quand il passe au vert."
+        ],
+        [
+          "S’arrêter vite",
+          "Relâchez la commande de déplacement au rouge."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu’est-ce qui met fin à ma partie ?",
+          "Bouger au rouge peut vous éliminer."
+        ]
+      ]
+    },
+    "hole-io": {
+      "category": "Trou noir urbain évolutif",
+      "summary": "Avalez d’abord les petits objets de rue, puis grandissez pour en engloutir de plus gros.",
+      "about": [
+        "Passez sous les objets qui tiennent dans votre ouverture actuelle.",
+        "Quand le trou s’élargit, de nouvelles cibles deviennent possibles. Cherchez d’abord les petits objets groupés."
+      ],
+      "steps": [
+        [
+          "Trouver de petits objets",
+          "Repérez les panneaux et le mobilier que vous pouvez avaler immédiatement."
+        ],
+        [
+          "Viser plus gros",
+          "Essayez d’avaler véhicules ou bâtiments une fois le trou agrandi."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi cet objet ne tombe-t-il pas ?",
+          "Il est peut-être trop gros pour votre trou actuel."
+        ]
+      ]
+    },
+    "stick-run": {
+      "category": "Course dans des tunnels suspendus",
+      "summary": "Traversez des tunnels flottants, sautez les vides et découvrez d’autres chemins.",
+      "about": [
+        "Surveillez les portions de sol manquantes pendant la course.",
+        "L’exploration ouvre des zones. Le mode infini continue tant que vous avancez et ramassez de l’or."
+      ],
+      "steps": [
+        [
+          "Trouver un appui",
+          "Regardez plusieurs tronçons devant vous et visez le sol intact."
+        ],
+        [
+          "Franchir le vide",
+          "Sautez avant le bord et visez un appui solide."
+        ]
+      ],
+      "faq": [
+        [
+          "À quoi sert l’or ?",
+          "Il débloque de nouveaux personnages."
+        ]
+      ]
+    },
+    "slope-legacy": {
+      "category": "Bille sur pistes numériques",
+      "summary": "Dirigez une bille lumineuse et ramassez des diamants sur des pentes numériques.",
+      "about": [
+        "La bille accélère seule. Surveillez les virages et les tunnels étroits.",
+        "Les diamants servent aux déblocages. Rester sur la piste prolonge votre partie."
+      ],
+      "steps": [
+        [
+          "Diriger la bille",
+          "Suivez la piste avec les flèches gauche et droite."
+        ],
+        [
+          "Ramasser un diamant",
+          "Allez le prendre si vous pouvez revenir vers une trajectoire sûre."
+        ]
+      ],
+      "faq": [
+        [
+          "Y a-t-il une arrivée ?",
+          "La partie continue tant que vous restez sur la piste."
+        ]
+      ]
+    },
+    "gang-fall-party": {
+      "category": "Bagarre de fête sur plateforme",
+      "summary": "Restez sur la plateforme en essayant d’en éjecter les autres personnages.",
+      "about": [
+        "Le bord est dangereux pour tous. Surveillez votre position en vous déplaçant.",
+        "Vous pouvez jouer seul ou à deux selon le mode."
+      ],
+      "steps": [
+        [
+          "Rester sur la plateforme",
+          "Éloignez-vous du bord quand vous devez vous retourner."
+        ],
+        [
+          "Donner un coup dans le jeu",
+          "Attendez qu’un autre combattant soit à portée."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment gagner la manche ?",
+          "Soyez le dernier personnage sur la plateforme."
+        ]
+      ]
+    },
+    "slope-cyber": {
+      "category": "Bille cyber sur les toits",
+      "summary": "Roulez sur des toits futuristes, évitez les barrières rouges et prenez des bonus utiles.",
+      "about": [
+        "Utilisez les flèches pour suivre une piste qui change.",
+        "Certains objets apportent une protection, comme un bouclier. Prenez-les si le chemin est libre."
+      ],
+      "steps": [
+        [
+          "Repérer les barrières rouges",
+          "Contournez-les avant de vous en approcher."
+        ],
+        [
+          "Prendre un bonus",
+          "Ramassez-le si vous pouvez ensuite rester sur la piste."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment le score augmente-t-il ?",
+          "Une course plus longue donne un meilleur score."
+        ]
+      ]
+    },
+    "staircase-to-heaven": {
+      "category": "Parkour ascendant sur des objets",
+      "summary": "Grimpez un escalier d’objets de rue en choisissant chaque point d’arrivée.",
+      "about": [
+        "La prochaine marche peut être un banc, un tuyau ou une voiture. Estimez sa largeur avec la caméra.",
+        "Après l’atterrissage, repositionnez-vous avant le saut suivant."
+      ],
+      "steps": [
+        [
+          "Regarder la prochaine marche",
+          "Tournez la caméra et cherchez une surface plane."
+        ],
+        [
+          "Sauter vers le haut",
+          "Avancez vers le bord puis appuyez sur Espace."
+        ]
+      ],
+      "faq": [
+        [
+          "Que se passe-t-il si je glisse ?",
+          "Vous pouvez tomber plus bas dans le parcours."
+        ]
+      ]
+    },
+    "penalty-shootout-cup": {
+      "category": "Tournoi de tirs au but",
+      "summary": "Tirez, faites des arrêts et battez trois équipes pour remporter la coupe.",
+      "about": [
+        "Au tir, choisissez un coin et surveillez la jauge de puissance.",
+        "Dans les buts, anticipez la direction du tir adverse."
+      ],
+      "steps": [
+        [
+          "Tirer un penalty",
+          "Arrêtez l’aiguille dans la zone la plus favorable."
+        ],
+        [
+          "Arrêter un tir",
+          "Choisissez la direction que l’adversaire devrait viser."
+        ]
+      ],
+      "faq": [
+        [
+          "Que se passe-t-il en cas d’égalité ?",
+          "Après cinq tirs par équipe, l’égalité se départage en mort subite."
+        ]
+      ]
+    },
+    "red-face-horror": {
+      "category": "Horreur en appartement à la première personne",
+      "summary": "Explorez l’appartement et suivez les indices pour comprendre ce qui change dans les pièces.",
+      "about": [
+        "En examinant les objets du quotidien, vous pouvez révéler des fragments du récit.",
+        "Écoutez les changements de sons et remarquez ceux de lumière. Suivez la poupée vers le prochain indice."
+      ],
+      "steps": [
+        [
+          "Fouiller les pièces",
+          "Avancez dans l’appartement et examinez les objets utilisables."
+        ],
+        [
+          "Suivre un indice",
+          "Regardez dans les pièces proches si la poupée ou le décor change."
+        ]
+      ],
+      "faq": [
+        [
+          "Où se déroule l’histoire ?",
+          "Dans l’appartement et les souvenirs que vous y découvrez."
+        ]
+      ]
+    },
+    "monster-trail": {
+      "category": "Épreuves tout-terrain en gros camion",
+      "summary": "Franchissez des pistes irrégulières et soignez les réceptions pour gagner des étoiles.",
+      "about": [
+        "Les chocs importants peuvent abîmer le camion. Essayez d’atterrir sur les quatre roues.",
+        "Terminez des étapes pour gagner des Bux à consacrer aux camions et aux coupes."
+      ],
+      "steps": [
+        [
+          "Préparer un saut",
+          "Prenez de la vitesse en approchant et repérez la pente en dessous."
+        ],
+        [
+          "S’équilibrer en l’air",
+          "Inclinez le camion selon la pente d’atterrissage."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment gagner plus d’étoiles ?",
+          "Terminez plus vite en gardant le camion en état."
+        ]
+      ]
+    },
+    "obby-paint-my-keyboard": {
+      "category": "Peinture de clavier et améliorations",
+      "summary": "Peignez les touches, ramassez des pièces et agrandissez le clavier section par section.",
+      "about": [
+        "Déplacez-vous pour repérer les touches qui restent à colorer.",
+        "Les pièces achètent des couleurs, une peinture plus rapide et de nouvelles sections."
+      ],
+      "steps": [
+        [
+          "Trouver une touche vierge",
+          "Approchez-vous d’une touche sans couleur pour la peindre."
+        ],
+        [
+          "Dépenser ses pièces",
+          "Choisissez une teinte ou une amélioration pour peindre plus vite."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on ajouter des touches ?",
+          "Oui, dépensez des pièces pour débloquer de nouvelles sections."
+        ]
+      ]
+    },
+    "truck-rush": {
+      "category": "Course de camions en vue cabine",
+      "summary": "Roulez dans le trafic, marquez des points et gagnez des pièces pour d’autres camions.",
+      "about": [
+        "Trafic, course et contre-la-montre demandent des choix différents.",
+        "Depuis la cabine, vérifiez la file voisine avant de doubler. La distance rapporte des pièces pour améliorer le camion."
+      ],
+      "steps": [
+        [
+          "Choisir un mode",
+          "Lancez une partie sans fin ou un défi avec un objectif."
+        ],
+        [
+          "Régler la vitesse",
+          "Accélérez sur une portion libre et freinez si les files se remplissent."
+        ]
+      ],
+      "faq": [
+        [
+          "Que faire des pièces ?",
+          "Débloquez ou améliorez des camions au garage."
+        ]
+      ]
+    },
+    "trees-hate-you": {
+      "category": "Aventure dans une forêt imprévisible",
+      "summary": "Traversez une forêt dessinée pleine d’arbres mobiles et de pièges surprises.",
+      "about": [
+        "Un arbre ordinaire peut bouger à votre approche. Surveillez les changements dans le décor.",
+        "Les points de reprise permettent de réessayer. Comprenez ce qui a déclenché le piège avant d’avancer."
+      ],
+      "steps": [
+        [
+          "Regarder devant soi",
+          "Arrêtez-vous près d’un arbre suspect et observez son mouvement."
+        ],
+        [
+          "Essayer le passage suivant",
+          "Avancez quand vous avez compris le comportement du piège."
+        ]
+      ],
+      "faq": [
+        [
+          "D’où repart-on après une erreur ?",
+          "Les points de reprise atteints permettent de continuer."
+        ]
+      ]
+    },
+    "no-splash-zone": {
+      "category": "Parkour horrifique en piscine inondée",
+      "summary": "Sautez entre les dalles sèches pour rejoindre la sortie de la piscine.",
+      "about": [
+        "La créature réagit au bruit. Une chute et des éclaboussures peuvent révéler votre position.",
+        "Certains passages ont des murs ou ponts mobiles. Observez leur rythme avant de traverser."
+      ],
+      "steps": [
+        [
+          "Aligner le saut",
+          "Repérez une dalle sèche avant de quitter la vôtre."
+        ],
+        [
+          "Créer une diversion",
+          "Lancez une pierre du jeu loin de votre prochain point d’arrivée."
+        ]
+      ],
+      "faq": [
+        [
+          "Que faut-il éviter ?",
+          "Restez hors de l’eau jusqu’à la sortie."
+        ]
+      ]
+    },
+    "granny-horror-3": {
+      "category": "Évasion en cinq jours du manoir hanté",
+      "summary": "Explorez le manoir, reliez les indices et trouvez la sortie avant la fin des cinq jours.",
+      "about": [
+        "Les tiroirs et placards peuvent cacher des objets nécessaires aux portes ou énigmes.",
+        "Le mode Entraînement permet d’apprendre les passages avant une partie complète."
+      ],
+      "steps": [
+        [
+          "Fouiller une pièce",
+          "Ouvrez les tiroirs et repérez les objets que vous pourriez utiliser ailleurs."
+        ],
+        [
+          "Prévoir l’itinéraire suivant",
+          "Rapportez un indice à la serrure ou au mécanisme correspondant."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on explorer sans poursuivants ?",
+          "Choisissez l’Entraînement pour découvrir le manoir sans ennemis actifs."
+        ]
+      ]
+    },
+    "escape-chase": {
+      "category": "Poursuite arcade en vue de dessus",
+      "summary": "Conduisez en ville, ramassez de l’argent et débloquez d’autres véhicules.",
+      "about": [
+        "La vue du dessus aide à voir les obstacles du jeu qui approchent.",
+        "La poursuite se complique quand les étoiles augmentent. Essayez différents véhicules au garage entre les parties."
+      ],
+      "steps": [
+        [
+          "Conduire en ville",
+          "Utilisez les touches de déplacement pour tourner dans les rues ouvertes."
+        ],
+        [
+          "Ramasser de l’argent",
+          "Attrapez-le si le passage est libre, puis dépensez-le au garage."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on jouer à deux ?",
+          "Oui, un mode local à deux joueurs est disponible."
+        ]
+      ]
     }
   }
 }

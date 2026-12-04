@@ -46,7 +46,12 @@ ${batches.length ? `    <span class="collection-heading" data-game-status role="
 export function renderHome(lang, sharedOnly) {
   const hi = lang === 'hi';
   const { games } = catalogueFor(lang, sharedOnly);
-  const remaining = games.slice(homeGameLimit);
+  const homeGames = [
+    ...games.filter(game => !game.provider),
+    ...games.filter(game => game.provider === '1games'),
+    ...games.filter(game => game.provider && game.provider !== '1games'),
+  ];
+  const remaining = homeGames.slice(homeGameLimit);
 
   return `<main id="main" class="shell collection-main" tabindex="-1">
     <section class="continue-playing" aria-labelledby="continue-playing-title" hidden>
@@ -54,7 +59,7 @@ export function renderHome(lang, sharedOnly) {
       <div class="game-collection" data-played-games></div>
     </section>
     <h1 class="home-games-heading">${escape(locales[lang].homeHeading)}</h1>
-    ${renderGameCollection(games.slice(0, homeGameLimit), lang, true)}
+    ${renderGameCollection(homeGames.slice(0, homeGameLimit), lang, true)}
     <a class="collection-more" href="${gamesPath(lang)}" data-all-games-link>${gamesLabel(lang)}${discoveryIcon('next')}</a>
     <p class="home-catalogue-note">${escape(discoveryCopy.home[lang])}</p>
 ${remaining.length ? `    <template data-played-catalogue>${remaining.map(game => renderGameTile(game)).join('\n')}</template>` : ''}

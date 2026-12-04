@@ -29582,5 +29582,2000 @@
         ]
       }
     }
+  },
+  {
+    "id": "google-feud",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Google Feud",
+    "category": {
+      "en": "Search autocomplete quiz"
+    },
+    "source": "https://1games.io/google-feud",
+    "url": "https://html5.gamedistribution.com/3c14a1ecf1c14c5f8305309ac6afcf7b/?gd_sdk_referrer_url=https://1games.io/google-feud",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/google-feud-icon.jpg",
+      "artwork": "/assets/1games/google-feud-cover.jpg",
+      "artworkWidth": 1280,
+      "artworkHeight": 720,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/google-feud/google-feud-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/google-feud/google-feud.jpg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "word"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guess how a search phrase ends and uncover the answers on the board.",
+        "about": [
+          "Pick a category to get the beginning of a search phrase. The board hides several possible endings.",
+          "A correct answer reveals its place on the board. The round ends after three misses."
+        ],
+        "steps": [
+          [
+            "Choose a topic",
+            "Select a category and read the prompt carefully."
+          ],
+          [
+            "Enter a completion",
+            "Type an ending and submit it to check for a match."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I change categories?",
+            "Yes. Pick another category when the round ends."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "slope-emoji",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Slope Emoji",
+    "category": {
+      "en": "Emoji downhill rolling"
+    },
+    "source": "https://1games.io/slope-emoji",
+    "url": "https://azgames.io/game/slope-emoji/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/slope-emoji-icon.png",
+      "artwork": "/assets/1games/slope-emoji-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/slope-emoji/slope-emoji-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/slope-emoji/slope-emoji-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer a rolling ball through emoji-themed tracks and avoid the edges and obstacles.",
+        "about": [
+          "The ball moves downhill on its own. Watch ahead for turns and gaps.",
+          "Use small steering corrections as speed increases. Center the ball before a narrow stretch."
+        ],
+        "steps": [
+          [
+            "Guide the ball",
+            "Move left or right to line up the next track section."
+          ],
+          [
+            "Pass an obstacle",
+            "Steer around it early and return to a clear line."
+          ]
+        ],
+        "faq": [
+          [
+            "What is the goal?",
+            "Stay on the track and travel as far as you can."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fast-food-simulator",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Fast Food Simulator",
+    "category": {
+      "en": "Fast-food kitchen management"
+    },
+    "source": "https://1games.io/fast-food-simulator",
+    "url": "https://app-192337.games.s3.yandex.net/192337/yhj8sl7ozw8r1wapes61mou57sujj692/index.html",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fast-food-simulator-icon.jpg",
+      "artwork": "/assets/1games/fast-food-simulator-cover.webp",
+      "artworkWidth": 1150,
+      "artworkHeight": 715,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fast-food-simulator/fast-food-simulator-online-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/fast-food-simulator/fast-food-simulator-online.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "time-management-games",
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Take orders, prepare meals, and serve customers in a busy restaurant.",
+        "about": [
+          "Read each order before approaching the cooking equipment. Pay attention to ingredients and cooking time.",
+          "Use your earnings to improve the restaurant as the workload grows."
+        ],
+        "steps": [
+          [
+            "Take an order",
+            "Walk to a customer and check what they requested."
+          ],
+          [
+            "Prepare and serve",
+            "Use E to interact with the equipment and deliver the finished order."
+          ]
+        ],
+        "faq": [
+          [
+            "What can I upgrade?",
+            "Earn money from service and spend it on improvements such as equipment."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "vex-x3m",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Vex X3M",
+    "category": {
+      "en": "Checkpoint motorbike platforming"
+    },
+    "source": "https://1games.io/vex-x3m",
+    "url": "https://html5.gamedistribution.com/0a3c55fe33ba415f9b761b5831e75b27/?gd_sdk_referrer_url=https://1games.io/vex-x3m",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/vex-x3m-icon.jpg",
+      "artwork": "/assets/1games/vex-x3m-cover.jpg",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/vex-x3m/vex-x3m-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/vex-x3m/vex-x3m.jpg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "bike-racing-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Ride over ramps and through traps, using checkpoints to complete each track.",
+        "about": [
+          "Balance the bike when the terrain changes. The angle of the wheels affects how you land.",
+          "Checkpoints give you a new starting point after a crash. Once you know the track, try to improve your time."
+        ],
+        "steps": [
+          [
+            "Choose your speed",
+            "Accelerate into an open ramp and ease off before a tight obstacle."
+          ],
+          [
+            "Adjust your tilt",
+            "Lean the bike forward or back to prepare for the landing."
+          ]
+        ],
+        "faq": [
+          [
+            "Where do I restart after a crash?",
+            "From the last checkpoint you reached."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "space-road",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Space Road",
+    "category": {
+      "en": "Automatic space canyon flight"
+    },
+    "source": "https://1games.io/space-road",
+    "url": "https://azgames.io/space-road.embed",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/space-road-icon.png",
+      "artwork": "/assets/1games/space-road-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/space-road/space-road-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/space-road/space-road-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "reaction-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a ship through narrow space canyons, slipping past moving walls and collecting shards.",
+        "about": [
+          "The ship moves forward automatically. Look ahead so you have time to deal with shifting obstacles.",
+          "Glowing shards go toward new ships and visual effects. Pick them up when you have a clear route."
+        ],
+        "steps": [
+          [
+            "Steer the ship",
+            "Hold and drag left or right to change direction."
+          ],
+          [
+            "Watch the next opening",
+            "Line up with the opening before the walls move across your path."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I slow the ship down?",
+            "The ship keeps moving by itself. Small, early corrections make narrow sections easier."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "drunken-boxing",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Drunken Boxing",
+    "category": {
+      "en": "Wobbly two-player boxing"
+    },
+    "source": "https://1games.io/drunken-boxing",
+    "url": "https://html5.gamedistribution.com/005ef1517dfb4f3d806d160b862b3e87/?gd_sdk_referrer_url=https://1games.io/drunken-boxing",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/drunken-boxing-icon.jpg",
+      "artwork": "/assets/1games/drunken-boxing-cover.jpg",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/drunken-boxing/drunken-boxing-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/drunken-boxing/drunken-boxing.jpeg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "2-player-sports",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Time your in-game moves while unsteady boxers wobble around the ring.",
+        "about": [
+          "The boxers sway, so the same input can play out differently as their balance changes.",
+          "You can play against the computer or share the game with a friend."
+        ],
+        "steps": [
+          [
+            "Choose a match",
+            "Select the single-player or local two-player mode."
+          ],
+          [
+            "Watch the movement",
+            "Wait for the characters to come within reach before attacking."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I play solo?",
+            "Yes. Choose the mode against the computer."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bouncemasters",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Bouncemasters",
+    "category": {
+      "en": "Penguin launch and bounce"
+    },
+    "source": "https://1games.io/bouncemasters",
+    "url": "https://app-172686.games.s3.yandex.net/172686/ya99p3t9bs1s3e0v8hauekn666mqifpe/index.html",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/bouncemasters-icon.png",
+      "artwork": "/assets/1games/bouncemasters-cover.png",
+      "artworkWidth": 783,
+      "artworkHeight": 467,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/bouncemasters/bouncemaster-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/bouncemasters/bouncemaster.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "snow-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Time a launch, then keep a penguin bouncing across the snow to travel farther.",
+        "about": [
+          "Watch the penguin’s descent and choose when to launch it.",
+          "A good bounce carries you forward. Collect rewards to improve future runs."
+        ],
+        "steps": [
+          [
+            "Start the flight",
+            "Tap when the descending penguin is in range."
+          ],
+          [
+            "Keep bouncing",
+            "Watch the ground for objects that can give the penguin another bounce."
+          ]
+        ],
+        "faq": [
+          [
+            "What can I upgrade?",
+            "Spend your earnings on equipment or abilities that help you travel farther."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "block-breaker",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Block Breaker",
+    "category": {
+      "en": "Paddle-and-ball block clearing"
+    },
+    "source": "https://1games.io/block-breaker",
+    "url": "https://html5.gamedistribution.com/e8c759ba34bd4b9b9760b77fb04b69d9/?gd_sdk_referrer_url=https://1games.io/block-breaker",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/block-breaker-icon.jpg",
+      "artwork": "/assets/1games/block-breaker-cover.jpg",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/block-breaker/block-breaker-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/block-breaker/block-breaker.jpeg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Keep the ball in play with a paddle and knock out the colored blocks.",
+        "about": [
+          "Move the paddle under the ball to send it back up. The point of contact affects its return angle.",
+          "Watch for useful drops that can change the paddle or add more balls."
+        ],
+        "steps": [
+          [
+            "Catch the rebound",
+            "Slide the paddle to the ball’s landing point."
+          ],
+          [
+            "Aim up the board",
+            "Try different points on the paddle to change the ball’s path."
+          ]
+        ],
+        "faq": [
+          [
+            "What clears the stage?",
+            "Break the blocks that can be destroyed while keeping a ball in play."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "x-trench-run",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "X Trench Run",
+    "category": {
+      "en": "Space trench flight arcade"
+    },
+    "source": "https://1games.io/x-trench-run",
+    "url": "https://html5.gamedistribution.com/24d6db9a49d94cc28cf6c5b0073adb28/?gd_sdk_referrer_url=https://1games.io/x-trench-run",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/x-trench-run-icon.png",
+      "artwork": "/assets/1games/x-trench-run-cover.webp",
+      "artworkWidth": 1184,
+      "artworkHeight": 626,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/x-trench-run/x-trench-run-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/x-trench-run/x-trench-run.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "obstacles-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Pilot a spacecraft through a tight course and avoid barriers in its path.",
+        "about": [
+          "The course moves fast. Look ahead for gaps before obstacles fill the screen.",
+          "Clear the level’s targets when your way is open and keep your ship clear of walls."
+        ],
+        "steps": [
+          [
+            "Steer through the trench",
+            "Use the arrow keys or WASD to move the ship."
+          ],
+          [
+            "Clear an in-game target",
+            "Use Space or click when the target lines up on screen."
+          ]
+        ],
+        "faq": [
+          [
+            "What ends a run?",
+            "Colliding with an obstacle can stop your run."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fireboy-and-watergirl-3",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Fireboy and Watergirl 3",
+    "category": {
+      "en": "Ice Temple cooperative puzzles"
+    },
+    "source": "https://1games.io/fireboy-and-watergirl-3",
+    "url": "https://html5.gamedistribution.com/f3a6e1ac0a77412289cbac47658b2b68/?gd_sdk_referrer_url=https://1games.io/fireboy-and-watergirl-3",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fireboy-and-watergirl-3-icon.png",
+      "artwork": "/assets/1games/fireboy-and-watergirl-3-cover.webp",
+      "artworkWidth": 1197,
+      "artworkHeight": 631,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fireboy-and-watergirl-3/fireboy-and-watergirl-3-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/fireboy-and-watergirl-3/fireboy-and-watergirl-3.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "2-player-puzzle",
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Work together on slippery floors to guide both characters out of the Ice Temple.",
+        "about": [
+          "Ice changes how each character moves. Test the approach before trying a narrow jump.",
+          "Use switches and platforms to open a path for both characters. Keep them away from pools they cannot cross."
+        ],
+        "steps": [
+          [
+            "Cross an icy stretch",
+            "Allow room to slide, then line up the next jump."
+          ],
+          [
+            "Reach both exits",
+            "Move Fireboy and Watergirl to the doors matching their colors."
+          ]
+        ],
+        "faq": [
+          [
+            "Can one character finish alone?",
+            "Both characters must reach their own exits to clear the room."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fireboy-and-watergirl-5",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Fireboy and Watergirl 5",
+    "category": {
+      "en": "Elemental temple teamwork"
+    },
+    "source": "https://1games.io/fireboy-and-watergirl-5",
+    "url": "https://html5.gamedistribution.com/03f124074b0049f89fdace0cacf8ead5/?gd_sdk_referrer_url=https://1games.io/fireboy-and-watergirl-5",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fireboy-and-watergirl-5-icon.png",
+      "artwork": "/assets/1games/fireboy-and-watergirl-5-cover.webp",
+      "artworkWidth": 1021,
+      "artworkHeight": 576,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fireboy-and-watergirl-5/fireboy-and-watergirl-5-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/fireboy-and-watergirl-5/fireboy-and-watergirl-5.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "2-player-puzzle",
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Solve co-op puzzles across temples with different elemental hazards.",
+        "about": [
+          "Each temple changes the obstacles and devices you encounter. Look over the room before moving either character.",
+          "Many switches need to stay pressed while the other character moves. Plan how to reunite at the exits."
+        ],
+        "steps": [
+          [
+            "Check the terrain",
+            "Send each character through the pools they can safely cross."
+          ],
+          [
+            "Use switches together",
+            "Hold a switch with one character while the other passes."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I play alone?",
+            "Yes. One player can control both characters on the same keyboard."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fireboy-and-watergirl-6",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Fireboy and Watergirl 6",
+    "category": {
+      "en": "Fairy-assisted temple puzzles"
+    },
+    "source": "https://1games.io/fireboy-and-watergirl-6",
+    "url": "https://html5.gamedistribution.com/56da8a54fe204845b34ccff750d4a60b/?gd_sdk_referrer_url=https://1games.io/fireboy-and-watergirl-6",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fireboy-and-watergirl-6-icon.png",
+      "artwork": "/assets/1games/fireboy-and-watergirl-6-cover.webp",
+      "artworkWidth": 992,
+      "artworkHeight": 558,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fireboy-and-watergirl-6/fireboy-and-watergirl-6-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/fireboy-and-watergirl-6/fireboy-and-watergirl-6.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "2-player-puzzle",
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide fairies to switches while Fireboy and Watergirl explore the temple.",
+        "about": [
+          "Fairies can reach controls that are awkward to access on foot.",
+          "Move the heroes into position, then use a fairy to open the next route."
+        ],
+        "steps": [
+          [
+            "Find a fairy",
+            "Look for a fairy near the switch or lift you need."
+          ],
+          [
+            "Move it with the pointer",
+            "Guide the fairy to the control, then move the characters through."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I finish a room?",
+            "Bring both characters to their matching doors."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "spacebar-clicker-3",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Spacebar Clicker 3",
+    "category": {
+      "en": "Superhero spacebar clicker"
+    },
+    "source": "https://1games.io/spacebar-clicker-3",
+    "url": "https://1games.io/game/spacebar-clicker-3/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/spacebar-clicker-3-icon.png",
+      "artwork": "/assets/1games/spacebar-clicker-3-cover.webp",
+      "artworkWidth": 1193,
+      "artworkHeight": 795,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/spacebar-clicker-3/spacebar-clicker-3-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/spacebar-clicker-3/spacebar-clicker-3.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "incremental-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Press Space to earn points and buy superhero-themed upgrades.",
+        "about": [
+          "The on-screen button also adds to your score. Spend early points on the first affordable powers.",
+          "Some powers automate scoring. Compare each effect with its cost as prices rise."
+        ],
+        "steps": [
+          [
+            "Build your balance",
+            "Press Space or click the button repeatedly."
+          ],
+          [
+            "Buy a power",
+            "Select an available upgrade and check the new score rate."
+          ]
+        ],
+        "faq": [
+          [
+            "Can the score rise on its own?",
+            "Yes. Some upgrades generate points automatically."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "love-tester",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Love Tester",
+    "category": {
+      "en": "Playful name compatibility"
+    },
+    "source": "https://1games.io/love-tester",
+    "url": "https://html5.gamedistribution.com/8465971e63804850ab4421c322d88d1e/?gd_sdk_referrer_url=https://1games.io/love-tester",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/love-tester-icon.png",
+      "artwork": "/assets/1games/love-tester-cover.png",
+      "artworkWidth": 800,
+      "artworkHeight": 470,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/love-tester/love-tester-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/love-tester/love-tester.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "relaxing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Enter two names and get a playful compatibility score.",
+        "about": [
+          "The game turns the two entries into a percentage. Try a different pair if you want another result.",
+          "Treat the result as entertainment. The game uses names rather than information about a relationship."
+        ],
+        "steps": [
+          [
+            "Fill the two fields",
+            "Enter a name or nickname in each box."
+          ],
+          [
+            "Run the test",
+            "Use the test button to show the percentage."
+          ]
+        ],
+        "faq": [
+          [
+            "Is the score a real prediction?",
+            "It is a novelty result for fun."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "greenlight-redlight",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Greenlight Redlight",
+    "category": {
+      "en": "Stop-and-go reflex race"
+    },
+    "source": "https://1games.io/greenlight-redlight",
+    "url": "https://html5.gamedistribution.com/788f89d325d840f391139ce0e1212c46?gd_sdk_referrer_url=https://1games.io/greenlight-redlight",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/greenlight-redlight-icon.png",
+      "artwork": "/assets/1games/greenlight-redlight-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/greenlight-redlight/greenlight-redlight-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/greenlight-redlight/greenlight-redlight-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "timing-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Run on green, freeze on red, and reach the finish before time runs out.",
+        "about": [
+          "Movement is allowed while the signal is green.",
+          "A red signal means stop immediately. Pick a clear route around obstacles during the next green."
+        ],
+        "steps": [
+          [
+            "Watch the signal",
+            "Begin moving when it turns green."
+          ],
+          [
+            "Stop promptly",
+            "Release the movement controls when it turns red."
+          ]
+        ],
+        "faq": [
+          [
+            "What ends my run?",
+            "Moving on red can eliminate you from the round."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "hole-io",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Hole.io",
+    "category": {
+      "en": "Growing city black hole"
+    },
+    "source": "https://1games.io/hole-io",
+    "url": "https://html5.gamedistribution.com/bf10577cd0644646a2a0152fe3b4d586/?gd_sdk_referrer_url=https://1games.io/hole-io",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/hole-io-icon.jpg",
+      "artwork": "/assets/1games/hole-io-cover.webp",
+      "artworkWidth": 1024,
+      "artworkHeight": 500,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/hole-io/hole-io-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/hole-io/hole-io.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "2-player-io"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Swallow small street objects first and grow until you can take in larger ones.",
+        "about": [
+          "Move your hole under objects that fit its current size.",
+          "As the opening widens, new targets become possible. Use clusters of small objects to grow early."
+        ],
+        "steps": [
+          [
+            "Find small objects",
+            "Look for signs and street furniture you can swallow immediately."
+          ],
+          [
+            "Move up to bigger targets",
+            "Try vehicles or buildings once the opening has grown."
+          ]
+        ],
+        "faq": [
+          [
+            "Why won't an object fall in?",
+            "It may be too large for your current hole."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "stick-run",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Stick Run",
+    "category": {
+      "en": "Floating tunnel runner"
+    },
+    "source": "https://1games.io/stick-run",
+    "url": "https://html5.gamedistribution.com/8ade51370cd7424ea0a67eb7452abd82/?gd_sdk_referrer_url=https://1games.io/stick-run",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/stick-run-icon.jpg",
+      "artwork": "/assets/1games/stick-run-cover.jpg",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/stick-run/stick-run-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/stick-run/stick-run.jpeg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "endless-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Run through floating tunnels, jump gaps, and discover new routes.",
+        "about": [
+          "Pay attention to missing sections of the floor as you run.",
+          "Explore mode opens new areas. Infinite mode keeps the run going while you collect gold."
+        ],
+        "steps": [
+          [
+            "Find solid footing",
+            "Watch the next few sections of tunnel and aim for a clear path."
+          ],
+          [
+            "Jump the gap",
+            "Take off before the edge and steer toward a solid landing."
+          ]
+        ],
+        "faq": [
+          [
+            "What is gold for?",
+            "Use gold to unlock more characters."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "slope-legacy",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Slope Legacy",
+    "category": {
+      "en": "Digital downhill ball run"
+    },
+    "source": "https://1games.io/slope-legacy",
+    "url": "https://azgames.io/game/slope-legacy/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/slope-legacy-icon.png",
+      "artwork": "/assets/1games/slope-legacy-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/slope-legacy/slope-legacy-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/slope-legacy/slope-legacy-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a glowing ball down digital slopes and collect diamonds along the way.",
+        "about": [
+          "The ball accelerates on its own. Watch for twisting roads and narrow tunnels.",
+          "Diamonds are useful for unlocks, but staying on the track keeps the run alive."
+        ],
+        "steps": [
+          [
+            "Steer the ball",
+            "Use the left and right arrows to follow the track."
+          ],
+          [
+            "Collect a diamond",
+            "Move toward it when you have room to get back to a safe line."
+          ]
+        ],
+        "faq": [
+          [
+            "Is there a finish line?",
+            "The run continues while you stay on the course."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "gang-fall-party",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Gang Fall Party",
+    "category": {
+      "en": "Raised-platform party brawl"
+    },
+    "source": "https://1games.io/gang-fall-party",
+    "url": "https://html5.gamedistribution.com/2ddc089b404c4914a7a0d5ff108fe0f0/?gd_sdk_referrer_url=https://1games.io/gang-fall-party",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/gang-fall-party-icon.jpg",
+      "artwork": "/assets/1games/gang-fall-party-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/gang-fall-party/gang-fall-party-2-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/gang-fall-party/gang-fall-party-2.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "action"
+      ],
+      "tags": [
+        "2-player-party",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Stay on the platform while trying to knock other cartoon fighters off.",
+        "about": [
+          "The edge is a hazard for every fighter. Watch your position while moving around the arena.",
+          "Modes include solo play and games with a second player."
+        ],
+        "steps": [
+          [
+            "Stay on the platform",
+            "Move away from the edge when you need space to turn."
+          ],
+          [
+            "Use the in-game punch",
+            "Wait until another fighter is within range."
+          ]
+        ],
+        "faq": [
+          [
+            "How is a round won?",
+            "Try to be the last fighter on the platform."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "slope-cyber",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Slope Cyber",
+    "category": {
+      "en": "Cyber rooftop ball dash"
+    },
+    "source": "https://1games.io/slope-cyber",
+    "url": "https://azgames.io/game/slope-cyber/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/slope-cyber-icon.png",
+      "artwork": "/assets/1games/slope-cyber-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/slope-cyber/slope-cyber-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/slope-cyber/slope-cyber-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Roll across futuristic rooftops, avoiding red barriers and picking up useful boosts.",
+        "about": [
+          "Use the arrow keys to stay on the changing track.",
+          "Some pickups add defenses such as a shield. Choose them when the path is clear."
+        ],
+        "steps": [
+          [
+            "Look for red barriers",
+            "Steer around them before closing the distance."
+          ],
+          [
+            "Take a useful boost",
+            "Collect it when you can stay on the track afterward."
+          ]
+        ],
+        "faq": [
+          [
+            "What sets the score?",
+            "A longer run gives you a better score."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "staircase-to-heaven",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Staircase To Heaven",
+    "category": {
+      "en": "Skyward object parkour"
+    },
+    "source": "https://1games.io/staircase-to-heaven",
+    "url": "https://html5.gamemonetize.co/wjtcbugg741umdfdwwrgzx684ydwettp/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/staircase-to-heaven-icon.png",
+      "artwork": "/assets/1games/staircase-to-heaven-cover.webp",
+      "artworkWidth": 1148,
+      "artworkHeight": 765,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/staircase-to-heaven/staire-to-heaven-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/staircase-to-heaven/staire-to-heaven.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Climb a staircase made of street objects by choosing each landing carefully.",
+        "about": [
+          "The next step may be a bench, pipe, or vehicle. Use the camera to judge width and distance.",
+          "Small adjustments after landing help you line up before the next jump."
+        ],
+        "steps": [
+          [
+            "Check the next step",
+            "Turn the camera and find a flat place to land."
+          ],
+          [
+            "Jump upward",
+            "Move toward the edge and press Space to cross the gap."
+          ]
+        ],
+        "faq": [
+          [
+            "What happens if I slip?",
+            "You can fall to a lower part of the climb."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "penalty-shootout-cup",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Penalty Shootout Cup",
+    "category": {
+      "en": "Penalty shootout tournament"
+    },
+    "source": "https://1games.io/penalty-shootout-cup",
+    "url": "https://item-cdn.y8.com/Dayito/html5/penalty-shootout-cup/2026-11-26-005024-47f6f6c91d29/index.html?key=13946333&ratio_tolerant=true&value=293261",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/penalty-shootout-cup-icon.webp",
+      "artwork": "/assets/1games/penalty-shootout-cup-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 742,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/penalty-shootout-cup/penalty-shootout-cup-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/penalty-shootout-cup/penalty-shootout-cup.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Take penalties, make saves, and beat three teams to lift the cup.",
+        "about": [
+          "When shooting, choose a corner and watch the power needle.",
+          "When keeping goal, predict the direction and try to stop the shot."
+        ],
+        "steps": [
+          [
+            "Take a kick",
+            "Stop the needle in the strongest part of its range."
+          ],
+          [
+            "Make a save",
+            "Pick the direction you think the rival will shoot."
+          ]
+        ],
+        "faq": [
+          [
+            "What happens after a tie?",
+            "The shootout goes to sudden death if the teams are tied after five kicks each."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "red-face-horror",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Red Face Horror",
+    "category": {
+      "en": "First-person apartment horror"
+    },
+    "source": "https://1games.io/red-face-horror",
+    "url": "https://red-face-horror.1games.io/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/red-face-horror-icon.png",
+      "artwork": "/assets/1games/red-face-horror-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/red-face-horror/red-face-horror-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/red-face-horror/red-face-horror.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "adventure"
+      ],
+      "tags": [
+        "3d-horror"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore an apartment, follow clues, and piece together changes in the rooms.",
+        "about": [
+          "Everyday objects can reveal fragments of the story when you examine them.",
+          "Notice changes in sound and lighting. Follow the doll to find the next clue."
+        ],
+        "steps": [
+          [
+            "Search the rooms",
+            "Move carefully through the apartment and inspect objects you can use."
+          ],
+          [
+            "Follow a clue",
+            "Check nearby rooms when the doll or environment changes."
+          ]
+        ],
+        "faq": [
+          [
+            "Where does the story unfold?",
+            "It unfolds through the apartment and the memories you uncover there."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "monster-trail",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Monster Trail",
+    "category": {
+      "en": "Heavy off-road truck trials"
+    },
+    "source": "https://1games.io/monster-trail",
+    "url": "https://game.1games.io/monster-trail/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/monster-trail-icon.webp",
+      "artwork": "/assets/1games/monster-trail-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/monster-trail/monster-trail-1920x1080-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/monster-trail/monster-trail-1920x1080.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive heavy trucks over rough tracks and balance their landings to earn stars.",
+        "about": [
+          "Hard impacts can damage a truck. Try to land with all four wheels aligned with the ground.",
+          "Finish stages to earn Bux toward trucks and career cups."
+        ],
+        "steps": [
+          [
+            "Prepare for a jump",
+            "Build speed on the approach and check the slope below."
+          ],
+          [
+            "Balance in the air",
+            "Tilt the truck to match the landing surface."
+          ]
+        ],
+        "faq": [
+          [
+            "What earns more stars?",
+            "Finish the course faster while keeping the truck intact."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "obby-paint-my-keyboard",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Obby: Paint My Keyboard",
+    "category": {
+      "en": "Keyboard painting and upgrades"
+    },
+    "source": "https://1games.io/obby-paint-my-keyboard",
+    "url": "https://html5.gamedistribution.com/92bfffaf4a0c4c0bbcb2adaa0f41ce81/?gd_sdk_referrer_url=https://1games.io/obby-paint-my-keyboard",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/obby-paint-my-keyboard-icon.png",
+      "artwork": "/assets/1games/obby-paint-my-keyboard-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 744,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/obby-paint-my-keyboard/obby-paint-my-keyboard1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/obby-paint-my-keyboard/obby-paint-my-keyboard1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "painting-games",
+        "art-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Paint uncolored keys, collect coins, and expand the keyboard one section at a time.",
+        "about": [
+          "Walk around to find keys that still need paint.",
+          "Coins buy new colors, faster painting, and more sections to work on."
+        ],
+        "steps": [
+          [
+            "Find an unpainted key",
+            "Move toward a key with no color and start painting it."
+          ],
+          [
+            "Spend your coins",
+            "Choose a new color or an upgrade to paint faster."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I add more keys?",
+            "Yes. Use coins to unlock additional keyboard sections."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "truck-rush",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Truck Rush",
+    "category": {
+      "en": "Truck cockpit traffic racing"
+    },
+    "source": "https://1games.io/truck-rush",
+    "url": "https://html5.gamedistribution.com/c918910773514f8d87d70055c4471a20/?gd_sdk_referrer_url=https://1games.io/truck-rush",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/truck-rush-icon.png",
+      "artwork": "/assets/1games/truck-rush-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/truck-rush/truck-rush-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/truck-rush/truck-rush.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "arcade-car",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive a truck through traffic, build a score, and earn coins for new vehicles.",
+        "about": [
+          "Traffic, race, and time-based modes ask for different driving choices.",
+          "In cockpit view, keep an eye on the next lane before overtaking. Distance earns coins for truck upgrades."
+        ],
+        "steps": [
+          [
+            "Pick a mode",
+            "Choose an endless traffic run or a challenge with a goal."
+          ],
+          [
+            "Manage your speed",
+            "Accelerate on an open stretch and brake when lanes get crowded."
+          ]
+        ],
+        "faq": [
+          [
+            "What can I buy with coins?",
+            "Unlock or upgrade trucks in the garage."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "trees-hate-you",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Trees Hate You",
+    "category": {
+      "en": "Unpredictable forest adventure"
+    },
+    "source": "https://1games.io/trees-hate-you",
+    "url": "https://ext.minijuegosgratis.com/trees-hate-you/index.html",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/trees-hate-you-icon.png",
+      "artwork": "/assets/1games/trees-hate-you-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/trees-hate-you/trees-hate-you1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/trees-hate-you/trees-hate-you1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "adventure"
+      ],
+      "tags": [
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Travel through a cartoon forest full of moving trees and surprise traps.",
+        "about": [
+          "An ordinary-looking tree can move as you approach. Watch for changes in the scene.",
+          "Checkpoints let you retry a dangerous section. Learn what set off the trap before moving on."
+        ],
+        "steps": [
+          [
+            "Look ahead",
+            "Pause near a suspicious tree and watch its movement."
+          ],
+          [
+            "Try the next stretch",
+            "Move once you see how the trap behaves."
+          ]
+        ],
+        "faq": [
+          [
+            "Where do I return after a mistake?",
+            "Reached checkpoints give you a place to resume."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "no-splash-zone",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "No Splash Zone",
+    "category": {
+      "en": "Flooded pool horror parkour"
+    },
+    "source": "https://1games.io/no-splash-zone",
+    "url": "https://item-cdn.y8.com/CDS-GAMES/html5/no-splash-zone-v13l-y8/2026-11-21-010641-d8f4da33d9e6/index.html?key=13991933&ratio_tolerant=true&value=292373",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/no-splash-zone-icon.png",
+      "artwork": "/assets/1games/no-splash-zone-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/no-splash-zone/no-splash-zone-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/no-splash-zone/no-splash-zone.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "adventure"
+      ],
+      "tags": [
+        "horror-escape",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Jump between dry tiles and reach the exit in a flooded indoor pool.",
+        "about": [
+          "The creature responds to noise. Missing a jump and splashing can give away your position.",
+          "Some paths involve moving walls or bridges. Check their timing before crossing."
+        ],
+        "steps": [
+          [
+            "Line up the jump",
+            "Look for a dry landing before leaving your tile."
+          ],
+          [
+            "Use a distraction",
+            "Throw an in-game stone away from your next landing to draw attention there."
+          ]
+        ],
+        "faq": [
+          [
+            "What should I avoid?",
+            "Stay out of the water while you make your way to the exit."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "granny-horror-3",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Granny Horror 3",
+    "category": {
+      "en": "Five-day haunted mansion escape"
+    },
+    "source": "https://1games.io/granny-horror-3",
+    "url": "https://game.1games.io/granny-horror-3/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/granny-horror-3-icon.png",
+      "artwork": "/assets/1games/granny-horror-3-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/granny-horror-3/granny-horror-3-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/granny-horror-3/granny-horror-3.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "adventure"
+      ],
+      "tags": [
+        "3d-horror",
+        "horror-escape"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore the mansion, connect clues, and find a way out before the five days end.",
+        "about": [
+          "Drawers and cupboards may contain items you need for doors or other puzzles.",
+          "Practice mode gives you space to learn how rooms connect before trying a full run."
+        ],
+        "steps": [
+          [
+            "Search a room",
+            "Open drawers and check which objects can be used elsewhere."
+          ],
+          [
+            "Plan your next route",
+            "Take a clue back to the lock or mechanism it might fit."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I explore without the pursuers?",
+            "Choose Practice to learn the estate without active enemies."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "escape-chase",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Escape Chase",
+    "category": {
+      "en": "Top-down arcade pursuit"
+    },
+    "source": "https://1games.io/escape-chase",
+    "url": "https://html5.gamedistribution.com/3f433e4e5090452c80f73562ae977f49/?gd_sdk_referrer_url=https://1games.io/escape-chase",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/escape-chase-icon.png",
+      "artwork": "/assets/1games/escape-chase-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/escape-chase/escape-chase-cover-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/escape-chase/escape-chase-cover.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "arcade-car",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive through a top-down city chase, collect cash, and unlock new vehicles.",
+        "about": [
+          "The overhead view gives you time to see approaching game obstacles.",
+          "The pursuit gets harder as the star rating rises. Use the garage to try different vehicles between runs."
+        ],
+        "steps": [
+          [
+            "Steer through the city",
+            "Use the movement keys to turn along the open streets."
+          ],
+          [
+            "Collect cash",
+            "Pick it up when your route is clear and spend it in the garage."
+          ]
+        ],
+        "faq": [
+          [
+            "Can two people play?",
+            "Yes, there is a local two-player mode."
+          ]
+        ]
+      }
+    }
   }
 ]
