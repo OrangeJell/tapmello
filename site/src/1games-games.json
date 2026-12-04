@@ -27582,5 +27582,674 @@
         ]
       }
     }
+  },
+  {
+    "id": "sledge-rider",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Sledge Rider",
+    "category": {
+      "en": "Downhill sledding"
+    },
+    "source": "https://1games.io/sledge-rider",
+    "url": "https://1games.io/game/sledge-rider/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/sledge-rider-icon.jpg",
+      "artwork": "/assets/1games/sledge-rider-cover.jpg",
+      "artworkWidth": 1280,
+      "artworkHeight": 720,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/sledge-rider/sledge-rider-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/sledge-rider/sledge-rider.jpg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "snow-games",
+        "endless-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer a sled down a snowy slope, dodging trees and rocks as the run speeds on.",
+        "about": [
+          "The sled moves downhill on its own. Scan ahead for an open line through the next group of obstacles.",
+          "A jump can get you over a small obstacle. Leave yourself enough clear snow to land and steer again."
+        ],
+        "steps": [
+          [
+            "Pick a clear line",
+            "Use the left and right arrow keys to move the sled across the slope."
+          ],
+          [
+            "Jump a small obstacle",
+            "Press Space when you are close enough to hop over it."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I slow down?",
+            "The sled advances automatically. Steer early to give yourself more time to react."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "e-life-simulation",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "E-Life Simulation",
+    "category": {
+      "en": "Text-based life simulation"
+    },
+    "source": "https://1games.io/e-life-simulation",
+    "url": "https://html5.gamedistribution.com/ac6a950a44d144139dabe7837aa4aab9/?gd_sdk_referrer_url=https://1games.io/e-life-simulation",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/e-life-simulation-icon.png",
+      "artwork": "/assets/1games/e-life-simulation-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/e-life-simulation/e-life-simulation-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/e-life-simulation/e-life-simulation-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "life-simulation-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Make choices about work, relationships, and unexpected events over a character’s lifetime.",
+        "about": [
+          "Build a character and advance through life one decision at a time. The story changes with the options you choose.",
+          "Random events add new decisions to the same stage of life. Choose a different path in another run to see how the story changes."
+        ],
+        "steps": [
+          [
+            "Set up your character",
+            "Choose the starting details the game offers."
+          ],
+          [
+            "Make a choice",
+            "Read the event and select an option from the story menu."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I try a different career?",
+            "Start a new life and make different choices about school and work."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fireboy-and-watergirl",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Fireboy and Watergirl",
+    "category": {
+      "en": "Cooperative platform puzzle"
+    },
+    "source": "https://1games.io/fireboy-and-watergirl",
+    "url": "https://html5.gamedistribution.com/a55c9cc9c21e4fc683c8c6857f3d0c75/?gd_sdk_referrer_url=https://1games.io/fireboy-and-watergirl",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fireboy-and-watergirl-icon.png",
+      "artwork": "/assets/1games/fireboy-and-watergirl-cover.webp",
+      "artworkWidth": 1017,
+      "artworkHeight": 577,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fireboy-and-watergirl/fireboyandwatergirl-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/fireboy-and-watergirl/fireboyandwatergirl.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "2-player-puzzle",
+        "logic",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide Fireboy and Watergirl through the Forest Temple using switches, platforms, and teamwork.",
+        "about": [
+          "The two characters can cross different pools. Send Fireboy across lava and Watergirl across water, and keep both away from green pools.",
+          "Use one character to operate a switch so the other can pass. Bring both characters to their matching exits to finish the room."
+        ],
+        "steps": [
+          [
+            "Check each pool",
+            "Decide which character can cross before making a jump."
+          ],
+          [
+            "Work the switches",
+            "Hold a button with one character and move the other through the opening."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I play alone?",
+            "Yes. You can control both characters yourself or share the keyboard with a friend."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "2048-italian-brainrot",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "2048 Italian Brainrot",
+    "category": {
+      "en": "Meme-themed number tile merging"
+    },
+    "source": "https://1games.io/2048-italian-brainrot",
+    "url": "https://1games.io/game/2048-italian-brainrot/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/2048-italian-brainrot-icon.png",
+      "artwork": "/assets/1games/2048-italian-brainrot-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/2048-italian-brainrot/2048-italian-brainrot-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/2048-italian-brainrot/2048-italian-brainrot-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "merge"
+      ],
+      "tags": [
+        "logic",
+        "italian-brainrot"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Slide matching tiles together to double their value and uncover new meme characters.",
+        "about": [
+          "A move shifts the board in one direction. Equal tiles that meet merge into a single tile with twice the value.",
+          "Keep some empty space so you still have room to move. Grouping your bigger tiles along an edge can help keep the board open."
+        ],
+        "steps": [
+          [
+            "Make a match",
+            "Move the grid with the arrow keys to bring equal numbers together."
+          ],
+          [
+            "Plan the next slide",
+            "Look at where the merged tile will land before choosing a direction."
+          ]
+        ],
+        "faq": [
+          [
+            "What is the target tile?",
+            "Work toward 2048 by repeatedly merging matching values."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bricks-breaker",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Bricks Breaker",
+    "category": {
+      "en": "Brick-breaking puzzle"
+    },
+    "source": "https://1games.io/bricks-breaker",
+    "url": "https://html5.gamedistribution.com/3d3d68da6d5a471e93bab1c3bde01d70/?gd_sdk_referrer_url=https://1games.io/bricks-breaker",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/bricks-breaker-icon.jpg",
+      "artwork": "/assets/1games/bricks-breaker-cover.jpg",
+      "artworkWidth": 1280,
+      "artworkHeight": 853,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/bricks-breaker/brick-breaker-5-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/bricks-breaker/brick-breaker-5.jpg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic",
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Aim a volley of balls into numbered bricks and use wall rebounds to clear more in one turn.",
+        "about": [
+          "Bricks take repeated hits to break. Look for a narrow opening that sends the balls behind a row, where they can keep bouncing.",
+          "In Endless mode, prioritize bricks near the launch zone. In Level mode, clearing the board in fewer shots helps you earn more stars."
+        ],
+        "steps": [
+          [
+            "Aim the volley",
+            "Move the pointer to choose an angle, then click to send the balls."
+          ],
+          [
+            "Use the side walls",
+            "Aim for a bank shot when a direct shot reaches only the front row."
+          ]
+        ],
+        "faq": [
+          [
+            "Which mode should I start with?",
+            "Try Level mode for a board with a clear goal, or Endless to see how long you can keep the bricks away."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bubble-shooter",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Bubble Shooter",
+    "category": {
+      "en": "Color-matching bubble puzzle"
+    },
+    "source": "https://1games.io/bubble-shooter",
+    "url": "https://html5.gamedistribution.com/e96e6a02bc864891a5baa6fa26a9caea/?gd_sdk_referrer_url=https://1games.io/bubble-shooter",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/bubble-shooter-icon.jpg",
+      "artwork": "/assets/1games/bubble-shooter-cover.jpg",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/bubble-shooter/bubble-shooter-hd-2-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/bubble-shooter/bubble-shooter-hd-2.jpeg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "bubble-shooter"
+      ],
+      "tags": [
+        "color-matching-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Shoot matching bubbles into clusters and clear the board before it drops too low.",
+        "about": [
+          "A group pops when your shot joins three or more bubbles of the same color. Aim above a low cluster if you can remove the bubbles holding it up.",
+          "Use the side walls to reach a pocket that has no direct line from the launcher."
+        ],
+        "steps": [
+          [
+            "Match the current color",
+            "Check the bubble in the launcher and aim at a group of the same color."
+          ],
+          [
+            "Try a bank shot",
+            "Use the wall to bend your shot around a bubble that blocks the direct path."
+          ]
+        ],
+        "faq": [
+          [
+            "How many bubbles make a match?",
+            "Connect at least three bubbles of the same color, including the one you shoot."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "infinite-craft",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Infinite Craft",
+    "category": {
+      "en": "Element-combining sandbox"
+    },
+    "source": "https://1games.io/infinite-craft",
+    "url": "https://html5.gamedistribution.com/4d455d6cdff443b5855ee472dff23f8c/?gd_sdk_referrer_url=https://1games.io/infinite-craft",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/infinite-craft-icon.jpg",
+      "artwork": "/assets/1games/infinite-craft-cover.jpg",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/infinite-craft/infinite-craft-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/infinite-craft/infinite-craft.jpg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "sandbox-games",
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Mix starting elements and reuse your discoveries to create new items.",
+        "about": [
+          "Begin with water, fire, wind, and earth. Drag one element onto another to test what they make together.",
+          "Keep experimenting after a discovery. The item you just made can serve as an ingredient in another recipe."
+        ],
+        "steps": [
+          [
+            "Combine two elements",
+            "Drag one element on top of another in the crafting area."
+          ],
+          [
+            "Reuse a discovery",
+            "Take an item you already made and combine it with another element."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I combine an element with itself?",
+            "Yes. Try two copies of the same element to see whether they create something new."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "boxing-random",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Boxing Random",
+    "category": {
+      "en": "Two-player arcade boxing"
+    },
+    "source": "https://1games.io/boxing-random",
+    "url": "https://html5.gamedistribution.com/e8c02771085e4c8b9de3deda5e087e0e/?gd_sdk_referrer_url=https://1games.io/boxing-random",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/boxing-random-icon.jpg",
+      "artwork": "/assets/1games/boxing-random-cover.jpg",
+      "artworkWidth": 1280,
+      "artworkHeight": 720,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/boxing-random/boxing-random-3-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/boxing-random/boxing-random-3.jpeg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "2-player-sports",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Time each hop and punch as the boxers wobble around the ring.",
+        "about": [
+          "Each boxer uses a single control. Watch the angle of the swinging arms before deciding when to move.",
+          "The next round may change the setup. Adjust your timing when the distance between the boxers changes."
+        ],
+        "steps": [
+          [
+            "Choose a matchup",
+            "Play against the computer or choose the local two-player mode."
+          ],
+          [
+            "Time your move",
+            "Player one uses W. Player two uses the Up Arrow."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I win the match?",
+            "Be the first boxer to win five rounds."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "italian-brainrot-clicker-2",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Italian Brainrot Clicker 2",
+    "category": {
+      "en": "Meme incremental clicker"
+    },
+    "source": "https://1games.io/italian-brainrot-clicker-2",
+    "url": "https://1games.io/game/italian-brainrot-clicker-2/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/italian-brainrot-clicker-2-icon.png",
+      "artwork": "/assets/1games/italian-brainrot-clicker-2-cover.png",
+      "artworkWidth": 400,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/italian-brainrot-clicker-2/italian-bainrot-clicker-2-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/italian-brainrot-clicker-2/italian-bainrot-clicker-2.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "incremental-games",
+        "italian-brainrot"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Tap the character, spend points on upgrades, and unlock more Italian Brainrot characters.",
+        "about": [
+          "Each tap adds Brainrot points. Buy upgrades that increase the points you earn per tap.",
+          "Other upgrades generate points automatically. Check the price and the gain before deciding which one to buy next."
+        ],
+        "steps": [
+          [
+            "Earn your first points",
+            "Click or tap the character in the middle of the screen."
+          ],
+          [
+            "Buy an upgrade",
+            "Choose an upgrade you can afford in the shop."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I earn points without tapping?",
+            "Yes. Auto Click and other passive upgrades add points on their own."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "spacebar-clicker",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Spacebar Clicker",
+    "category": {
+      "en": "Spacebar incremental clicker"
+    },
+    "source": "https://1games.io/spacebar-clicker",
+    "url": "https://1games.io/game/spacebar-counter/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/spacebar-clicker-icon.png",
+      "artwork": "/assets/1games/spacebar-clicker-cover.png",
+      "artworkWidth": 637,
+      "artworkHeight": 357,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/spacebar-clicker/spacebar-clicker-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/spacebar-clicker/spacebar-clicker.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "incremental-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Press Space for points and buy upgrades that increase how quickly your total grows.",
+        "about": [
+          "Each press increases the counter. Use your early points to unlock upgrades, then watch the points-per-second display change.",
+          "You can also click the on-screen button. Once you buy passive production, the total can rise while your hands are off the controls."
+        ],
+        "steps": [
+          [
+            "Start the counter",
+            "Press Space or click the SPACEBAR button to score."
+          ],
+          [
+            "Buy an upgrade",
+            "Spend points on an available upgrade, and check its effect on your total."
+          ]
+        ],
+        "faq": [
+          [
+            "Do I need a keyboard?",
+            "No. The SPACEBAR button also works with a mouse or touch."
+          ]
+        ]
+      }
+    }
   }
 ]

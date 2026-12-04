@@ -15416,6 +15416,246 @@
           "Oui, les bordures en bois permettent de rediriger la balle dans un virage."
         ]
       ]
+    },
+    "sledge-rider": {
+      "category": "Descente en luge",
+      "summary": "Dévalez une pente enneigée en évitant les arbres et les rochers.",
+      "about": [
+        "La luge descend toute seule. Regardez loin devant pour trouver un passage entre les prochains obstacles.",
+        "Un saut permet de franchir un petit obstacle. Prévoyez assez de place pour atterrir et reprendre la direction."
+      ],
+      "steps": [
+        [
+          "Choisir un passage dégagé",
+          "Utilisez les flèches gauche et droite pour déplacer la luge sur la pente."
+        ],
+        [
+          "Sauter un petit obstacle",
+          "Appuyez sur Espace à l’approche de l’obstacle."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on ralentir ?",
+          "La luge avance automatiquement. Anticipez vos virages pour avoir le temps de réagir."
+        ]
+      ]
+    },
+    "e-life-simulation": {
+      "category": "Simulation de vie textuelle",
+      "summary": "Décidez du travail, des relations et de la conduite à tenir face aux imprévus tout au long d’une vie.",
+      "about": [
+        "Créez un personnage et avancez au fil des décisions. L’histoire évolue selon vos choix.",
+        "Des événements aléatoires amènent de nouvelles décisions à chaque étape de vie. Essayez un autre parcours pour voir comment l’histoire change."
+      ],
+      "steps": [
+        [
+          "Créer un personnage",
+          "Choisissez les informations de départ proposées par le jeu."
+        ],
+        [
+          "Prendre une décision",
+          "Lisez l’événement, puis choisissez une option dans le menu."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je essayer un autre métier ?",
+          "Recommencez une vie et prenez d’autres décisions pour les études et le travail."
+        ]
+      ]
+    },
+    "fireboy-and-watergirl": {
+      "category": "Plateforme et énigmes en coopération",
+      "summary": "Guidez Fireboy et Watergirl dans le Temple de la forêt en combinant interrupteurs, plateformes et entraide.",
+      "about": [
+        "Les deux personnages franchissent des bassins différents. Fireboy traverse la lave, Watergirl traverse l’eau et tous deux évitent les bassins verts.",
+        "Un personnage peut actionner un interrupteur pour laisser passer l’autre. Amenez chacun à sa sortie pour terminer la salle."
+      ],
+      "steps": [
+        [
+          "Observer les bassins",
+          "Avant de sauter, déterminez quel personnage peut passer."
+        ],
+        [
+          "Actionner les interrupteurs",
+          "Maintenez un bouton avec un personnage et faites passer l’autre par l’ouverture."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on jouer seul ?",
+          "Oui, vous pouvez contrôler les deux personnages ou partager le clavier avec un ami."
+        ]
+      ]
+    },
+    "2048-italian-brainrot": {
+      "category": "Fusion de tuiles à thème de mèmes",
+      "summary": "Faites glisser les tuiles identiques pour doubler leur valeur et découvrir de nouveaux personnages de mèmes.",
+      "about": [
+        "Un déplacement fait glisser la grille dans une direction. Deux tuiles identiques qui se rencontrent fusionnent et doublent leur valeur.",
+        "Gardez quelques cases libres. Regrouper les grandes valeurs le long d’un bord peut vous laisser plus de place."
+      ],
+      "steps": [
+        [
+          "Fusionner deux tuiles",
+          "Utilisez les flèches pour réunir deux valeurs identiques."
+        ],
+        [
+          "Prévoir le déplacement suivant",
+          "Avant de choisir une direction, regardez où la nouvelle tuile s’arrêtera."
+        ]
+      ],
+      "faq": [
+        [
+          "Quelle est la valeur à atteindre ?",
+          "Fusionnez les valeurs identiques jusqu’à obtenir 2048."
+        ]
+      ]
+    },
+    "bricks-breaker": {
+      "category": "Puzzle de casse-briques",
+      "summary": "Visez les briques numérotées et utilisez les rebonds sur les murs pour en casser davantage par lancer.",
+      "about": [
+        "Il faut parfois plusieurs impacts pour casser une brique. Cherchez une ouverture qui envoie les balles derrière une rangée où elles pourront continuer à rebondir.",
+        "En mode Infini, traitez en priorité les briques proches de la zone de tir. En mode Niveaux, vider le plateau en moins de tirs rapporte plus d’étoiles."
+      ],
+      "steps": [
+        [
+          "Viser puis lancer",
+          "Déplacez le pointeur pour choisir un angle, puis cliquez pour lancer les balles."
+        ],
+        [
+          "Utiliser les parois",
+          "Essayez un rebond si un tir direct atteint seulement la première rangée."
+        ]
+      ],
+      "faq": [
+        [
+          "Quel mode choisir pour commencer ?",
+          "Essayez les niveaux pour un objectif précis ou le mode Infini pour tenir le plus longtemps possible."
+        ]
+      ]
+    },
+    "bubble-shooter": {
+      "category": "Puzzle de bulles par couleur",
+      "summary": "Tirez dans des groupes de même couleur pour vider le plateau avant que les bulles descendent trop bas.",
+      "about": [
+        "Un groupe éclate quand votre tir réunit au moins trois bulles identiques. Si possible, visez les bulles qui retiennent un groupe situé en dessous.",
+        "Utilisez les parois pour atteindre une zone inaccessible en tir direct."
+      ],
+      "steps": [
+        [
+          "Repérer la couleur du tir",
+          "Regardez la bulle dans le lanceur et visez un groupe de même couleur."
+        ],
+        [
+          "Tenter un rebond",
+          "Servez-vous du mur pour contourner une bulle sur la trajectoire directe."
+        ]
+      ],
+      "faq": [
+        [
+          "Combien de bulles faut-il réunir ?",
+          "Reliez au moins trois bulles de même couleur en comptant celle que vous tirez."
+        ]
+      ]
+    },
+    "infinite-craft": {
+      "category": "Bac à sable de combinaison d’éléments",
+      "summary": "Mélangez les éléments de départ et réutilisez vos découvertes pour créer de nouveaux objets.",
+      "about": [
+        "Vous commencez avec l’eau, le feu, le vent et la terre. Glissez un élément sur un autre pour voir le résultat.",
+        "Continuez après chaque découverte. Votre nouvelle création peut devenir l’ingrédient d’une autre recette."
+      ],
+      "steps": [
+        [
+          "Combiner deux éléments",
+          "Dans l’espace de création, glissez un élément sur un autre."
+        ],
+        [
+          "Réutiliser une découverte",
+          "Prenez un objet déjà créé et associez-le à un autre élément."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on combiner un élément avec lui-même ?",
+          "Oui, essayez deux exemplaires du même élément pour voir s’ils produisent quelque chose de nouveau."
+        ]
+      ]
+    },
+    "boxing-random": {
+      "category": "Boxe arcade à deux",
+      "summary": "Choisissez le moment de bondir et de frapper pendant que les boxeurs vacillent sur le ring.",
+      "about": [
+        "Chaque boxeur se commande avec une seule touche. Regardez l’orientation des bras avant d’agir.",
+        "La configuration peut changer à chaque manche. Adaptez votre timing quand la distance entre les boxeurs change."
+      ],
+      "steps": [
+        [
+          "Choisir son adversaire",
+          "Affrontez l’ordinateur ou sélectionnez le mode local à deux joueurs."
+        ],
+        [
+          "Agir au bon moment",
+          "Le premier joueur utilise W et le second la flèche haut."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment gagner le match ?",
+          "Le premier boxeur à remporter cinq manches gagne."
+        ]
+      ]
+    },
+    "italian-brainrot-clicker-2": {
+      "category": "Clicker incrémental de mèmes",
+      "summary": "Touchez le personnage, dépensez vos points en améliorations et débloquez d’autres personnages Italian Brainrot.",
+      "about": [
+        "Chaque pression rapporte des points Brainrot. Certaines améliorations augmentent les gains par pression.",
+        "D’autres génèrent des points automatiquement. Comparez le prix et le gain avant le prochain achat."
+      ],
+      "steps": [
+        [
+          "Gagner les premiers points",
+          "Cliquez ou touchez le personnage au centre de l’écran."
+        ],
+        [
+          "Acheter une amélioration",
+          "Choisissez une amélioration abordable dans la boutique."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on gagner des points sans cliquer ?",
+          "Oui, Auto Click et d’autres améliorations passives ajoutent automatiquement des points."
+        ]
+      ]
+    },
+    "spacebar-clicker": {
+      "category": "Clicker incrémental à la barre d’espace",
+      "summary": "Appuyez sur Espace pour gagner des points et achetez des améliorations qui accélèrent le compteur.",
+      "about": [
+        "Chaque pression fait monter le compteur. Dépensez vos premiers points pour débloquer des améliorations et observez les points par seconde.",
+        "Le bouton à l’écran fonctionne aussi. Après l’achat d’une production passive, le total peut monter pendant une pause."
+      ],
+      "steps": [
+        [
+          "Démarrer le compteur",
+          "Appuyez sur Espace ou cliquez sur le bouton SPACEBAR."
+        ],
+        [
+          "Acheter une amélioration",
+          "Dépensez vos points pour une amélioration disponible et vérifiez son effet sur le compteur."
+        ]
+      ],
+      "faq": [
+        [
+          "Faut-il un clavier ?",
+          "Le bouton SPACEBAR fonctionne aussi à la souris ou au toucher."
+        ]
+      ]
     }
   }
 }
