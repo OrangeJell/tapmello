@@ -16856,6 +16856,486 @@
           "Oui, un mode local à deux joueurs est disponible."
         ]
       ]
+    },
+    "crunch-lock": {
+      "category": "Énigme de pliage de clés",
+      "summary": "Repliez les clés imbriquées dans le bon ordre pour vider le plateau.",
+      "about": [
+        "Chaque clé pivote autour de son articulation.",
+        "Une clé peut en bloquer une autre. Vérifiez l’espace libre."
+      ],
+      "steps": [
+        [
+          "Choisir une clé libre",
+          "Cliquez sur une clé qui peut tourner."
+        ],
+        [
+          "Dégager le passage",
+          "Repliez d’abord la clé qui bloque l’autre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment terminer le niveau ?",
+          "Repliez toutes les clés."
+        ]
+      ]
+    },
+    "summer-rider-3d": {
+      "category": "Course aquatique tropicale",
+      "summary": "Glissez sur l’eau, évitez les obstacles et ramassez des étoiles de mer.",
+      "about": [
+        "Le parcours s’accélère à mesure que vous avancez.",
+        "Les étoiles débloquent des planches et des scooters des mers."
+      ],
+      "steps": [
+        [
+          "Regarder l’eau devant soi",
+          "Dirigez-vous vers un passage dégagé."
+        ],
+        [
+          "Ramasser une étoile",
+          "Prenez-la si vous pouvez ensuite éviter l’obstacle suivant."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on jouer avec un ami ?",
+          "Oui, en mode local à deux."
+        ]
+      ]
+    },
+    "rocketgoal": {
+      "category": "Football en voitures-fusées",
+      "summary": "Pilotez, sautez et accélérez pour envoyer le ballon dans le but adverse.",
+      "about": [
+        "L’angle de la voiture change la direction du ballon.",
+        "Ramassez du boost et gardez-en pour un arrêt ou un saut."
+      ],
+      "steps": [
+        [
+          "Aligner le contact",
+          "Approchez du côté opposé à la cible."
+        ],
+        [
+          "Sauter pour une balle haute",
+          "Utilisez Espace pour atteindre le ballon en l’air."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment l’équipe gagne-t-elle ?",
+          "Marquez plus de buts avant la fin du temps."
+        ]
+      ]
+    },
+    "playdough-school": {
+      "category": "Aventure scolaire de pâte à modeler",
+      "summary": "Explorez l’école touchée par un incident de pâte à modeler et suivez les quêtes dans le quartier.",
+      "about": [
+        "L’histoire vous fait traverser l’école puis sortir de ses grilles.",
+        "Des pièces métalliques servent à construire une machine à la casse."
+      ],
+      "steps": [
+        [
+          "Suivre une quête",
+          "Lisez l’objectif pour savoir où aller."
+        ],
+        [
+          "Ramasser des pièces",
+          "Cherchez le métal en explorant."
+        ]
+      ],
+      "faq": [
+        [
+          "Que faire hors de l’école ?",
+          "Explorez le quartier, roulez en trottinette ou essayez le kart."
+        ]
+      ]
+    },
+    "diner-in-the-storm": {
+      "category": "Mystère de diner par le dialogue",
+      "summary": "Parlez aux clients, trouvez des indices et cherchez un moyen de sortir de la tempête.",
+      "about": [
+        "Chaque personne peut révéler un détail différent.",
+        "Vos réponses peuvent modifier la soirée. Si une piste s’arrête, essayez une autre conversation."
+      ],
+      "steps": [
+        [
+          "Parler à un client",
+          "Cliquez sur une personne et choisissez une réponse."
+        ],
+        [
+          "Examiner un indice",
+          "Cliquez sur un objet lié à ce qu’on vous a dit."
+        ]
+      ],
+      "faq": [
+        [
+          "L’histoire peut-elle changer ?",
+          "Des réponses différentes ouvrent d’autres chemins."
+        ]
+      ]
+    },
+    "soccer-kick": {
+      "category": "Football de table au tour par tour",
+      "summary": "Propulsez vos pions pour envoyer le ballon dans le but adverse.",
+      "about": [
+        "La direction et la puissance déterminent le tir.",
+        "Utilisez les rebonds et gardez un pion entre le ballon et votre but."
+      ],
+      "steps": [
+        [
+          "Choisir un pion",
+          "Prenez celui qui offre le meilleur angle."
+        ],
+        [
+          "Doser la puissance",
+          "Tirez pour régler la force puis relâchez."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on s’entraîner hors ligne ?",
+          "Le mode entraînement permet de travailler les tirs."
+        ]
+      ]
+    },
+    "merge-balls": {
+      "category": "Fusion de balles dans un gobelet",
+      "summary": "Lâchez des balles identiques dans un gobelet et fusionnez-les avant qu’il déborde.",
+      "about": [
+        "Deux balles égales qui se touchent en forment une plus grosse.",
+        "Le roulement peut déclencher des fusions en chaîne. Gardez de la place au bord."
+      ],
+      "steps": [
+        [
+          "Viser la chute",
+          "Déplacez le repère au-dessus d’une balle identique."
+        ],
+        [
+          "Lâcher la balle",
+          "Lâchez-la et observez où elle se stabilise."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu’est-ce qui termine la partie ?",
+          "Une balle qui dépasse la limite peut mettre fin à la partie."
+        ]
+      ]
+    },
+    "wacky-walk": {
+      "category": "Marche sur échasses indépendantes",
+      "summary": "Traversez un terrain irrégulier sur de longues échasses.",
+      "about": [
+        "Chaque échasse bouge seule. Vérifiez son point d’appui.",
+        "De petits pas aident si le prochain appui est étroit."
+      ],
+      "steps": [
+        [
+          "Poser une échasse",
+          "Déplacez-la vers un point d’appui solide."
+        ],
+        [
+          "Déplacer son poids",
+          "Attendez d’être stable avant de déplacer l’autre."
+        ]
+      ],
+      "faq": [
+        [
+          "D’où repart-on ?",
+          "Du dernier point de reprise atteint."
+        ]
+      ]
+    },
+    "endless-jump": {
+      "category": "Sauts verticaux à combos",
+      "summary": "Rebondissez de plateforme en plateforme et enchaînez les réceptions pour marquer.",
+      "about": [
+        "Dirigez-vous en l’air vers le prochain appui.",
+        "Ramassez les orbes de bonus quand la réception est sûre."
+      ],
+      "steps": [
+        [
+          "Choisir une plateforme",
+          "Cherchez un appui à portée au-dessus de vous."
+        ],
+        [
+          "Entretenir le combo",
+          "Enchaînez les réceptions et repérez les bonus."
+        ]
+      ],
+      "faq": [
+        [
+          "Que se passe-t-il si je rate une plateforme ?",
+          "La chute peut mettre fin à la montée."
+        ]
+      ]
+    },
+    "vex-10": {
+      "category": "Parkour de stickman à points de reprise",
+      "summary": "Courez, glissez et grimpez dans des actes pleins de pièges.",
+      "about": [
+        "Observez les obstacles mobiles avant de sauter.",
+        "Les drapeaux évitent de refaire une longue section après une chute."
+      ],
+      "steps": [
+        [
+          "Choisir un acte",
+          "Prenez un portail depuis le hall."
+        ],
+        [
+          "Choisir son moment",
+          "Attendez une ouverture, puis sautez ou glissez."
+        ]
+      ],
+      "faq": [
+        [
+          "D’où repart-on ?",
+          "Du dernier point de reprise de l’acte."
+        ]
+      ]
+    },
+    "flip-duel": {
+      "category": "Acrobaties en zone cible",
+      "summary": "Élancez-vous, tournez en l’air et retombez dans la zone marquée.",
+      "about": [
+        "Chaque figure change la vitesse de rotation.",
+        "Surveillez le repère et terminez la rotation à temps pour vous stabiliser."
+      ],
+      "steps": [
+        [
+          "Choisir une figure",
+          "Sélectionnez la prochaine figure dans le panneau."
+        ],
+        [
+          "Préparer la réception",
+          "Contrôlez la rotation pour poser les pieds sur la cible."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu’est-ce qu’un bon essai ?",
+          "Terminez la figure et retombez proprement dans la zone."
+        ]
+      ]
+    },
+    "drunk-basket": {
+      "category": "Basketball de pantins chancelants",
+      "summary": "Amenez un joueur chancelant au ballon et marquez plus de paniers que l’adversaire.",
+      "about": [
+        "L’équilibre du joueur influence la direction du contact ou du tir.",
+        "Approchez d’abord du ballon avant de viser le panier."
+      ],
+      "steps": [
+        [
+          "Approcher du ballon",
+          "Utilisez l’élan du joueur pour toucher la balle."
+        ],
+        [
+          "Tenter un panier",
+          "Agissez au bon moment quand le joueur fait face au panier."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je affronter un ami ?",
+          "Oui, deux joueurs peuvent partager l’appareil."
+        ]
+      ]
+    },
+    "crashy-rush": {
+      "category": "Descente automobile sans frein",
+      "summary": "Dévalez une montagne sans fin et ramassez des pièces entre les obstacles.",
+      "about": [
+        "Le véhicule continue à rouler. Repérez les grandes ouvertures entre les obstacles.",
+        "Les pièces débloquent des véhicules entre les parties."
+      ],
+      "steps": [
+        [
+          "Choisir un passage",
+          "Tournez tôt pour contourner le prochain arbre ou rocher."
+        ],
+        [
+          "Prendre une pièce",
+          "Ramassez-la si vous pouvez revenir vers une zone dégagée."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on arrêter le véhicule ?",
+          "Le véhicule continue à descendre pendant la partie."
+        ]
+      ]
+    },
+    "draw-two-save-the-man": {
+      "category": "Énigmes de bouclier dessiné",
+      "summary": "Tracez une ligne solide pour protéger le personnage du danger.",
+      "about": [
+        "Le trait devient un objet physique quand vous le relâchez.",
+        "Donnez-lui une base ou un appui pour le maintenir en place."
+      ],
+      "steps": [
+        [
+          "Observer le danger",
+          "Regardez où vont les pierres ou les autres obstacles."
+        ],
+        [
+          "Tracer un bouclier",
+          "Cliquez puis dessinez une ligne continue du côté exposé."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi tombe-t-il ?",
+          "Le trait peut basculer sous son poids. Essayez une base plus large."
+        ]
+      ]
+    },
+    "topbike-racing": {
+      "category": "Pistes aériennes de moto acrobatique",
+      "summary": "Franchissez de hautes rampes, des ponts étroits et des descentes raides à moto.",
+      "about": [
+        "Prenez de l’élan sur les portions plates.",
+        "Ajustez l’inclinaison en l’air pour aligner les roues sur la réception."
+      ],
+      "steps": [
+        [
+          "Aborder une rampe",
+          "Accélérez en gardant la moto dans l’axe du saut."
+        ],
+        [
+          "Préparer l’atterrissage",
+          "Inclinez la moto pour suivre la pente d’arrivée."
+        ]
+      ],
+      "faq": [
+        [
+          "Les figures donnent-elles des points ?",
+          "Une rotation complète peut rapporter un bonus."
+        ]
+      ]
+    },
+    "skyhop-3d-parkour-adventure": {
+      "category": "Parkour à double saut sur îles flottantes",
+      "summary": "Franchissez des îles flottantes et atteignez les points de reprise au-dessus des nuages.",
+      "about": [
+        "Estimez la distance entre les plateformes avant de sauter.",
+        "Les pièces et les étoiles ajoutent des objectifs. Prenez-les quand l’atterrissage est dégagé."
+      ],
+      "steps": [
+        [
+          "Viser la prochaine île",
+          "Orientez-vous vers une partie large avant de bondir."
+        ],
+        [
+          "Utiliser le second saut",
+          "Gardez-le pour un grand vide ou un ajustement en l’air."
+        ]
+      ],
+      "faq": [
+        [
+          "À quoi servent les points de reprise ?",
+          "Ils vous ramènent à un endroit déjà atteint."
+        ]
+      ]
+    },
+    "tiles-hop-edm-rush": {
+      "category": "Balle sautante sur tuiles musicales",
+      "summary": "Guidez la balle de tuile en tuile au rythme de la musique.",
+      "about": [
+        "La balle rebondit vers l’avant pendant le morceau.",
+        "Glissez à gauche ou à droite pour suivre les dalles."
+      ],
+      "steps": [
+        [
+          "Viser la tuile suivante",
+          "Déplacez la balle avant qu’elle retombe."
+        ],
+        [
+          "Ramasser une étoile",
+          "Alignez-vous si l’étoile se trouve sur votre passage."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on jouer d’autres morceaux ?",
+          "D’autres morceaux se débloquent en progressant."
+        ]
+      ]
+    },
+    "quarterback": {
+      "category": "Cibles de passe en football américain",
+      "summary": "Lancez vers les cibles et marquez avec des passes précises.",
+      "about": [
+        "Chaque manche limite le nombre d’essais.",
+        "Anticipez la position d’une cible mobile à l’arrivée du ballon."
+      ],
+      "steps": [
+        [
+          "Choisir une cible",
+          "Regardez si elle bouge ou reste en place."
+        ],
+        [
+          "Préparer la passe",
+          "Glissez pour viser, puis relâchez."
+        ]
+      ],
+      "faq": [
+        [
+          "Y a-t-il un chronomètre ?",
+          "Vous pouvez prendre le temps de préparer chaque passe."
+        ]
+      ]
+    },
+    "basketball-stars-2026": {
+      "category": "Basket chronométré à grosses têtes",
+      "summary": "Tirez, contrez et marquez plus de points avant la fin du temps.",
+      "about": [
+        "Le score et le temps restant guident chaque possession.",
+        "Cherchez une ouverture avant d’utiliser un super tir."
+      ],
+      "steps": [
+        [
+          "Se placer pour tirer",
+          "Déplacez-vous pour avoir un accès dégagé au panier."
+        ],
+        [
+          "Contester un tir",
+          "Déclenchez un contre au moment du tir adverse."
+        ]
+      ],
+      "faq": [
+        [
+          "Qui remporte le match ?",
+          "Le joueur qui a le plus de points à la fin du temps."
+        ]
+      ]
+    },
+    "67-clicker": {
+      "category": "Clicker incrémental autour du 67",
+      "summary": "Touchez le bouton 67 et achetez des améliorations pendant que le compteur monte.",
+      "about": [
+        "Chaque clic rapporte de quoi financer les premières améliorations.",
+        "Curseurs et multiplicateurs augmentent les gains différemment. Comparez les prix à votre réserve."
+      ],
+      "steps": [
+        [
+          "Commencer à cliquer",
+          "Touchez le bouton principal jusqu’à pouvoir acheter une amélioration."
+        ],
+        [
+          "Accélérer le compteur",
+          "Achetez un curseur ou un multiplicateur abordable."
+        ]
+      ],
+      "faq": [
+        [
+          "Les gains peuvent-ils être automatiques ?",
+          "Certaines améliorations produisent des revenus pendant la partie."
+        ]
+      ]
     }
   }
 }

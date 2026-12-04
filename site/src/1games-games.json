@@ -31577,5 +31577,1337 @@
         ]
       }
     }
+  },
+  {
+    "id": "crunch-lock",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Crunch Lock",
+    "category": {
+      "en": "Folding wrench logic puzzle"
+    },
+    "source": "https://1games.io/crunch-lock",
+    "url": "https://html5.gamedistribution.com/00e22c384b594914818d114e107dd217/?gd_sdk_referrer_url=https://1games.io/crunch-lock",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/crunch-lock-icon.png",
+      "artwork": "/assets/1games/crunch-lock-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/crunch-lock/crunch-lock-3-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/crunch-lock/crunch-lock-3-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Fold interlocking wrenches in the right order to clear the board.",
+        "about": [
+          "Each wrench pivots around its joint.",
+          "A wrench can block another tool’s swing. Check the open space first."
+        ],
+        "steps": [
+          [
+            "Choose a free wrench",
+            "Click a wrench with room to rotate."
+          ],
+          [
+            "Work around a blockage",
+            "Fold the wrench that stands in another’s way."
+          ]
+        ],
+        "faq": [
+          [
+            "What clears a level?",
+            "Fold every wrench into place."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "summer-rider-3d",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Summer Rider 3D",
+    "category": {
+      "en": "Tropical water runner"
+    },
+    "source": "https://1games.io/summer-rider-3d",
+    "url": "https://html5.gamedistribution.com/3ff5df9f5d0248fd9dcd70e2cc253de5/?gd_sdk_referrer_url=https://1games.io/summer-rider-3d",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/summer-rider-3d-icon.jpg",
+      "artwork": "/assets/1games/summer-rider-3d-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/summer-rider-3d/summer-rider-3d-5-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/summer-rider-3d/summer-rider-3d-5-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "obstacles-games",
+        "2-player-sports"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Ride across tropical water, dodge barriers, and collect starfish.",
+        "about": [
+          "The course gets faster as you continue.",
+          "Starfish unlock surfboards and jet skis for future runs."
+        ],
+        "steps": [
+          [
+            "Watch the water ahead",
+            "Steer toward an open route."
+          ],
+          [
+            "Collect a starfish",
+            "Move toward it when there is room to avoid the next barrier."
+          ]
+        ],
+        "faq": [
+          [
+            "Can a friend join?",
+            "Yes. A local two-player mode is available."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "rocketgoal",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "RocketGoal.io",
+    "category": {
+      "en": "Rocket car soccer"
+    },
+    "source": "https://1games.io/rocketgoal",
+    "url": "https://rocketgoal.io/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/rocketgoal-icon.png",
+      "artwork": "/assets/1games/rocketgoal-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/rocketgoal/rocket-goal-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/rocketgoal/rocket-goal.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "2-player-soccer"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive, jump, and boost to push the ball into the other team’s goal.",
+        "about": [
+          "The angle of a car changes where the ball goes.",
+          "Collect boost pads and keep some energy for a save or a jump."
+        ],
+        "steps": [
+          [
+            "Line up a touch",
+            "Approach the ball from the side opposite your target."
+          ],
+          [
+            "Jump for a high ball",
+            "Use Space to meet an airborne ball."
+          ]
+        ],
+        "faq": [
+          [
+            "How does a team win?",
+            "Score more goals before the match time runs out."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "playdough-school",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Playdough School",
+    "category": {
+      "en": "Clay outbreak campus adventure"
+    },
+    "source": "https://1games.io/playdough-school",
+    "url": "https://html5.gamedistribution.com/605272bddd074d2f8778604d86fb2846/?gd_sdk_referrer_url=https://1games.io/playdough-school",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/playdough-school-icon.png",
+      "artwork": "/assets/1games/playdough-school-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 742,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/playdough-school/playdough-school-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/playdough-school/playdough-school.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "adventure"
+      ],
+      "tags": [
+        "sandbox-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore a school during a clay outbreak and follow quests into the neighborhood.",
+        "about": [
+          "The story takes you through the campus and beyond its gates.",
+          "Scattered metal parts help you build a machine in the junkyard."
+        ],
+        "steps": [
+          [
+            "Follow a quest",
+            "Use the current objective to decide where to go."
+          ],
+          [
+            "Gather parts",
+            "Look for spare metal while you explore."
+          ]
+        ],
+        "faq": [
+          [
+            "What can I do off campus?",
+            "Explore the neighborhood, ride a scooter, or try the kart activity."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "diner-in-the-storm",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Diner in the Storm",
+    "category": {
+      "en": "Dialogue-driven diner mystery"
+    },
+    "source": "https://1games.io/diner-in-the-storm",
+    "url": "https://html5.gamemonetize.co/dxerm97p0pioazt3zsxhphhtueq3pavf/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/diner-in-the-storm-icon.png",
+      "artwork": "/assets/1games/diner-in-the-storm-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 742,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/diner-in-the-storm/diner-in-the-storm-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/diner-in-the-storm/diner-in-the-storm.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Talk to the diners, uncover clues, and look for a safe way out of the storm.",
+        "about": [
+          "Each guest can reveal a different detail about the diner.",
+          "Your replies can change how the night unfolds. Try another conversation if a clue stalls."
+        ],
+        "steps": [
+          [
+            "Talk to a guest",
+            "Click a person and choose a reply."
+          ],
+          [
+            "Investigate a clue",
+            "Click an object that connects with what someone said."
+          ]
+        ],
+        "faq": [
+          [
+            "Can the story change?",
+            "Different replies can open different paths through the night."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "soccer-kick",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Soccer Kick",
+    "category": {
+      "en": "Turn-based tabletop soccer"
+    },
+    "source": "https://1games.io/soccer-kick",
+    "url": "https://1games.io/game/soccer-kick/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/soccer-kick-icon.png",
+      "artwork": "/assets/1games/soccer-kick-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/soccer-kick/soccer-kick-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/soccer-kick/soccer-kick.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "2-player-soccer"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Flick your team’s discs to send the ball into the opposing goal.",
+        "about": [
+          "Each shot depends on direction and power.",
+          "Use the boards for rebounds and keep a disc between the ball and your goal."
+        ],
+        "steps": [
+          [
+            "Line up a disc",
+            "Choose the disc with the best angle to the ball."
+          ],
+          [
+            "Set the power",
+            "Drag to set strength and release to shoot."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I practice offline?",
+            "The practice mode lets you work on your shots."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "merge-balls",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Merge Balls",
+    "category": {
+      "en": "Bouncing cup merge puzzle"
+    },
+    "source": "https://1games.io/merge-balls",
+    "url": "https://1games.io/game/merges-balls/?v=26101302",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/merge-balls-icon.png",
+      "artwork": "/assets/1games/merge-balls-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/merges-balls/merges-balls-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/merges-balls/merges-balls.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "merge"
+      ],
+      "tags": [
+        "logic",
+        "relaxing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drop matching balls into a cup and merge them before it overflows.",
+        "about": [
+          "Equal balls form a larger ball when they touch.",
+          "Rolling balls can start chains. Leave room near the rim for the next drop."
+        ],
+        "steps": [
+          [
+            "Line up a drop",
+            "Move the indicator above a matching ball."
+          ],
+          [
+            "Release the ball",
+            "Drop it and wait to see where it settles."
+          ]
+        ],
+        "faq": [
+          [
+            "What ends the run?",
+            "A ball crossing the top boundary can end the run."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "wacky-walk",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Wacky Walk",
+    "category": {
+      "en": "Independent stilt walking"
+    },
+    "source": "https://1games.io/wacky-walk",
+    "url": "https://1games.io/game/wacky-walk/?v=26100902",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/wacky-walk-icon.png",
+      "artwork": "/assets/1games/wacky-walk-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/wacky-walk/wacky-walk-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/wacky-walk/wacky-walk.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Walk on long stilts across uneven ground and reach the finish.",
+        "about": [
+          "Each stilt moves separately, so check where it will land.",
+          "Small steps help when the next foothold is narrow."
+        ],
+        "steps": [
+          [
+            "Place one stilt",
+            "Move a stilt to a solid landing point."
+          ],
+          [
+            "Shift your balance",
+            "Wait for a stable stance before moving the other stilt."
+          ]
+        ],
+        "faq": [
+          [
+            "Where do I restart?",
+            "From the last checkpoint you reached."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "endless-jump",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Endless Jump",
+    "category": {
+      "en": "Vertical combo jumping"
+    },
+    "source": "https://1games.io/endless-jump",
+    "url": "https://1games.io/game/endless-jump/?v=26100801",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/endless-jump-icon.png",
+      "artwork": "/assets/1games/endless-jump-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/endless-jump/endless-jump-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/endless-jump/endless-jump.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Bounce up floating platforms and build a score with consecutive landings.",
+        "about": [
+          "Steer in the air to meet the next platform.",
+          "Collect bonus orbs when the next landing is clear to grow your score."
+        ],
+        "steps": [
+          [
+            "Choose a platform",
+            "Look up for a reachable landing."
+          ],
+          [
+            "Keep the streak",
+            "Land repeatedly and look for score pickups."
+          ]
+        ],
+        "faq": [
+          [
+            "What happens if I miss a platform?",
+            "Falling can end your climb."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "vex-10",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Vex 10",
+    "category": {
+      "en": "Checkpoint stickman parkour"
+    },
+    "source": "https://1games.io/vex-10",
+    "url": "https://html5.gamedistribution.com/57820e917cff42488d174341b8866760/?gd_sdk_referrer_url=https://1games.io/vex-10",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/vex-10-icon.png",
+      "artwork": "/assets/1games/vex-10-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 743,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/vex-10/vex-10-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/vex-10/vex-10.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Run, slide, and climb through trap-filled Acts from the level hub.",
+        "about": [
+          "Watch the movement of hazards before committing to a jump.",
+          "Checkpoint flags shorten the retry when you miss a landing."
+        ],
+        "steps": [
+          [
+            "Choose an Act",
+            "Enter a portal from the level hub."
+          ],
+          [
+            "Time a crossing",
+            "Wait for an opening, then jump or slide through."
+          ]
+        ],
+        "faq": [
+          [
+            "Where do I restart?",
+            "The latest checkpoint in the current Act."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "flip-duel",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Flip Duel",
+    "category": {
+      "en": "Target-zone acrobatics"
+    },
+    "source": "https://1games.io/flip-duel",
+    "url": "https://html5.gamedistribution.com/d48120b598174ba48e3d35e2733fa575/?gd_sdk_referrer_url=https://1games.io/flip-duel",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/flip-duel-icon.png",
+      "artwork": "/assets/1games/flip-duel-cover.png",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/flip-duel/flip-duel-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/flip-duel/flip-duel.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Launch off a ramp, rotate in the air, and land inside the target zone.",
+        "about": [
+          "Each trick changes how quickly your athlete rotates.",
+          "Watch the landing marker as you come down and finish the rotation early enough to settle."
+        ],
+        "steps": [
+          [
+            "Choose a trick",
+            "Select an option for the next jump from the skill panel."
+          ],
+          [
+            "Adjust for the landing",
+            "Control your rotation to bring your feet down over the target."
+          ]
+        ],
+        "faq": [
+          [
+            "What makes a good attempt?",
+            "Complete the trick and land cleanly within the marked zone."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "drunk-basket",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Drunk Basket",
+    "category": {
+      "en": "Wobbly ragdoll basketball"
+    },
+    "source": "https://1games.io/drunk-basket",
+    "url": "https://html5.gamemonetize.co/b9jfc8czktb44s8iqts7de2le6l6sfb7/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/drunk-basket-icon.png",
+      "artwork": "/assets/1games/drunk-basket-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 742,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/drunk-basket/drunk-basket-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/drunk-basket/drunk-basket.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "2-player-basketball",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Move a wobbly player into the ball and score more baskets than your rival.",
+        "about": [
+          "The player’s balance affects where a knock or shot goes.",
+          "Get close to the ball before trying to line up a basket."
+        ],
+        "steps": [
+          [
+            "Approach the ball",
+            "Use momentum to move the player into contact."
+          ],
+          [
+            "Attempt a basket",
+            "Time the game control when your player faces the hoop."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I play against a friend?",
+            "Yes. Two players can share the same device."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "crashy-rush",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Crashy Rush",
+    "category": {
+      "en": "Unbraked downhill driving"
+    },
+    "source": "https://1games.io/crashy-rush",
+    "url": "https://1games.io/game/crashy-rush/?v=26090901",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/crashy-rush-icon.png",
+      "artwork": "/assets/1games/crashy-rush-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/crashy-rush/crashy-rush-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/crashy-rush/crashy-rush.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "arcade-car",
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer down an endless mountainside and collect coins between obstacles.",
+        "about": [
+          "The vehicle keeps rolling. Look ahead for large gaps in the hazards.",
+          "Coins help unlock vehicles between runs."
+        ],
+        "steps": [
+          [
+            "Pick an open route",
+            "Steer early to avoid the next tree or rock."
+          ],
+          [
+            "Take a coin",
+            "Collect it if you can return to a clear line."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I stop the vehicle?",
+            "The challenge keeps the vehicle rolling downhill."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "draw-two-save-the-man",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Draw Two Save the Man",
+    "category": {
+      "en": "Drawn physics shield puzzles"
+    },
+    "source": "https://1games.io/draw-two-save-the-man",
+    "url": "https://html5.gamedistribution.com/a6849de8b87c41ea890611f103e75d78/?gd_sdk_referrer_url=https://1games.io/draw-two-save-the-man",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/draw-two-save-the-man-icon.png",
+      "artwork": "/assets/1games/draw-two-save-the-man-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 743,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/draw-two-save-the-man/draw-two-save-the-man-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/draw-two-save-the-man/draw-two-save-the-man.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic",
+        "art-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Draw a solid line that protects the stickman from the level’s hazard.",
+        "about": [
+          "The line becomes a physical object when you release it.",
+          "Give the shape a base or something to rest against so it stays in place."
+        ],
+        "steps": [
+          [
+            "Inspect the hazard",
+            "Look at where rocks or other obstacles will move."
+          ],
+          [
+            "Draw a shield",
+            "Click and drag a continuous line around the exposed side."
+          ]
+        ],
+        "faq": [
+          [
+            "Why did the shield fall?",
+            "A line can tip under its own weight. Try giving it a wider base."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "topbike-racing",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "TopBike Racing",
+    "category": {
+      "en": "Elevated dirt-bike stunt tracks"
+    },
+    "source": "https://1games.io/topbike-racing",
+    "url": "https://html5.gamemonetize.co/t0kqw1h50dh3xvct31dddn8j66619s2n/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/topbike-racing-icon.png",
+      "artwork": "/assets/1games/topbike-racing-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 742,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/topbike-racing/topbike-racing-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/topbike-racing/topbike-racing.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "bike-racing-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Ride a dirt bike over high ramps, narrow bridges, and steep drops.",
+        "about": [
+          "Build momentum on flat sections before a jump.",
+          "Adjust the bike’s pitch in the air so the wheels meet the next surface."
+        ],
+        "steps": [
+          [
+            "Approach a ramp",
+            "Accelerate while keeping the bike aligned with the takeoff."
+          ],
+          [
+            "Prepare the landing",
+            "Lean in the air until the bike matches the slope."
+          ]
+        ],
+        "faq": [
+          [
+            "Can flips earn points?",
+            "Full rotations can add bonus points when you complete them."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "skyhop-3d-parkour-adventure",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "SkyHop — 3D Parkour Adventure",
+    "category": {
+      "en": "Floating-island double-jump parkour"
+    },
+    "source": "https://1games.io/skyhop-3d-parkour-adventure",
+    "url": "https://html5.gamedistribution.com/9f03ee16048840ddb84ecda0f967b51f/?gd_sdk_referrer_url=https://1games.io/skyhop-3d-parkour-adventure",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/skyhop-3d-parkour-adventure-icon.png",
+      "artwork": "/assets/1games/skyhop-3d-parkour-adventure-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 743,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/skyhop-3d-parkour-adventure/skyhop-3d-parkour-adventure-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/skyhop-3d-parkour-adventure/skyhop-3d-parkour-adventure.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Use double jumps to cross floating islands and reach checkpoints above the clouds.",
+        "about": [
+          "Watch the distance between platforms before jumping.",
+          "Coins and stars give you extra goals. Pick them up when you have a clear landing."
+        ],
+        "steps": [
+          [
+            "Line up the next island",
+            "Face a wide part of the platform before taking off."
+          ],
+          [
+            "Use a second jump",
+            "Save it for a longer gap or an adjustment in the air."
+          ]
+        ],
+        "faq": [
+          [
+            "What do checkpoints do?",
+            "They let you resume from a point you already reached."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "tiles-hop-edm-rush",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Tiles Hop: EDM Rush!",
+    "category": {
+      "en": "Music tile ball hopping"
+    },
+    "source": "https://1games.io/tiles-hop-edm-rush",
+    "url": "https://html5.gamemonetize.co/b8v1c5kj91f5sk7bfqwl8quds6jylhsw/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/tiles-hop-edm-rush-icon.png",
+      "artwork": "/assets/1games/tiles-hop-edm-rush-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 743,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/tiles-hop-edm-rush/tiles-hop-edm-rush-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/tiles-hop-edm-rush/tiles-hop-edm-rush.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "rhythm-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a bouncing ball across musical tiles without missing the next landing.",
+        "about": [
+          "The ball bounces forward as the track plays.",
+          "Drag side to side to line up changing tile positions."
+        ],
+        "steps": [
+          [
+            "Follow the next tile",
+            "Move the ball sideways before it comes down."
+          ],
+          [
+            "Collect a star",
+            "Align with the star when it is on your route."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I play more songs?",
+            "Other tracks become available through progression."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "quarterback",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Quarterback",
+    "category": {
+      "en": "American football passing targets"
+    },
+    "source": "https://1games.io/quarterback",
+    "url": "https://html5.gamemonetize.co/a4hx4j2hd0jrgyccr29k0sgvjt6f5ydl/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/quarterback-icon.png",
+      "artwork": "/assets/1games/quarterback-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 742,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/quarterback/quarterback-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/quarterback/quarterback.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Throw passes at targets and build a score with accurate completions.",
+        "about": [
+          "Each round gives you a limited number of attempts.",
+          "Read the target’s movement and aim for where it will be when the ball arrives."
+        ],
+        "steps": [
+          [
+            "Choose a target",
+            "Check whether it is moving or stationary."
+          ],
+          [
+            "Set the throw",
+            "Drag to aim the pass, then release."
+          ]
+        ],
+        "faq": [
+          [
+            "Is there a timer?",
+            "You can take time to plan each throw."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "basketball-stars-2026",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Basketball Stars 2026",
+    "category": {
+      "en": "Timed big-head basketball"
+    },
+    "source": "https://1games.io/basketball-stars-2026",
+    "url": "https://html5.gamedistribution.com/516d6908fbc848bdb89e65a58a43a7dc/?gd_sdk_referrer_url=https://1games.io/basketball-stars-2026",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/basketball-stars-2026-icon.png",
+      "artwork": "/assets/1games/basketball-stars-2026-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/basketball-stars-2026/basketball-stars-2026-online-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/basketball-stars-2026/basketball-stars-2026-online-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Take shots, make blocks, and outscore your opponent before the clock expires.",
+        "about": [
+          "The score and time remaining shape each possession.",
+          "Watch for an opening before using a supershot."
+        ],
+        "steps": [
+          [
+            "Get into shooting position",
+            "Move into a position with a clear line to the hoop."
+          ],
+          [
+            "Contest a shot",
+            "Time a block as your opponent attempts to score."
+          ]
+        ],
+        "faq": [
+          [
+            "How is a match decided?",
+            "The player with more points when time runs out wins."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "67-clicker",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "67 Clicker",
+    "category": {
+      "en": "Number-themed incremental clicker"
+    },
+    "source": "https://1games.io/67-clicker",
+    "url": "https://2games.io/game/67-clicker/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/67-clicker-icon.jpg",
+      "artwork": "/assets/1games/67-clicker-cover.jpg",
+      "artworkWidth": 1280,
+      "artworkHeight": 853,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/67-clicker/67-clicker-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/67-clicker/67-clicker.jpg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "incremental-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Tap the 67 button and buy upgrades as the counter grows.",
+        "about": [
+          "Each click earns currency for the first upgrades.",
+          "Cursors and multipliers raise output at different rates. Compare the next purchase with your balance."
+        ],
+        "steps": [
+          [
+            "Start clicking",
+            "Tap the main button to earn enough for an upgrade."
+          ],
+          [
+            "Grow the counter",
+            "Buy a cursor or multiplier when it becomes affordable."
+          ]
+        ],
+        "faq": [
+          [
+            "Can income run automatically?",
+            "Some upgrades add income while you play."
+          ]
+        ]
+      }
+    }
   }
 ]
