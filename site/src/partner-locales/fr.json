@@ -17816,6 +17816,246 @@
           "Améliorez le personnel et agrandissez la salle."
         ]
       ]
+    },
+    "turbo-flip": {
+      "category": "Saltos de voiture sur rampes",
+      "summary": "Élancez une voiture depuis les rampes et retombez sur les roues pour continuer.",
+      "about": [
+        "Maintenir la commande en l’air déclenche un salto arrière.",
+        "Une bonne réception conserve l’élan et aide à charger le nitro."
+      ],
+      "steps": [
+        [
+          "Commencer un salto",
+          "Maintenez Espace ou le clic gauche après le décollage."
+        ],
+        [
+          "Préparer la réception",
+          "Relâchez avant de toucher le sol et orientez les roues vers le bas."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment poursuivre la course ?",
+          "Retombez proprement et gardez assez d’élan pour la rampe suivante."
+        ]
+      ]
+    },
+    "loop-crash-2": {
+      "category": "Circulation sur boucles aléatoires",
+      "summary": "Parcourez des boucles changeantes et traversez au bon moment.",
+      "about": [
+        "Les intersections peuvent différer à chaque partie.",
+        "Chaque passage réussi prolonge la course et rapporte des pièces pour d’autres véhicules."
+      ],
+      "steps": [
+        [
+          "Lire l’intersection",
+          "Repérez les véhicules sur le point de croiser votre voie."
+        ],
+        [
+          "Traverser au bon moment",
+          "Ajustez votre vitesse pour passer dans un espace libre."
+        ]
+      ],
+      "faq": [
+        [
+          "Que débloquent les pièces ?",
+          "Elles permettent d’agrandir votre collection de véhicules."
+        ]
+      ]
+    },
+    "hill-sprint": {
+      "category": "Conduite en côte avec carburant",
+      "summary": "Franchissez les collines, récupérez du carburant et allez le plus loin possible.",
+      "about": [
+        "Les montées et les descentes raides modifient l’équilibre du véhicule.",
+        "Les pièces améliorent les pneus, la suspension ou le réservoir."
+      ],
+      "steps": [
+        [
+          "Gravir une pente",
+          "Utilisez D ou Droite pour avancer, A ou Gauche pour reculer."
+        ],
+        [
+          "Se ravitailler en route",
+          "Repérez le carburant avant que le réservoir se vide."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu’est-ce qui termine la partie ?",
+          "Un retournement ou une panne de carburant met fin à l’essai."
+        ]
+      ]
+    },
+    "racing-pop": {
+      "category": "Course à accélérateur unique",
+      "summary": "Accélérez en ligne droite et relâchez avant les virages serrés.",
+      "about": [
+        "La voiture suit la piste automatiquement.",
+        "Votre commande gère la vitesse. Le bon moment compte surtout dans les virages."
+      ],
+      "steps": [
+        [
+          "Accélérer en ligne droite",
+          "Maintenez le clic gauche quand la route s’ouvre."
+        ],
+        [
+          "Ralentir avant un virage",
+          "Relâchez le bouton avant une courbe serrée."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on améliorer la voiture ?",
+          "Passez au garage entre les courses."
+        ]
+      ]
+    },
+    "sphere-rush": {
+      "category": "Bille rythmée sur pistes flottantes",
+      "summary": "Guidez une bille rebondissante sur des pistes suspendues et ramassez des gemmes.",
+      "about": [
+        "La bille saute automatiquement sur le parcours.",
+        "Le rythme de la musique et des obstacles aide à prévoir la prochaine réception."
+      ],
+      "steps": [
+        [
+          "Viser la prochaine plateforme",
+          "Dirigez la bille vers une surface libre avant qu’elle retombe."
+        ],
+        [
+          "Ramasser une récompense",
+          "Prenez une gemme ou une couronne si le passage est sûr."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment débloquer de nouvelles pistes ?",
+          "Atteignez l’arrivée pour poursuivre les niveaux."
+        ]
+      ]
+    },
+    "river-drift": {
+      "category": "Navigation fluviale fantastique sans fin",
+      "summary": "Pilotez un bateau sur une rivière sinueuse et ramassez des gemmes en évitant les chocs.",
+      "about": [
+        "Des rochers et des obstacles flottants peuvent barrer un chenal.",
+        "Les longs trajets donnent plus de chances de gagner des gemmes et de débloquer des bateaux."
+      ],
+      "steps": [
+        [
+          "Lire le prochain virage",
+          "Repérez l’eau libre avant le coude."
+        ],
+        [
+          "Ramasser une gemme",
+          "Prenez-la si le bateau peut encore rejoindre le chenal dégagé."
+        ]
+      ],
+      "faq": [
+        [
+          "Que peut-on débloquer ?",
+          "Échangez les gemmes contre de nouveaux bateaux."
+        ]
+      ]
+    },
+    "ball-breaker": {
+      "category": "Arcade de balles numérotées en chute",
+      "summary": "Déplacez-vous sous les balles, brisez-les et gagnez des pièces pour les améliorations.",
+      "about": [
+        "Le canon du jeu tire automatiquement pendant vos déplacements.",
+        "Chaque impact réduit le nombre d’une balle. Évitez le contact en ramassant les gains."
+      ],
+      "steps": [
+        [
+          "Se déplacer à l’écran",
+          "Utilisez A et D ou les flèches."
+        ],
+        [
+          "Ramasser une récompense",
+          "Prenez les pièces quand une balle se brise et que la voie est libre."
+        ]
+      ],
+      "faq": [
+        [
+          "À quoi servent les pièces ?",
+          "Achetez des améliorations pour les essais suivants."
+        ]
+      ]
+    },
+    "marshmallow-rush": {
+      "category": "Course empilée de guimauves",
+      "summary": "Construisez une pile de guimauves en mouvement et franchissez les obstacles de cuisine.",
+      "about": [
+        "Une pile haute peut rapporter davantage mais prend plus de place.",
+        "Les fourneaux et d’autres dangers réduisent la pile. Regardez devant avant d’en ajouter."
+      ],
+      "steps": [
+        [
+          "Ajouter une guimauve",
+          "Cliquez quand la suivante s’aligne avec la pile."
+        ],
+        [
+          "Protéger la pile",
+          "Choisissez le bon moment près des fourneaux et des barrières."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu’est-ce qui aide plus tard ?",
+          "Les courses terminées peuvent débloquer des bâtons améliorés et des assistants."
+        ]
+      ]
+    },
+    "slingshot-chicken": {
+      "category": "Énigmes de poulet au lance-pierre",
+      "summary": "Tendez puis relâchez le lance-pierre pour envoyer un poulet dessiné vers les cibles.",
+      "about": [
+        "La direction et la distance du tirage déterminent le lancer.",
+        "Certaines cibles sont plus faciles à atteindre après un rebond."
+      ],
+      "steps": [
+        [
+          "Régler l’angle",
+          "Tirez l’élastique vers l’arrière et visez un passage."
+        ],
+        [
+          "Relâcher le lance-pierre",
+          "Lâchez puis regardez où le poulet arrive."
+        ]
+      ],
+      "faq": [
+        [
+          "Et si le tir direct est bloqué ?",
+          "Testez un angle qui permet de rebondir autour de l’obstacle."
+        ]
+      ]
+    },
+    "hotgear": {
+      "category": "Conduite arcade en trafic dense",
+      "summary": "Roulez parmi des véhicules changeants et améliorez votre score en restant sur la route.",
+      "about": [
+        "Les ouvertures changent quand de nouvelles voitures arrivent.",
+        "Gardez une direction souple dans le trafic et accélérez sur les portions libres."
+      ],
+      "steps": [
+        [
+          "Lire la prochaine ouverture",
+          "Observez les voitures devant vous avant de changer de voie."
+        ],
+        [
+          "Contrôler la vitesse",
+          "Utilisez W ou Haut pour accélérer, S ou Bas pour freiner."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment améliorer le score ?",
+          "Prolongez la partie à mesure que la circulation s’intensifie."
+        ]
+      ]
     }
   }
 }

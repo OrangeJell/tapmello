@@ -34247,5 +34247,674 @@
         ]
       }
     }
+  },
+  {
+    "id": "turbo-flip",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Turbo Flip",
+    "category": {
+      "en": "Ramp-launch car flips"
+    },
+    "source": "https://1games.io/turbo-flip",
+    "url": "https://1games.io/game/turbo-flip/?v=26073101",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/turbo-flip-icon.png",
+      "artwork": "/assets/1games/turbo-flip-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/turbo-flip/turbo-flip-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/turbo-flip/turbo-flip.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "arcade-car",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Launch a car off steep ramps and land on its wheels to keep the run going.",
+        "about": [
+          "Holding the action input in the air starts a backflip.",
+          "Clean landings preserve momentum and help charge nitro."
+        ],
+        "steps": [
+          [
+            "Start a flip",
+            "Hold Space or the left mouse button after takeoff."
+          ],
+          [
+            "Prepare to land",
+            "Release before touchdown and bring the wheels toward the ground."
+          ]
+        ],
+        "faq": [
+          [
+            "What keeps the run going?",
+            "Land cleanly and carry speed into the next ramp."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "loop-crash-2",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Loop Crash 2",
+    "category": {
+      "en": "Random loop traffic timing"
+    },
+    "source": "https://1games.io/loop-crash-2",
+    "url": "https://1games.io/game/loop-crash-2/?v=26072901",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/loop-crash-2-icon.png",
+      "artwork": "/assets/1games/loop-crash-2-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/loop-crash-2/loop-crash-2-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/loop-crash-2/loop-crash-2.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "arcade-car",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Circle changing road layouts and time your crossings to avoid traffic.",
+        "about": [
+          "Loops can have different intersections in each run.",
+          "Passing safely keeps your laps going and earns coins for more vehicles."
+        ],
+        "steps": [
+          [
+            "Read an intersection",
+            "Watch the vehicles that are about to cross your lane."
+          ],
+          [
+            "Time a crossing",
+            "Adjust your speed so you enter during an open gap."
+          ]
+        ],
+        "faq": [
+          [
+            "What can coins unlock?",
+            "Use them to build your collection of vehicles."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "hill-sprint",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Hill Sprint",
+    "category": {
+      "en": "Fuel-and-balance hill driving"
+    },
+    "source": "https://1games.io/hill-sprint",
+    "url": "https://1games.io/game/hill-sprint/?v=26072801",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/hill-sprint-icon.png",
+      "artwork": "/assets/1games/hill-sprint-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/hill-sprint/hill-sprint-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/hill-sprint/hill-sprint.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "obstacles-games",
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive over rough hills, collect fuel, and see how far your vehicle can go.",
+        "about": [
+          "Steep climbs and drops can shift the vehicle’s balance.",
+          "Coins let you improve parts such as tires, suspension, and the fuel tank."
+        ],
+        "steps": [
+          [
+            "Climb a hill",
+            "Use D or Right to drive forward and A or Left to back up."
+          ],
+          [
+            "Refuel on the route",
+            "Look for fuel pickups before the tank runs out."
+          ]
+        ],
+        "faq": [
+          [
+            "What can end a run?",
+            "Flipping the vehicle or running out of fuel ends the attempt."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "racing-pop",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Racing Pop",
+    "category": {
+      "en": "One-button throttle racing"
+    },
+    "source": "https://1games.io/racing-pop",
+    "url": "https://1games.io/game/racing-pop/?v=26072505",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/racing-pop-icon.png",
+      "artwork": "/assets/1games/racing-pop-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/racing-pop/racing-pop-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/racing-pop/racing-pop.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "arcade-car",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Build speed on straights and release the throttle before tight corners.",
+        "about": [
+          "The car follows the track automatically.",
+          "Your input controls speed, so good timing matters most at each bend."
+        ],
+        "steps": [
+          [
+            "Accelerate on a straight",
+            "Hold the left mouse button when the road opens."
+          ],
+          [
+            "Slow for a bend",
+            "Release the button before a tight corner."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I upgrade the car?",
+            "Use the garage to improve parts between races."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "sphere-rush",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Sphere Rush",
+    "category": {
+      "en": "Rhythm sky-platform rolling"
+    },
+    "source": "https://1games.io/sphere-rush",
+    "url": "https://sphere-rush.1games.io/?v=26070603",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/sphere-rush-icon.png",
+      "artwork": "/assets/1games/sphere-rush-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/sphere-rush/sphere-rush-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/sphere-rush/sphere-rush.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "rhythm-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a bouncing sphere across floating tracks and collect gems along the way.",
+        "about": [
+          "The sphere jumps automatically on the course.",
+          "Music and obstacle timing help you anticipate the next landing."
+        ],
+        "steps": [
+          [
+            "Line up the next platform",
+            "Steer toward a clear landing before the sphere comes down."
+          ],
+          [
+            "Collect a reward",
+            "Move toward a gem or crown when it is on a safe route."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I unlock new courses?",
+            "Reach the finish to continue through the stages."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "river-drift",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "River Drift",
+    "category": {
+      "en": "Endless fantasy river boating"
+    },
+    "source": "https://1games.io/river-drift",
+    "url": "https://river-drift.1games.io/?v=26071002",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/river-drift-icon.png",
+      "artwork": "/assets/1games/river-drift-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/river-drift/river-drift-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/river-drift/river-drift.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a boat along a winding river and collect gems without crashing.",
+        "about": [
+          "Rocks and floating barriers can close off a channel.",
+          "Longer runs give you more chances to collect gems and unlock boats."
+        ],
+        "steps": [
+          [
+            "Read the next bend",
+            "Find the open water before the turn arrives."
+          ],
+          [
+            "Collect a gem",
+            "Take it when your boat can still reach the open channel."
+          ]
+        ],
+        "faq": [
+          [
+            "What can I unlock?",
+            "Use gems to add new boats to your collection."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "ball-breaker",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Ball Breaker",
+    "category": {
+      "en": "Falling numbered-ball arcade"
+    },
+    "source": "https://1games.io/ball-breaker",
+    "url": "https://ball-breaker.1games.io/?v=26081701",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/ball-breaker-icon.png",
+      "artwork": "/assets/1games/ball-breaker-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/ball-blast/ball-breaker-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/ball-blast/ball-breaker.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "arcade-shooter",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Move under falling numbered balls, break them, and earn coins for upgrades.",
+        "about": [
+          "The game cannon fires automatically while you move.",
+          "Each hit reduces a ball’s number. Avoid direct contact while collecting rewards."
+        ],
+        "steps": [
+          [
+            "Move across the screen",
+            "Use A and D or the arrow keys to reposition."
+          ],
+          [
+            "Collect a reward",
+            "Pick up coins after a ball breaks when the route is open."
+          ]
+        ],
+        "faq": [
+          [
+            "Where do coins go?",
+            "Spend them on upgrades for later attempts."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "marshmallow-rush",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Marshmallow Rush",
+    "category": {
+      "en": "Marshmallow stack runner"
+    },
+    "source": "https://1games.io/marshmallow-rush",
+    "url": "https://html5.gamedistribution.com/c68deacab2474d72adeb8a1d7fb23828/?gd_sdk_referrer_url=https://1games.io/marshmallow-rush",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/marshmallow-rush-icon.png",
+      "artwork": "/assets/1games/marshmallow-rush-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/marshmallow-rush/marshmallow-rush-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/marshmallow-rush/marshmallow-rush.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Build a moving marshmallow stack and carry it past kitchen obstacles.",
+        "about": [
+          "Bigger stacks can boost your score but need more room to pass.",
+          "Stoves and other hazards can cut down the stack. Look ahead before collecting more."
+        ],
+        "steps": [
+          [
+            "Add a marshmallow",
+            "Click when the next piece lines up with your stack."
+          ],
+          [
+            "Protect your stack",
+            "Time the next action around stoves and barriers."
+          ]
+        ],
+        "faq": [
+          [
+            "What helps in later runs?",
+            "Completed runs can unlock upgraded sticks and helpers."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "slingshot-chicken",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Slingshot Chicken",
+    "category": {
+      "en": "Chicken slingshot physics puzzles"
+    },
+    "source": "https://1games.io/slingshot-chicken",
+    "url": "https://html5.gamedistribution.com/29aa4ec2a3f44acd9935beb82393f5e0/?gd_sdk_referrer_url=https://1games.io/slingshot-chicken",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/slingshot-chicken-icon.png",
+      "artwork": "/assets/1games/slingshot-chicken-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/slingshot-chicken/slingshot-chicken-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/slingshot-chicken/slingshot-chicken.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Pull and release a slingshot to send a cartoon chicken toward the stage’s targets.",
+        "about": [
+          "The pull direction and distance set your launch.",
+          "Some targets are easier to reach after a bounce."
+        ],
+        "steps": [
+          [
+            "Set the angle",
+            "Drag the sling back and aim toward a useful path."
+          ],
+          [
+            "Release the sling",
+            "Let go and watch where the chicken lands."
+          ]
+        ],
+        "faq": [
+          [
+            "What if a direct shot is blocked?",
+            "Try a different angle that lets the chicken rebound around the obstacle."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "hotgear",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "HOTGEAR",
+    "category": {
+      "en": "Dense highway arcade driving"
+    },
+    "source": "https://1games.io/hotgear",
+    "url": "https://html5.gamedistribution.com/95c32bbf9a834a17a6ddac3ef76d2b2e/?gd_sdk_referrer_url=https://1games.io/hotgear",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/hotgear-icon.png",
+      "artwork": "/assets/1games/hotgear-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 778,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/hotgear/hotgear-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/hotgear/hotgear.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "arcade-car",
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive through changing highway traffic and build a score by staying on the road.",
+        "about": [
+          "Gaps change as new cars enter the road.",
+          "Use smooth steering as the lanes grow crowded and save speed for clearer sections."
+        ],
+        "steps": [
+          [
+            "Read the next gap",
+            "Watch the cars ahead before you change lanes."
+          ],
+          [
+            "Control your speed",
+            "Use W or Up to accelerate and S or Down to brake."
+          ]
+        ],
+        "faq": [
+          [
+            "How can I raise the score?",
+            "Keep the run going as traffic gets denser."
+          ]
+        ]
+      }
+    }
   }
 ]
