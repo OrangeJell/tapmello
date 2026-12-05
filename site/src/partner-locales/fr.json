@@ -17336,6 +17336,486 @@
           "Certaines améliorations produisent des revenus pendant la partie."
         ]
       ]
+    },
+    "humans-playground": {
+      "category": "Bac à sable physique avec pantins",
+      "summary": "Placez des personnages et des objets pour observer leurs interactions.",
+      "about": [
+        "Le menu propose des personnages, des accessoires et des outils de construction.",
+        "Changez un seul objet à la fois pour voir son effet."
+      ],
+      "steps": [
+        [
+          "Placer un accessoire",
+          "Sélectionnez un objet et ajoutez-le à la scène."
+        ],
+        [
+          "Tester un montage",
+          "Déplacez les objets et observez la gravité et les collisions."
+        ]
+      ],
+      "faq": [
+        [
+          "Y a-t-il un objectif de niveau ?",
+          "Le bac à sable sert aux expériences libres."
+        ]
+      ]
+    },
+    "just-fight": {
+      "category": "Réflexes arcade dans deux directions",
+      "summary": "Réagissez aux adversaires dessinés qui arrivent des deux côtés et enchaînez les actions.",
+      "about": [
+        "Le joueur reste au centre pendant que les adversaires entrent à gauche et à droite.",
+        "Une mauvaise commande peut coûter une vie. Surveillez l’adversaire le plus proche quand la vague accélère."
+      ],
+      "steps": [
+        [
+          "Regarder les deux côtés",
+          "Repérez l’adversaire dessiné le plus proche."
+        ],
+        [
+          "Choisir la bonne direction",
+          "Utilisez l’action gauche ou droite à son approche."
+        ]
+      ],
+      "faq": [
+        [
+          "Existe-t-il un mode à deux ?",
+          "Oui, un ami peut vous rejoindre en local."
+        ]
+      ]
+    },
+    "archery-king": {
+      "category": "Tir à l’arc fantastique incrémental",
+      "summary": "Terminez des vagues de cibles fantastiques pour améliorer votre archer.",
+      "about": [
+        "Les cibles laissent de l’or et des matériaux.",
+        "Les classes ouvrent d’autres améliorations. La mine fournit aussi des matériaux."
+      ],
+      "steps": [
+        [
+          "Viser une cible du jeu",
+          "Déplacez le pointeur et cliquez quand la cible est alignée."
+        ],
+        [
+          "Dépenser ses gains",
+          "Choisissez une amélioration abordable dans le menu."
+        ]
+      ],
+      "faq": [
+        [
+          "D’où viennent les matériaux ?",
+          "Des vagues et de l’extraction minière."
+        ]
+      ]
+    },
+    "last-light": {
+      "category": "Survie et gestion électrique au laboratoire",
+      "summary": "Trouvez des badges, gérez le courant et cherchez une sortie du laboratoire souterrain.",
+      "about": [
+        "Le courant alimente portes, lumières et ascenseurs. Surveillez le réseau en explorant.",
+        "Le jour permet de fouiller. La nuit met vos préparatifs à l’épreuve."
+      ],
+      "steps": [
+        [
+          "Fouiller une salle",
+          "Cherchez des badges sur les bureaux et ramassez les pièces."
+        ],
+        [
+          "Surveiller le réseau",
+          "En cas de panne, vérifiez les interrupteurs du sous-sol."
+        ]
+      ],
+      "faq": [
+        [
+          "À quoi servent les badges ?",
+          "Ils ouvrent d’autres secteurs du laboratoire."
+        ]
+      ]
+    },
+    "hustle-drift-in-zil": {
+      "category": "Livraison et dérapage en camion ZIL",
+      "summary": "Livrez du fret sur des routes de campagne et gagnez des bonus de dérapage.",
+      "about": [
+        "Les balises vous conduisent au point de livraison.",
+        "La vitesse peut déplacer le chargement en virage. Ralentissez avant les courbes serrées."
+      ],
+      "steps": [
+        [
+          "Suivre les balises",
+          "Roulez vers le point marqué."
+        ],
+        [
+          "Protéger le chargement",
+          "Ralentissez avant le virage, puis accélérez en ligne droite."
+        ]
+      ],
+      "faq": [
+        [
+          "À quoi servent les gains ?",
+          "Achetez des camions ou améliorez leurs performances."
+        ]
+      ]
+    },
+    "moto-extreme-halloween-land": {
+      "category": "Contre-la-montre moto d’Halloween",
+      "summary": "Franchissez des pistes d’Halloween et essayez d’améliorer votre temps.",
+      "about": [
+        "Les rampes raides demandent de l’élan et les réceptions étroites de l’équilibre.",
+        "Les balises permettent de réessayer après une chute."
+      ],
+      "steps": [
+        [
+          "Aborder une rampe",
+          "Accélérez en gardant la moto dans l’axe."
+        ],
+        [
+          "S’ajuster en l’air",
+          "Inclinez la moto dans le sens de la pente d’arrivée."
+        ]
+      ],
+      "faq": [
+        [
+          "D’où repart-on après une chute ?",
+          "Du dernier point de reprise franchi."
+        ]
+      ]
+    },
+    "tiny-garden-war": {
+      "category": "Défense de jardin à l’énergie solaire",
+      "summary": "Ramassez du soleil et placez des plantes pour défendre les lignes du jardin.",
+      "about": [
+        "Les tournesols fournissent du soleil pour les plantations suivantes.",
+        "Combinez les rôles des plantes selon les lignes où arrive la prochaine vague."
+      ],
+      "steps": [
+        [
+          "Ramasser le soleil",
+          "Prenez le soleil disponible et vérifiez le coût des graines."
+        ],
+        [
+          "Planter dans une ligne",
+          "Choisissez une graine puis cliquez sur une case libre."
+        ]
+      ],
+      "faq": [
+        [
+          "À quoi servent les tondeuses ?",
+          "Elles peuvent dégager une ligne si un envahisseur atteint le fond."
+        ]
+      ]
+    },
+    "stickman-coin-flip": {
+      "category": "Progression inactive à pile ou face",
+      "summary": "Lancez des pièces, récoltez les résultats et débloquez de meilleures pièces ou des assistants.",
+      "about": [
+        "Une face rapporte de l’argent, l’autre peut donner un jeton crâne.",
+        "Les assistants automatisent les lancers. Améliorez-les à mesure que vos gains montent."
+      ],
+      "steps": [
+        [
+          "Lancer une pièce",
+          "Cliquez sur la table et regardez le résultat."
+        ],
+        [
+          "Acheter un assistant",
+          "Dépensez de l’argent pour automatiser une partie du processus."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on débloquer d’autres pièces ?",
+          "Oui, utilisez vos gains pour obtenir d’autres types."
+        ]
+      ]
+    },
+    "going-up-rooftop-online": {
+      "category": "Ascension sur les toits de gratte-ciel",
+      "summary": "Grimpez de toit en toit à l’aide de tuyaux, de rebords et de sauts.",
+      "about": [
+        "Marchez avec soin sur les rebords étroits. Orientez la caméra vers le prochain appui.",
+        "Les points verts enregistrent votre progression dans l’ascension."
+      ],
+      "steps": [
+        [
+          "Observer la route",
+          "Cherchez un tuyau, un échafaudage ou un rebord accessible."
+        ],
+        [
+          "Atteindre un point de reprise",
+          "Sautez ou grimpez jusqu’au marqueur vert suivant."
+        ]
+      ],
+      "faq": [
+        [
+          "D’où repart-on après une chute ?",
+          "D’un point de reprise activé sur le trajet."
+        ]
+      ]
+    },
+    "hook-a-brainrot": {
+      "category": "Obby de collecte et de sauvetage au crochet",
+      "summary": "Accrochez les créatures et ramenez-les en zone sûre avant la vague.",
+      "about": [
+        "Le crochet déterre une créature et lance une course contre la vague.",
+        "Les créatures sauvées rapportent de l’argent. Améliorez la portée ou la vitesse de traction."
+      ],
+      "steps": [
+        [
+          "Accrocher une créature",
+          "Visez depuis le bord du terrain et lancez le crochet."
+        ],
+        [
+          "La ramener à l’abri",
+          "Tirez-la avant que la vague l’atteigne."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment trouver des créatures rares ?",
+          "Améliorez la portée du crochet pour atteindre d’autres zones."
+        ]
+      ]
+    },
+    "bat-smash-2": {
+      "category": "Frappe de distance au cricket",
+      "summary": "Frappez au bon moment pour envoyer la balle le plus loin possible.",
+      "about": [
+        "Une flèche mobile donne le moment de frapper. La zone verte offre plus de puissance.",
+        "Les longs tirs rapportent des récompenses pour les prochains essais."
+      ],
+      "steps": [
+        [
+          "Observer la jauge",
+          "Attendez que la flèche approche du vert."
+        ],
+        [
+          "Frapper",
+          "Cliquez quand la flèche entre dans la zone forte."
+        ]
+      ],
+      "faq": [
+        [
+          "Que peut-on améliorer ?",
+          "Utilisez les gains pour augmenter la puissance de frappe."
+        ]
+      ]
+    },
+    "tower-rise": {
+      "category": "Empilement d’étages mobiles",
+      "summary": "Posez les étages mobiles pour construire une tour aussi haute que possible.",
+      "about": [
+        "Chaque étage glisse au-dessus de la tour avant la pose.",
+        "Le dépassement tombe et réduit la surface pour l’étage suivant."
+      ],
+      "steps": [
+        [
+          "Observer la pièce",
+          "Repérez son alignement avec l’étage inférieur."
+        ],
+        [
+          "Poser un étage",
+          "Cliquez quand les bords coïncident au mieux."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment garder une tour large ?",
+          "Alignez chaque étage avec celui du dessous."
+        ]
+      ]
+    },
+    "crystal-circuit": {
+      "category": "Placement de cristaux en mouvement",
+      "summary": "Lancez vos cristaux dans les espaces libres du circuit sans toucher les autres.",
+      "about": [
+        "Les cristaux sur la piste continuent de tourner pendant que la file attend.",
+        "Chaque ajout réduit la place disponible."
+      ],
+      "steps": [
+        [
+          "Repérer une ouverture",
+          "Attendez qu’un espace approche de l’entrée."
+        ],
+        [
+          "Lancer un cristal",
+          "Cliquez ou appuyez sur Espace quand l’entrée est libre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment terminer un niveau ?",
+          "Placez tous les cristaux de la file sans collision."
+        ]
+      ]
+    },
+    "wheel-quest": {
+      "category": "Équilibre à monocycle sur la distance",
+      "summary": "Gardez l’équilibre et roulez le plus loin possible.",
+      "about": [
+        "Avancer déplace le poids du cycliste.",
+        "De petites corrections vers l’arrière recentrent la roue sous le cycliste."
+      ],
+      "steps": [
+        [
+          "Avancer",
+          "Appuyez par à-coups sur la flèche droite."
+        ],
+        [
+          "Corriger l’inclinaison",
+          "Utilisez la flèche gauche avant de trop pencher."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment débloquer des roues ?",
+          "Atteignez de nouveaux seuils de distance."
+        ]
+      ]
+    },
+    "office-golf": {
+      "category": "Golf de bureau en boulettes de papier",
+      "summary": "Frappez au bon moment pour envoyer la boulette dans la corbeille.",
+      "about": [
+        "Le repère de visée balaie un arc.",
+        "Un ventilateur peut dévier le tir. Regardez la pièce avant de frapper."
+      ],
+      "steps": [
+        [
+          "Observer la visée",
+          "Suivez la direction du repère."
+        ],
+        [
+          "Viser la corbeille",
+          "Cliquez quand la trajectoire est dégagée."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu’est-ce qui limite la manche ?",
+          "Le nombre de boulettes disponibles est limité."
+        ]
+      ]
+    },
+    "sand-loop": {
+      "category": "Tri du sable coloré sur tapis",
+      "summary": "Envoyez les seaux assortis sur le tapis pour révéler une image cachée.",
+      "about": [
+        "Chaque seau recueille le sable de sa couleur.",
+        "L’ordre compte car les places sont limitées."
+      ],
+      "steps": [
+        [
+          "Vérifier les couleurs",
+          "Repérez le sable qui peut couler dans un seau disponible."
+        ],
+        [
+          "Lancer un seau",
+          "Cliquez sur le seau assorti et observez le tapis."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment résoudre le puzzle ?",
+          "Ramassez le sable jusqu’à révéler toute l’image."
+        ]
+      ]
+    },
+    "train-drift": {
+      "category": "Arcade de dérapage ferroviaire",
+      "summary": "Changez de voie, évitez les obstacles et ramassez des pièces.",
+      "about": [
+        "Maintenir une direction fait dériver le train vers la voie suivante.",
+        "Les dangers changent selon le niveau. Regardez devant avant de déraper."
+      ],
+      "steps": [
+        [
+          "Changer de voie",
+          "Maintenez la flèche gauche ou droite jusqu’au passage."
+        ],
+        [
+          "Observer le tronçon suivant",
+          "Choisissez une voie libre avant la barrière."
+        ]
+      ],
+      "faq": [
+        [
+          "À quoi servent les pièces ?",
+          "Économisez-les pour débloquer d’autres trains."
+        ]
+      ]
+    },
+    "tap-road-2": {
+      "category": "Suite néon à changements de voie",
+      "summary": "Changez de voie sur la route néon pour éviter les blocs numérotés.",
+      "about": [
+        "La sphère avance seule et prend de la vitesse.",
+        "Le mode Défi propose des variantes de la course classique."
+      ],
+      "steps": [
+        [
+          "Observer les deux voies",
+          "Trouvez celle qui reste dégagée."
+        ],
+        [
+          "Changer de voie",
+          "Cliquez ou appuyez sur Espace avant l’obstacle."
+        ]
+      ],
+      "faq": [
+        [
+          "Quand la partie se termine-t-elle ?",
+          "Un choc contre un bloc met fin à l’essai."
+        ]
+      ]
+    },
+    "pizza-clicker": {
+      "category": "Production de pizzas incrémentale",
+      "summary": "Cliquez pour cuire des pizzas et réinvestissez-les pour accélérer la production.",
+      "about": [
+        "Les premiers clics paient votre équipement et vos assistants.",
+        "Les producteurs automatiques alimentent le compteur pendant que vous préparez l’achat suivant."
+      ],
+      "steps": [
+        [
+          "Cuire les premières pizzas",
+          "Cliquez sur la pizza principale jusqu’au premier achat."
+        ],
+        [
+          "Acheter un producteur",
+          "Choisissez un assistant ou un équipement dans le menu."
+        ]
+      ],
+      "faq": [
+        [
+          "À quoi sert une pizza dorée ?",
+          "Cliquez dessus lorsqu’elle apparaît pour obtenir un bonus temporaire."
+        ]
+      ]
+    },
+    "cat-pancake-diner": {
+      "category": "Café de pancakes tenu par des chats",
+      "summary": "Servez des pancakes, engagez des chats et agrandissez votre café.",
+      "about": [
+        "Terminer les commandes rapporte des pièces.",
+        "Utilisez les gains pour améliorer l’équipe, le matériel et la salle."
+      ],
+      "steps": [
+        [
+          "Se déplacer dans le café",
+          "Utilisez les flèches ou faites glisser le pointeur vers la prochaine tâche."
+        ],
+        [
+          "Embaucher un assistant",
+          "Dépensez des pièces pour engager un chat qui aide au service."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment recevoir plus de clients ?",
+          "Améliorez le personnel et agrandissez la salle."
+        ]
+      ]
     }
   }
 }

@@ -32909,5 +32909,1343 @@
         ]
       }
     }
+  },
+  {
+    "id": "humans-playground",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Humans Playground",
+    "category": {
+      "en": "Ragdoll physics sandbox"
+    },
+    "source": "https://1games.io/humans-playground",
+    "url": "https://html5.gamedistribution.com/4eacf9fb9012479194568af9a7e0417c/?gd_sdk_referrer_url=https://1games.io/humans-playground",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/humans-playground-icon.jpg",
+      "artwork": "/assets/1games/humans-playground-cover.jpg",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/humans-playground/humans-playground-2-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/humans-playground/humans-playground-2.jpg",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "sandbox-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Place characters and objects in a sandbox and see how they react to one another.",
+        "about": [
+          "The item menu contains characters, props, and tools for building a scene.",
+          "Try changing one object at a time to see how that affects the setup."
+        ],
+        "steps": [
+          [
+            "Place a prop",
+            "Select an item and add it to the scene."
+          ],
+          [
+            "Test a setup",
+            "Move objects around and watch how gravity and collisions move them."
+          ]
+        ],
+        "faq": [
+          [
+            "Is there a level goal?",
+            "The sandbox is set up for open-ended experiments."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "just-fight",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Just Fight",
+    "category": {
+      "en": "Two-direction arcade timing"
+    },
+    "source": "https://1games.io/just-fight",
+    "url": "https://files.twoplayergames.org/files/games/g1/just-fight-v1/index.html",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/just-fight-icon.webp",
+      "artwork": "/assets/1games/just-fight-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/just-fight/just-fight-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/just-fight/just-fight.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "action"
+      ],
+      "tags": [
+        "2-player-party",
+        "reaction-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "React to cartoon opponents approaching from both sides and build a combo.",
+        "about": [
+          "The player stays in the center while opponents enter from the left and right.",
+          "A wrong input can cost a life. Follow the closest opponent as the wave gets faster."
+        ],
+        "steps": [
+          [
+            "Check both sides",
+            "Identify which cartoon opponent is nearest."
+          ],
+          [
+            "Choose the matching direction",
+            "Use the left or right action as that opponent reaches you."
+          ]
+        ],
+        "faq": [
+          [
+            "Is there a two-player mode?",
+            "Yes. A friend can join in local two-player mode."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "archery-king",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Archery King",
+    "category": {
+      "en": "Incremental fantasy archery"
+    },
+    "source": "https://1games.io/archery-king",
+    "url": "https://1games.io/game/archery-king/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/archery-king-icon.png",
+      "artwork": "/assets/1games/archery-king-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/archery-king/archery-king-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/archery-king/archery-king.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "incremental-games",
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Clear waves of fantasy targets and use their rewards to upgrade your archer.",
+        "about": [
+          "Targets drop gold and crafting materials as you progress.",
+          "Different archer classes open new upgrades. Mining provides additional materials for crafting."
+        ],
+        "steps": [
+          [
+            "Aim at a game target",
+            "Move your pointer and click when the target lines up."
+          ],
+          [
+            "Spend your rewards",
+            "Review the upgrade panel and choose an improvement you can afford."
+          ]
+        ],
+        "faq": [
+          [
+            "Where do crafting materials come from?",
+            "You can collect materials from waves or gather them through mining."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "last-light",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Last Light",
+    "category": {
+      "en": "Laboratory power survival strategy"
+    },
+    "source": "https://1games.io/last-light",
+    "url": "https://1games.io/game/last-light/?v=26101702",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/last-light-icon.png",
+      "artwork": "/assets/1games/last-light-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/last-light/last-light-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/last-light/last-light.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "strategy"
+      ],
+      "tags": [
+        "resource-management-games",
+        "horde-survival-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Find keycards, manage electricity, and look for an exit from an underground laboratory.",
+        "about": [
+          "Power runs doors, lights, and lifts. Watch the grid as you open new rooms.",
+          "Daytime gives you room to explore. Night brings waves that test your preparations."
+        ],
+        "steps": [
+          [
+            "Search a laboratory room",
+            "Check desks for keycards and collect coins you find."
+          ],
+          [
+            "Watch the grid",
+            "If the power fails, check the basement switches."
+          ]
+        ],
+        "faq": [
+          [
+            "Why do I need keycards?",
+            "Different cards open more sections of the facility."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "hustle-drift-in-zil",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Hustle & Drift in ZIL",
+    "category": {
+      "en": "ZIL cargo delivery and drifting"
+    },
+    "source": "https://1games.io/hustle-drift-in-zil",
+    "url": "https://html5.gamedistribution.com/632cb61a2b174120b657a2b32dfb1f4f/?gd_sdk_referrer_url=https://1games.io/hustle-drift-in-zil",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/hustle-drift-in-zil-icon.jpg",
+      "artwork": "/assets/1games/hustle-drift-in-zil-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/hustle-drift-in-zil/hustle-drift-in-zil-3-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/hustle-drift-in-zil/hustle-drift-in-zil-3.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "arcade-car"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive a ZIL truck along country roads, deliver cargo, and earn drift bonuses.",
+        "about": [
+          "Waypoints mark the trip to the drop-off.",
+          "Speed can shift the load on turns. Slow down before tight corners to keep the bed loaded."
+        ],
+        "steps": [
+          [
+            "Follow the waypoint",
+            "Drive toward the marked delivery point."
+          ],
+          [
+            "Protect the cargo",
+            "Approach sharp turns more slowly and straighten before accelerating."
+          ]
+        ],
+        "faq": [
+          [
+            "What are my earnings for?",
+            "Buy trucks or improve their performance."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "moto-extreme-halloween-land",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Moto Extreme: Halloween Land",
+    "category": {
+      "en": "Halloween motorbike time trials"
+    },
+    "source": "https://1games.io/moto-extreme-halloween-land",
+    "url": "https://html5.gamedistribution.com/424a0673ac9b4b45be80708ac64920a6/?gd_sdk_referrer_url=https://1games.io/moto-extreme-halloween-land",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/moto-extreme-halloween-land-icon.png",
+      "artwork": "/assets/1games/moto-extreme-halloween-land-cover.png",
+      "artworkWidth": 352,
+      "artworkHeight": 218,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/moto-extreme-halloween-land/moto-extreme-halloween-land-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/moto-extreme-halloween-land/moto-extreme-halloween-land.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "bike-racing-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Ride through Halloween obstacle courses and try to improve your finish time.",
+        "about": [
+          "Steep ramps need speed, while narrow landings need balance.",
+          "Checkpoint gates let you retry a section after a crash."
+        ],
+        "steps": [
+          [
+            "Approach a ramp",
+            "Accelerate up the slope and keep the bike aligned."
+          ],
+          [
+            "Adjust in the air",
+            "Lean the bike to match the landing."
+          ]
+        ],
+        "faq": [
+          [
+            "Where do I resume after a crash?",
+            "At the last checkpoint you passed."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "tiny-garden-war",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Tiny Garden War",
+    "category": {
+      "en": "Sunlight-powered garden defense"
+    },
+    "source": "https://1games.io/tiny-garden-war",
+    "url": "https://1games.io/game/tiny-garden-war/?v=26092901",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/tiny-garden-war-icon.png",
+      "artwork": "/assets/1games/tiny-garden-war-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/tiny-garden-war/tiny-garden-war-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/tiny-garden-war/tiny-garden-war.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "tower-defense"
+      ],
+      "tags": [
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Collect sunlight and place plants to guard the garden’s lanes.",
+        "about": [
+          "Sunflowers supply sunlight for later plants.",
+          "Use different plant roles to cover the lanes that face the next wave."
+        ],
+        "steps": [
+          [
+            "Collect sunlight",
+            "Pick up sunlight as it appears and check the cost of a seed packet."
+          ],
+          [
+            "Plant in a lane",
+            "Choose a seed and click a clear lawn square."
+          ]
+        ],
+        "faq": [
+          [
+            "What do the lawn mowers do?",
+            "They can clear a lane when an invader reaches the back."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "stickman-coin-flip",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Stickman Coin Flip",
+    "category": {
+      "en": "Coin-flip idle progression"
+    },
+    "source": "https://1games.io/stickman-coin-flip",
+    "url": "https://1games.io/game/stickman-coin-flip/?v=26091402",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/stickman-coin-flip-icon.png",
+      "artwork": "/assets/1games/stickman-coin-flip-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/stickman-coin-flip/stickman-coin-flip-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/stickman-coin-flip/stickman-coin-flip.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "incremental-games",
+        "pixel-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Flip coins, collect the results, and unlock better coins or helpers.",
+        "about": [
+          "One side earns cash and the other can award a Skull Token.",
+          "Helpers automate flips. Improve them as your balance grows."
+        ],
+        "steps": [
+          [
+            "Flip a coin",
+            "Click the table and watch the result."
+          ],
+          [
+            "Buy a helper",
+            "Spend your cash on a helper to automate part of the loop."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I unlock other coins?",
+            "Yes. Use earnings to unlock additional coin types."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "going-up-rooftop-online",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Going Up Rooftop Online",
+    "category": {
+      "en": "Skyscraper rooftop climbing"
+    },
+    "source": "https://1games.io/going-up-rooftop-online",
+    "url": "https://html5.gamemonetize.co/zefxa3eihgcjlrko840mqbn2libfecp5/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/going-up-rooftop-online-icon.png",
+      "artwork": "/assets/1games/going-up-rooftop-online-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 744,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/going-up-rooftop-online/going-up-rooftop-online-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/going-up-rooftop-online/going-up-rooftop-online.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Climb from rooftop to rooftop using pipes, ledges, and jumps to get higher.",
+        "about": [
+          "Narrow edges need careful movement. Use the camera to see the next foothold.",
+          "Green checkpoints preserve progress along the climb."
+        ],
+        "steps": [
+          [
+            "Survey the route",
+            "Look for a pipe, scaffold, or ledge you can reach."
+          ],
+          [
+            "Reach a checkpoint",
+            "Use jumps and climbs to get to the next green marker."
+          ]
+        ],
+        "faq": [
+          [
+            "Where do I resume after falling?",
+            "From a checkpoint you activated along the route."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "hook-a-brainrot",
+    "addedOn": "2026-12-04",
+    "localizedOn": "2026-12-04",
+    "title": "Hook A Brainrot",
+    "category": {
+      "en": "Hook-and-rescue collection obby"
+    },
+    "source": "https://1games.io/hook-a-brainrot",
+    "url": "https://html5.gamedistribution.com/5eb82cb55cb14d38b4f52399d6e76d74/?gd_sdk_referrer_url=https://1games.io/hook-a-brainrot",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/hook-a-brainrot-icon.png",
+      "artwork": "/assets/1games/hook-a-brainrot-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 744,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/hook-a-brainrot/hook-a-brainrot-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/hook-a-brainrot/hook-a-brainrot.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "obby"
+      ],
+      "tags": [
+        "italian-brainrot",
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Hook meme creatures in the field and reel them into the safe zone before the wave arrives.",
+        "about": [
+          "A hook can uncover a creature and start a race against the wave.",
+          "Rescued creatures generate cash at your base. Buy upgrades to increase your reach or pulling speed."
+        ],
+        "steps": [
+          [
+            "Hook a creature",
+            "Aim from the edge of the field and cast."
+          ],
+          [
+            "Pull it to safety",
+            "Reel it in before the wave reaches it."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I reach rarer creatures?",
+            "Upgrade hook distance to reach more zones."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bat-smash-2",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Bat Smash 2",
+    "category": {
+      "en": "Cricket distance batting"
+    },
+    "source": "https://1games.io/bat-smash-2",
+    "url": "https://1games.io/game/bat-smash-2/?v=26082707",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/bat-smash-2-icon.png",
+      "artwork": "/assets/1games/bat-smash-2-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/bat-smash-2/bat-smash-2-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/bat-smash-2/bat-smash-2.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Time one cricket swing and send the ball as far as you can.",
+        "about": [
+          "A moving arrow shows when to swing. The green zone gives a stronger hit.",
+          "Longer shots earn rewards you can use to improve later attempts."
+        ],
+        "steps": [
+          [
+            "Watch the meter",
+            "Wait for the arrow to approach the green zone."
+          ],
+          [
+            "Swing the bat",
+            "Click as the arrow reaches the strongest area."
+          ]
+        ],
+        "faq": [
+          [
+            "What can I improve?",
+            "Use rewards to upgrade your batting power between attempts."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "tower-rise",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Tower Rise",
+    "category": {
+      "en": "Moving-floor tower stacking"
+    },
+    "source": "https://1games.io/tower-rise",
+    "url": "https://1games.io/game/tower-rise/?v=26090307",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/tower-rise-icon.png",
+      "artwork": "/assets/1games/tower-rise-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/tower-rise/tower-rise-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/tower-rise/tower-rise.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "building-games",
+        "timing-games",
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Place moving floors one by one and build the tallest tower you can.",
+        "about": [
+          "Each floor slides across the stack before you place it.",
+          "Any overhang falls away, leaving a smaller landing for the next floor."
+        ],
+        "steps": [
+          [
+            "Watch the moving piece",
+            "See how it lines up with the floor below."
+          ],
+          [
+            "Place a floor",
+            "Click when the edges align as closely as possible."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I keep the tower wide?",
+            "Match each floor’s position to the one beneath it."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "crystal-circuit",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Crystal Circuit",
+    "category": {
+      "en": "Moving crystal gap timing"
+    },
+    "source": "https://1games.io/crystal-circuit",
+    "url": "https://html5.gamedistribution.com/69b4ae7c503c41a993f9181ba7dd58ba/?gd_sdk_referrer_url=https://1games.io/crystal-circuit",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/crystal-circuit-icon.png",
+      "artwork": "/assets/1games/crystal-circuit-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/crystal-circuit/crystal-circuit1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/crystal-circuit/crystal-circuit1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "timing-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Launch crystals into open gaps without hitting gems already on the circuit.",
+        "about": [
+          "The crystals on the track keep moving while your queue waits.",
+          "Each new crystal makes the remaining gaps smaller."
+        ],
+        "steps": [
+          [
+            "Find an opening",
+            "Watch the track until a gap approaches the entrance."
+          ],
+          [
+            "Launch a crystal",
+            "Click or press Space when the entrance is clear."
+          ]
+        ],
+        "faq": [
+          [
+            "What completes a stage?",
+            "Place every crystal from the queue without a collision."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "wheel-quest",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Wheel Quest",
+    "category": {
+      "en": "Unicycle distance balance"
+    },
+    "source": "https://1games.io/wheel-quest",
+    "url": "https://1games.io/game/wheel-quest/?v=26081701",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/wheel-quest-icon.png",
+      "artwork": "/assets/1games/wheel-quest-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/wheel-quest/wheel-quest-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/wheel-quest/wheel-quest.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Balance a unicycle and ride as far as possible without falling.",
+        "about": [
+          "Moving forward shifts the rider’s balance.",
+          "Short backward corrections can bring the wheel back under the rider."
+        ],
+        "steps": [
+          [
+            "Move forward",
+            "Press the right arrow in short bursts."
+          ],
+          [
+            "Correct a tilt",
+            "Use the left arrow before the rider leans too far."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I unlock wheels?",
+            "Ride farther to reach distance milestones."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "office-golf",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Office Golf",
+    "category": {
+      "en": "Paper-ball office golf"
+    },
+    "source": "https://1games.io/office-golf",
+    "url": "https://html5.gamedistribution.com/19c63777ed1e4653b64b2200560907fd/?gd_sdk_referrer_url=https://1games.io/office-golf",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/office-golf-icon.png",
+      "artwork": "/assets/1games/office-golf-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 744,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/office-golf/office-golf-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/office-golf/office-golf.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Time a swing to send a paper ball into the office wastebasket.",
+        "about": [
+          "The aiming indicator moves across an arc.",
+          "A floor fan can bend the shot, so check the room before swinging."
+        ],
+        "steps": [
+          [
+            "Read the aim",
+            "Watch where the indicator is pointing."
+          ],
+          [
+            "Swing toward the basket",
+            "Click when the direction gives you a clear path."
+          ]
+        ],
+        "faq": [
+          [
+            "What sets the limit on a round?",
+            "You have a limited supply of paper balls."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "sand-loop",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Sand Loop",
+    "category": {
+      "en": "Color-sorting sand conveyor"
+    },
+    "source": "https://1games.io/sand-loop",
+    "url": "https://html5.gamedistribution.com/705a3aaced784d7f8bc57f677a6348c8/?gd_sdk_referrer_url=https://1games.io/sand-loop",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/sand-loop-icon.png",
+      "artwork": "/assets/1games/sand-loop-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/sand-loop/sand-loop-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/sand-loop/sand-loop.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "sorting-games",
+        "color-matching-games",
+        "relaxing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Send matching buckets around the conveyor to reveal a hidden picture.",
+        "about": [
+          "Buckets catch sand of the same color.",
+          "The order matters because conveyor slots are limited."
+        ],
+        "steps": [
+          [
+            "Check the colors",
+            "Look for sand that can flow into an available bucket."
+          ],
+          [
+            "Release a bucket",
+            "Click the matching bucket and watch the conveyor."
+          ]
+        ],
+        "faq": [
+          [
+            "What completes a puzzle?",
+            "Collect the sand until the full picture is uncovered."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "train-drift",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Train Drift",
+    "category": {
+      "en": "Railway lane-drift arcade"
+    },
+    "source": "https://1games.io/train-drift",
+    "url": "https://html5.gamedistribution.com/cbbdcc34ea6142ce809b2d59cc32ae2f/?gd_sdk_referrer_url=https://1games.io/train-drift",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/train-drift-icon.png",
+      "artwork": "/assets/1games/train-drift-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/train-drift/train-drift-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/train-drift/train-drift.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "obstacles-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer a train between tracks, dodge barriers, and pick up coins.",
+        "about": [
+          "Holding a direction moves the train toward the next track.",
+          "Environmental hazards change between stages. Look ahead before starting a drift."
+        ],
+        "steps": [
+          [
+            "Change tracks",
+            "Hold the left or right arrow until the train crosses."
+          ],
+          [
+            "Read the next section",
+            "Choose a clear track before reaching a barrier."
+          ]
+        ],
+        "faq": [
+          [
+            "What can I do with coins?",
+            "Save them to unlock other trains."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "tap-road-2",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Tap Road 2",
+    "category": {
+      "en": "Neon lane-switch sequel"
+    },
+    "source": "https://1games.io/tap-road-2",
+    "url": "https://1games.io/game/tap-road-2/?v=26081303",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/tap-road-2-icon.png",
+      "artwork": "/assets/1games/tap-road-2-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/tap-road-2/tap-road-2-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/tap-road-2/tap-road-2.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "obstacles-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Switch lanes on a neon road and roll past numbered blocks.",
+        "about": [
+          "The sphere moves forward automatically and speeds up over time.",
+          "Challenge Mode offers variations on the standard run."
+        ],
+        "steps": [
+          [
+            "Read both lanes",
+            "Look for the next lane that stays clear of blocks."
+          ],
+          [
+            "Switch lanes",
+            "Click or press Space before reaching an obstacle."
+          ]
+        ],
+        "faq": [
+          [
+            "What ends the run?",
+            "A collision with a block ends the attempt."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "pizza-clicker",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Pizza Clicker",
+    "category": {
+      "en": "Idle pizza production"
+    },
+    "source": "https://1games.io/pizza-clicker",
+    "url": "https://1games.io/game/pizza-clicker/?v=26072904",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/pizza-clicker-icon.png",
+      "artwork": "/assets/1games/pizza-clicker-cover.png",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/pizza-clicker/pizza-clicker-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/pizza-clicker/pizza-clicker.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "incremental-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Click to bake pizzas and reinvest them in faster production.",
+        "about": [
+          "Early clicks pay for your first equipment and assistants.",
+          "Automatic producers keep the counter moving while you plan the next purchase."
+        ],
+        "steps": [
+          [
+            "Bake the first pizzas",
+            "Click the main pizza until you can afford an upgrade."
+          ],
+          [
+            "Buy a producer",
+            "Choose an assistant or piece of equipment from the menu."
+          ]
+        ],
+        "faq": [
+          [
+            "What can a golden pizza do?",
+            "Click it when it appears for a temporary bonus."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "cat-pancake-diner",
+    "addedOn": "2026-12-05",
+    "localizedOn": "2026-12-05",
+    "title": "Cat Pancake Diner",
+    "category": {
+      "en": "Cat-staffed pancake cafe"
+    },
+    "source": "https://1games.io/cat-pancake-diner",
+    "url": "https://html5.gamedistribution.com/0d955c95d25d4736994fe4efdd7f102c/?gd_sdk_referrer_url=https://1games.io/cat-pancake-diner",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/cat-pancake-diner-icon.png",
+      "artwork": "/assets/1games/cat-pancake-diner-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/cat-pancake-diner/cat-pancake-dinner-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/cat-pancake-diner/cat-pancake-dinner.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "time-management-games",
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Serve pancakes, hire cat helpers, and grow a small cafe.",
+        "about": [
+          "Customers bring in coins as you finish orders.",
+          "Use earnings to improve staff, equipment, and dining space."
+        ],
+        "steps": [
+          [
+            "Move around the cafe",
+            "Use the arrow keys or drag the pointer to reach the next task."
+          ],
+          [
+            "Invest in a helper",
+            "Spend coins on a cat worker to help with service."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I serve more customers?",
+            "Upgrade the staff and make room for more diners."
+          ]
+        ]
+      }
+    }
   }
 ]
