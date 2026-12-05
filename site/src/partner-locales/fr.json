@@ -18056,6 +18056,246 @@
           "Prolongez la partie à mesure que la circulation s’intensifie."
         ]
       ]
+    },
+    "aqua-bits": {
+      "category": "Arcade de chaîne alimentaire marine",
+      "summary": "Guidez un petit poisson, mangez des proies plus petites et grandissez.",
+      "about": [
+        "Gardez vos distances avec les gros poissons qui peuvent arrêter la partie.",
+        "En grandissant, vous pouvez chasser d’autres proies et explorer plus profond."
+      ],
+      "steps": [
+        [
+          "Diriger le poisson",
+          "Glissez vers une zone d’eau dégagée."
+        ],
+        [
+          "Choisir une petite proie",
+          "Commencez avec des poissons nettement plus petits que le vôtre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment atteindre les profondeurs ?",
+          "Nourrissez-vous pour grandir avant d’aller dans des eaux plus dangereuses."
+        ]
+      ]
+    },
+    "pogo-masters": {
+      "category": "Équilibre sur bâton sauteur",
+      "summary": "Faites franchir les vides au personnage et ajustez son angle de réception.",
+      "about": [
+        "Le bâton rebondit de lui-même.",
+        "De courtes corrections dans les airs le redressent avant le prochain saut."
+      ],
+      "steps": [
+        [
+          "Observer le sol",
+          "Repérez la prochaine pente ou zone de réception."
+        ],
+        [
+          "Équilibrer le bâton",
+          "Appuyez brièvement sur A, D ou les flèches."
+        ]
+      ],
+      "faq": [
+        [
+          "Un ami peut-il participer ?",
+          "Oui, un mode local à deux est disponible."
+        ]
+      ]
+    },
+    "rotate-rush": {
+      "category": "Course de bille en tunnel rotatif",
+      "summary": "Déplacez la bille dans le tunnel tournant pour passer entre les obstacles.",
+      "about": [
+        "Les obstacles approchent pendant que le tunnel tourne.",
+        "Les passages encombrés laissent moins d’espace. Regardez devant."
+      ],
+      "steps": [
+        [
+          "Suivre une ouverture",
+          "Utilisez les flèches pour vous déplacer autour du tunnel."
+        ],
+        [
+          "Garder l’alignement",
+          "Ajustez légèrement la direction quand l’ouverture approche."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu’est-ce qui termine la partie ?",
+          "Une collision met fin à l’essai."
+        ]
+      ]
+    },
+    "birdie-bop": {
+      "category": "Oiseau à picorer en un clic",
+      "summary": "Picorez les fruits au passage et laissez filer les dangers.",
+      "about": [
+        "Un clic commande chaque coup de bec.",
+        "Le défilement accélère et laisse moins de temps pour reconnaître les objets."
+      ],
+      "steps": [
+        [
+          "Observer le défilement",
+          "Repérez les aliments parmi les objets qui arrivent."
+        ],
+        [
+          "Picorer au bon moment",
+          "Cliquez quand le fruit est à portée et attendez devant un danger."
+        ]
+      ],
+      "faq": [
+        [
+          "Que débloquent les pièces ?",
+          "De nouvelles apparences pour l’oiseau."
+        ]
+      ]
+    },
+    "speed-slope": {
+      "category": "Descente néon qui accélère",
+      "summary": "Dirigez une bille sur des pistes néon suspendues tandis que la vitesse augmente.",
+      "about": [
+        "La bille roule sans arrêt et la piste peut se rétrécir brusquement.",
+        "Les obstacles rouges et les tunnels demandent de petites corrections anticipées."
+      ],
+      "steps": [
+        [
+          "Diriger la bille",
+          "Utilisez A, D ou les flèches."
+        ],
+        [
+          "Lire un passage étroit",
+          "Alignez-vous avant un tunnel ou un tronçon serré."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on reprendre après un choc ?",
+          "Un choc relance une partie depuis le début."
+        ]
+      ]
+    },
+    "loop-ghost": {
+      "category": "Logique à boucles enregistrées",
+      "summary": "Enregistrez un trajet, puis coopérez avec votre fantôme pour résoudre la suite de la salle.",
+      "about": [
+        "Relancer la boucle conserve vos actions précédentes.",
+        "Les fantômes peuvent actionner des interrupteurs pendant que vous allez ailleurs."
+      ],
+      "steps": [
+        [
+          "Enregistrer un trajet utile",
+          "Allez vers un interrupteur ou un objet accessible au premier tour."
+        ],
+        [
+          "Lancer une autre boucle",
+          "Appuyez sur Espace et empruntez le passage ouvert par votre copie."
+        ]
+      ],
+      "faq": [
+        [
+          "À quoi servent les fantômes ?",
+          "Ils rejouent vos mouvements et peuvent maintenir un passage ouvert."
+        ]
+      ]
+    },
+    "portal-hop": {
+      "category": "Labyrinthe à portails réglables",
+      "summary": "Changez la hauteur du portail pour franchir les obstacles jusqu’à la sortie.",
+      "about": [
+        "La hauteur détermine le point d’arrivée après la téléportation.",
+        "Les bonus plus et moins changent les trajets accessibles."
+      ],
+      "steps": [
+        [
+          "Observer l’espace au-dessus",
+          "Placez-vous et repérez un point d’arrivée libre."
+        ],
+        [
+          "Activer le portail",
+          "Appuyez sur W ou Haut quand la destination est alignée."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment réessayer la salle ?",
+          "Utilisez R pour réinitialiser le labyrinthe."
+        ]
+      ]
+    },
+    "flick-shot-soccer": {
+      "category": "Coup franc par glisser-relâcher",
+      "summary": "Réglez le tir par un glissement pour tromper le gardien.",
+      "about": [
+        "Le geste règle à la fois l’angle et la puissance.",
+        "Quand le ballon change de position, cherchez un nouvel angle."
+      ],
+      "steps": [
+        [
+          "Repérer un coin libre",
+          "Observez le gardien avant de viser."
+        ],
+        [
+          "Tirer",
+          "Glissez pour choisir la direction, puis relâchez."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi le ballon passe-t-il à côté ?",
+          "Raccourcissez le geste ou visez plus près de l’ouverture."
+        ]
+      ]
+    },
+    "egg-adventure": {
+      "category": "Énigmes de l’œuf aux solutions cachées",
+      "summary": "Guidez M. Œuf dans des salles aux déclencheurs cachés, aux pièges et aux dessins.",
+      "about": [
+        "Le trajet évident peut changer quand vous touchez un objet.",
+        "Certaines énigmes permettent de dessiner une forme qui modifie le chemin."
+      ],
+      "steps": [
+        [
+          "Lire toute la salle",
+          "Examinez le décor en plus des obstacles visibles."
+        ],
+        [
+          "Essayer l’outil du niveau",
+          "Dessinez ou interagissez selon ce que demande la salle."
+        ]
+      ],
+      "faq": [
+        [
+          "Et si le trajet échoue ?",
+          "Cherchez un indice oublié ou essayez une autre interaction."
+        ]
+      ]
+    },
+    "dynamons-world": {
+      "category": "RPG de collection au tour par tour",
+      "summary": "Explorez la carte, capturez des Dynamons et entraînez une équipe pour les combats.",
+      "about": [
+        "Chaque créature a son type et ses compétences.",
+        "Les nouvelles zones offrent d’autres adversaires et des occasions de progresser."
+      ],
+      "steps": [
+        [
+          "Explorer une route",
+          "Cliquez sur le prochain lieu pour chercher une rencontre."
+        ],
+        [
+          "Choisir une capacité",
+          "Sélectionnez une action adaptée à l’adversaire et observez le résultat."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment améliorer l’équipe ?",
+          "Capturez plusieurs types et entraînez une équipe polyvalente."
+        ]
+      ]
     }
   }
 }

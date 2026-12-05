@@ -34916,5 +34916,673 @@
         ]
       }
     }
+  },
+  {
+    "id": "aqua-bits",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Aqua Bits",
+    "category": {
+      "en": "Ocean food-chain arcade"
+    },
+    "source": "https://1games.io/aqua-bits",
+    "url": "https://aqua-bits.1games.io/?v=26062304",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/aqua-bits-icon.png",
+      "artwork": "/assets/1games/aqua-bits-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/aqua-bits/aqua-bits-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/aqua-bits/aqua-bits.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a small fish through the ocean, eat smaller prey, and grow.",
+        "about": [
+          "Larger fish can end your run, so give them room.",
+          "Growth lets you take on different prey and explore deeper water."
+        ],
+        "steps": [
+          [
+            "Steer your fish",
+            "Drag toward an open patch of water."
+          ],
+          [
+            "Choose smaller prey",
+            "Start with fish that are clearly smaller than yours."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I reach deeper areas?",
+            "Keep feeding to grow before you move into more dangerous water."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "pogo-masters",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Pogo Masters",
+    "category": {
+      "en": "Automatic pogo balance"
+    },
+    "source": "https://1games.io/pogo-masters",
+    "url": "https://html5.gamedistribution.com/f000cd0f0a0444aa82a1b937828a9954/?gd_sdk_referrer_url=https://1games.io/pogo-masters",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/pogo-masters-icon.png",
+      "artwork": "/assets/1games/pogo-masters-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/pogo-masters/pogo-masters-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/pogo-masters/pogo-masters.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a bouncing pogo rider over gaps and adjust the landing angle.",
+        "about": [
+          "The pogo stick jumps on its own.",
+          "Short movements in the air can keep the stick upright for the next bounce."
+        ],
+        "steps": [
+          [
+            "Read the ground",
+            "Check the next slope or landing before you reach it."
+          ],
+          [
+            "Adjust the stick",
+            "Tap A or D, or use the arrow keys to balance."
+          ]
+        ],
+        "faq": [
+          [
+            "Can a friend join?",
+            "Yes. The game has a local two-player option."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "rotate-rush",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Rotate Rush",
+    "category": {
+      "en": "Rotating tunnel ball run"
+    },
+    "source": "https://1games.io/rotate-rush",
+    "url": "https://rotate-rush.1games.io/?v=26060503",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/rotate-rush-icon.png",
+      "artwork": "/assets/1games/rotate-rush-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/rotate-rush/rotate-rush-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/rotate-rush/rotate-rush.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Move around a rotating tunnel and steer the ball through gaps in the obstacles.",
+        "about": [
+          "Obstacles keep approaching as the tunnel turns.",
+          "Crowded sections leave smaller openings, so read the path ahead."
+        ],
+        "steps": [
+          [
+            "Follow an opening",
+            "Use the left or right arrow to move around the tunnel."
+          ],
+          [
+            "Stay lined up",
+            "Make small corrections as the gap approaches."
+          ]
+        ],
+        "faq": [
+          [
+            "What ends a run?",
+            "A collision ends the attempt."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "birdie-bop",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Birdie Bop",
+    "category": {
+      "en": "One-button bird pecking"
+    },
+    "source": "https://1games.io/birdie-bop",
+    "url": "https://birdie-bop.1games.io/?v=26060104",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/birdie-bop-icon.png",
+      "artwork": "/assets/1games/birdie-bop-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/birdie-bop/birdie-bop-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/birdie-bop/birdie-bop.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Peck fruit as it passes and skip hazards to keep the bird’s run going.",
+        "about": [
+          "A single click controls the bird’s peck.",
+          "The stream speeds up, leaving less time to identify each item."
+        ],
+        "steps": [
+          [
+            "Watch the stream",
+            "Pick out edible items from the objects coming toward you."
+          ],
+          [
+            "Peck at the right moment",
+            "Click when fruit is in reach and wait when a hazard passes."
+          ]
+        ],
+        "faq": [
+          [
+            "What do coins unlock?",
+            "Coins unlock different bird appearances."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "speed-slope",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Speed Slope",
+    "category": {
+      "en": "Accelerating neon slope run"
+    },
+    "source": "https://1games.io/speed-slope",
+    "url": "https://speed-slope.1games.io/?v=26060301",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/speed-slope-icon.png",
+      "artwork": "/assets/1games/speed-slope-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/speed-slope/speed-slope-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/speed-slope/speed-slope.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer a ball down suspended neon tracks and survive as it picks up speed.",
+        "about": [
+          "The ball keeps rolling and the track can narrow suddenly.",
+          "Red obstacles and sharp tunnels make early, small corrections useful."
+        ],
+        "steps": [
+          [
+            "Guide the ball",
+            "Use A and D or the arrow keys to steer."
+          ],
+          [
+            "Read the narrow section",
+            "Line up before entering a tunnel or tight stretch."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I resume after a crash?",
+            "A crash starts a new run from the beginning."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "loop-ghost",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Loop Ghost",
+    "category": {
+      "en": "Recorded time-loop logic"
+    },
+    "source": "https://1games.io/loop-ghost",
+    "url": "https://html5.gamedistribution.com/3b187941ce7941e8bf379e7ec3a53747/?gd_sdk_referrer_url=https://1games.io/loop-ghost",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/loop-ghost-icon.png",
+      "artwork": "/assets/1games/loop-ghost-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/loop-ghost/loop-ghost-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/loop-ghost/loop-ghost.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Record a route, then work with a ghost copy to solve the next part of the room.",
+        "about": [
+          "Restarting a loop preserves what you did in the previous run.",
+          "Ghosts can activate switches while you move elsewhere."
+        ],
+        "steps": [
+          [
+            "Record a useful route",
+            "Walk to a switch or a reachable object in the first loop."
+          ],
+          [
+            "Start another loop",
+            "Press Space and use the route opened by your copy."
+          ]
+        ],
+        "faq": [
+          [
+            "How do ghosts help?",
+            "They repeat your earlier movements and can hold a passage open."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "portal-hop",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Portal Hop",
+    "category": {
+      "en": "Adjustable portal maze"
+    },
+    "source": "https://1games.io/portal-hop",
+    "url": "https://html5.gamedistribution.com/d83a6203efec418084fc93da189e0abb/?gd_sdk_referrer_url=https://1games.io/portal-hop",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/portal-hop-icon.png",
+      "artwork": "/assets/1games/portal-hop-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/portal-hop/portal-hop-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/portal-hop/portal-hop.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Change a portal’s height and use it to cross obstacles on the way to the exit.",
+        "about": [
+          "Portal height determines where you land after a teleport.",
+          "Plus and minus pickups can change which routes are in reach."
+        ],
+        "steps": [
+          [
+            "Check the space above you",
+            "Move into position and look for a clear arrival point."
+          ],
+          [
+            "Activate the portal",
+            "Press W or Up when the destination is lined up."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I retry a room?",
+            "Use R to reset the maze."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "flick-shot-soccer",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Flick Shot Soccer",
+    "category": {
+      "en": "Drag-and-release free kicks"
+    },
+    "source": "https://1games.io/flick-shot-soccer",
+    "url": "https://html5.gamedistribution.com/fc1c68fa04af4e0785a0fd3a12a08783/?gd_sdk_referrer_url=https://1games.io/flick-shot-soccer",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/flick-shot-soccer-icon.png",
+      "artwork": "/assets/1games/flick-shot-soccer-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/flick-shot-soccer/flick-shot-soccer-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/flick-shot-soccer/flick-shot-soccer.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drag to aim a football shot past the goalkeeper and into the net.",
+        "about": [
+          "The drag sets both the angle and the power.",
+          "Changing starting positions call for a new shooting line."
+        ],
+        "steps": [
+          [
+            "Find an open corner",
+            "Look at the goalkeeper’s position before you aim."
+          ],
+          [
+            "Take the shot",
+            "Drag to set the direction and release to kick."
+          ]
+        ],
+        "faq": [
+          [
+            "Why does the ball go wide?",
+            "Try a shorter drag or aim closer to the opening in the goal."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "egg-adventure",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Egg Adventure",
+    "category": {
+      "en": "Hidden-solution egg platform puzzles"
+    },
+    "source": "https://1games.io/egg-adventure",
+    "url": "https://html5.gamedistribution.com/ff028610aa094780a1e5cc169eb8e2b9/?gd_sdk_referrer_url=https://1games.io/egg-adventure",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/egg-adventure-icon.png",
+      "artwork": "/assets/1games/egg-adventure-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/egg-adventure/egg-adventure-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/egg-adventure/egg-adventure-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide Mr. Egg through rooms with hidden triggers, traps, and drawing challenges.",
+        "about": [
+          "The obvious route can change when you interact with something in the room.",
+          "Some puzzles let you draw a shape that changes the path."
+        ],
+        "steps": [
+          [
+            "Read the whole room",
+            "Look at the background as well as the obvious obstacles."
+          ],
+          [
+            "Try the room’s tool",
+            "Use drawing or another interaction when the stage calls for it."
+          ]
+        ],
+        "faq": [
+          [
+            "What if a route fails?",
+            "Look for an unused clue or try a different interaction on the next attempt."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "dynamons-world",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Dynamons World",
+    "category": {
+      "en": "Creature-collecting turn-based RPG"
+    },
+    "source": "https://1games.io/dynamons-world",
+    "url": "https://html5.gamedistribution.com/61e157f72a4a40e18da245bee8891694/?gd_sdk_referrer_url=https://1games.io/dynamons-world",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/dynamons-world-icon.png",
+      "artwork": "/assets/1games/dynamons-world-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/dynamons-world/dynamons-worlds-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/dynamons-world/dynamons-worlds.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "adventure"
+      ],
+      "tags": [
+        "turnbased-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore the map, catch Dynamons, and train a team for turn-based battles.",
+        "about": [
+          "Creatures have different types and skills.",
+          "New areas offer more opponents and opportunities to grow your team."
+        ],
+        "steps": [
+          [
+            "Explore a route",
+            "Click the next map location to look for an encounter."
+          ],
+          [
+            "Choose a skill",
+            "Pick a move that fits the matchup and watch the result."
+          ]
+        ],
+        "faq": [
+          [
+            "How can I improve my team?",
+            "Catch different types and train a lineup that covers several matchups."
+          ]
+        ]
+      }
+    }
   }
 ]
