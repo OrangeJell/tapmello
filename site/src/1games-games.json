@@ -35584,5 +35584,673 @@
         ]
       }
     }
+  },
+  {
+    "id": "dummy-archers",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Dummy Archers",
+    "category": {
+      "en": "Ragdoll laboratory archery"
+    },
+    "source": "https://1games.io/dummy-archers",
+    "url": "https://files.twoplayergames.org/files/games/h1/dummy-archers/index.html",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/dummy-archers-icon.webp",
+      "artwork": "/assets/1games/dummy-archers-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/dummy-archers/dummy-archers-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/dummy-archers/dummy-archers.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "shooting"
+      ],
+      "tags": [
+        "arrows-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Draw a bow in a ragdoll archery lab and compete in duels or against waves of bots.",
+        "about": [
+          "Draw strength changes how far each arrow flies.",
+          "The platforms vary in height and distance."
+        ],
+        "steps": [
+          [
+            "Draw",
+            "Hold the shot input to build tension."
+          ],
+          [
+            "Release",
+            "Adjust for the height difference before letting the arrow fly."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I play with a friend?",
+            "Yes. There are local duel and co-op modes."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "chunkstorm",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Chunkstorm",
+    "category": {
+      "en": "Voxel arena matches"
+    },
+    "source": "https://1games.io/chunkstorm",
+    "url": "https://item-cdn.y8.com/rescobar/html5/chunkstorm-y8/2026-10-12-124757-20e61d5267f7/index.html?key=13960439&ratio_tolerant=true&value=284241",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/chunkstorm-icon.png",
+      "artwork": "/assets/1games/chunkstorm-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/chunkstorm/chunkstorm1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/chunkstorm/chunkstorm1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "shooting"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Compete in a blocky arena with team and solo modes against computer-controlled opponents.",
+        "about": [
+          "Team Deathmatch puts two groups of eight against each other.",
+          "Daily and weekly missions award progress toward new weapon skins."
+        ],
+        "steps": [
+          [
+            "Pick a format",
+            "Choose Team Deathmatch or Free for All."
+          ],
+          [
+            "Choose a route",
+            "Learn a second path through the map so you can change direction during a match."
+          ]
+        ],
+        "faq": [
+          [
+            "Do I need other players?",
+            "No. Both modes have computer-controlled opponents."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "crowdict",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Crowdict",
+    "category": {
+      "en": "Daily crowd trivia"
+    },
+    "source": "https://1games.io/crowdict",
+    "url": "https://crowdict.com/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/crowdict-icon.webp",
+      "artwork": "/assets/1games/crowdict-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 744,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/crowdict/crowdict-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/crowdict/crowdict.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Type answers to timed trivia questions and try to predict the crowd or find a rare response.",
+        "about": [
+          "The daily challenge contains ten open-ended questions.",
+          "Crowd and Rare modes reward different kinds of valid answers."
+        ],
+        "steps": [
+          [
+            "Pick a mode",
+            "Choose Crowd for familiar answers or Rare for unusual ones."
+          ],
+          [
+            "Submit a guess",
+            "Type your answer and press Enter before time runs out."
+          ]
+        ],
+        "faq": [
+          [
+            "Are popularity scores based on live votes?",
+            "The game uses prepared popularity estimates."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fish-out-of-water",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Fish Out of Water!",
+    "category": {
+      "en": "Ocean fish-skipping arcade"
+    },
+    "source": "https://1games.io/fish-out-of-water",
+    "url": "https://html5.gamedistribution.com/rvvASMiM/bece97115f26426491fa08e409e545aa/?gd_sdk_referrer_url=https://1games.io/fish-out-of-water",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fish-out-of-water-icon.png",
+      "artwork": "/assets/1games/fish-out-of-water-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fish-out-of-water/fish-out-of-water-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/fish-out-of-water/fish-out-of-water.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "fish-aquarium-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Send fish skimming over the waves and see what scores the crab judges give your throws.",
+        "about": [
+          "A round gives you three throws.",
+          "Different fish bounce and travel differently across the water."
+        ],
+        "steps": [
+          [
+            "Choose a fish",
+            "Try out a fish and see how it moves over the waves."
+          ],
+          [
+            "Flick to launch",
+            "Set your direction with a swipe and release to launch."
+          ]
+        ],
+        "faq": [
+          [
+            "What do the judges look at?",
+            "Distance and the way the fish skips across the surface both affect the result."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "skate-dash",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Skate Dash",
+    "category": {
+      "en": "Skateboard timing courses"
+    },
+    "source": "https://1games.io/skate-dash",
+    "url": "https://skate-dash.1games.io/?v=26061302",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/skate-dash-icon.png",
+      "artwork": "/assets/1games/skate-dash-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/skate-dash/skate-dash-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/skate-dash/skate-dash.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "stunt-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Ride automatically through short 2D courses and jump at the right moment to collect trophies.",
+        "about": [
+          "Gaps, crates, and raised platforms can interrupt a run.",
+          "Later courses put hazards closer together."
+        ],
+        "steps": [
+          [
+            "Read the street",
+            "Look ahead to see where the next obstacle starts."
+          ],
+          [
+            "Jump",
+            "Click or tap to clear the obstacle and reach nearby trophies."
+          ]
+        ],
+        "faq": [
+          [
+            "What do trophies do?",
+            "They add to your score for the stage."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "stumble-race",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Stumble Race",
+    "category": {
+      "en": "Stop-and-go obstacle racing"
+    },
+    "source": "https://1games.io/stumble-race",
+    "url": "https://stumble-race.1games.io/?v=26061601",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/stumble-race-icon.png",
+      "artwork": "/assets/1games/stumble-race-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/stumble-race/stumble-race-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/stumble-race/stumble-race.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Race other runners to the finish by stopping and starting around moving obstacles.",
+        "about": [
+          "Spinning bars and swinging hammers open short windows to pass.",
+          "Letting go of the input stops your runner immediately."
+        ],
+        "steps": [
+          [
+            "Hold to run",
+            "Keep the mouse button or screen pressed to move forward."
+          ],
+          [
+            "Release to wait",
+            "Stop before a moving obstacle and continue as it clears the way."
+          ]
+        ],
+        "faq": [
+          [
+            "What makes a good opening?",
+            "Watch for a gap long enough to get all the way across."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "duo-defense",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Duo Defense",
+    "category": {
+      "en": "Two-hero arcade defense"
+    },
+    "source": "https://1games.io/duo-defense",
+    "url": "https://duo-defense.1games.io/?v=26060306",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/duo-defense-icon.png",
+      "artwork": "/assets/1games/duo-defense-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/duo-defense/duo-defense-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/duo-defense/duo-defense.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "defense-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Keep a projectile bouncing between two heroes to clear approaching zombie waves.",
+        "about": [
+          "The projectile gets faster after successful returns.",
+          "Campaign stages and endless play offer different ways to practice."
+        ],
+        "steps": [
+          [
+            "Watch both ends",
+            "Track where the projectile is going as it crosses the field."
+          ],
+          [
+            "Return the shot",
+            "Time each hero’s hit to send it back through the next wave."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I play an endless mode?",
+            "Yes, the game has endless play alongside the campaign."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fish-quest",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Fish Quest",
+    "category": {
+      "en": "Fishing line tension simulator"
+    },
+    "source": "https://1games.io/fish-quest",
+    "url": "https://fish-quest.1games.io/?v=26052501",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fish-quest-icon.png",
+      "artwork": "/assets/1games/fish-quest-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fish-quest/fish-quest-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/fish-quest/fish-quest.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "fish-aquarium-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Hook fish and bring them in by alternating pulls and slack to manage line tension.",
+        "about": [
+          "A fish can snap the line if tension gets too high.",
+          "Successful catches earn rewards for stronger equipment."
+        ],
+        "steps": [
+          [
+            "Pull the line",
+            "Hold the input after a fish takes the bait."
+          ],
+          [
+            "Ease off",
+            "Release when the tension climbs toward the danger zone."
+          ]
+        ],
+        "faq": [
+          [
+            "Why upgrade the gear?",
+            "Stronger equipment helps with more demanding catches."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fireboy-watergirl-7-and-friends",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Fireboy & Watergirl 7: and Friends",
+    "category": {
+      "en": "Teamwork temple puzzles"
+    },
+    "source": "https://1games.io/fireboy-watergirl-7-and-friends",
+    "url": "https://html5.gamedistribution.com/d4a3629101574bc39bd8f9d1888ca58e/?gd_sdk_referrer_url=https://1games.io/fireboy-watergirl-7-and-friends",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fireboy-watergirl-7-and-friends-icon.jpg",
+      "artwork": "/assets/1games/fireboy-watergirl-7-and-friends-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fireboy-watergirl-7-and-friends/fireboy-and-watergirl-7-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/fireboy-watergirl-7-and-friends/fireboy-and-watergirl-7.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic",
+        "2-player-puzzle"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide Fireboy, Watergirl, and their companions through temple rooms filled with switches and diamonds.",
+        "about": [
+          "Different characters bring abilities that help solve the rooms.",
+          "You can switch characters alone or coordinate with a friend."
+        ],
+        "steps": [
+          [
+            "Read the room",
+            "Look for buttons and levers that change which routes are open."
+          ],
+          [
+            "Work together",
+            "Use each companion where their ability helps reach a diamond or open a route."
+          ]
+        ],
+        "faq": [
+          [
+            "Can one person play?",
+            "Yes. You can control all characters in single-player mode."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "vex-x3m-3",
+    "addedOn": "2026-12-06",
+    "localizedOn": "2026-12-06",
+    "title": "Vex X3M 3",
+    "category": {
+      "en": "Motorbike stunt platforming"
+    },
+    "source": "https://1games.io/vex-x3m-3",
+    "url": "https://html5.gamedistribution.com/ce1b2e5eabe44debb11bf77cd04c0f85/?gd_sdk_referrer_url=https://1games.io/vex-x3m-3",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/vex-x3m-3-icon.png",
+      "artwork": "/assets/1games/vex-x3m-3-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/vex-x3m-3/vex-x3m-3-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/vex-x3m-3/vex-x3m-3.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "bike-racing-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Ride a stunt bike through timed tracks with ramps, shifting traps, and unstable bridges.",
+        "about": [
+          "Speed helps on open stretches, but narrow landings demand careful balance.",
+          "Moving hazards can change a safe jump from one moment to the next."
+        ],
+        "steps": [
+          [
+            "Approach the ramp",
+            "Set your speed before takeoff so you can reach the next platform."
+          ],
+          [
+            "Balance the bike",
+            "Adjust your angle in the air and prepare for a clean landing."
+          ]
+        ],
+        "faq": [
+          [
+            "How can I improve a time?",
+            "Learn the safe launch and landing points before pushing for a faster run."
+          ]
+        ]
+      }
+    }
   }
 ]

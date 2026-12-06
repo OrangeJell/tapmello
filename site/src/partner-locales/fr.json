@@ -18296,6 +18296,246 @@
           "Capturez plusieurs types et entraînez une équipe polyvalente."
         ]
       ]
+    },
+    "dummy-archers": {
+      "category": "Duels de tir à l’arc",
+      "summary": "Bandez votre arc dans un laboratoire et affrontez un ami ou des vagues de robots.",
+      "about": [
+        "La tension de la corde détermine la portée de la flèche.",
+        "Les plateformes varient en hauteur et en distance."
+      ],
+      "steps": [
+        [
+          "Bander l’arc",
+          "Maintenez la commande de tir pour augmenter la tension."
+        ],
+        [
+          "Décocher",
+          "Tenez compte de la différence de hauteur avant de relâcher."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on jouer à deux ?",
+          "Oui, en duel ou en coopération sur le même appareil."
+        ]
+      ]
+    },
+    "chunkstorm": {
+      "category": "Matchs en arène voxel",
+      "summary": "Affrontez des adversaires contrôlés par le jeu dans des arènes cubiques, en équipe ou en solo.",
+      "about": [
+        "Le match à mort par équipe oppose deux groupes de huit.",
+        "Les missions quotidiennes et hebdomadaires aident à débloquer des apparences d’armes."
+      ],
+      "steps": [
+        [
+          "Choisir un mode",
+          "Sélectionnez le match à mort par équipe ou le chacun pour soi."
+        ],
+        [
+          "Repérer un passage",
+          "Mémorisez un autre chemin pour pouvoir changer d’itinéraire en cours de partie."
+        ]
+      ],
+      "faq": [
+        [
+          "Faut-il d’autres joueurs ?",
+          "Les deux modes proposent des adversaires contrôlés par le jeu."
+        ]
+      ]
+    },
+    "crowdict": {
+      "category": "Quiz quotidien de popularité",
+      "summary": "Répondez à des questions chronométrées en visant une réponse populaire ou originale.",
+      "about": [
+        "Le défi du jour contient dix questions ouvertes.",
+        "Les modes Crowd et Rare récompensent des types de réponses différents."
+      ],
+      "steps": [
+        [
+          "Choisir un mode",
+          "Visez les réponses courantes en mode Crowd ou inhabituelles en mode Rare."
+        ],
+        [
+          "Valider",
+          "Saisissez une réponse et appuyez sur Entrée avant la fin du temps."
+        ]
+      ],
+      "faq": [
+        [
+          "Le score reflète-t-il des votes en direct ?",
+          "Le jeu utilise des estimations de popularité préparées à l’avance."
+        ]
+      ]
+    },
+    "fish-out-of-water": {
+      "category": "Ricochets de poissons en mer",
+      "summary": "Faites rebondir des poissons sur les vagues et découvrez les notes des crabes juges.",
+      "about": [
+        "Chaque manche comprend trois lancers.",
+        "Chaque poisson se déplace et rebondit différemment sur l’eau."
+      ],
+      "steps": [
+        [
+          "Choisir un poisson",
+          "Essayez un poisson pour voir son comportement sur les vagues."
+        ],
+        [
+          "Lancer d’un geste",
+          "Choisissez la direction d’un glissement et relâchez pour lancer."
+        ]
+      ],
+      "faq": [
+        [
+          "Que regardent les juges ?",
+          "La distance et les ricochets à la surface influencent le résultat."
+        ]
+      ]
+    },
+    "skate-dash": {
+      "category": "Parcours de skate en rythme",
+      "summary": "Avancez automatiquement dans des parcours en 2D et sautez au bon moment pour attraper les trophées.",
+      "about": [
+        "Les trous, caisses et plateformes peuvent interrompre la course.",
+        "Les obstacles se resserrent dans les niveaux avancés."
+      ],
+      "steps": [
+        [
+          "Lire la rue",
+          "Repérez à l’avance le début du prochain obstacle."
+        ],
+        [
+          "Sauter",
+          "Cliquez ou touchez pour franchir l’obstacle et attraper les trophées proches."
+        ]
+      ],
+      "faq": [
+        [
+          "À quoi servent les trophées ?",
+          "Ils augmentent le score du niveau."
+        ]
+      ]
+    },
+    "stumble-race": {
+      "category": "Course d’obstacles par à-coups",
+      "summary": "Devancez les autres coureurs en alternant départs et arrêts face aux obstacles mobiles.",
+      "about": [
+        "Les barres rotatives et les marteaux ouvrent de courts passages.",
+        "Relâcher la commande arrête immédiatement votre coureur."
+      ],
+      "steps": [
+        [
+          "Maintenir pour courir",
+          "Gardez le bouton ou l’écran enfoncé pour avancer."
+        ],
+        [
+          "Relâcher pour attendre",
+          "Arrêtez-vous devant l’obstacle et repartez dès que le passage est libre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment reconnaître une bonne ouverture ?",
+          "Attendez un intervalle assez long pour traverser entièrement."
+        ]
+      ]
+    },
+    "duo-defense": {
+      "category": "Défense arcade à deux héros",
+      "summary": "Faites rebondir un projectile entre deux héros pour éliminer les vagues de zombies.",
+      "about": [
+        "Le projectile accélère après les renvois réussis.",
+        "La campagne et le mode sans fin proposent deux façons de s’entraîner."
+      ],
+      "steps": [
+        [
+          "Surveiller les deux côtés",
+          "Suivez la trajectoire du projectile lorsqu’il traverse le terrain."
+        ],
+        [
+          "Renvoyer le projectile",
+          "Frappez au bon moment pour l’envoyer à travers la prochaine vague."
+        ]
+      ],
+      "faq": [
+        [
+          "Y a-t-il un mode sans fin ?",
+          "Oui, il est disponible en plus de la campagne."
+        ]
+      ]
+    },
+    "fish-quest": {
+      "category": "Pêche avec tension de ligne",
+      "summary": "Une fois un poisson ferré, alternez traction et relâchement pour contrôler la tension.",
+      "about": [
+        "Une tension excessive peut casser la ligne.",
+        "Les prises rapportent des récompenses pour améliorer le matériel."
+      ],
+      "steps": [
+        [
+          "Tirer sur la ligne",
+          "Maintenez la commande quand le poisson mord."
+        ],
+        [
+          "Relâcher",
+          "Relâchez la commande quand la tension approche de la zone dangereuse."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi améliorer le matériel ?",
+          "Il aide à sortir de l’eau des poissons plus difficiles."
+        ]
+      ]
+    },
+    "fireboy-watergirl-7-and-friends": {
+      "category": "Énigmes coopératives du temple",
+      "summary": "Guidez Fireboy, Watergirl et leurs compagnons dans un temple rempli de mécanismes et de diamants.",
+      "about": [
+        "Chaque personnage apporte des capacités adaptées à certaines énigmes.",
+        "On peut changer de personnage en solo ou se coordonner à deux."
+      ],
+      "steps": [
+        [
+          "Observer la salle",
+          "Repérez les boutons et leviers qui changent les passages accessibles."
+        ],
+        [
+          "Combiner les capacités",
+          "Choisissez le personnage qui peut ouvrir le passage ou atteindre un diamant."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on jouer seul ?",
+          "Oui, le mode solo permet de contrôler tous les personnages."
+        ]
+      ]
+    },
+    "vex-x3m-3": {
+      "category": "Parcours de moto acrobatique",
+      "summary": "Pilotez une moto sur des pistes chronométrées avec des rampes, des pièges mobiles et des ponts instables.",
+      "about": [
+        "Les portions ouvertes favorisent la vitesse et les plateformes étroites demandent de l’équilibre.",
+        "Les obstacles mobiles changent le bon moment pour sauter."
+      ],
+      "steps": [
+        [
+          "Aborder la rampe",
+          "Réglez votre vitesse avant de décoller pour atteindre la plateforme suivante."
+        ],
+        [
+          "Équilibrer la moto",
+          "Ajustez son inclinaison en l’air pour préparer l’atterrissage."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment améliorer son temps ?",
+          "Repérez les bons points de décollage et d’arrivée avant d’accélérer."
+        ]
+      ]
     }
   }
 }
