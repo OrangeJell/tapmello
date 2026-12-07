@@ -18536,6 +18536,246 @@
           "Repérez les bons points de décollage et d’arrivée avant d’accélérer."
         ]
       ]
+    },
+    "escape-from-the-portal": {
+      "category": "Énigmes des catacombes",
+      "summary": "Cherchez des reliques dans des catacombes maudites et ouvrez la voie vers le portail.",
+      "about": [
+        "Les reliques activent des mécanismes cachés dans les ruines.",
+        "Certaines salles mêlent pièges mobiles et énigmes de réflexion d’énergie."
+      ],
+      "steps": [
+        [
+          "Explorer la salle",
+          "Repérez la relique ou le mécanisme qui ouvre le passage suivant."
+        ],
+        [
+          "Choisir son moment",
+          "Observez un cycle complet du piège avant de traverser."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment interagir avec les objets ?",
+          "Appuyez sur E ou sur le bouton gauche de la souris."
+        ]
+      ]
+    },
+    "pushio": {
+      "category": "Arène de boomerangs rétrécissante",
+      "summary": "Esquivez les boomerangs et repoussez vos adversaires vers l’eau tandis que l’arène se resserre.",
+      "about": [
+        "Les impacts font reculer les joueurs.",
+        "Les trophées débloquent des améliorations de boomerang."
+      ],
+      "steps": [
+        [
+          "S’écarter des bords",
+          "Gardez de la marge pour vous rattraper après un impact."
+        ],
+        [
+          "Choisir son angle",
+          "Observez les déplacements d’un adversaire avant de lancer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment gagner une manche ?",
+          "Restez dans l’arène après l’élimination des autres joueurs."
+        ]
+      ]
+    },
+    "football-legends-2026": {
+      "category": "Football arcade à tirs spéciaux",
+      "summary": "Jouez des matchs rapides en vue de côté avec des têtes et des tirs propres à chaque personnage.",
+      "about": [
+        "Le chronomètre donne du poids à chaque possession.",
+        "Le jeu propose des matchs rapides, un tournoi et du jeu local à deux."
+      ],
+      "steps": [
+        [
+          "Suivre le rebond",
+          "Sautez vers un ballon haut et déviez-le de la tête."
+        ],
+        [
+          "Utiliser la jauge",
+          "Gardez votre tir spécial chargé pour une ouverture devant le but."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on partager un clavier ?",
+          "Oui, le mode local à deux se joue sur un seul clavier."
+        ]
+      ]
+    },
+    "beast-clash": {
+      "category": "Duels de combattants animaux",
+      "summary": "Choisissez un animal combattant et essayez ses coups dans des duels rapides.",
+      "about": [
+        "Certains privilégient les coups lourds et d’autres les enchaînements rapides.",
+        "Chaque combattant possède une attaque spéciale distincte."
+      ],
+      "steps": [
+        [
+          "Choisir un combattant",
+          "Essayez plusieurs personnages pour trouver votre rythme."
+        ],
+        [
+          "Vérifier la portée",
+          "Approchez-vous suffisamment avant d’attaquer."
+        ]
+      ],
+      "faq": [
+        [
+          "Quelle touche sert à attaquer sur ordinateur ?",
+          "Appuyez sur la barre d’espace."
+        ]
+      ]
+    },
+    "battle-racing-stars": {
+      "category": "Courses de héros en vue de côté",
+      "summary": "Parcourez des pistes 2D à plusieurs niveaux avec des obstacles, des raccourcis et des capacités propres aux coureurs.",
+      "about": [
+        "Certains passages rapides traversent des obstacles.",
+        "Les capacités peuvent faciliter votre course ou ralentir un adversaire."
+      ],
+      "steps": [
+        [
+          "Lire la suite du parcours",
+          "Regardez devant vous avant de sauter ou de prendre un raccourci."
+        ],
+        [
+          "Essayer un autre coureur",
+          "Comparez les effets des capacités en pleine course."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment trouver un trajet plus rapide ?",
+          "Repérez les voies de côté avant les obstacles et voyez où elles rejoignent la piste."
+        ]
+      ]
+    },
+    "aquapark-io": {
+      "category": "Course de toboggans aquatiques",
+      "summary": "Descendez un toboggan sinueux et tentez des raccourcis aériens pour atteindre le bassin en premier.",
+      "about": [
+        "Les concurrents peuvent se heurter dans les virages étroits.",
+        "Sortir du toboggan peut faire gagner du temps si vous retombez plus bas."
+      ],
+      "steps": [
+        [
+          "Diriger sa descente",
+          "Glissez de part et d’autre à l’approche d’un virage."
+        ],
+        [
+          "Viser avant de décoller",
+          "Repérez le point de chute avant de tenter un raccourci."
+        ]
+      ],
+      "faq": [
+        [
+          "Quel est le but ?",
+          "Atteindre le bassin final avant les autres concurrents."
+        ]
+      ]
+    },
+    "zombie-derby-pixel-survival": {
+      "category": "Conduite en terres désolées pixelisées",
+      "summary": "Traversez des terres désolées avec un véhicule améliorable et gardez son équilibre sur les terrains accidentés.",
+      "about": [
+        "Les trajets rapportent de quoi améliorer le réservoir ou le blindage.",
+        "Le nitro donne une brève accélération."
+      ],
+      "steps": [
+        [
+          "Contrôler l’inclinaison",
+          "Ajustez l’angle du véhicule avant de retomber sur un terrain irrégulier."
+        ],
+        [
+          "Améliorer le véhicule",
+          "Investissez les récompenses dans la pièce qui limite vos trajets."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment aller plus loin ?",
+          "Un plus grand réservoir permet de rouler plus longtemps."
+        ]
+      ]
+    },
+    "hidden-paint-3d": {
+      "category": "Objets cachés et coloriage",
+      "summary": "Faites pivoter des décors miniatures en 3D pour trouver des objets cachés et les colorier.",
+      "about": [
+        "Certains objets sont difficiles à voir depuis l’angle de départ.",
+        "Terminer une scène débloque d’autres lieux."
+      ],
+      "steps": [
+        [
+          "Changer de point de vue",
+          "Faites tourner la scène pour repérer des formes inhabituelles."
+        ],
+        [
+          "Choisir une couleur",
+          "Révélez un objet d’un clic puis prenez une couleur dans la palette."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment accéder à la scène suivante ?",
+          "Trouvez et terminez tous les objets cachés de la scène en cours."
+        ]
+      ]
+    },
+    "drift-frenzy": {
+      "category": "Dérapages sans fin",
+      "summary": "Dirigez une voiture qui avance automatiquement dans des virages serrés et évitez les bords de la piste.",
+      "about": [
+        "Les voies étroites laissent peu de place pour corriger la trajectoire.",
+        "Les pièces ramassées débloquent d’autres voitures."
+      ],
+      "steps": [
+        [
+          "Amorcer un dérapage",
+          "Utilisez les flèches gauche et droite ou faites glisser la souris à l’approche du virage."
+        ],
+        [
+          "Se redresser après le virage",
+          "Corrigez la direction dès que la suite de la piste apparaît."
+        ]
+      ],
+      "faq": [
+        [
+          "Faut-il accélérer ?",
+          "La voiture avance automatiquement et vous gérez la direction."
+        ]
+      ]
+    },
+    "vex-try-to-fly": {
+      "category": "Concours de distance au canon",
+      "summary": "Projetez un personnage au canon et profitez des accélérateurs en vol pour battre votre record de distance.",
+      "about": [
+        "Les plateformes rebondissantes, le vent et les bonus modifient la trajectoire.",
+        "L’or ramassé en vol finance les améliorations."
+      ],
+      "steps": [
+        [
+          "Régler l’angle de tir",
+          "Cliquez pour choisir la direction avant le départ."
+        ],
+        [
+          "Surveiller la jauge de puissance",
+          "Cliquez de nouveau lorsque la jauge approche de son maximum."
+        ]
+      ],
+      "faq": [
+        [
+          "À quoi sert l’or ?",
+          "Améliorez le canon ou les accélérateurs pour vos prochains vols."
+        ]
+      ]
     }
   }
 }

@@ -36252,5 +36252,674 @@
         ]
       }
     }
+  },
+  {
+    "id": "escape-from-the-portal",
+    "addedOn": "2026-12-07",
+    "localizedOn": "2026-12-07",
+    "title": "Escape from the Portal",
+    "category": {
+      "en": "Catacomb escape puzzles"
+    },
+    "source": "https://1games.io/escape-from-the-portal",
+    "url": "https://html5.gamedistribution.com/c323e23d0c7949c0b8ed4e1b55495f25/?gd_sdk_referrer_url=https://1games.io/escape-from-the-portal",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/escape-from-the-portal-icon.jpg",
+      "artwork": "/assets/1games/escape-from-the-portal-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/escape-from-the-portal/escape-from-the-portal1-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/escape-from-the-portal/escape-from-the-portal1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Search cursed catacombs for relics and solve puzzles that open the route to the portal.",
+        "about": [
+          "Relics activate mechanisms hidden in the ruins.",
+          "Some chambers combine moving traps with energy-reflection puzzles."
+        ],
+        "steps": [
+          [
+            "Explore the room",
+            "Look for the relic or mechanism that opens the next passage."
+          ],
+          [
+            "Time your crossing",
+            "Watch a moving trap complete its cycle before crossing."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I interact with objects?",
+            "Use E or the left mouse button."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "pushio",
+    "addedOn": "2026-12-07",
+    "localizedOn": "2026-12-07",
+    "title": "Push.io",
+    "category": {
+      "en": "Shrinking boomerang arena"
+    },
+    "source": "https://1games.io/pushio",
+    "url": "https://html5.gamedistribution.com/4888156f33814739a696e11b32556159/?gd_sdk_referrer_url=https://1games.io/pushio",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/pushio-icon.jpg",
+      "artwork": "/assets/1games/pushio-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/pushio/push-io-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/pushio/push-io.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Dodge boomerangs and knock rivals toward the water as the arena shrinks.",
+        "about": [
+          "Hits displace players across the arena.",
+          "Trophies can unlock boomerang upgrades."
+        ],
+        "steps": [
+          [
+            "Move away from edges",
+            "Leave yourself room to recover if a hit knocks you back."
+          ],
+          [
+            "Throw with a clear angle",
+            "Watch a rival’s movement before sending your boomerang across the arena."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I win a round?",
+            "Stay on the arena after the other players have been knocked out."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "football-legends-2026",
+    "addedOn": "2026-12-07",
+    "localizedOn": "2026-12-07",
+    "title": "Football Legends 2026",
+    "category": {
+      "en": "Supershot arcade football"
+    },
+    "source": "https://1games.io/football-legends-2026",
+    "url": "https://html5.gamedistribution.com/rvvASMiM/13eabea86f7c4cd993a156258420e9ec/?gd_sdk_referrer_url=https://1games.io/football-legends-2026",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/football-legends-2026-icon.jpg",
+      "artwork": "/assets/1games/football-legends-2026-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/football-legends-2026/football-legends-2026-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/football-legends-2026/football-legends-2026.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "2-player-soccer",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play fast side-view football matches with aerial headers and character-specific supershots.",
+        "about": [
+          "The timer makes every possession count.",
+          "The game offers quick matches, a tournament, and local two-player competition."
+        ],
+        "steps": [
+          [
+            "Follow the bounce",
+            "Jump to meet a high ball and redirect it with a header."
+          ],
+          [
+            "Use the power meter",
+            "Save a charged supershot for an opening near goal."
+          ]
+        ],
+        "faq": [
+          [
+            "Can two people play on one keyboard?",
+            "Yes. The local two-player mode supports a shared keyboard."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "beast-clash",
+    "addedOn": "2026-12-07",
+    "localizedOn": "2026-12-07",
+    "title": "Beast Clash",
+    "category": {
+      "en": "Animal fighter showdowns"
+    },
+    "source": "https://1games.io/beast-clash",
+    "url": "https://beast-clash.1games.io/?v=26060202",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/beast-clash-icon.png",
+      "artwork": "/assets/1games/beast-clash-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/beast-clash/beast-clash-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/beast-clash/beast-clash.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "fighting"
+      ],
+      "tags": [
+        "timing-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Choose an animal fighter and try its moves in quick one-on-one matches.",
+        "about": [
+          "Some fighters rely on heavier hits and others on quick combinations.",
+          "Every fighter has a distinct special attack."
+        ],
+        "steps": [
+          [
+            "Pick a fighter",
+            "Try different characters to find a pace that works for you."
+          ],
+          [
+            "Watch the range",
+            "Move within reach before pressing the attack input."
+          ]
+        ],
+        "faq": [
+          [
+            "What is the desktop attack key?",
+            "Press the Space bar to attack."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "battle-racing-stars",
+    "addedOn": "2026-12-07",
+    "localizedOn": "2026-12-07",
+    "title": "Battle Racing Stars",
+    "category": {
+      "en": "Side-scrolling hero races"
+    },
+    "source": "https://1games.io/battle-racing-stars",
+    "url": "https://html5.gamedistribution.com/b8cf1cc516e14f4b8e7cb3119cdfcec6/?gd_sdk_referrer_url=https://1games.io/battle-racing-stars",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/battle-racing-stars-icon.png",
+      "artwork": "/assets/1games/battle-racing-stars-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/battle-racing-stars/battle-racing-stars-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/battle-racing-stars/battle-racing-stars.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Race across layered 2D tracks with shortcuts, hazards, and abilities that vary by runner.",
+        "about": [
+          "Some routes put obstacles directly in the fastest path.",
+          "The abilities can help your own run or slow down a rival."
+        ],
+        "steps": [
+          [
+            "Read the next section",
+            "Look ahead before jumping or taking a shortcut."
+          ],
+          [
+            "Try a new runner",
+            "Compare what each character’s ability does during a race."
+          ]
+        ],
+        "faq": [
+          [
+            "How can I find a faster route?",
+            "Look for alternate lanes before each hazard and see where they rejoin the main path."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "aquapark-io",
+    "addedOn": "2026-12-07",
+    "localizedOn": "2026-12-07",
+    "title": "Aquapark.io",
+    "category": {
+      "en": "Water-slide shortcut racing"
+    },
+    "source": "https://1games.io/aquapark-io",
+    "url": "https://html5.gamedistribution.com/2d5df06bddfa400ab53e02c64a7f4172/?gd_sdk_referrer_url=https://1games.io/aquapark-io",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/aquapark-io-icon.png",
+      "artwork": "/assets/1games/aquapark-io-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/aquapark-io/aquapark-io1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/aquapark-io/aquapark-io1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "timing-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer down a winding water slide and try airborne shortcuts to reach the finish pool first.",
+        "about": [
+          "Racers can bump each other on narrow turns.",
+          "Leaving the slide can save time if you land on a lower stretch."
+        ],
+        "steps": [
+          [
+            "Steer down the slide",
+            "Swipe side to side as you approach a bend."
+          ],
+          [
+            "Aim before leaving",
+            "Check the landing spot before attempting an airborne shortcut."
+          ]
+        ],
+        "faq": [
+          [
+            "What is the goal?",
+            "Reach the pool at the end before the other racers."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "zombie-derby-pixel-survival",
+    "addedOn": "2026-12-07",
+    "localizedOn": "2026-12-07",
+    "title": "Zombie Derby Pixel Survival",
+    "category": {
+      "en": "Pixel wasteland driving"
+    },
+    "source": "https://1games.io/zombie-derby-pixel-survival",
+    "url": "https://html5.gamedistribution.com/ab88e7cfa7054978ba3586c22a3c80fd/?gd_sdk_referrer_url=https://1games.io/zombie-derby-pixel-survival",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/zombie-derby-pixel-survival-icon.png",
+      "artwork": "/assets/1games/zombie-derby-pixel-survival-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 778,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/zombie-derby-pixel-survival/zombie-derby-pixel-survival-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/zombie-derby-pixel-survival/zombie-derby-pixel-survival.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "obstacles-games",
+        "horde-survival-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Cross a pixel wasteland in an upgradable vehicle and keep it balanced over rough terrain.",
+        "about": [
+          "Runs earn rewards for equipment such as fuel capacity and armor.",
+          "Nitro gives a short burst of speed."
+        ],
+        "steps": [
+          [
+            "Control the tilt",
+            "Adjust the vehicle’s angle before landing on uneven ground."
+          ],
+          [
+            "Earn upgrades",
+            "Use rewards to address the part of the vehicle that cuts your runs short."
+          ]
+        ],
+        "faq": [
+          [
+            "What helps on longer runs?",
+            "A larger fuel capacity lets you drive farther before running out."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "hidden-paint-3d",
+    "addedOn": "2026-12-07",
+    "localizedOn": "2026-12-07",
+    "title": "Hidden Paint 3D",
+    "category": {
+      "en": "Hidden objects and coloring"
+    },
+    "source": "https://1games.io/hidden-paint-3d",
+    "url": "https://html5.gamedistribution.com/ded22a933ac34909a6f1029abebb8408/?gd_sdk_referrer_url=https://1games.io/hidden-paint-3d",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/hidden-paint-3d-icon.png",
+      "artwork": "/assets/1games/hidden-paint-3d-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/hidden-paint-3d/hidden-paint-3d-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/hidden-paint-3d/hidden-paint-3d.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "hidden-object"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Rotate miniature 3D scenes to find hidden objects and color the objects you uncover.",
+        "about": [
+          "Objects can be difficult to see from the starting angle.",
+          "Finishing a scene unlocks other locations to explore."
+        ],
+        "steps": [
+          [
+            "Inspect from another angle",
+            "Rotate the scene and watch for unfamiliar shapes."
+          ],
+          [
+            "Pick a color",
+            "Reveal an object with a click, then select a color from the palette."
+          ]
+        ],
+        "faq": [
+          [
+            "What opens the next scene?",
+            "Find and finish all the hidden items in the current scene."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "drift-frenzy",
+    "addedOn": "2026-12-07",
+    "localizedOn": "2026-12-07",
+    "title": "Drift Frenzy",
+    "category": {
+      "en": "Endless corner drifting"
+    },
+    "source": "https://1games.io/drift-frenzy",
+    "url": "https://drift-frenzy.1games.io/?v=26052801",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/drift-frenzy-icon.png",
+      "artwork": "/assets/1games/drift-frenzy-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/drift-frenzy/drift-frenzy-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/drift-frenzy/drift-frenzy.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "endless-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer an automatically moving car through tight corners and keep it away from the roadside.",
+        "about": [
+          "Narrow tracks leave little room for steering corrections.",
+          "Coins collected on the road unlock additional cars."
+        ],
+        "steps": [
+          [
+            "Start the drift",
+            "Use the left and right arrow keys or drag the mouse as the car approaches a turn."
+          ],
+          [
+            "Straighten after the corner",
+            "Adjust the steering as the next stretch comes into view."
+          ]
+        ],
+        "faq": [
+          [
+            "Do I need to accelerate?",
+            "The car moves forward automatically. You control the steering."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "vex-try-to-fly",
+    "addedOn": "2026-12-07",
+    "localizedOn": "2026-12-07",
+    "title": "Vex Try To Fly",
+    "category": {
+      "en": "Cannon launch distance trials"
+    },
+    "source": "https://1games.io/vex-try-to-fly",
+    "url": "https://html5.gamedistribution.com/42bfa359db1e405f8cc84b181c206f7c/?gd_sdk_referrer_url=https://1games.io/vex-try-to-fly",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/vex-try-to-fly-icon.png",
+      "artwork": "/assets/1games/vex-try-to-fly-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/vex-try-to-fly/vex-try-to-fly-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/vex-try-to-fly/vex-try-to-fly.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "stunt-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Launch a stick figure from a cannon and use midair boosts to break your distance record.",
+        "about": [
+          "Bounce platforms, wind, and boosters change a flight’s path.",
+          "Gold collected during flights pays for upgrades."
+        ],
+        "steps": [
+          [
+            "Set the launch angle",
+            "Click to choose the direction before firing."
+          ],
+          [
+            "Time the power meter",
+            "Click again when the meter is near its peak."
+          ]
+        ],
+        "faq": [
+          [
+            "What should I do with gold?",
+            "Spend it on launch or booster upgrades to improve later flights."
+          ]
+        ]
+      }
+    }
   }
 ]
