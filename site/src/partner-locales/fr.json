@@ -18776,6 +18776,486 @@
           "Améliorez le canon ou les accélérateurs pour vos prochains vols."
         ]
       ]
+    },
+    "pothole-party-io": {
+      "category": "Arène de trous dévoreurs",
+      "summary": "Faites grandir un trou mobile en avalant des objets pendant de courtes manches.",
+      "about": [
+        "Les gros trous peuvent avaler les plus petits.",
+        "Les modes Classic, Solo et Battle ont des objectifs différents."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Commencez par les petits objets."
+        ],
+        [
+          "Étape suivante",
+          "Surveillez le classement et évitez les trous plus grands."
+        ]
+      ],
+      "faq": [
+        [
+          "Combien dure une manche ?",
+          "Deux minutes."
+        ]
+      ]
+    },
+    "crazy-roadster": {
+      "category": "Circuits à obstacles et turbo",
+      "summary": "Pilotez une voiture qui avance seule et utilisez le turbo pour franchir les fossés.",
+      "about": [
+        "Les murs font rebondir la voiture.",
+        "Le mode Rush enchaîne les 25 circuits."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Tournez tôt à l’approche d’un virage serré."
+        ],
+        [
+          "Étape suivante",
+          "Activez le turbo au bord d’une fosse à pointes."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on créer un circuit ?",
+          "Le jeu inclut un éditeur de circuits."
+        ]
+      ]
+    },
+    "capybara-mart": {
+      "category": "Épicerie des capybaras",
+      "summary": "Garnissez les rayons et développez une épicerie tenue par des capybaras.",
+      "about": [
+        "Les ventes financent de nouveaux produits et un magasin plus grand.",
+        "Les employés aident aux tâches quotidiennes."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Réapprovisionnez les rayons avant la rupture de stock."
+        ],
+        [
+          "Étape suivante",
+          "Agrandissez le magasin avec les recettes quand la demande augmente."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment déplacer le gérant ?",
+          "Utilisez WASD ou les flèches."
+        ]
+      ]
+    },
+    "planet-merge": {
+      "category": "Fusion de planètes par gravité",
+      "summary": "Déposez des astres identiques dans une bulle et fusionnez-les jusqu’au Soleil.",
+      "about": [
+        "La gravité crée parfois des rapprochements inattendus.",
+        "Les gros astres laissent moins de place pour les suivants."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Visez un astre de même taille."
+        ],
+        [
+          "Étape suivante",
+          "Gardez un espace pour le prochain lancer."
+        ]
+      ],
+      "faq": [
+        [
+          "Quand la partie se termine-t-elle ?",
+          "Lorsqu’une planète sort de la bulle."
+        ]
+      ]
+    },
+    "hexbound": {
+      "category": "Tir et labyrinthes de fantasy sombre",
+      "summary": "Cherchez des clés colorées dans des labyrinthes et lancez des sorts contre les monstres.",
+      "about": [
+        "Chaque monde a son propre décor et ses propres boss.",
+        "L’or améliore notamment la santé et le mana."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Fouillez les passages latéraux pour trouver des clés."
+        ],
+        [
+          "Étape suivante",
+          "Dépensez l’or dans les ressources les plus utiles."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment ouvrir un passage verrouillé ?",
+          "Cherchez une clé de la même couleur que la serrure."
+        ]
+      ]
+    },
+    "airborne-bmx": {
+      "category": "Pistes de BMX freestyle",
+      "summary": "Enchaînez figures et rotations sur la terre et soignez vos réceptions pour conserver le combo.",
+      "about": [
+        "Les pistes mêlent rampes et fossés.",
+        "Les parcours terminés rapportent des médailles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Prenez de la vitesse avant une rampe."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez les flèches gauche ou droite pour un salto, puis redressez le vélo."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on refaire une piste ?",
+          "Oui, pour améliorer sa médaille ou tenter un autre enchaînement."
+        ]
+      ]
+    },
+    "basketball-hit": {
+      "category": "Lancers de basket à longue distance",
+      "summary": "Faites rebondir un ballon sur un parcours avant de viser le panier pour le tir final.",
+      "about": [
+        "Le moment du clic règle la direction et la puissance.",
+        "Les missions secondaires peuvent rapporter pièces, diamants et apparences."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Observez la flèche mobile avant de cliquer."
+        ],
+        [
+          "Étape suivante",
+          "Ajustez la trajectoire quand le panier apparaît."
+        ]
+      ],
+      "faq": [
+        [
+          "Que change la force ?",
+          "Elle augmente la puissance et la portée du lancer."
+        ]
+      ]
+    },
+    "bowling-master": {
+      "category": "Séries de strikes en un lancer",
+      "summary": "Lancez la boule vers des quilles aux dispositions variées et réussissez un strike à chaque tour.",
+      "about": [
+        "La formation change à chaque lancer.",
+        "Une seule quille oubliée met fin à la série."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Observez toute la formation avant de lancer."
+        ],
+        [
+          "Étape suivante",
+          "Changez l’angle du geste pour atteindre les quilles sur les bords."
+        ]
+      ],
+      "faq": [
+        [
+          "A-t-on un deuxième lancer ?",
+          "Chaque tour permet un seul lancer."
+        ]
+      ]
+    },
+    "fish-dive": {
+      "category": "Sauts sans fin sur les vagues",
+      "summary": "Faites sauter un poisson au-dessus des vagues et à travers les passages libres d’un parcours sans fin.",
+      "about": [
+        "Les obstacles flottants modifient les passages.",
+        "Un choc met fin à la tentative."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Repérez une ouverture entre les obstacles."
+        ],
+        [
+          "Étape suivante",
+          "Cliquez pour sauter quand l’ouverture est à portée."
+        ]
+      ],
+      "faq": [
+        [
+          "Quel est le but ?",
+          "Aller le plus loin possible."
+        ]
+      ]
+    },
+    "fun-typing-io": {
+      "category": "Salons de frappe chronométrée",
+      "summary": "Recopiez des textes sans erreur lors de manches à thème et comparez votre vitesse.",
+      "about": [
+        "Les thèmes incluent les voitures, les drapeaux et l’école.",
+        "Les résultats affichent vitesse et précision."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Recopiez le texte tel qu’il apparaît."
+        ],
+        [
+          "Étape suivante",
+          "Corrigez les fautes en rouge avant de continuer."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on s’entraîner seul ?",
+          "Le mode Training permet un échauffement en solo."
+        ]
+      ]
+    },
+    "wake-up-the-box": {
+      "category": "Énigmes de leviers en bois",
+      "summary": "Fixez des pièces au bois et exploitez la gravité pour réveiller la boîte endormie.",
+      "about": [
+        "Un poids peut incliner une plateforme ou entraîner un pivot.",
+        "Les niveaux avancés ont des pièces mobiles et moins de points d’attache."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Repérez le bois qui peut recevoir la pièce."
+        ],
+        [
+          "Étape suivante",
+          "Placez-la de façon à déstabiliser le perchoir de la boîte."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on poser une pièce dans le vide ?",
+          "Elle doit être fixée à du bois déjà présent."
+        ]
+      ]
+    },
+    "arrow-tap-puzzle": {
+      "category": "Grilles de sorties fléchées",
+      "summary": "Videz la grille en choisissant un ordre qui laisse une sortie libre à chaque flèche.",
+      "about": [
+        "Une flèche part dans la direction qu’elle indique.",
+        "Toucher une flèche bloquée coûte une vie."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Commencez par celles qui visent un bord libre."
+        ],
+        [
+          "Étape suivante",
+          "Réexaminez les lignes après chaque retrait."
+        ]
+      ],
+      "faq": [
+        [
+          "Que faire si je bloque ?",
+          "Un indice révèle une sortie disponible."
+        ]
+      ]
+    },
+    "dig-flow-save-water": {
+      "category": "Énigmes de canaux d’eau",
+      "summary": "Creusez le sol pour amener assez d’eau jusqu’aux étoiles du tableau.",
+      "about": [
+        "Les barrières solides restent en place.",
+        "L’eau active certains mécanismes en passant dessus."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Repérez les étoiles et les obstacles avant de creuser."
+        ],
+        [
+          "Étape suivante",
+          "Ouvrez un canal qui conduit le courant vers une étoile."
+        ]
+      ],
+      "faq": [
+        [
+          "Combien d’étoiles faut-il ?",
+          "Une au moins. Trois donnent le meilleur résultat."
+        ]
+      ]
+    },
+    "golf-mini": {
+      "category": "Minigolf à coups limités",
+      "summary": "Rentrez la balle sur des parcours compacts avant d’épuiser vos coups.",
+      "about": [
+        "Le sable freine la balle.",
+        "Finir un trou débloque le suivant."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Choisissez une trajectoire qui contourne les obstacles."
+        ],
+        [
+          "Étape suivante",
+          "Réglez l’angle et la force pour préparer le coup suivant."
+        ]
+      ],
+      "faq": [
+        [
+          "Y a-t-il un mode plus difficile ?",
+          "Le mode Challenge se débloque plus tard."
+        ]
+      ]
+    },
+    "park-me": {
+      "category": "Parking et groupes de trois voitures",
+      "summary": "Déplacez les véhicules d’un parking encombré et réunissez trois voitures identiques pour libérer de la place.",
+      "about": [
+        "Les voitures ont besoin d’une voie libre devant elles.",
+        "Les places restent limitées avant de former un trio."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Commencez par les véhicules dont le passage est dégagé."
+        ],
+        [
+          "Étape suivante",
+          "Formez un trio avant de remplir les places libres."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment déplacer une voiture ?",
+          "Cliquez dessus et elle avance automatiquement."
+        ]
+      ]
+    },
+    "four-in-a-row": {
+      "category": "Alignement vertical de quatre jetons",
+      "summary": "Faites tomber des jetons dans une grille et alignez-en quatre de votre couleur avant l’adversaire.",
+      "about": [
+        "Les jetons s’empilent depuis le bas.",
+        "Jouez contre l’ordinateur ou une autre personne."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Choisissez une colonne pour votre jeton."
+        ],
+        [
+          "Étape suivante",
+          "Bloquez les menaces immédiates avant de préparer votre ligne."
+        ]
+      ],
+      "faq": [
+        [
+          "Les diagonales comptent-elles ?",
+          "Oui, comme les lignes horizontales et verticales."
+        ]
+      ]
+    },
+    "bubble-game-3": {
+      "category": "Tir de bulles au plafond",
+      "summary": "Lancez des bulles assorties vers les groupes suspendus et gardez-les au-dessus de la ligne basse.",
+      "about": [
+        "Trois bulles de même couleur ou plus éclatent ensemble.",
+        "Un tableau plus bas laisse moins d’angles dégagés."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Visez un groupe de la couleur de la bulle chargée."
+        ],
+        [
+          "Étape suivante",
+          "Consultez l’aperçu avant d’ouvrir un passage."
+        ]
+      ],
+      "faq": [
+        [
+          "Quand perd-on ?",
+          "Une bulle franchit la limite inférieure."
+        ]
+      ]
+    },
+    "garden-tales": {
+      "category": "Récolte du jardin en trois pièces",
+      "summary": "Intervertissez fruits et fleurs pour atteindre vos objectifs et dégager des obstacles.",
+      "about": [
+        "Un niveau peut demander des objets précis ou des obstacles à retirer.",
+        "Quatre ou cinq pièces peuvent produire un effet spécial."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Lisez l’objectif avant d’échanger les pièces."
+        ],
+        [
+          "Étape suivante",
+          "Faites un alignement près de la glace ou de la mousse qui vous bloque."
+        ]
+      ],
+      "faq": [
+        [
+          "Quel est le plus petit groupe ?",
+          "Trois pièces identiques alignées."
+        ]
+      ]
+    },
+    "rummikub": {
+      "category": "Séries et groupes de tuiles",
+      "summary": "Formez des groupes valides avec des tuiles numérotées et videz votre chevalet en premier.",
+      "about": [
+        "Une suite utilise des nombres consécutifs de même couleur.",
+        "La première pose doit totaliser au moins 30 points avec vos propres tuiles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Triez-les pour repérer les suites et les nombres égaux."
+        ],
+        [
+          "Étape suivante",
+          "Si vous réorganisez la table, conservez des groupes valides."
+        ]
+      ],
+      "faq": [
+        [
+          "À quoi sert la tuile avec un visage ?",
+          "C’est un joker qui remplace une autre tuile."
+        ]
+      ]
+    },
+    "outspell": {
+      "category": "Mots et score des lettres",
+      "summary": "Composez des mots avec des lettres et tirez parti des cases bonus.",
+      "about": [
+        "Chaque lettre a une valeur en points.",
+        "Les cases bonus modifient le score d’un placement."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Trouvez un mot qui s’intègre au plateau."
+        ],
+        [
+          "Étape suivante",
+          "Comparez deux placements avant de jouer une lettre chère."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment augmenter le score d’un mot ?",
+          "Utilisez une case bonus ou des lettres de plus grande valeur."
+        ]
+      ]
     }
   }
 }

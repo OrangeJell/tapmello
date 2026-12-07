@@ -36921,5 +36921,1334 @@
         ]
       }
     }
+  },
+  {
+    "id": "pothole-party-io",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Pothole Party.io",
+    "category": {
+      "en": "Object-swallowing arena"
+    },
+    "source": "https://1games.io/pothole-party-io",
+    "url": "https://item-cdn.y8.com/evandromoura/html5/07_-_pothole_party_io_-_gulp-hole-io-y8-0_3_1/2026-11-21-045347-de153e9eb936/index.html?key=13926299&ratio_tolerant=true&value=294589",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/pothole-party-io-icon.webp",
+      "artwork": "/assets/1games/pothole-party-io-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 742,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/pothole-party-io/pothole-party.io-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/pothole-party-io/pothole-party.io.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "hole-io"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Grow a moving hole by swallowing objects in short arena rounds.",
+        "about": [
+          "Larger holes can swallow smaller rivals.",
+          "Classic, Solo and Battle have different objectives."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Start with small items you can swallow."
+          ],
+          [
+            "Next move",
+            "Watch the leaderboard and steer away from bigger holes."
+          ]
+        ],
+        "faq": [
+          [
+            "How long is a round?",
+            "Two minutes."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "crazy-roadster",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Crazy Roadster",
+    "category": {
+      "en": "Boost-through obstacle tracks"
+    },
+    "source": "https://1games.io/crazy-roadster",
+    "url": "https://game.1games.io/crazy-roadster/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/crazy-roadster-icon.webp",
+      "artwork": "/assets/1games/crazy-roadster-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/crazy-roadster/crazy-roadster-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/crazy-roadster/crazy-roadster.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "obstacles-games",
+        "stunt-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer a constantly moving car through tight turns and use boosts to cross gaps.",
+        "about": [
+          "Walls bounce the car in a different direction.",
+          "Rush mode links all 25 courses."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Steer early when a narrow corner approaches."
+          ],
+          [
+            "Next move",
+            "Boost near the edge to cross a spike pit."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I create a track?",
+            "The game includes a course editor."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "capybara-mart",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Capybara Mart",
+    "category": {
+      "en": "Capybara grocery management"
+    },
+    "source": "https://1games.io/capybara-mart",
+    "url": "https://1games.io/game/capybara-mart/?v=26090301",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/capybara-mart-icon.png",
+      "artwork": "/assets/1games/capybara-mart-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/capybara-mart/capybara-mart-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/capybara-mart/capybara-mart.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "management"
+      ],
+      "tags": [
+        "shop-games",
+        "time-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Stock shelves and grow a grocery store run by capybaras.",
+        "about": [
+          "Sales fund more products and larger shopping areas.",
+          "Hired workers help with daily tasks."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Refill shelves before customers run out of goods."
+          ],
+          [
+            "Next move",
+            "Use earnings to expand the store when demand grows."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I move the manager?",
+            "Use WASD or the arrow keys."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "planet-merge",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Planet Merge",
+    "category": {
+      "en": "Gravity-driven planet merging"
+    },
+    "source": "https://1games.io/planet-merge",
+    "url": "https://1games.io/game/planet-merge/?v=26081702",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/planet-merge-icon.png",
+      "artwork": "/assets/1games/planet-merge-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/planet-merge/planet-merge-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/planet-merge/planet-merge.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "merge"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drop matching celestial bodies into a bubble and merge them on the way to the Sun.",
+        "about": [
+          "Gravity can roll planets into unexpected matches.",
+          "Larger bodies leave less room for later drops."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Aim at a body of the same size."
+          ],
+          [
+            "Next move",
+            "Leave an open pocket for your next drop."
+          ]
+        ],
+        "faq": [
+          [
+            "What ends a run?",
+            "A planet escapes the bubble."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "hexbound",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Hexbound",
+    "category": {
+      "en": "Dark fantasy maze shooter"
+    },
+    "source": "https://1games.io/hexbound",
+    "url": "https://1games.io/game/hexbound/?v=26081002",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/hexbound-icon.png",
+      "artwork": "/assets/1games/hexbound-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/hexbound/hexbound-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/hexbound/hexbound.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "shooting"
+      ],
+      "tags": [
+        "arcade-shooter"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Search maze-like levels for colored keys and use spells as you face monsters.",
+        "about": [
+          "Each world has its own setting and bosses.",
+          "Gold pays for upgrades such as health and mana."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Check side passages for keys and hidden rooms."
+          ],
+          [
+            "Next move",
+            "Use earned gold to improve the resources you rely on."
+          ]
+        ],
+        "faq": [
+          [
+            "What opens a locked route?",
+            "Look for the key that matches the lock’s color."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "airborne-bmx",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Airborne BMX",
+    "category": {
+      "en": "Freestyle BMX dirt trails"
+    },
+    "source": "https://1games.io/airborne-bmx",
+    "url": "https://1games.io/game/airborne-bmx/?v=26081101",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/airborne-bmx-icon.png",
+      "artwork": "/assets/1games/airborne-bmx-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/airborne-bmx/airborne-bmx-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/airborne-bmx/airborne-bmx.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "bike-racing-games",
+        "stunt-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Chain flips, spins and manuals on dirt trails and land cleanly to preserve your combo.",
+        "about": [
+          "Handcrafted tracks mix ramps and gaps.",
+          "Completed runs earn medals."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Build speed approaching a ramp."
+          ],
+          [
+            "Next move",
+            "Use the left or right arrow to flip and level the bike before landing."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I replay an earlier trail?",
+            "Yes, replay it to improve your medal or try a different combo."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "basketball-hit",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Basketball Hit",
+    "category": {
+      "en": "Long-distance basketball launches"
+    },
+    "source": "https://1games.io/basketball-hit",
+    "url": "https://1games.io/game/basketball-hit/?v=26081904",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/basketball-hit-icon.png",
+      "artwork": "/assets/1games/basketball-hit-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/basketball-hit/basketball-hit-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/basketball-hit/basketball-hit.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Launch a basketball across a course before lining up the final shot at the hoop.",
+        "about": [
+          "Timed clicks set launch direction and power.",
+          "Side missions can award coins, diamonds and skins."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Watch the moving arrow before clicking."
+          ],
+          [
+            "Next move",
+            "Recheck your trajectory once the hoop comes into view."
+          ]
+        ],
+        "faq": [
+          [
+            "What does strength upgrade?",
+            "It increases launch power and range."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bowling-master",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Bowling Master",
+    "category": {
+      "en": "Single-throw strike streaks"
+    },
+    "source": "https://1games.io/bowling-master",
+    "url": "https://bowling-master.1games.io/?v=26062201",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/bowling-master-icon.png",
+      "artwork": "/assets/1games/bowling-master-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/bowling-master/bowling-master-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/bowling-master/bowling-master.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Flick the ball at changing pin formations and keep the run going with a strike on every throw.",
+        "about": [
+          "The pin arrangement changes from turn to turn.",
+          "One missed pin ends the streak."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Study the full formation before touching the ball."
+          ],
+          [
+            "Next move",
+            "Adjust your swipe angle to reach pins at the edges."
+          ]
+        ],
+        "faq": [
+          [
+            "Do I get a second shot?",
+            "Each turn allows one throw."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fish-dive",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Fish Dive",
+    "category": {
+      "en": "Endless ocean jumps"
+    },
+    "source": "https://1games.io/fish-dive",
+    "url": "https://fish-dive.1games.io/?v=26071602",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fish-dive-icon.png",
+      "artwork": "/assets/1games/fish-dive-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fish-dive/fish-dive-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/fish-dive/fish-dive.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "fish-aquarium-games",
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Send a fish over waves and through gaps in an endless obstacle course.",
+        "about": [
+          "Floating barriers change the open path.",
+          "One collision ends the attempt."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Watch for an opening between the barriers."
+          ],
+          [
+            "Next move",
+            "Click to jump when the opening is within reach."
+          ]
+        ],
+        "faq": [
+          [
+            "What is the goal?",
+            "Travel as far as you can."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fun-typing-io",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Fun Typing IO",
+    "category": {
+      "en": "Timed typing rooms"
+    },
+    "source": "https://1games.io/fun-typing-io",
+    "url": "https://1games.io/game/fun-typing-io/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fun-typing-io-icon.png",
+      "artwork": "/assets/1games/fun-typing-io-cover.webp",
+      "artworkWidth": 400,
+      "artworkHeight": 230,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fun-typing-io/fun-typing-io-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/fun-typing-io/fun-typing-io.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "word"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Type prompts accurately in themed rounds and compare speed with other players.",
+        "about": [
+          "Rooms can focus on themes such as cars, flags and school.",
+          "Results show speed and accuracy."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Copy the prompt exactly as it appears."
+          ],
+          [
+            "Next move",
+            "Correct red typos before continuing."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I practice alone?",
+            "Training Mode provides a solo warm-up."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "wake-up-the-box",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Wake Up the Box",
+    "category": {
+      "en": "Wooden leverage puzzles"
+    },
+    "source": "https://1games.io/wake-up-the-box",
+    "url": "https://html5.gamedistribution.com/88d7078602364cfd845f7c2796c456c7/?gd_sdk_referrer_url=https://1games.io/wake-up-the-box",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/wake-up-the-box-icon.png",
+      "artwork": "/assets/1games/wake-up-the-box-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/wake-up-the-box/wake-up-the-box-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/wake-up-the-box/wake-up-the-box.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Attach pieces to a wooden structure and use gravity to wake the sleeping box.",
+        "about": [
+          "Weight can tip a platform or set a pivot in motion.",
+          "Later levels use moving parts and fewer attachment points."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Look for wood that can support the new piece."
+          ],
+          [
+            "Next move",
+            "Place it where its falling weight will disrupt the box’s perch."
+          ]
+        ],
+        "faq": [
+          [
+            "Can pieces float in empty space?",
+            "They must attach to wood already in the scene."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "arrow-tap-puzzle",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Arrow Tap Puzzle",
+    "category": {
+      "en": "Arrow exit grids"
+    },
+    "source": "https://1games.io/arrow-tap-puzzle",
+    "url": "https://html5.gamedistribution.com/0b2abc29bd9c400cb7a7dce4a8a79d44/?gd_sdk_referrer_url=https://1games.io/arrow-tap-puzzle",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/arrow-tap-puzzle-icon.jpg",
+      "artwork": "/assets/1games/arrow-tap-puzzle-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/arrow-tap-puzzle/arrow-tap-puzzle1-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/arrow-tap-puzzle/arrow-tap-puzzle1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "arrows-games",
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Clear a grid by tapping arrows in an order that gives each one a free exit.",
+        "about": [
+          "Every arrow moves in the direction it points.",
+          "A blocked tap costs a life."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Start with arrows that already face an open edge."
+          ],
+          [
+            "Next move",
+            "Recheck lanes after each removal."
+          ]
+        ],
+        "faq": [
+          [
+            "What can I do if stuck?",
+            "Use a hint to reveal an available exit."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "dig-flow-save-water",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Dig & Flow - Save Water",
+    "category": {
+      "en": "Water channel puzzles"
+    },
+    "source": "https://1games.io/dig-flow-save-water",
+    "url": "https://html5.gamedistribution.com/73610772c65b44d088be3ade536c12a1/?gd_sdk_referrer_url=https://1games.io/dig-flow-save-water",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/dig-flow-save-water-icon.png",
+      "artwork": "/assets/1games/dig-flow-save-water-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/dig-flow-save-water/dig-flow-save-water-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/dig-flow-save-water/dig-flow-save-water.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "water-games",
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Dig routes in soil so enough water flows into the stars on each board.",
+        "about": [
+          "Solid barriers stay in place.",
+          "Some mechanisms activate when water passes over them."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Locate stars and barriers before digging."
+          ],
+          [
+            "Next move",
+            "Cut a channel that directs the stream toward a star."
+          ]
+        ],
+        "faq": [
+          [
+            "How many stars clear a stage?",
+            "At least one. Collect all three for the best result."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "golf-mini",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Golf Mini",
+    "category": {
+      "en": "Limited-stroke mini golf"
+    },
+    "source": "https://1games.io/golf-mini",
+    "url": "https://html5.gamedistribution.com/c6a4e6717eee482d96d06fea5e24ce7c/?gd_sdk_referrer_url=https://1games.io/golf-mini",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/golf-mini-icon.png",
+      "artwork": "/assets/1games/golf-mini-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/golf-mini/golf-mini-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/golf-mini/golf-mini.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Sink the ball in compact courses before running out of shots.",
+        "about": [
+          "Sand can slow a moving ball.",
+          "Finishing one hole opens the next."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Pick a route around the obstacles."
+          ],
+          [
+            "Next move",
+            "Adjust angle and force to leave a useful next shot."
+          ]
+        ],
+        "faq": [
+          [
+            "Is there a harder mode?",
+            "Challenge Mode unlocks later."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "park-me",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Park Me",
+    "category": {
+      "en": "Three-car parking puzzles"
+    },
+    "source": "https://1games.io/park-me",
+    "url": "https://html5.gamedistribution.com/e04cf86d9ac5483a9ac844c89fccca8d/?gd_sdk_referrer_url=https://1games.io/park-me",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/park-me-icon.jpg",
+      "artwork": "/assets/1games/park-me-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 340,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/park-me/park-me-2-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/park-me/park-me-2.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "color-matching-games",
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Move cars out of a crowded lot and match three identical vehicles to make room.",
+        "about": [
+          "Cars need a clear route in the direction they face.",
+          "Parking space is limited until a match clears."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Start with vehicles that have an unobstructed path."
+          ],
+          [
+            "Next move",
+            "Group matching cars before the available spots fill up."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I move a car?",
+            "Click it and it travels automatically."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "four-in-a-row",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Four In A Row",
+    "category": {
+      "en": "Vertical four-chip strategy"
+    },
+    "source": "https://1games.io/four-in-a-row",
+    "url": "https://html5.gamedistribution.com/af6816ecd68849a582e996889197f9d9/?gd_sdk_referrer_url=https://1games.io/four-in-a-row",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/four-in-a-row-icon.jpg",
+      "artwork": "/assets/1games/four-in-a-row-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/four-in-a-row/four-in-a-row1-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/four-in-a-row/four-in-a-row1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "board"
+      ],
+      "tags": [
+        "2-player-board",
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drop chips into a vertical grid and connect four of your color before your opponent does.",
+        "about": [
+          "Chips stack from the bottom of each column.",
+          "You can play against a computer or a second player."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Choose a column and place your chip."
+          ],
+          [
+            "Next move",
+            "Check for an immediate threat before building your own line."
+          ]
+        ],
+        "faq": [
+          [
+            "Do diagonals count?",
+            "Yes, horizontal, vertical and diagonal lines all count."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bubble-game-3",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Bubble Game 3",
+    "category": {
+      "en": "Classic ceiling bubble shooter"
+    },
+    "source": "https://1games.io/bubble-game-3",
+    "url": "https://html5.gamedistribution.com/27673bc45d2e4b27b7cd24e422f7c257/?gd_sdk_referrer_url=https://1games.io/bubble-game-3",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/bubble-game-3-icon.png",
+      "artwork": "/assets/1games/bubble-game-3-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/bubble-game-3/bubble-game-3-1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/bubble-game-3/bubble-game-3-1-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "bubble-shooter"
+      ],
+      "tags": [
+        "color-matching-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Fire matching bubbles into hanging clusters and keep the board above the bottom line.",
+        "about": [
+          "Three or more of the same color can pop together.",
+          "A lower board leaves fewer clear shooting angles."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Aim for a cluster the same color as the loaded bubble."
+          ],
+          [
+            "Next move",
+            "Look at the preview before opening a new lane."
+          ]
+        ],
+        "faq": [
+          [
+            "When do I lose?",
+            "A bubble crosses the bottom limit."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "garden-tales",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Garden Tales",
+    "category": {
+      "en": "Garden harvest match-three"
+    },
+    "source": "https://1games.io/garden-tales",
+    "url": "https://html5.gamedistribution.com/fa29efc197d04cb1bb3074b8255f817f/?gd_sdk_referrer_url=https://1games.io/garden-tales",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/garden-tales-icon.jpg",
+      "artwork": "/assets/1games/garden-tales-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/garden-tales/garden-tales1-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/garden-tales/garden-tales1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "match-3"
+      ],
+      "tags": [
+        "color-matching-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Swap fruit and flowers to meet collection goals and clear obstacles across a garden.",
+        "about": [
+          "Levels can ask for specific items or the removal of obstacles.",
+          "Matches of four or five can produce special effects."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the level objective before swapping."
+          ],
+          [
+            "Next move",
+            "Make matches close to ice or moss when it blocks your goal."
+          ]
+        ],
+        "faq": [
+          [
+            "What is the smallest match?",
+            "Three matching pieces in a line."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "rummikub",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Rummikub",
+    "category": {
+      "en": "Number-tile sets and runs"
+    },
+    "source": "https://1games.io/rummikub",
+    "url": "https://html5.gamedistribution.com/6bf29e0982a64f898a81c3f3612aba26/?gd_sdk_referrer_url=https://gamedistribution.com/games/rummikub/?gd_sdk_referrer_url=https://1games.io/rummikub",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/rummikub-icon.jpg",
+      "artwork": "/assets/1games/rummikub-cover.webp",
+      "artworkWidth": 507,
+      "artworkHeight": 311,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/rummikub/rummikub1-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/rummikub/rummikub1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "board"
+      ],
+      "tags": [
+        "tiles-games",
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Build legal sets or runs from numbered tiles and empty your rack first.",
+        "about": [
+          "A run uses consecutive numbers of one color.",
+          "Your first play must total at least 30 points from your rack."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Sort tiles to spot runs or groups of equal numbers."
+          ],
+          [
+            "Next move",
+            "Keep all existing sets valid if you rearrange table tiles."
+          ]
+        ],
+        "faq": [
+          [
+            "What does the face tile do?",
+            "It is a joker that can stand in for another tile."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "outspell",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Outspell",
+    "category": {
+      "en": "Letter-tile word scoring"
+    },
+    "source": "https://1games.io/outspell",
+    "url": "https://html5.gamedistribution.com/114dc9d315894e94a4a23a8a127f9bdc/?gd_sdk_referrer_url=https://1games.io/outspell",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/outspell-icon.jpg",
+      "artwork": "/assets/1games/outspell-cover.webp",
+      "artworkWidth": 600,
+      "artworkHeight": 277,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/outspell/outspell-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/outspell/outspell.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "word"
+      ],
+      "tags": [
+        "crossword-puzzles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Build words from letter tiles and use premium squares to improve your score.",
+        "about": [
+          "Each letter has a point value.",
+          "Bonus squares change the value of a placement."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Find a word that fits the existing board."
+          ],
+          [
+            "Next move",
+            "Compare two placements before spending a high-value tile."
+          ]
+        ],
+        "faq": [
+          [
+            "What can increase a word’s score?",
+            "A premium square or higher-value letters can add points."
+          ]
+        ]
+      }
+    }
   }
 ]
