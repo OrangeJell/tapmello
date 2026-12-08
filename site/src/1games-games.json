@@ -38250,5 +38250,1336 @@
         ]
       }
     }
+  },
+  {
+    "id": "gold-miner-classic",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Gold Miner Classic",
+    "category": {
+      "en": "Timed claw mining"
+    },
+    "source": "https://1games.io/gold-miner-classic",
+    "url": "https://html5.gamedistribution.com/4d5f8d59dcf948ceac8cfda4178f3759/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/gold-miner-classic-icon.png",
+      "artwork": "/assets/1games/gold-miner-classic-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/gold-miner-classic/gold-miner-classic-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/gold-miner-classic/gold-miner-classic.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "mining-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Collect underground treasure with a swinging claw.",
+        "about": [
+          "Each stage sets a cash target.",
+          "Heavy objects take longer to reel in."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Wait for the claw to point at gold."
+          ],
+          [
+            "Next move",
+            "Click to send it down."
+          ]
+        ],
+        "faq": [
+          [
+            "What opens the next stage?",
+            "Meeting the target before time expires."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "helix-stack-ball",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Helix Stack Ball",
+    "category": {
+      "en": "Helix tower descent"
+    },
+    "source": "https://1games.io/helix-stack-ball",
+    "url": "https://html5.gamedistribution.com/10df5a20ceaa473d825899ab62f6692d/?gd_sdk_referrer_url=https://1games.io/helix-stack-ball",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/helix-stack-ball-icon.png",
+      "artwork": "/assets/1games/helix-stack-ball-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/helix-stack-ball/helix-stack-ball-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/helix-stack-ball/helix-stack-ball.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a bouncing ball down a tower of breakable platforms.",
+        "about": [
+          "Safe sections break under the ball.",
+          "Hazard sections can end the run."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Rotate the tower toward a safe section."
+          ],
+          [
+            "Next move",
+            "Line up consecutive layers for a longer drop."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I change the tower color?",
+            "On desktop, try right-clicking."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "tennis-masters-2026",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Tennis Masters 2026",
+    "category": {
+      "en": "Court-surface tennis"
+    },
+    "source": "https://1games.io/tennis-masters-2026",
+    "url": "https://html5.gamedistribution.com/ab2f156d72894fd8a5dedb85b34a05e4/?gd_sdk_referrer_url=https://1games.io/tennis-masters-2026",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/tennis-masters-2026-icon.png",
+      "artwork": "/assets/1games/tennis-masters-2026-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/tennis-masters-2026/tennis-masters-2026-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/tennis-masters-2026/tennis-masters-2026.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play fast tennis rallies in singles or doubles.",
+        "about": [
+          "Hard, clay and grass change how the ball bounces.",
+          "Long rallies can make movement slower."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Watch the bounce before returning the ball."
+          ],
+          [
+            "Next move",
+            "Vary where you aim your returns."
+          ]
+        ],
+        "faq": [
+          [
+            "What score follows 30?",
+            "The next point takes you to 40."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "slice-it-all",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Slice it All",
+    "category": {
+      "en": "One-tap slicing courses"
+    },
+    "source": "https://1games.io/slice-it-all",
+    "url": "https://html5.gamedistribution.com/efa941135635400f94bdb0b7430a92f4/?gd_sdk_referrer_url=https://1games.io/slice-it-all",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/slice-it-all-icon.png",
+      "artwork": "/assets/1games/slice-it-all-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/slice-it-all/slice-it-all-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/slice-it-all/slice-it-all.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "timing-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Flip a spinning blade through paths full of objects to slice.",
+        "about": [
+          "The blade moves from platform to platform.",
+          "Falling into a gap ends the run."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Click to flip as a platform approaches."
+          ],
+          [
+            "Next move",
+            "Time the next flip to clear the gap."
+          ]
+        ],
+        "faq": [
+          [
+            "What do I cut?",
+            "Objects such as fruit and pencils."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "tiny-golf-king",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Tiny Golf King",
+    "category": {
+      "en": "Bank-shot minigolf"
+    },
+    "source": "https://1games.io/tiny-golf-king",
+    "url": "https://html5.gamedistribution.com/4b94472f98f442339ca0eb5312950482/?gd_sdk_referrer_url=https://1games.io/tiny-golf-king",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/tiny-golf-king-icon.png",
+      "artwork": "/assets/1games/tiny-golf-king-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/tiny-golf-king/tiny-golf-king-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/tiny-golf-king/tiny-golf-king.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Putt through small courses with ramps, walls and moving obstacles.",
+        "about": [
+          "Wall rebounds can open shortcuts.",
+          "Fewer strokes make a better round."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Hold the mouse button to adjust aim and power."
+          ],
+          [
+            "Next move",
+            "Release when the path is clear."
+          ]
+        ],
+        "faq": [
+          [
+            "How can I reach a hidden angle?",
+            "Try banking the ball off a wall."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "my-cake-shop",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "My Cake Shop",
+    "category": {
+      "en": "Bakery renovation and service"
+    },
+    "source": "https://1games.io/my-cake-shop",
+    "url": "https://html5.gamedistribution.com/bd478cd5791e4568a2352f5a03d35ed1/?gd_sdk_referrer_url=https://1games.io/my-cake-shop",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/my-cake-shop-icon.png",
+      "artwork": "/assets/1games/my-cake-shop-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/my-cake-shop/my-cake-shop-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/my-cake-shop/my-cake-shop.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "management"
+      ],
+      "tags": [
+        "shop-games",
+        "time-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Restore a small bakery, make desserts and serve customers.",
+        "about": [
+          "Repairs bring equipment back into use.",
+          "Earnings fund new recipes and machines."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Clean and repair the first work area."
+          ],
+          [
+            "Next move",
+            "Prepare desserts and use sales to expand."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I hire help?",
+            "Yes, staff become part of the growing shop."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "go-escape",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Go Escape",
+    "category": {
+      "en": "Rolling ball obstacle escape"
+    },
+    "source": "https://1games.io/go-escape",
+    "url": "https://html5.gamedistribution.com/9ecb39ba454c434d834ad54997b1be5c?gd_sdk_referrer_url=https://1games.io/go-escape",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/go-escape-icon.png",
+      "artwork": "/assets/1games/go-escape-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/go-escape/go-escape-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/go-escape/go-escape-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "timing-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Jump a rolling ball past spikes and moving traps.",
+        "about": [
+          "The ball moves forward on its own.",
+          "Moving platforms change where a jump can land."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Watch a trap cycle before jumping."
+          ],
+          [
+            "Next move",
+            "Click or press Space to clear the gap."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I use the keyboard?",
+            "Space and the Up Arrow both jump."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "ball-run",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Ball Run",
+    "category": {
+      "en": "Endless gate alignment"
+    },
+    "source": "https://1games.io/ball-run",
+    "url": "https://html5.gamedistribution.com/63d04da8e61d41eaad12e447f74e368d/?gd_sdk_referrer_url=https://1games.io/ball-run",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/ball-run-icon.png",
+      "artwork": "/assets/1games/ball-run-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/ball-run/ball-run-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/ball-run/ball-run-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drag a speeding ball sideways to pass through gates on an endless track.",
+        "about": [
+          "Each gate requires a new alignment.",
+          "The pace increases during a run."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Look ahead to the next opening."
+          ],
+          [
+            "Next move",
+            "Slide the ball into line before it reaches the gate."
+          ]
+        ],
+        "faq": [
+          [
+            "What ends an attempt?",
+            "A collision or a missed gate."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "ball-drop",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Ball Drop",
+    "category": {
+      "en": "Gravity ball timing puzzles"
+    },
+    "source": "https://1games.io/ball-drop",
+    "url": "https://html5.gamedistribution.com/8aecee66beb44ddb9281b2b036b0500c/?gd_sdk_referrer_url=https://1games.io/ball-drop",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/ball-drop-icon.jpg",
+      "artwork": "/assets/1games/ball-drop-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/ball-drop/ball-drop1-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/ball-drop/ball-drop1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "timing-games",
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a red ball down platforms and gaps to a basin.",
+        "about": [
+          "Gravity carries the ball along the course.",
+          "Spikes and tilting platforms change the safe route."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Trace the path down to the basin."
+          ],
+          [
+            "Next move",
+            "Time your release around the moving parts."
+          ]
+        ],
+        "faq": [
+          [
+            "Where is the goal?",
+            "The basin at the bottom of the stage."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "arrow-slide-puzzle",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Arrow Slide Puzzle",
+    "category": {
+      "en": "Picture-reveal arrow puzzles"
+    },
+    "source": "https://1games.io/arrow-slide-puzzle",
+    "url": "https://html5.gamedistribution.com/b25e864c4aae4d21af2a31ecc01c3759/?gd_sdk_referrer_url=https://1games.io/arrow-slide-puzzle",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/arrow-slide-puzzle-icon.png",
+      "artwork": "/assets/1games/arrow-slide-puzzle-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/arrow-slide-puzzle/arrow-slide-puzzle-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/arrow-slide-puzzle/arrow-slide-puzzle.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "arrows-games",
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Slide arrows off the board to uncover a hidden drawing.",
+        "about": [
+          "Arrows move only in the direction they face.",
+          "Removing one arrow can open a route for others."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Start with a clear path to the edge."
+          ],
+          [
+            "Next move",
+            "Scan again after an arrow leaves."
+          ]
+        ],
+        "faq": [
+          [
+            "When does the drawing appear?",
+            "After every arrow is off the board."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9-ball-pool",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "9 Ball Pool",
+    "category": {
+      "en": "Lowest-ball-first pool"
+    },
+    "source": "https://1games.io/9-ball-pool",
+    "url": "https://html5.gamedistribution.com/eb8128b50dd74922ad4818dc0ece96b9/?gd_sdk_referrer_url=https://1games.io/9-ball-pool",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/9-ball-pool-icon.jpg",
+      "artwork": "/assets/1games/9-ball-pool-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/9-ball-pool/9-ball-pool-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/9-ball-pool/9-ball-pool.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Aim combination shots and pocket the 9-ball legally.",
+        "about": [
+          "The cue ball must first hit the lowest numbered ball still on the table.",
+          "A legal combination can win before the other balls are pocketed."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Aim the cue using the mouse."
+          ],
+          [
+            "Next move",
+            "Drag back to set power and release."
+          ]
+        ],
+        "faq": [
+          [
+            "Must the 9-ball go in last?",
+            "It can go in early on a legal shot."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "wordscapes",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Wordscapes",
+    "category": {
+      "en": "Letter-wheel word grids"
+    },
+    "source": "https://1games.io/wordscapes",
+    "url": "https://html5.gamedistribution.com/d5b9904994d2409190e15efef8f118f6/?gd_sdk_referrer_url=https://1games.io/wordscapes",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/wordscapes-icon.jpg",
+      "artwork": "/assets/1games/wordscapes-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/wordscapes/wordscapes1-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/wordscapes/wordscapes1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "word"
+      ],
+      "tags": [
+        "crossword-puzzles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Connect scattered letters to fill blanks in a word grid.",
+        "about": [
+          "Correct words reveal more crossings.",
+          "Completed levels award coins."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Drag through letters in order to form a word."
+          ],
+          [
+            "Next move",
+            "Use crossing letters to work out longer blanks."
+          ]
+        ],
+        "faq": [
+          [
+            "What do coins buy?",
+            "Hints that reveal a letter."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "big-block-blast",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Big Block Blast",
+    "category": {
+      "en": "Two-by-two shape blocks"
+    },
+    "source": "https://1games.io/big-block-blast",
+    "url": "https://html5.gamedistribution.com/058a3fd0d58949be9b79e666de9ac36d/?gd_sdk_referrer_url=https://1games.io/big-block-blast",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/big-block-blast-icon.jpg",
+      "artwork": "/assets/1games/big-block-blast-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/big-block-blast/big-block-blast-51-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/big-block-blast/big-block-blast-51.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "blocks"
+      ],
+      "tags": [
+        "logic",
+        "color-matching-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Fit triangle and square pieces into two-by-two blocks.",
+        "about": [
+          "Each set offers three shapes.",
+          "Matching colors can earn extra points."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Place a piece beside a compatible shape."
+          ],
+          [
+            "Next move",
+            "Leave room for larger pieces in the following turn."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I make a Big Block?",
+            "Complete a two-by-two square."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "my-purrfect-cat-hotel",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "My Purrfect Cat Hotel",
+    "category": {
+      "en": "Cat hotel room planning"
+    },
+    "source": "https://1games.io/my-purrfect-cat-hotel",
+    "url": "https://html5.gamedistribution.com/b0873448cc8e425893f755e7b2ba4323/?gd_sdk_referrer_url=https://1games.io/my-purrfect-cat-hotel",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/my-purrfect-cat-hotel-icon.jpg",
+      "artwork": "/assets/1games/my-purrfect-cat-hotel-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/my-purrfect-cat-hotel/my-purrfect-cat-hotel-51-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/my-purrfect-cat-hotel/my-purrfect-cat-hotel-51-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "management"
+      ],
+      "tags": [
+        "pet-games",
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Feed cat guests and give them rooms that suit their preferences.",
+        "about": [
+          "Guests have different moods and tastes.",
+          "A growing hotel can add new rooms and furnishings."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Choose a room for the first guest."
+          ],
+          [
+            "Next move",
+            "Add toys or blankets to suit the cat."
+          ]
+        ],
+        "faq": [
+          [
+            "How can I attract more guests?",
+            "Expand the hotel to make room."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "hexamatch",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Hexamatch",
+    "category": {
+      "en": "Timed direction-and-color merging"
+    },
+    "source": "https://1games.io/hexamatch",
+    "url": "https://html5.gamedistribution.com/bbea46dc5a4a428cb59caa71010f59a0/?gd_sdk_referrer_url=https://1games.io/hexamatch",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/hexamatch-icon.png",
+      "artwork": "/assets/1games/hexamatch-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/hexamatch/hexamatch1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/hexamatch/hexamatch1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "color-matching-games",
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Merge blocks of the same color before the timer runs out.",
+        "about": [
+          "Arrows show each block’s fixed travel direction.",
+          "The score declines as time passes."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the arrows before moving a block."
+          ],
+          [
+            "Next move",
+            "Push toward a matching color without blocking other routes."
+          ]
+        ],
+        "faq": [
+          [
+            "How much time is there?",
+            "Each puzzle gives you 100 seconds."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "winding-road",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Winding Road",
+    "category": {
+      "en": "Narrow elevated road driving"
+    },
+    "source": "https://1games.io/winding-road",
+    "url": "https://html5.gamedistribution.com/39be97dbf59944bfaeeabf89a2513f9a/?gd_sdk_referrer_url=https://1games.io/winding-road",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/winding-road-icon.jpg",
+      "artwork": "/assets/1games/winding-road-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 340,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/winding-road/winding-road-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/winding-road/winding-road.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "endless-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Keep a truck on a narrow road that bends above the ground.",
+        "about": [
+          "The bends change throughout the run.",
+          "Driving beyond the edge ends the attempt."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Look ahead to where the road turns."
+          ],
+          [
+            "Next move",
+            "Use small steering changes near the edge."
+          ]
+        ],
+        "faq": [
+          [
+            "What counts as success?",
+            "Stay on the road and keep extending your run."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "chomp-chase",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Chomp Chase",
+    "category": {
+      "en": "Robot maze dot chase"
+    },
+    "source": "https://1games.io/chomp-chase",
+    "url": "https://html5.gamedistribution.com/11dce59ccea440e0af1e5e8c1ede3302/?gd_sdk_referrer_url=https://1games.io/chomp-chase",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/chomp-chase-icon.jpg",
+      "artwork": "/assets/1games/chomp-chase-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 340,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/chomp-chase/chomp-chase-2-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/chomp-chase/chomp-chase-2.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "timing-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a robot around mazes and collect all the dots while avoiding bugs.",
+        "about": [
+          "The layout changes by level.",
+          "Power pellets briefly let you eat bugs."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Check the exits of a corridor before entering."
+          ],
+          [
+            "Next move",
+            "Grab a power pellet when bugs close in."
+          ]
+        ],
+        "faq": [
+          [
+            "What clears the maze?",
+            "Collecting every dot."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "jewel-shuffle",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Jewel Shuffle",
+    "category": {
+      "en": "Untimed jewel matching"
+    },
+    "source": "https://1games.io/jewel-shuffle",
+    "url": "https://html5.gamedistribution.com/c243d582cdca401db63b1e38e5a6e8ff/?gd_sdk_referrer_url=https://1games.io/jewel-shuffle",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/jewel-shuffle-icon.jpg",
+      "artwork": "/assets/1games/jewel-shuffle-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/jewel-shuffle/jewel-shuffle-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/jewel-shuffle/jewel-shuffle.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "match-3"
+      ],
+      "tags": [
+        "color-matching-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Swap neighboring jewels to form matching lines and create special gems.",
+        "about": [
+          "Three identical gems make a standard match.",
+          "A longer line can create a special effect."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Look for a swap that makes a line of four."
+          ],
+          [
+            "Next move",
+            "Check where new gems will fall after clearing a row."
+          ]
+        ],
+        "faq": [
+          [
+            "Do I need to race a timer?",
+            "You can plan each swap without a timer."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "slidee",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Slidee",
+    "category": {
+      "en": "Dash-and-touch block mazes"
+    },
+    "source": "https://1games.io/slidee",
+    "url": "https://html5.gamedistribution.com/fc9cebd79a564ab1bcd211387fb600b1/?gd_sdk_referrer_url=https://1games.io/slidee",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/slidee-icon.jpg",
+      "artwork": "/assets/1games/slidee-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/slidee/slidee-4-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/slidee/slidee-4.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Dash a cube around spikes and touch blocks to unlock the exit.",
+        "about": [
+          "Touched blocks turn darker.",
+          "An exit becomes available after all ordinary blocks are touched."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Use the arrow keys to dash toward an untouched block."
+          ],
+          [
+            "Next move",
+            "Plan your final dash through the circular marker."
+          ]
+        ],
+        "faq": [
+          [
+            "Why is the exit locked?",
+            "There may still be an ordinary block to touch."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "save-the-sheep",
+    "addedOn": "2026-12-08",
+    "localizedOn": "2026-12-08",
+    "title": "Save The Sheep",
+    "category": {
+      "en": "Limited-stake sheep pens"
+    },
+    "source": "https://1games.io/save-the-sheep",
+    "url": "https://html5.gamedistribution.com/f239774123b54a59bb6f31c2713f2020/?gd_sdk_referrer_url=https://1games.io/save-the-sheep",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/save-the-sheep-icon.png",
+      "artwork": "/assets/1games/save-the-sheep-cover.webp",
+      "artworkWidth": 740,
+      "artworkHeight": 517,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/save-the-sheep/save-the-sheep-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/save-the-sheep/save-the-sheep.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic",
+        "defense-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Place wooden stakes to fence sheep away from wolves.",
+        "about": [
+          "Each level supplies a limited number of stakes.",
+          "A single opening can let a wolf in."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Check where the wolves could reach the sheep."
+          ],
+          [
+            "Next move",
+            "Hold and drag to lay a fence along that route."
+          ]
+        ],
+        "faq": [
+          [
+            "Why did the fence fail?",
+            "Look for an opening or a wolf inside the pen."
+          ]
+        ]
+      }
+    }
   }
 ]

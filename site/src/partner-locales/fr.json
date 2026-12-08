@@ -19256,6 +19256,486 @@
           "Utilisez une case bonus ou des lettres de plus grande valeur."
         ]
       ]
+    },
+    "gold-miner-classic": {
+      "category": "Mine à pince chronométrée",
+      "summary": "Ramassez des trésors sous terre avec une pince oscillante.",
+      "about": [
+        "Chaque niveau fixe un objectif d’argent.",
+        "Les objets lourds remontent plus lentement."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Attendez que la pince vise l’or."
+        ],
+        [
+          "Étape suivante",
+          "Cliquez pour la faire descendre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment passer au niveau suivant ?",
+          "Atteignez l’objectif avant la fin du temps."
+        ]
+      ]
+    },
+    "helix-stack-ball": {
+      "category": "Descente de tour hélicoïdale",
+      "summary": "Guidez une balle rebondissante à travers des plateformes cassables.",
+      "about": [
+        "Les sections sûres se brisent sous la balle.",
+        "Une zone dangereuse peut mettre fin à la partie."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Tournez la tour vers une zone sûre."
+        ],
+        [
+          "Étape suivante",
+          "Alignez plusieurs étages pour prolonger la chute."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on changer la couleur de la tour ?",
+          "Sur ordinateur, essayez le clic droit."
+        ]
+      ]
+    },
+    "tennis-masters-2026": {
+      "category": "Tennis sur plusieurs surfaces",
+      "summary": "Disputez des échanges rapides en simple ou en double.",
+      "about": [
+        "Dur, terre battue et gazon modifient le rebond.",
+        "Les longs échanges peuvent ralentir les déplacements."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Observez le rebond avant de renvoyer."
+        ],
+        [
+          "Étape suivante",
+          "Variez la direction de vos retours."
+        ]
+      ],
+      "faq": [
+        [
+          "Quel score suit 30 ?",
+          "Le point suivant fait passer à 40."
+        ]
+      ]
+    },
+    "slice-it-all": {
+      "category": "Parcours de découpe en un clic",
+      "summary": "Faites tourner une lame sur un parcours rempli d’objets à trancher.",
+      "about": [
+        "La lame passe d’une plateforme à l’autre.",
+        "Une chute dans un trou met fin à la partie."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Cliquez pour la faire tourner près d’une plateforme."
+        ],
+        [
+          "Étape suivante",
+          "Calculez la prochaine rotation pour franchir le vide."
+        ]
+      ],
+      "faq": [
+        [
+          "Quels objets peut-on couper ?",
+          "Par exemple, des fruits et des crayons."
+        ]
+      ]
+    },
+    "tiny-golf-king": {
+      "category": "Minigolf à rebonds",
+      "summary": "Jouez sur de petits parcours avec rampes, murs et obstacles mobiles.",
+      "about": [
+        "Un rebond peut ouvrir un raccourci.",
+        "Moins de coups donnent un meilleur résultat."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Maintenez le bouton de la souris pour régler l’angle et la force."
+        ],
+        [
+          "Étape suivante",
+          "Relâchez lorsque le passage est libre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment atteindre un angle caché ?",
+          "Essayez un rebond contre un mur."
+        ]
+      ]
+    },
+    "my-cake-shop": {
+      "category": "Rénovation et service en pâtisserie",
+      "summary": "Remettez une pâtisserie en état, préparez des desserts et servez les clients.",
+      "about": [
+        "Les réparations rendent les machines utilisables.",
+        "Les recettes des ventes financent de nouveaux équipements et desserts."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Nettoyez et réparez le premier poste de travail."
+        ],
+        [
+          "Étape suivante",
+          "Préparez des desserts et réinvestissez les ventes."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on recruter ?",
+          "Oui, à mesure que la boutique grandit."
+        ]
+      ]
+    },
+    "go-escape": {
+      "category": "Évasion en balle roulante",
+      "summary": "Faites sauter une balle par-dessus les pointes et les pièges mobiles.",
+      "about": [
+        "La balle avance toute seule.",
+        "Les plateformes mobiles déplacent les zones d’atterrissage."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Observez un cycle du piège avant de sauter."
+        ],
+        [
+          "Étape suivante",
+          "Cliquez ou appuyez sur Espace pour franchir le vide."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on jouer au clavier ?",
+          "Espace et la flèche haut servent à sauter."
+        ]
+      ]
+    },
+    "ball-run": {
+      "category": "Alignement de portes sans fin",
+      "summary": "Déplacez latéralement une balle lancée pour franchir les portes d’une piste sans fin.",
+      "about": [
+        "Chaque porte demande un nouvel alignement.",
+        "L’allure augmente au fil de la partie."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Repérez la prochaine ouverture."
+        ],
+        [
+          "Étape suivante",
+          "Alignez la balle avant qu’elle atteigne la porte."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu’est-ce qui termine la tentative ?",
+          "Un choc ou une porte manquée."
+        ]
+      ]
+    },
+    "ball-drop": {
+      "category": "Énigmes de balle et gravité",
+      "summary": "Faites descendre une balle rouge entre plateformes et vides jusqu’au réceptacle.",
+      "about": [
+        "La gravité entraîne la balle le long du parcours.",
+        "Les pointes et plateformes basculantes changent le passage sûr."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Repérez le chemin jusqu’au réceptacle."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez le moment du lâcher selon les obstacles mobiles."
+        ]
+      ],
+      "faq": [
+        [
+          "Où se trouve l’arrivée ?",
+          "Dans le réceptacle en bas du niveau."
+        ]
+      ]
+    },
+    "arrow-slide-puzzle": {
+      "category": "Flèches à glisser et dessin caché",
+      "summary": "Faites sortir les flèches du tableau pour dévoiler un dessin.",
+      "about": [
+        "Chaque flèche suit uniquement le sens qu’elle indique.",
+        "En retirer une peut libérer les autres."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Commencez par un chemin libre vers le bord."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez les passages après chaque retrait."
+        ]
+      ],
+      "faq": [
+        [
+          "Quand voit-on le dessin ?",
+          "Quand toutes les flèches sont sorties."
+        ]
+      ]
+    },
+    "9-ball-pool": {
+      "category": "Billard neuf et bille la plus basse",
+      "summary": "Préparez vos combinaisons et empochez la bille 9 légalement.",
+      "about": [
+        "La blanche doit d’abord toucher la bille au numéro le plus bas.",
+        "Une combinaison valide peut écourter la partie."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Orientez la queue à la souris."
+        ],
+        [
+          "Étape suivante",
+          "Tirez en arrière puis relâchez pour doser le coup."
+        ]
+      ],
+      "faq": [
+        [
+          "La 9 doit-elle tomber en dernier ?",
+          "Elle peut être empochée plus tôt sur un coup valide."
+        ]
+      ]
+    },
+    "wordscapes": {
+      "category": "Grilles de mots à roue de lettres",
+      "summary": "Reliez les lettres pour remplir une grille de mots.",
+      "about": [
+        "Les mots valides dévoilent des lettres aux croisements.",
+        "Les niveaux terminés rapportent des pièces."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Glissez sur les lettres dans l’ordre voulu."
+        ],
+        [
+          "Étape suivante",
+          "Servez-vous des croisements pour trouver les mots longs."
+        ]
+      ],
+      "faq": [
+        [
+          "À quoi servent les pièces ?",
+          "Elles achètent des indices qui montrent une lettre."
+        ]
+      ]
+    },
+    "big-block-blast": {
+      "category": "Blocs de deux sur deux",
+      "summary": "Assemblez triangles et carrés dans des blocs de deux sur deux.",
+      "about": [
+        "Chaque lot propose trois formes.",
+        "Les couleurs assorties rapportent des points supplémentaires."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Placez la pièce près d’une forme compatible."
+        ],
+        [
+          "Étape suivante",
+          "Gardez de la place pour une plus grande pièce."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment créer un gros bloc ?",
+          "Complétez un carré de deux cases sur deux."
+        ]
+      ]
+    },
+    "my-purrfect-cat-hotel": {
+      "category": "Aménagement d’hôtel pour chats",
+      "summary": "Nourrissez vos chats et donnez-leur des chambres adaptées à leurs goûts.",
+      "about": [
+        "Les clients ont des humeurs et des préférences différentes.",
+        "Un hôtel agrandi accueille de nouvelles chambres et du mobilier."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Choisissez une chambre pour votre premier client."
+        ],
+        [
+          "Étape suivante",
+          "Ajoutez des jouets ou des couvertures adaptés."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment accueillir plus de clients ?",
+          "Agrandissez l’hôtel pour libérer de la place."
+        ]
+      ]
+    },
+    "hexamatch": {
+      "category": "Fusion par couleur et direction",
+      "summary": "Fusionnez les blocs de même couleur avant la fin du temps.",
+      "about": [
+        "La flèche indique la direction fixe d’un bloc.",
+        "Le score baisse avec le temps."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Lisez les flèches avant de déplacer un bloc."
+        ],
+        [
+          "Étape suivante",
+          "Poussez vers une couleur identique sans fermer d’autre passage."
+        ]
+      ],
+      "faq": [
+        [
+          "Combien de temps a-t-on ?",
+          "100 secondes par énigme."
+        ]
+      ]
+    },
+    "winding-road": {
+      "category": "Conduite sur route étroite en hauteur",
+      "summary": "Gardez votre camion sur une route étroite et sinueuse au-dessus du sol.",
+      "about": [
+        "Les virages évoluent pendant la partie.",
+        "Sortir de la route termine la tentative."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Anticipez le prochain virage."
+        ],
+        [
+          "Étape suivante",
+          "Corrigez doucement la direction près du bord."
+        ]
+      ],
+      "faq": [
+        [
+          "Quel est le but ?",
+          "Rester sur la route et aller toujours plus loin."
+        ]
+      ]
+    },
+    "chomp-chase": {
+      "category": "Chasse aux points en robot",
+      "summary": "Guidez un robot dans des labyrinthes, ramassez les points et évitez les insectes.",
+      "about": [
+        "Le tracé change à chaque niveau.",
+        "Les pastilles spéciales permettent de manger les insectes un court instant."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Repérez les sorties d’un couloir avant d’y entrer."
+        ],
+        [
+          "Étape suivante",
+          "Prenez une pastille si les insectes se rapprochent."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment terminer le labyrinthe ?",
+          "Ramassez tous les points."
+        ]
+      ]
+    },
+    "jewel-shuffle": {
+      "category": "Alignement de joyaux sans chrono",
+      "summary": "Échangez des joyaux voisins pour créer des lignes et des gemmes spéciales.",
+      "about": [
+        "Trois gemmes identiques forment un alignement normal.",
+        "Une ligne plus longue peut créer un effet spécial."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Cherchez un échange formant une ligne de quatre."
+        ],
+        [
+          "Étape suivante",
+          "Regardez où tomberont les nouvelles gemmes après une ligne."
+        ]
+      ],
+      "faq": [
+        [
+          "Y a-t-il un chronomètre ?",
+          "Vous pouvez préparer chaque échange sans limite de temps."
+        ]
+      ]
+    },
+    "slidee": {
+      "category": "Labyrinthe de blocs à toucher",
+      "summary": "Faites foncer un cube entre les pointes et touchez les blocs pour ouvrir la sortie.",
+      "about": [
+        "Les blocs touchés s’assombrissent.",
+        "La sortie s’ouvre quand tous les blocs ordinaires ont été touchés."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Utilisez les flèches vers un bloc encore clair."
+        ],
+        [
+          "Étape suivante",
+          "Prévoyez un dernier déplacement à travers le repère rond."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi la sortie est-elle bloquée ?",
+          "Il peut rester un bloc ordinaire à toucher."
+        ]
+      ]
+    },
+    "save-the-sheep": {
+      "category": "Enclos à piquets limités",
+      "summary": "Placez des piquets pour séparer les moutons des loups.",
+      "about": [
+        "Chaque niveau fournit un nombre limité de piquets.",
+        "Une seule ouverture peut laisser entrer un loup."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Repérez le trajet possible des loups."
+        ],
+        [
+          "Étape suivante",
+          "Maintenez et glissez pour placer une clôture sur ce trajet."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi la clôture n’a-t-elle pas tenu ?",
+          "Cherchez une ouverture ou un loup à l’intérieur."
+        ]
+      ]
     }
   }
 }
