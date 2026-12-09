@@ -2,6 +2,30 @@
   "title": "Jouer à {title} en ligne",
   "player": "Zone de jeu de {title}",
   "games": {
+    "2048": {
+      "category": "Fusion glissante de nombres",
+      "summary": "Faites glisser les tuiles sur une grille de quatre sur quatre pour former 2048.",
+      "about": [
+        "Deux nombres égaux fusionnent en leur somme.",
+        "Un 2 ou un 4 apparaît après un déplacement."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Déplacez les tuiles avec les flèches."
+        ],
+        [
+          "Étape suivante",
+          "Gardez de la place autour de la plus grande tuile."
+        ]
+      ],
+      "faq": [
+        [
+          "Quand la partie se termine-t-elle ?",
+          "Quand aucun déplacement n’est possible."
+        ]
+      ]
+    },
     "wacky-steps": {
       "category": "Jeu d’équilibre",
       "summary": "Ajustez la longueur de vos pas, évitez les fissures du trottoir et les obstacles mobiles, puis gagnez le prochain point de contrôle.",
@@ -19734,6 +19758,462 @@
         [
           "Pourquoi la clôture n’a-t-elle pas tenu ?",
           "Cherchez une ouverture ou un loup à l’intérieur."
+        ]
+      ]
+    },
+    "bead-match": {
+      "category": "Tri de perles sur tiges",
+      "summary": "Triez les perles en piles d’une seule couleur.",
+      "about": [
+        "Vous déplacez la perle du haut ou son groupe.",
+        "Une tige pleine ne peut plus recevoir de perles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Touchez une tige pour sélectionner des perles."
+        ],
+        [
+          "Étape suivante",
+          "Déplacez-les vers une tige vide ou de même couleur."
+        ]
+      ],
+      "faq": [
+        [
+          "À quoi servent les tiges vides ?",
+          "Elles donnent de la place pour réorganiser les perles."
+        ]
+      ]
+    },
+    "sunset-apex": {
+      "category": "Courses et dérapages au soleil couchant",
+      "summary": "Dépassez la circulation ou affrontez des rivaux au coucher du soleil.",
+      "about": [
+        "Les dérapages chargent le nitro.",
+        "Les pièces débloquent ou améliorent des voitures."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Choisissez Rush Hour ou Championship."
+        ],
+        [
+          "Étape suivante",
+          "Gardez le turbo pour une portion dégagée."
+        ]
+      ],
+      "faq": [
+        [
+          "Que récompense Rush Hour ?",
+          "Les dépassements serrés augmentent le multiplicateur."
+        ]
+      ]
+    },
+    "words-of-wonders": {
+      "category": "Mots croisés et monuments",
+      "summary": "Reliez les lettres pour remplir des grilles et découvrir des monuments.",
+      "about": [
+        "Les mots remplissent des lignes qui se croisent.",
+        "Les diamants permettent d’acheter de l’aide."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Tracez les lettres dans l’ordre du mot."
+        ],
+        [
+          "Étape suivante",
+          "Servez-vous des croisements pour les mots plus longs."
+        ]
+      ],
+      "faq": [
+        [
+          "Que débloque-t-on en progressant ?",
+          "Des vues de monuments."
+        ]
+      ]
+    },
+    "garden-tales-2": {
+      "category": "Alignements au jardin à coups limités",
+      "summary": "Alignez fleurs et fruits pour atteindre les objectifs avant d’épuiser vos coups.",
+      "about": [
+        "Chaque niveau a un objectif différent.",
+        "Quatre pièces ou plus peuvent créer une pièce spéciale."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Lisez l’objectif avant d’échanger."
+        ],
+        [
+          "Étape suivante",
+          "Gardez une pièce spéciale pour un emplacement utile."
+        ]
+      ],
+      "faq": [
+        [
+          "Quelle note maximale peut-on obtenir ?",
+          "Trois étoiles."
+        ]
+      ]
+    },
+    "mahjong-connect": {
+      "category": "Paires de tuiles chronométrées",
+      "summary": "Reliez les tuiles identiques par un court chemin libre.",
+      "about": [
+        "Un lien utilise trois segments droits au maximum.",
+        "Un compte à rebours limite chaque grille."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Commencez par une paire dégagée."
+        ],
+        [
+          "Étape suivante",
+          "Regardez quels passages s’ouvrent après le retrait."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on obtenir de l’aide ?",
+          "L’indice suggère une paire."
+        ]
+      ]
+    },
+    "merge-harvest": {
+      "category": "Fusion et artisanat agricoles",
+      "summary": "Fusionnez des matériaux et développez la ferme grâce aux ventes.",
+      "about": [
+        "Le bois est une ressource de départ.",
+        "Les ventes financent de nouvelles plantes et extensions."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Glissez les caisses identiques ensemble."
+        ],
+        [
+          "Étape suivante",
+          "Vendez des produits pour financer la prochaine récolte."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment agrandir la ferme ?",
+          "Gagnez des pièces avec les récoltes et les objets fusionnés."
+        ]
+      ]
+    },
+    "tapko": {
+      "category": "Boxe à garde maintenue",
+      "summary": "Lisez les coups et choisissez le bon moment pour défendre.",
+      "about": [
+        "Votre boxeur peut frapper automatiquement.",
+        "Les coups réussis rapportent des étoiles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Maintenez le bouton gauche pour bloquer."
+        ],
+        [
+          "Étape suivante",
+          "Dépensez les étoiles entre les combats."
+        ]
+      ],
+      "faq": [
+        [
+          "Que peut-on améliorer ?",
+          "La force, la défense, la santé et la vitesse."
+        ]
+      ]
+    },
+    "dream-pet-link": {
+      "category": "Paires d’animaux contre la montre",
+      "summary": "Reliez les animaux identiques avant la fin du temps.",
+      "about": [
+        "Le chemin entre les deux cases doit être libre.",
+        "Les neuf grilles deviennent plus difficiles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Commencez près du bord."
+        ],
+        [
+          "Étape suivante",
+          "Cherchez de nouveaux liens après chaque paire retirée."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment terminer un niveau ?",
+          "Retirez toutes les tuiles avant la fin du temps."
+        ]
+      ]
+    },
+    "penalty-kick-wiz": {
+      "category": "Tirs au but et arrêts",
+      "summary": "Choisissez une sélection et alternez les tirs et les arrêts.",
+      "about": [
+        "Le repère mobile indique la direction du tir.",
+        "Le gardien plonge là où vous touchez."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Maintenez la commande pour viser."
+        ],
+        [
+          "Étape suivante",
+          "Relâchez quand le repère est aligné."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment arrêter le ballon ?",
+          "Touchez l’endroit vers lequel il se dirige."
+        ]
+      ]
+    },
+    "my-farm-life": {
+      "category": "Gestion d’une ferme insulaire",
+      "summary": "Cultivez et élevez des animaux pour développer une ferme sur une île.",
+      "about": [
+        "Le maïs est une culture de départ.",
+        "Les ouvriers automatisent des tâches quotidiennes."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Plantez et récoltez vos premières cultures."
+        ],
+        [
+          "Étape suivante",
+          "Vendez la production pour recruter et agrandir."
+        ]
+      ],
+      "faq": [
+        [
+          "Que peut-on développer ?",
+          "Agrandissez le terrain et ajoutez des bâtiments."
+        ]
+      ]
+    },
+    "idle-mining-empire": {
+      "category": "Mines et ascenseurs automatiques",
+      "summary": "Développez une mine qui achemine le minerai jusqu’à un entrepôt.",
+      "about": [
+        "L’ascenseur remonte le minerai à la surface.",
+        "Les puits plus profonds peuvent rapporter davantage."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Cliquez sur un mineur pour lancer la production."
+        ],
+        [
+          "Étape suivante",
+          "Améliorez les étapes de transport trop lentes."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment automatiser les tâches ?",
+          "Recrutez des responsables pour les postes de travail."
+        ]
+      ]
+    },
+    "daily-solitaire": {
+      "category": "Klondike au fil des jours",
+      "summary": "Résolvez une donne de Klondike différente et construisez quatre piles par couleur.",
+      "about": [
+        "Les fondations vont de l’as au roi.",
+        "La difficulté varie au cours de la semaine."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Formez des colonnes décroissantes en alternant rouge et noir."
+        ],
+        [
+          "Étape suivante",
+          "Placez les as dégagés sur leurs fondations."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on quitter en cours de partie ?",
+          "La progression est sauvegardée."
+        ]
+      ]
+    },
+    "tiny-cars": {
+      "category": "Circulation à arrêter d’un clic",
+      "summary": "Faites traverser les voitures sans accident aux intersections.",
+      "about": [
+        "Les véhicules se multiplient au fil des niveaux.",
+        "Les voitures réagissent dès le clic."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Cliquez sur une voiture pour l’arrêter avant le croisement."
+        ],
+        [
+          "Étape suivante",
+          "Cliquez de nouveau quand la voie est libre."
+        ]
+      ],
+      "faq": [
+        [
+          "Quel est le but ?",
+          "Éviter les collisions tout en laissant passer la circulation."
+        ]
+      ]
+    },
+    "snow-rush-3d": {
+      "category": "Luge en descente sans fin",
+      "summary": "Glissez sur un sentier enneigé, évitez les obstacles et ramassez des cadeaux.",
+      "about": [
+        "Arbres et rochers obstruent la piste.",
+        "Les cadeaux débloquent d’autres luges."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Choisissez le mode solo ou deux joueurs."
+        ],
+        [
+          "Étape suivante",
+          "Alignez-vous sur une rampe avant de franchir un vide."
+        ]
+      ],
+      "faq": [
+        [
+          "Que mesure le record ?",
+          "La distance parcourue avant la fin de la descente."
+        ]
+      ]
+    },
+    "brawl-hero": {
+      "category": "Aventure d’arène aux boules d’énergie",
+      "summary": "Franchissez des arènes dessinées et échangez vos ressources contre des améliorations.",
+      "about": [
+        "Les ennemis et pièges vous obligent à bouger.",
+        "La ville contient notamment du bois et de la pierre."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Déplacez-vous avec WASD ou les flèches."
+        ],
+        [
+          "Étape suivante",
+          "Visez les boules d’énergie au curseur."
+        ]
+      ],
+      "faq": [
+        [
+          "À quoi servent les ressources ?",
+          "Échangez-les contre du matériel et des capacités."
+        ]
+      ]
+    },
+    "dynamons-10": {
+      "category": "Combats de créatures du Temple d’or",
+      "summary": "Formez une équipe de Dynamons et explorez le Temple d’or.",
+      "about": [
+        "Les types de créatures influencent les affrontements.",
+        "L’expérience de combat débloque des capacités."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Visitez un lieu repéré sur la carte."
+        ],
+        [
+          "Étape suivante",
+          "Affaiblissez une créature sauvage avant d’utiliser un Discatch."
+        ]
+      ],
+      "faq": [
+        [
+          "Où chercher des Dynamons rares ?",
+          "Cherchez les grottes cachées."
+        ]
+      ]
+    },
+    "super-baseball": {
+      "category": "Baseball au bon moment",
+      "summary": "Suivez le lancer et frappez au bon moment pour dépasser le score adverse.",
+      "about": [
+        "Les lancers varient en direction et en vitesse.",
+        "Une frappe plus longue peut rapporter plus de points."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Suivez la balle vers la zone de frappe."
+        ],
+        [
+          "Étape suivante",
+          "Cliquez quand elle arrive au bon endroit."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on choisir un adversaire ?",
+          "Utilisez le mode Available Rival ou choisissez Random Match."
+        ]
+      ]
+    },
+    "crossy-chicken": {
+      "category": "Traversées sans fin du poulet",
+      "summary": "Menez un poulet à travers routes, rails et rivières.",
+      "about": [
+        "Les véhicules et trains laissent peu de temps pour traverser.",
+        "Les pièces débloquent d’autres personnages."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Attendez au bord que la voie suivante se libère."
+        ],
+        [
+          "Étape suivante",
+          "Traversez les rivières grâce aux plateformes sûres."
+        ]
+      ],
+      "faq": [
+        [
+          "Quel est le but ?",
+          "Aller le plus loin possible."
+        ]
+      ]
+    },
+    "bloxorz": {
+      "category": "Orientation d’un bloc roulant",
+      "summary": "Faites rouler un bloc rectangulaire jusqu’à un trou carré sans tomber du plateau.",
+      "about": [
+        "Le bloc peut être debout ou couvrir deux cases à plat.",
+        "Certains niveaux ajoutent des interrupteurs et cases spéciales."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Faites rouler le bloc avec les flèches."
+        ],
+        [
+          "Étape suivante",
+          "Prévoyez une approche qui le redresse sur le trou."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-il entrer à plat ?",
+          "Il doit être debout au-dessus du trou."
         ]
       ]
     }

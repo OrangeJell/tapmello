@@ -39581,5 +39581,1334 @@
         ]
       }
     }
+  },
+  {
+    "id": "bead-match",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Bead Match",
+    "category": {
+      "en": "Bead sorting rods"
+    },
+    "source": "https://1games.io/bead-match",
+    "url": "https://html5.gamedistribution.com/c6dde694a6944b02b8eee492ded821e6/?gd_sdk_referrer_url=https://1games.io/bead-match",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/bead-match-icon.webp",
+      "artwork": "/assets/1games/bead-match-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 744,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/bead-match/bead-match-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/bead-match/bead-match.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "color-matching-games",
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Sort mixed beads into single-color stacks.",
+        "about": [
+          "You move the top bead or group.",
+          "Full rods cannot take more beads."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Tap a rod to select beads."
+          ],
+          [
+            "Next move",
+            "Move them to empty space or a matching color."
+          ]
+        ],
+        "faq": [
+          [
+            "What are empty rods for?",
+            "They give you room to rearrange beads."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "sunset-apex",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Sunset Apex",
+    "category": {
+      "en": "Golden-hour drift racing"
+    },
+    "source": "https://1games.io/sunset-apex",
+    "url": "https://item-cdn.y8.com/mjgomez/html5/y8/2026-11-28-215155-06f206cf4b8a/index.html?key=14023403&ratio_tolerant=true&value=292251",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/sunset-apex-icon.webp",
+      "artwork": "/assets/1games/sunset-apex-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 744,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/sunset-apex/sunset-apex-cover-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/sunset-apex/sunset-apex-cover.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "timing-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Overtake traffic or race opponents on sunset tracks.",
+        "about": [
+          "Drifting charges nitro.",
+          "Coins can unlock or upgrade cars."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Choose Rush Hour or Championship."
+          ],
+          [
+            "Next move",
+            "Save your boost for an open stretch."
+          ]
+        ],
+        "faq": [
+          [
+            "What does Rush Hour reward?",
+            "Close overtakes build a score multiplier."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "2048",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "2048",
+    "category": {
+      "en": "Sliding number merges"
+    },
+    "source": "https://1games.io/2048",
+    "url": "https://html5.gamedistribution.com/0580bcde308647c597a9d3d5d7129948/?gd_sdk_referrer_url=https://1games.io/2048",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/2048-icon.png",
+      "artwork": "/assets/1games/2048-cover.webp",
+      "artworkWidth": 1196,
+      "artworkHeight": 854,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/2048/2048-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/2048/2048.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "merge"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Slide matching tiles together on a four-by-four grid to build 2048.",
+        "about": [
+          "Two equal numbers merge into their sum.",
+          "A new 2 or 4 appears after a move."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Use the arrow keys to shift tiles."
+          ],
+          [
+            "Next move",
+            "Keep space around your largest tile."
+          ]
+        ],
+        "faq": [
+          [
+            "When does a run end?",
+            "When the board allows no more moves."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "words-of-wonders",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Words of Wonders",
+    "category": {
+      "en": "Landmark crossword puzzles"
+    },
+    "source": "https://1games.io/words-of-wonders",
+    "url": "https://html5.gamedistribution.com/c8ba1cb2f23d40b5a19fd606fcc3e50b/?gd_sdk_referrer_url=https://1games.io/words-of-wonders",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/words-of-wonders-icon.jpg",
+      "artwork": "/assets/1games/words-of-wonders-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/words-of-wonders/words-of-wonders-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/words-of-wonders/words-of-wonders.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "word"
+      ],
+      "tags": [
+        "crossword-puzzles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Connect available letters to complete word boards and reveal landmarks.",
+        "about": [
+          "Words fill intersecting rows.",
+          "Diamonds can buy help."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Trace letters in the order of a word."
+          ],
+          [
+            "Next move",
+            "Use crossings to solve longer blanks."
+          ]
+        ],
+        "faq": [
+          [
+            "What do I unlock between puzzles?",
+            "Views of landmarks as you progress."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "garden-tales-2",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Garden Tales 2",
+    "category": {
+      "en": "Move-limited garden matches"
+    },
+    "source": "https://1games.io/garden-tales-2",
+    "url": "https://html5.gamedistribution.com/b92bb030de654538968b81e1317a5eb7/?gd_sdk_referrer_url=https://1games.io/garden-tales-2",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/garden-tales-2-icon.jpg",
+      "artwork": "/assets/1games/garden-tales-2-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/garden-tales-2/garden-tales-21-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/garden-tales-2/garden-tales-21.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "match-3"
+      ],
+      "tags": [
+        "color-matching-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Match flowers and fruit to meet garden goals within a move limit.",
+        "about": [
+          "Every level sets a different target.",
+          "Matching four or more can create a special piece."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the goal before making a swap."
+          ],
+          [
+            "Next move",
+            "Save special pieces for a useful position."
+          ]
+        ],
+        "faq": [
+          [
+            "What is the highest level rating?",
+            "Three stars."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "mahjong-connect",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Mahjong Connect",
+    "category": {
+      "en": "Timed tile-link boards"
+    },
+    "source": "https://1games.io/mahjong-connect",
+    "url": "https://html5.gamedistribution.com/a7f5393b417346268657f3bd67eac24e/?gd_sdk_referrer_url=https://1games.io/mahjong-connect",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/mahjong-connect-icon.jpg",
+      "artwork": "/assets/1games/mahjong-connect-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/mahjong-connect/mahjong-connect1-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/mahjong-connect/mahjong-connect1-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "color-matching-games",
+        "tiles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Clear matching tiles by joining them with a short open path.",
+        "about": [
+          "Links use at most three straight segments.",
+          "A countdown limits each board."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Start with an exposed pair."
+          ],
+          [
+            "Next move",
+            "Check which routes open after removal."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I ask for help?",
+            "Hint suggests a pair."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "merge-harvest",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Merge Harvest",
+    "category": {
+      "en": "Farm crafting and merging"
+    },
+    "source": "https://1games.io/merge-harvest",
+    "url": "https://html5.gamedistribution.com/b8c1e12f2bee40c0a22a3710f5e4e84e/?gd_sdk_referrer_url=https://gamedistribution.com/games/merge-harvest/?gd_sdk_referrer_url=https://1games.io/merge-harvest",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/merge-harvest-icon.jpg",
+      "artwork": "/assets/1games/merge-harvest-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/merge-harvest/merge-harvest-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/merge-harvest/merge-harvest.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "merge"
+      ],
+      "tags": [
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Merge supplies into goods and grow a farm with the proceeds.",
+        "about": [
+          "Wood is an early resource.",
+          "Selling crafted goods pays for plants and expansions."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Drag matching crates together."
+          ],
+          [
+            "Next move",
+            "Sell goods to fund the next crop."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the farm grow?",
+            "Use harvests and merged goods to earn coins."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "tapko",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "TapKO",
+    "category": {
+      "en": "Hold-to-block boxing"
+    },
+    "source": "https://1games.io/tapko",
+    "url": "https://html5.gamedistribution.com/ac6a598abb184816af3be3acec546fb5/?gd_sdk_referrer_url=https://1games.io/tapko",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/tapko-icon.png",
+      "artwork": "/assets/1games/tapko-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/tapko/tapko-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/tapko/tapko.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "fighting"
+      ],
+      "tags": [
+        "timing-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Read incoming punches and time defensive inputs in quick bouts.",
+        "about": [
+          "Your boxer can punch automatically.",
+          "Successful hits earn stars."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Hold the left mouse button to block a punch."
+          ],
+          [
+            "Next move",
+            "Spend stars between bouts to improve your boxer."
+          ]
+        ],
+        "faq": [
+          [
+            "What can I upgrade?",
+            "Strength, defense, health and speed."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "dream-pet-link",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Dream Pet Link",
+    "category": {
+      "en": "Countdown pet tile pairs"
+    },
+    "source": "https://1games.io/dream-pet-link",
+    "url": "https://html5.gamedistribution.com/f9de399f8d324adc828279e73f43951c/?gd_sdk_referrer_url=https://1games.io/dream-pet-link",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/dream-pet-link-icon.png",
+      "artwork": "/assets/1games/dream-pet-link-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/dream-pet-link/dream-pet-link-5-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/dream-pet-link/dream-pet-link-5.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "matching"
+      ],
+      "tags": [
+        "pet-games",
+        "tiles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Connect pairs of pets and empty the board before time runs out.",
+        "about": [
+          "The connecting path must be clear.",
+          "Layouts become harder over nine levels."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Start with pairs close to the edge."
+          ],
+          [
+            "Next move",
+            "Check for new connections after each pair disappears."
+          ]
+        ],
+        "faq": [
+          [
+            "What clears a level?",
+            "Remove all pet tiles before the timer expires."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "penalty-kick-wiz",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Penalty Kick Wiz",
+    "category": {
+      "en": "Penalty shooting and saving"
+    },
+    "source": "https://1games.io/penalty-kick-wiz",
+    "url": "https://html5.gamedistribution.com/64e48b1a1cd04510a8a6b287f4855e50/?gd_sdk_referrer_url=https://1games.io/penalty-kick-wiz",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/penalty-kick-wiz-icon.jpg",
+      "artwork": "/assets/1games/penalty-kick-wiz-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 340,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/penalty-kick-wiz/penalty-kick-wiz-2-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/penalty-kick-wiz/penalty-kick-wiz-2.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Choose a national team and alternate taking and saving penalties.",
+        "about": [
+          "The moving target sets the shot direction.",
+          "Goalkeeping uses a tap at the right spot."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Hold to aim the shot."
+          ],
+          [
+            "Next move",
+            "Release when the marker is lined up."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I make a save?",
+            "Tap where the shot is headed."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "my-farm-life",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "My Farm Life",
+    "category": {
+      "en": "Island farming management"
+    },
+    "source": "https://1games.io/my-farm-life",
+    "url": "https://html5.gamedistribution.com/0bc58787bd484cf883b9c88abd6c96aa/?gd_sdk_referrer_url=https://1games.io/my-farm-life",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/my-farm-life-icon.png",
+      "artwork": "/assets/1games/my-farm-life-cover.webp",
+      "artworkWidth": 735,
+      "artworkHeight": 496,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/my-farm-life/my-farm-life-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/my-farm-life/my-farm-life.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "management"
+      ],
+      "tags": [
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Grow crops and tend animals to develop an island farm.",
+        "about": [
+          "Corn is an early crop.",
+          "Workers can automate daily duties."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Plant and harvest your first crops."
+          ],
+          [
+            "Next move",
+            "Sell produce to hire workers and expand."
+          ]
+        ],
+        "faq": [
+          [
+            "What can I build up?",
+            "Expand the land and add farm structures."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "idle-mining-empire",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Idle Mining Empire",
+    "category": {
+      "en": "Mine shafts and elevators"
+    },
+    "source": "https://1games.io/idle-mining-empire",
+    "url": "https://html5.gamedistribution.com/036ea308d90d43a1aed40716ae683c94/?gd_sdk_referrer_url=https://1games.io/idle-mining-empire",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/idle-mining-empire-icon.jpg",
+      "artwork": "/assets/1games/idle-mining-empire-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/idle-mining-empire/idle-mining-empire-3-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/idle-mining-empire/idle-mining-empire-3-jpeg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "idle"
+      ],
+      "tags": [
+        "mining-games",
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Build an idle mine that moves ore from shafts to a warehouse.",
+        "about": [
+          "The elevator carries ore to the surface.",
+          "Deeper shafts increase earning potential."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Click a worker to start production."
+          ],
+          [
+            "Next move",
+            "Upgrade slow stages of the transport chain."
+          ]
+        ],
+        "faq": [
+          [
+            "How can I automate tasks?",
+            "Recruit managers for the mine’s workstations."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "daily-solitaire",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Daily Solitaire",
+    "category": {
+      "en": "Day-by-day Klondike"
+    },
+    "source": "https://1games.io/daily-solitaire",
+    "url": "https://html5.gamedistribution.com/19ba31c284044305ba7f59f15a50b682/?gd_sdk_referrer_url=https://1games.io/daily-solitaire",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/daily-solitaire-icon.jpg",
+      "artwork": "/assets/1games/daily-solitaire-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 340,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/daily-solitaire/daily-solitaire-2-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/daily-solitaire/daily-solitaire-2.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "solitaire"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Solve a changing Klondike deal and build four suit piles.",
+        "about": [
+          "Foundation piles run from Ace through King.",
+          "Difficulty changes over the week."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Build descending columns with alternating colors."
+          ],
+          [
+            "Next move",
+            "Move exposed aces to their foundations."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I stop mid-game?",
+            "Progress is saved so you can resume."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "tiny-cars",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Tiny Cars",
+    "category": {
+      "en": "Click-to-stop traffic puzzles"
+    },
+    "source": "https://1games.io/tiny-cars",
+    "url": "https://html5.gamedistribution.com/5d513da2cf424e5e907b734848a3ec5d/?gd_sdk_referrer_url=https://1games.io/tiny-cars",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/tiny-cars-icon.jpg",
+      "artwork": "/assets/1games/tiny-cars-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/tiny-cars/tiny-cars-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/tiny-cars/tiny-cars.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "timing-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Keep cars moving safely through busy intersections.",
+        "about": [
+          "More vehicles arrive as levels progress.",
+          "Cars react as soon as you click them."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Click a car to stop it before a crossing."
+          ],
+          [
+            "Next move",
+            "Click again when the lane clears."
+          ]
+        ],
+        "faq": [
+          [
+            "What is the main goal?",
+            "Prevent crashes while letting traffic through."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "snow-rush-3d",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Snow Rush 3D",
+    "category": {
+      "en": "Endless downhill sledding"
+    },
+    "source": "https://1games.io/snow-rush-3d",
+    "url": "https://html5.gamedistribution.com/e1e32230bdf040d69f4e367015e1c527/?gd_sdk_referrer_url=https://1games.io/snow-rush-3d",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/snow-rush-3d-icon.jpg",
+      "artwork": "/assets/1games/snow-rush-3d-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/snow-rush-3d/snow-rush-3d-5-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/snow-rush-3d/snow-rush-3d-5-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Slide down a snowy trail, avoid obstacles and collect gifts.",
+        "about": [
+          "Trees and boulders block parts of the trail.",
+          "Gifts unlock different sleds."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Choose solo or two-player mode."
+          ],
+          [
+            "Next move",
+            "Line up a ramp before jumping a gap."
+          ]
+        ],
+        "faq": [
+          [
+            "What sets the distance record?",
+            "How far you slide before the run ends."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "brawl-hero",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Brawl Hero",
+    "category": {
+      "en": "Energy-ball arena adventures"
+    },
+    "source": "https://1games.io/brawl-hero",
+    "url": "https://html5.gamedistribution.com/d7656d887fe04d90869710bad9f74b8a/?gd_sdk_referrer_url=https://1games.io/brawl-hero",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/brawl-hero-icon.jpg",
+      "artwork": "/assets/1games/brawl-hero-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 340,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/brawl-hero/brawl-hero-2-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/brawl-hero/brawl-hero-2.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "action"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Clear cartoon arenas and trade gathered resources for upgrades.",
+        "about": [
+          "Enemies and traps make you keep moving.",
+          "Town areas contain resources such as wood and stone."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Move with WASD or the arrow keys."
+          ],
+          [
+            "Next move",
+            "Aim energy balls with the cursor."
+          ]
+        ],
+        "faq": [
+          [
+            "Where do resources go?",
+            "Trade them for equipment and abilities."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "dynamons-10",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Dynamons 10",
+    "category": {
+      "en": "Golden Temple creature battles"
+    },
+    "source": "https://1games.io/dynamons-10",
+    "url": "https://html5.gamedistribution.com/89eaf016e1e544ea827306680d0de0f7/?gd_sdk_referrer_url=https://1games.io/dynamons-10",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/dynamons-10-icon.jpg",
+      "artwork": "/assets/1games/dynamons-10-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/dynamons-10/dynamons-10-3-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/dynamons-10/dynamons-10-3-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "adventure"
+      ],
+      "tags": [
+        "turnbased-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Build a Dynamons team and explore the Golden Temple.",
+        "about": [
+          "Creature types affect battle matchups.",
+          "Battle experience unlocks new abilities."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Visit a marked location on the map."
+          ],
+          [
+            "Next move",
+            "Weaken a wild creature before using a Discatch."
+          ]
+        ],
+        "faq": [
+          [
+            "Where can I search for rare Dynamons?",
+            "Look for hidden caves."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "super-baseball",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Super Baseball",
+    "category": {
+      "en": "Pitch timing baseball"
+    },
+    "source": "https://1games.io/super-baseball",
+    "url": "https://html5.gamedistribution.com/628aa5edd8b74b4987a97a343dc4872a/?gd_sdk_referrer_url=https://1games.io/super-baseball",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/super-baseball-icon.jpg",
+      "artwork": "/assets/1games/super-baseball-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/super-baseball/super-baseball-31-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/super-baseball/super-baseball-31.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Watch the pitch and time your swing to outscore your rival.",
+        "about": [
+          "Pitches vary in direction and speed.",
+          "Longer hits can earn higher scores."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Follow the ball toward the batting zone."
+          ],
+          [
+            "Next move",
+            "Click to swing when it reaches a good position."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I choose a rival?",
+            "Use Available Rival, or choose Random Match."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "crossy-chicken",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Crossy Chicken",
+    "category": {
+      "en": "Endless chicken crossings"
+    },
+    "source": "https://1games.io/crossy-chicken",
+    "url": "https://html5.gamedistribution.com/8dea2793cf6447f5bd03ba8bdbb6047d/?gd_sdk_referrer_url=https://1games.io/crossy-chicken",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/crossy-chicken-icon.PNG",
+      "artwork": "/assets/1games/crossy-chicken-cover.webp",
+      "artworkWidth": 1046,
+      "artworkHeight": 697,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/crossy-chicken/crossy-chicken.png1-m200x130.PNG",
+        "artwork": "https://1games.io/data/image/game/crossy-chicken/crossy-chicken.png1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a chicken across busy roads, tracks and rivers.",
+        "about": [
+          "Vehicles and trains make crossing windows brief.",
+          "Coins unlock different characters."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Wait at the edge until the next lane clears."
+          ],
+          [
+            "Next move",
+            "Cross rivers using safe platforms."
+          ]
+        ],
+        "faq": [
+          [
+            "What is the goal?",
+            "Travel as far as possible."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bloxorz",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Bloxorz",
+    "category": {
+      "en": "Rolling block orientation puzzles"
+    },
+    "source": "https://1games.io/bloxorz",
+    "url": "https://html5.gamedistribution.com/aa0711ee3f784e54b6c5008bf9fac337/?gd_sdk_referrer_url=https://1games.io/bloxorz",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/bloxorz-icon.png",
+      "artwork": "/assets/1games/bloxorz-cover.webp",
+      "artworkWidth": 763,
+      "artworkHeight": 430,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/bloxorz/bloxorz-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/bloxorz/bloxorz.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Roll a rectangular block into a square hole without falling off the board.",
+        "about": [
+          "The block can stand upright or lie across two squares.",
+          "Some levels add switches and special tiles."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Use the arrow keys to roll the block."
+          ],
+          [
+            "Next move",
+            "Plan the approach so it stands upright at the hole."
+          ]
+        ],
+        "faq": [
+          [
+            "Can a sideways block fit?",
+            "It needs to be upright over the hole."
+          ]
+        ]
+      }
+    }
   }
 ]
