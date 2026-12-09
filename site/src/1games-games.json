@@ -58079,5 +58079,2612 @@
         ]
       }
     }
+  },
+  {
+    "id": "dashot-io",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Dashot io",
+    "category": {
+      "en": "Colorful multiplayer arena modes"
+    },
+    "source": "https://1games.io/dashot-io",
+    "url": "https://dashot.io/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/dashot-io-icon.webp",
+      "artwork": "/assets/1games/dashot-io-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/dashot-io/dashot-io-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/dashot-io/dashot-io.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play quick matches across colorful browser arenas.",
+        "about": [
+          "Play quick matches across colorful browser arenas.",
+          "Choose a mode such as Capture the Flag or Team Deathmatch."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Choose a mode such as Capture the Flag or Team Deathmatch."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Choose a mode such as Capture the Flag or Team Deathmatch."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "retakes-io",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Retakes io",
+    "category": {
+      "en": "Team objective and duel lobbies"
+    },
+    "source": "https://1games.io/retakes-io",
+    "url": "https://retakes.io/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/retakes-io-icon.png",
+      "artwork": "/assets/1games/retakes-io-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/retakes-io/retakes-io-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/retakes-io/retakes-io.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Join multiplayer matches or one-on-one duels in browser arenas.",
+        "about": [
+          "Join multiplayer matches or one-on-one duels in browser arenas.",
+          "Check the objective of each lobby before entering a round."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check the objective of each lobby before entering a round."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check the objective of each lobby before entering a round."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "blombo-io",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Blombo.io",
+    "category": {
+      "en": "Community creations and shared worlds"
+    },
+    "source": "https://1games.io/blombo-io",
+    "url": "https://blombo.io/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/blombo-io-icon.png",
+      "artwork": "/assets/1games/blombo-io-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/blombo-io/blombo-io-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/blombo-io/blombo-io.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Discover user-created 3D worlds with a persistent avatar.",
+        "about": [
+          "Discover user-created 3D worlds with a persistent avatar.",
+          "Browse active or highly rated worlds to find a new activity."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Browse active or highly rated worlds to find a new activity."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Browse active or highly rated worlds to find a new activity."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "boxity-io",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Boxity.io",
+    "category": {
+      "en": "Lobby-based 3D minigame collection"
+    },
+    "source": "https://1games.io/boxity-io",
+    "url": "https://bloxity.io/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/boxity-io-icon.png",
+      "artwork": "/assets/1games/boxity-io-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/boxity-io/boxity-io-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/boxity-io/boxity-io.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore a shared 3D lobby that connects different minigames.",
+        "about": [
+          "Explore a shared 3D lobby that connects different minigames.",
+          "Select an obstacle course or sandbox from the hub."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Select an obstacle course or sandbox from the hub."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Select an obstacle course or sandbox from the hub."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "battalion-commander-1917",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Battalion Commander 1917",
+    "category": {
+      "en": "Top-down historical arcade campaign"
+    },
+    "source": "https://1games.io/battalion-commander-1917",
+    "url": "https://html5.gamedistribution.com/71cbc5e6851846f9b9b4319a070a61ae/?gd_sdk_referrer_url=https://1games.io/battalion-commander-1917",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/battalion-commander-1917-icon.jpg",
+      "artwork": "/assets/1games/battalion-commander-1917-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/battalion-commander-1917/battalion-commander-1917-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/battalion-commander-1917/battalion-commander-1917.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Advance through a fictional top-down campaign set during World War I.",
+        "about": [
+          "Advance through a fictional top-down campaign set during World War I.",
+          "Rescued game characters can join the group as the level progresses."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Rescued game characters can join the group as the level progresses."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Rescued game characters can join the group as the level progresses."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "cleaning-simulator",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Cleaning Simulator",
+    "category": {
+      "en": "Interactive virtual cleaning tasks"
+    },
+    "source": "https://1games.io/cleaning-simulator",
+    "url": "https://html5.gamedistribution.com/2c0a09f82dc04768ab98e946b9f42812/?gd_sdk_referrer_url=https://1games.io/cleaning-simulator",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/cleaning-simulator-icon.jpg",
+      "artwork": "/assets/1games/cleaning-simulator-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/cleaning-simulator/cleaning-simulator-2-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/cleaning-simulator/cleaning-simulator-2.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play through virtual cleaning activities.",
+        "about": [
+          "Play through virtual cleaning activities.",
+          "Use the game’s prompts to identify what still needs cleaning."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use the game’s prompts to identify what still needs cleaning."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use the game’s prompts to identify what still needs cleaning."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "time-shooter-3-swat",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Time Shooter 3: SWAT",
+    "category": {
+      "en": "Slow-motion indoor mission stages"
+    },
+    "source": "https://1games.io/time-shooter-3-swat",
+    "url": "https://html5.gamedistribution.com/6493b872f0564380a7adad671d1e0a57/?gd_sdk_referrer_url=https://1games.io/time-shooter-3-swat",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/time-shooter-3-swat-icon.jpg",
+      "artwork": "/assets/1games/time-shooter-3-swat-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/time-shooter-3-swat/time-shooter-3-swat-3-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/time-shooter-3-swat/time-shooter-3-swat-3-jpeg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play fictional indoor stages with a slow-motion mechanic.",
+        "about": [
+          "Play fictional indoor stages with a slow-motion mechanic.",
+          "Review the mission prompt when entering each level."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Review the mission prompt when entering each level."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Review the mission prompt when entering each level."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "time-shooter",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Time Shooter",
+    "category": {
+      "en": "Time-shifted action challenge rooms"
+    },
+    "source": "https://1games.io/time-shooter",
+    "url": "https://html5.gamedistribution.com/1092591e1589474cbb6c42cd388440c6/?gd_sdk_referrer_url=https://1games.io/time-shooter",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/time-shooter-icon.jpg",
+      "artwork": "/assets/1games/time-shooter-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/time-shooter/time-shooter-3-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/time-shooter/time-shooter-3-jpeg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play through stylized action rooms where time is central to movement.",
+        "about": [
+          "Play through stylized action rooms where time is central to movement.",
+          "Watch how the game scene changes when your character moves."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Watch how the game scene changes when your character moves."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Watch how the game scene changes when your character moves."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "time-shooter-2",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Time Shooter 2",
+    "category": {
+      "en": "Movement-triggered time puzzles"
+    },
+    "source": "https://1games.io/time-shooter-2",
+    "url": "https://html5.gamedistribution.com/62a72f2da7cb4b609579a47653546e6a/?gd_sdk_referrer_url=https://1games.io/time-shooter-2",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/time-shooter-2-icon.jpg",
+      "artwork": "/assets/1games/time-shooter-2-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/time-shooter-2/time-shooter-2-4-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/time-shooter-2/time-shooter-2-4-jpeg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Progress through stylized stages where time advances with your movement.",
+        "about": [
+          "Progress through stylized stages where time advances with your movement.",
+          "Pause to observe each new game room before continuing."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Pause to observe each new game room before continuing."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Pause to observe each new game room before continuing."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "sniper-shooter-2",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Sniper Shooter 2",
+    "category": {
+      "en": "Timed fictional spy missions"
+    },
+    "source": "https://1games.io/sniper-shooter-2",
+    "url": "https://html5.gamedistribution.com/9c744a2dfb4b43e588b50db10999ed8e/?gd_sdk_referrer_url=https://gamedistribution.com/games/sniper-shooter-2/?gd_sdk_referrer_url=https://1games.io/sniper-shooter-2",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/sniper-shooter-2-icon.png",
+      "artwork": "/assets/1games/sniper-shooter-2-cover.webp",
+      "artworkWidth": 747,
+      "artworkHeight": 560,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/sniper-shooter-2/sniper-shooter-2-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/sniper-shooter-2/sniper-shooter-2.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play a series of timed missions in a fictional spy game.",
+        "about": [
+          "Play a series of timed missions in a fictional spy game.",
+          "Check the game’s instructions and timer before starting a stage."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check the game’s instructions and timer before starting a stage."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check the game’s instructions and timer before starting a stage."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fnaf-shooter",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "FNaF Shooter",
+    "category": {
+      "en": "Animatronic horror action stages"
+    },
+    "source": "https://1games.io/fnaf-shooter",
+    "url": "https://html5.gamedistribution.com/eb8346d4739e40eda6e4196dfc9166b7/?gd_sdk_referrer_url=https://1games.io/fnaf-shooter",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fnaf-shooter-icon.PNG",
+      "artwork": "/assets/1games/fnaf-shooter-cover.webp",
+      "artworkWidth": 745,
+      "artworkHeight": 559,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fnaf-shooter/fnaf-shooter.png1-m200x130.PNG",
+        "artwork": "https://1games.io/data/image/game/fnaf-shooter/fnaf-shooter.png1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore horror stages populated by fictional animatronics.",
+        "about": [
+          "Explore horror stages populated by fictional animatronics.",
+          "Use the on-screen game prompts as each stage begins."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use the on-screen game prompts as each stage begins."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use the on-screen game prompts as each stage begins."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "the-bodyguard",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "The Bodyguard",
+    "category": {
+      "en": "Fictional VIP reaction challenges"
+    },
+    "source": "https://1games.io/the-bodyguard",
+    "url": "https://html5.gamedistribution.com/6c853099a69a4940bbd2bc00bea73710/?gd_sdk_referrer_url=https://1games.io/the-bodyguard",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/the-bodyguard-icon.png",
+      "artwork": "/assets/1games/the-bodyguard-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/the-bodyguard/the-bodyguard-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/the-bodyguard/the-bodyguard-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Complete reaction challenges as a fictional bodyguard.",
+        "about": [
+          "Complete reaction challenges as a fictional bodyguard.",
+          "Read each round’s objective before responding to the game cues."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Read each round’s objective before responding to the game cues."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Read each round’s objective before responding to the game cues."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "lion-hunting-3d",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Lion Hunting 3D",
+    "category": {
+      "en": "Timed virtual forest challenges"
+    },
+    "source": "https://1games.io/lion-hunting-3d",
+    "url": "https://html5.gamedistribution.com/84ef3e883fa24930a420411f48176db8/?gd_sdk_referrer_url=https://1games.io/lion-hunting-3d",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/lion-hunting-3d-icon.jpg",
+      "artwork": "/assets/1games/lion-hunting-3d-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/lion-hunting-3d/lion-hunting-3d-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/lion-hunting-3d/lion-hunting-3d.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play timed challenges in a 3D forest simulation.",
+        "about": [
+          "Play timed challenges in a 3D forest simulation.",
+          "Complete the displayed level objective to unlock the next area."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Complete the displayed level objective to unlock the next area."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Complete the displayed level objective to unlock the next area."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "lion-hunter-king",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Lion Hunter King",
+    "category": {
+      "en": "Virtual savanna mission rounds"
+    },
+    "source": "https://1games.io/lion-hunter-king",
+    "url": "https://html5.gamedistribution.com/e2370486622843a1894f52b51dfe25e0/?gd_sdk_referrer_url=https://1games.io/lion-hunter-king",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/lion-hunter-king-icon.jpg",
+      "artwork": "/assets/1games/lion-hunter-king-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 340,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/lion-hunter-king/lion-hunter-king-1-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/lion-hunter-king/lion-hunter-king-1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play wildlife-themed missions in a fictional savanna.",
+        "about": [
+          "Play wildlife-themed missions in a fictional savanna.",
+          "Follow the on-screen scoring and progress indicators."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Follow the on-screen scoring and progress indicators."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Follow the on-screen scoring and progress indicators."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "lion-king-simulator-wildlife-animal-hunting",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Lion King Simulator: Wildlife Animal Hunting",
+    "category": {
+      "en": "Playable lion wilderness survival"
+    },
+    "source": "https://1games.io/lion-king-simulator-wildlife-animal-hunting",
+    "url": "https://html5.gamedistribution.com/03fe262546934ac3ba38bb5cbaf0f3f9/?gd_sdk_referrer_url=https://1games.io/lion-king-simulator-wildlife-animal-hunting",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/lion-king-simulator-wildlife-animal-hunting-icon.jpg",
+      "artwork": "/assets/1games/lion-king-simulator-wildlife-animal-hunting-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/lion-king-simulator-wildlife-animal-hunting/lion-king-simulator-wildlife-animal-hunting-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/lion-king-simulator-wildlife-animal-hunting/lion-king-simulator-wildlife-animal-hunting.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play as a lion in a fictional wilderness simulation.",
+        "about": [
+          "Play as a lion in a fictional wilderness simulation.",
+          "Explore the landscape and check your animal’s status indicators."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Explore the landscape and check your animal’s status indicators."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Explore the landscape and check your animal’s status indicators."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "gunblood",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Gunblood",
+    "category": {
+      "en": "Western arcade reaction duels"
+    },
+    "source": "https://1games.io/gunblood",
+    "url": "https://html5.gamedistribution.com/23a719c3577c4bd5902b17577bd97d24/?gd_sdk_referrer_url=https://1games.io/gunblood",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/gunblood-icon.png",
+      "artwork": "/assets/1games/gunblood-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/gunblood/gunblood-2-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/gunblood/gunblood-2-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Pick a character for short fictional Western duels.",
+        "about": [
+          "Pick a character for short fictional Western duels.",
+          "Watch for the game’s countdown at the start of each round."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Watch for the game’s countdown at the start of each round."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Watch for the game’s countdown at the start of each round."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "police-simulator",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Police Simulator",
+    "category": {
+      "en": "Fictional city patrol scenarios"
+    },
+    "source": "https://1games.io/police-simulator",
+    "url": "https://html5.gamedistribution.com/rvvASMiM/7ff30e0f5fd64c1dbc99b62b5d169869/index.html?gd_sdk_referrer_url=https://1games.io/police-simulator",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/police-simulator-icon.png",
+      "artwork": "/assets/1games/police-simulator-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/police-simulator/police-simulator-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/police-simulator/police-simulator-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive through fictional city patrol missions.",
+        "about": [
+          "Drive through fictional city patrol missions.",
+          "Use the mission markers to find the next objective."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use the mission markers to find the next objective."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use the mission markers to find the next objective."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "steal-car-duel",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Steal Car Duel",
+    "category": {
+      "en": "Arcade car collection and garage duels"
+    },
+    "source": "https://1games.io/steal-car-duel",
+    "url": "https://html5.gamedistribution.com/e3f4448cc0514fbaa84f157982da157d/?gd_sdk_referrer_url=https://1games.io/steal-car-duel",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/steal-car-duel-icon.jpg",
+      "artwork": "/assets/1games/steal-car-duel-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/steal-car-duel/steal-car-duel1-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/steal-car-duel/steal-car-duel1-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "obstacles-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Compete in colorful car challenges and expand a virtual garage.",
+        "about": [
+          "Compete in colorful car challenges and expand a virtual garage.",
+          "Compare vehicle classes as the collection grows."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Compare vehicle classes as the collection grows."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Compare vehicle classes as the collection grows."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "mr-meat-house-of-flesh",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Mr Meat House Of Flesh",
+    "category": {
+      "en": "Locked-room horror mansion puzzles"
+    },
+    "source": "https://1games.io/mr-meat-house-of-flesh",
+    "url": "https://html5.gamedistribution.com/4cfc17c3192c4c6694bc8228cf53d15a/?gd_sdk_referrer_url=https://1games.io/mr-meat-house-of-flesh",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/mr-meat-house-of-flesh-icon.png",
+      "artwork": "/assets/1games/mr-meat-house-of-flesh-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/mr-meat-house-of-flesh/mr-meat-house-of-flesh-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/mr-meat-house-of-flesh/mr-meat-house-of-flesh.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore a decaying fictional mansion with locked paths.",
+        "about": [
+          "Explore a decaying fictional mansion with locked paths.",
+          "Look for game clues that allow you to open a new room."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Look for game clues that allow you to open a new room."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Look for game clues that allow you to open a new room."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "dig-out-of-prison",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Dig out of Prison",
+    "category": {
+      "en": "Underground digging sandbox progression"
+    },
+    "source": "https://1games.io/dig-out-of-prison",
+    "url": "https://html5.gamedistribution.com/6b91889aa08e40ffbc1c09be1a8e81ce/?gd_sdk_referrer_url=https://1games.io/dig-out-of-prison",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/dig-out-of-prison-icon.png",
+      "artwork": "/assets/1games/dig-out-of-prison-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/dig-out-of-prison/dig-out-of-prison-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/dig-out-of-prison/dig-out-of-prison-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Uncover underground items in a fictional digging game.",
+        "about": [
+          "Uncover underground items in a fictional digging game.",
+          "Use the game’s resources to upgrade your equipment."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use the game’s resources to upgrade your equipment."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use the game’s resources to upgrade your equipment."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "no-pain-no-gain",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "No Pain No Gain",
+    "category": {
+      "en": "Exaggerated ragdoll physics sandbox"
+    },
+    "source": "https://1games.io/no-pain-no-gain",
+    "url": "https://html5.gamedistribution.com/rvvASMiM/a8cc299a420147c08986ee18db66ca58/?gd_sdk_referrer_url=https://1games.io/no-pain-no-gain",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/no-pain-no-gain-icon.png",
+      "artwork": "/assets/1games/no-pain-no-gain-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/no-pain-no-gain/no-pain-no-gain-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/no-pain-no-gain/no-pain-no-gain.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Run cartoon ragdoll experiments in a physics sandbox.",
+        "about": [
+          "Run cartoon ragdoll experiments in a physics sandbox.",
+          "Compare how changing one object affects the next simulation."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Compare how changing one object affects the next simulation."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Compare how changing one object affects the next simulation."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "pato-vs-cops",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Pato vs Cops",
+    "category": {
+      "en": "Duck-themed cartoon chase routes"
+    },
+    "source": "https://1games.io/pato-vs-cops",
+    "url": "https://html5.gamedistribution.com/fff2efce32324f56a3e9d59ddb42cf1b/?gd_sdk_referrer_url=https://1games.io/pato-vs-cops",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/pato-vs-cops-icon.png",
+      "artwork": "/assets/1games/pato-vs-cops-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/pato-vs-cops/pato-vs-cops-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/pato-vs-cops/pato-vs-cops.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "obstacles-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a duck-themed driver through cartoon chase stages.",
+        "about": [
+          "Guide a duck-themed driver through cartoon chase stages.",
+          "Watch for gaps in the road as the next corner approaches."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Watch for gaps in the road as the next corner approaches."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Watch for gaps in the road as the next corner approaches."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "world-wars-tanks",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "World Wars - Tanks",
+    "category": {
+      "en": "Stylized tank vehicle arenas"
+    },
+    "source": "https://1games.io/world-wars-tanks",
+    "url": "https://html5.gamedistribution.com/7fd03dcfe17541c9a7749c50dcfe25de/?gd_sdk_referrer_url=https://1games.io/world-wars-tanks",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/world-wars-tanks-icon.png",
+      "artwork": "/assets/1games/world-wars-tanks-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/world-wars-tanks/world-wars-tanks-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/world-wars-tanks/world-wars-tanks.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Control a stylized tank in vehicle arena matches.",
+        "about": [
+          "Control a stylized tank in vehicle arena matches.",
+          "Check the countdown and score to follow each round."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check the countdown and score to follow each round."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check the countdown and score to follow each round."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "hazmob-fps",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Hazmob FPS",
+    "category": {
+      "en": "Online arena match progression"
+    },
+    "source": "https://1games.io/hazmob-fps",
+    "url": "https://html5.gamedistribution.com/623baec23d504c83acab0b5250859ba8/?gd_sdk_referrer_url=https://1games.io/hazmob-fps",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/hazmob-fps-icon.png",
+      "artwork": "/assets/1games/hazmob-fps-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/hazmob-fps/hazmob-fps-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/hazmob-fps/hazmob-fps-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play multiplayer matches in compact 3D arenas.",
+        "about": [
+          "Play multiplayer matches in compact 3D arenas.",
+          "Review progress and unlocks in the game menu between rounds."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Review progress and unlocks in the game menu between rounds."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Review progress and unlocks in the game menu between rounds."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fragen",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "FRAGEN",
+    "category": {
+      "en": "First-person match-mode challenges"
+    },
+    "source": "https://1games.io/fragen",
+    "url": "https://html5.gamedistribution.com/626030ce36a249729e19df483d7836dc/?gd_sdk_referrer_url=https://1games.io/fragen",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fragen-icon.png",
+      "artwork": "/assets/1games/fragen-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fragen/fragen-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/fragen/fragen.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play short fictional first-person matches in different modes.",
+        "about": [
+          "Play short fictional first-person matches in different modes.",
+          "Read the mode’s scoring objective before joining."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Read the mode’s scoring objective before joining."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Read the mode’s scoring objective before joining."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "battle-shot-elite",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Battle Shot Elite",
+    "category": {
+      "en": "Fast online match rotations"
+    },
+    "source": "https://1games.io/battle-shot-elite",
+    "url": "https://html5.gamedistribution.com/941884f64e32420fb9791859d7d3fba3/?gd_sdk_referrer_url=https://1games.io/battle-shot-elite",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/battle-shot-elite-icon.png",
+      "artwork": "/assets/1games/battle-shot-elite-cover.webp",
+      "artworkWidth": 352,
+      "artworkHeight": 218,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/battle-shot-elite/battle-shot-elite-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/battle-shot-elite/battle-shot-elite.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Join fast multiplayer game rounds and track progression.",
+        "about": [
+          "Join fast multiplayer game rounds and track progression.",
+          "Check the selected mode’s rules before each match."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check the selected mode’s rules before each match."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check the selected mode’s rules before each match."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "war-of-gun",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "War Of Gun",
+    "category": {
+      "en": "Rotating arcade action modes"
+    },
+    "source": "https://1games.io/war-of-gun",
+    "url": "https://html5.gamedistribution.com/194b2ba34eea43a3856b99a7c98b3d92/?gd_sdk_referrer_url=https://1games.io/war-of-gun",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/war-of-gun-icon.png",
+      "artwork": "/assets/1games/war-of-gun-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 744,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/war-of-gun/war-of-gun-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/war-of-gun/war-of-gun.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore fictional action matches with changing game modes.",
+        "about": [
+          "Explore fictional action matches with changing game modes.",
+          "Use the game menu to see which modes are available."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use the game menu to see which modes are available."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use the game menu to see which modes are available."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "zombie-battle-royale",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Zombie Battle Royale",
+    "category": {
+      "en": "Zombie battle royale game rounds"
+    },
+    "source": "https://1games.io/zombie-battle-royale",
+    "url": "https://html5.gamedistribution.com/c4d1e660dd614831963f4a11f3f2d9bd/?gd_sdk_referrer_url=https://1games.io/zombie-battle-royale",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/zombie-battle-royale-icon.png",
+      "artwork": "/assets/1games/zombie-battle-royale-cover.webp",
+      "artworkWidth": 352,
+      "artworkHeight": 218,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/zombie-battle-royale/zombie-battle-royale-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/zombie-battle-royale/zombie-battle-royale.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Enter a fictional survival round with zombies and rival characters.",
+        "about": [
+          "Enter a fictional survival round with zombies and rival characters.",
+          "Look at the game’s status indicators as the round progresses."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Look at the game’s status indicators as the round progresses."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Look at the game’s status indicators as the round progresses."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "mine-blade-online",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "MINE BLADE Online",
+    "category": {
+      "en": "Pixel kit-selection arena duels"
+    },
+    "source": "https://1games.io/mine-blade-online",
+    "url": "https://html5.gamemonetize.co/6yovkiqs7z78ayor7opo2dr2c931qmsu/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/mine-blade-online-icon.png",
+      "artwork": "/assets/1games/mine-blade-online-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/mine-blade-online/mine-blade-online-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/mine-blade-online/mine-blade-online.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Choose a kit for duels in a pixel arena.",
+        "about": [
+          "Choose a kit for duels in a pixel arena.",
+          "Compare the game’s kit descriptions before a match."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Compare the game’s kit descriptions before a match."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Compare the game’s kit descriptions before a match."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "police-gangster-chase",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Police Gangster Chase",
+    "category": {
+      "en": "Fictional vehicle pursuit levels"
+    },
+    "source": "https://1games.io/police-gangster-chase",
+    "url": "https://html5.gamemonetize.co/20ps2xu1agx8i51jh9z9t5aqcxh8x97w/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/police-gangster-chase-icon.png",
+      "artwork": "/assets/1games/police-gangster-chase-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 743,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/police-gangster-chase/police-gangster-chase-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/police-gangster-chase/police-gangster-chase.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "obstacles-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive through arcade pursuit levels in a fictional city.",
+        "about": [
+          "Drive through arcade pursuit levels in a fictional city.",
+          "Check the mission counter to follow your progress."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check the mission counter to follow your progress."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check the mission counter to follow your progress."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "command-strike-fps",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Command Strike FPS",
+    "category": {
+      "en": "Offline first-person game missions"
+    },
+    "source": "https://1games.io/command-strike-fps",
+    "url": "https://html5.gamemonetize.co/t7x6opco5bllwyx9zxsg4v0gtjylrauw/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/command-strike-fps-icon.png",
+      "artwork": "/assets/1games/command-strike-fps-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 742,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/command-strike-fps/command-strike-fps-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/command-strike-fps/command-strike-fps.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play a selection of fictional first-person missions.",
+        "about": [
+          "Play a selection of fictional first-person missions.",
+          "Choose a mission and read its game objectives before starting."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Choose a mission and read its game objectives before starting."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Choose a mission and read its game objectives before starting."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "stickman-warriors-superhero-fight",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Stickman Warriors Superhero Fight",
+    "category": {
+      "en": "Superhero stick-figure duels"
+    },
+    "source": "https://1games.io/stickman-warriors-superhero-fight",
+    "url": "https://html5.gamedistribution.com/6f55b32ecd294adb8fc7bd117e091d07/?gd_sdk_referrer_url=https://1games.io/stickman-warriors-superhero-fight",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/stickman-warriors-superhero-fight-icon.png",
+      "artwork": "/assets/1games/stickman-warriors-superhero-fight-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 742,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/stickman-warriors-superhero-fight/stickman-warriors-superhero-fight-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/stickman-warriors-superhero-fight/stickman-warriors-superhero-fight.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Choose a superhero-style stick figure for 2D matches.",
+        "about": [
+          "Choose a superhero-style stick figure for 2D matches.",
+          "Try different in-game abilities across rounds."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Try different in-game abilities across rounds."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Try different in-game abilities across rounds."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "steel-front",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Steel Front",
+    "category": {
+      "en": "Historical vehicle and infantry game"
+    },
+    "source": "https://1games.io/steel-front",
+    "url": "https://html5.gamedistribution.com/f3ad28cf721f4e55960a2ca6364fc449/?gd_sdk_referrer_url=https://1games.io/steel-front",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/steel-front-icon.png",
+      "artwork": "/assets/1games/steel-front-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 742,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/steel-front/steel-front-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/steel-front/steel-front.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore fictional World War II stages with different game vehicle types.",
+        "about": [
+          "Explore fictional World War II stages with different game vehicle types.",
+          "Review the available play modes from the game menu."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Review the available play modes from the game menu."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Review the available play modes from the game menu."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "murder-mystery-2-online",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Murder Mystery 2 Online",
+    "category": {
+      "en": "Multiplayer hidden-role mystery"
+    },
+    "source": "https://1games.io/murder-mystery-2-online",
+    "url": "https://html5.gamedistribution.com/acf19a2cc10740909bb459c9cf982aee/?gd_sdk_referrer_url=https://1games.io/murder-mystery-2-online",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/murder-mystery-2-online-icon.png",
+      "artwork": "/assets/1games/murder-mystery-2-online-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 743,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/murder-mystery-2-online/murder-mystery-2-online1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/murder-mystery-2-online/murder-mystery-2-online1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Join a multiplayer mystery with secret character roles.",
+        "about": [
+          "Join a multiplayer mystery with secret character roles.",
+          "Check the assigned role at the start to learn your goal."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check the assigned role at the start to learn your goal."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check the assigned role at the start to learn your goal."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bayday-io",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Bayday.io",
+    "category": {
+      "en": "Open-world city activities"
+    },
+    "source": "https://1games.io/bayday-io",
+    "url": "https://bayday.io/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/bayday-io-icon.jpg",
+      "artwork": "/assets/1games/bayday-io-cover.webp",
+      "artworkWidth": 352,
+      "artworkHeight": 218,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/bayday-io/bayday-io/bayday-io-cover-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/bayday-io/bayday-io/bayday-io-cover.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore an open-world city with driving and optional missions.",
+        "about": [
+          "Explore an open-world city with driving and optional missions.",
+          "Choose a map objective or explore the city at your own pace."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Choose a map objective or explore the city at your own pace."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Choose a map objective or explore the city at your own pace."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "grand-city-auto-vi",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Grand City Auto VI",
+    "category": {
+      "en": "Open-city vehicles and exploration"
+    },
+    "source": "https://1games.io/grand-city-auto-vi",
+    "url": "https://1games.io/game/grand-city-auto-vi/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/grand-city-auto-vi-icon.png",
+      "artwork": "/assets/1games/grand-city-auto-vi-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/grand-city-auto-vi/grand-city-auto-vi-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/grand-city-auto-vi/grand-city-auto-vi.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore a fictional open city with different vehicles and activities.",
+        "about": [
+          "Explore a fictional open city with different vehicles and activities.",
+          "Look for marked missions as you travel between districts."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Look for marked missions as you travel between districts."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Look for marked missions as you travel between districts."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "car-theft-city",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Car Theft City",
+    "category": {
+      "en": "City vehicle sandbox exploration"
+    },
+    "source": "https://1games.io/car-theft-city",
+    "url": "https://item-cdn.y8.com/Zeus/html5/cartheftcitybuild/2026-11-04-121934-2ca1dd5d5837/index.html?key=13050571&value=290769",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/car-theft-city-icon.png",
+      "artwork": "/assets/1games/car-theft-city-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/car-theft-city/car-theft-city1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/car-theft-city/car-theft-city1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore a fictional urban driving sandbox.",
+        "about": [
+          "Explore a fictional urban driving sandbox.",
+          "Compare the handling of different in-game vehicles."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Compare the handling of different in-game vehicles."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Compare the handling of different in-game vehicles."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "space-wars-battleground",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Space Wars Battleground",
+    "category": {
+      "en": "Space-themed character team rounds"
+    },
+    "source": "https://1games.io/space-wars-battleground",
+    "url": "https://html5.gamedistribution.com/c62b1c20f3fe4441b57862e75c31d44f/?gd_sdk_referrer_url=https://1games.io/space-wars-battleground",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/space-wars-battleground-icon.png",
+      "artwork": "/assets/1games/space-wars-battleground-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/space-wars-battleground/space-wars-battleground-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/space-wars-battleground/space-wars-battleground.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play team matches with characters in stylized space arenas.",
+        "about": [
+          "Play team matches with characters in stylized space arenas.",
+          "Compare the character descriptions before selecting one."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Compare the character descriptions before selecting one."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Compare the character descriptions before selecting one."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "army-strike",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Army Strike",
+    "category": {
+      "en": "Fictional wave-defense campaign"
+    },
+    "source": "https://1games.io/army-strike",
+    "url": "https://game.1games.io/army-strike/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/army-strike-icon.png",
+      "artwork": "/assets/1games/army-strike-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/army-strike/army-strike-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/army-strike/army-strike.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play a fictional wave-defense campaign with missions and game bosses.",
+        "about": [
+          "Play a fictional wave-defense campaign with missions and game bosses.",
+          "Check each mission’s displayed goal before the round starts."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check each mission’s displayed goal before the round starts."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check each mission’s displayed goal before the round starts."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "miami-outlaw-x",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Miami Outlaw X",
+    "category": {
+      "en": "Urban sandbox mission selection"
+    },
+    "source": "https://1games.io/miami-outlaw-x",
+    "url": "https://game.1games.io/miami-outlaw-x/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/miami-outlaw-x-icon.webp",
+      "artwork": "/assets/1games/miami-outlaw-x-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/miami-outlaw-x/miami-outlaw-x-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/miami-outlaw-x/miami-outlaw-x.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive through a fictional city and start optional arcade missions.",
+        "about": [
+          "Drive through a fictional city and start optional arcade missions.",
+          "Use the mission markers to explore a new district."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use the mission markers to explore a new district."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use the mission markers to explore a new district."
+          ]
+        ]
+      }
+    }
   }
 ]

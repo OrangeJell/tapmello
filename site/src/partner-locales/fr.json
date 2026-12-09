@@ -26456,6 +26456,966 @@
           "Vérifiez le mode sélectionné avant la prochaine manche."
         ]
       ]
+    },
+    "dashot-io": {
+      "category": "Arène",
+      "summary": "Disputez des matchs rapides dans des arènes colorées.",
+      "about": [
+        "Disputez des matchs rapides dans des arènes colorées.",
+        "Choisissez un mode comme la capture du drapeau ou le match en équipe."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez un mode comme la capture du drapeau ou le match en équipe."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Choisissez un mode comme la capture du drapeau ou le match en équipe."
+        ]
+      ]
+    },
+    "retakes-io": {
+      "category": "Arène",
+      "summary": "Rejoignez des matchs multijoueurs ou des duels dans le navigateur.",
+      "about": [
+        "Rejoignez des matchs multijoueurs ou des duels dans le navigateur.",
+        "Vérifiez l’objectif du salon avant d’entrer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez l’objectif du salon avant d’entrer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Vérifiez l’objectif du salon avant d’entrer."
+        ]
+      ]
+    },
+    "blombo-io": {
+      "category": "Simulation",
+      "summary": "Découvrez des mondes 3D créés par les joueurs avec votre avatar.",
+      "about": [
+        "Découvrez des mondes 3D créés par les joueurs avec votre avatar.",
+        "Parcourez les mondes actifs ou bien notés."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Parcourez les mondes actifs ou bien notés."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Parcourez les mondes actifs ou bien notés."
+        ]
+      ]
+    },
+    "boxity-io": {
+      "category": "Simulation",
+      "summary": "Explorez un salon 3D qui relie plusieurs mini-jeux.",
+      "about": [
+        "Explorez un salon 3D qui relie plusieurs mini-jeux.",
+        "Choisissez un parcours ou un bac à sable depuis le salon."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez un parcours ou un bac à sable depuis le salon."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Choisissez un parcours ou un bac à sable depuis le salon."
+        ]
+      ]
+    },
+    "battalion-commander-1917": {
+      "category": "Arcade",
+      "summary": "Progressez dans une campagne fictive vue du dessus pendant la Première Guerre mondiale.",
+      "about": [
+        "Progressez dans une campagne fictive vue du dessus pendant la Première Guerre mondiale.",
+        "Les personnages secourus peuvent rejoindre le groupe."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Les personnages secourus peuvent rejoindre le groupe."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les personnages secourus peuvent rejoindre le groupe."
+        ]
+      ]
+    },
+    "cleaning-simulator": {
+      "category": "Simulation",
+      "summary": "Effectuez des activités de nettoyage dans un jeu de simulation.",
+      "about": [
+        "Effectuez des activités de nettoyage dans un jeu de simulation.",
+        "Suivez les indications pour repérer ce qui reste à nettoyer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Suivez les indications pour repérer ce qui reste à nettoyer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Suivez les indications pour repérer ce qui reste à nettoyer."
+        ]
+      ]
+    },
+    "time-shooter-3-swat": {
+      "category": "Arcade",
+      "summary": "Jouez dans des niveaux intérieurs fictifs avec un effet de ralenti.",
+      "about": [
+        "Jouez dans des niveaux intérieurs fictifs avec un effet de ralenti.",
+        "Consultez l’objectif au début de chaque niveau."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Consultez l’objectif au début de chaque niveau."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Consultez l’objectif au début de chaque niveau."
+        ]
+      ]
+    },
+    "time-shooter": {
+      "category": "Arcade",
+      "summary": "Traversez des salles d’action où le temps influe sur les déplacements.",
+      "about": [
+        "Traversez des salles d’action où le temps influe sur les déplacements.",
+        "Observez les changements lorsque votre personnage bouge."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez les changements lorsque votre personnage bouge."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Observez les changements lorsque votre personnage bouge."
+        ]
+      ]
+    },
+    "time-shooter-2": {
+      "category": "Arcade",
+      "summary": "Avancez dans des niveaux où le temps suit vos mouvements.",
+      "about": [
+        "Avancez dans des niveaux où le temps suit vos mouvements.",
+        "Marquez une pause pour observer chaque nouvelle salle."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Marquez une pause pour observer chaque nouvelle salle."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Marquez une pause pour observer chaque nouvelle salle."
+        ]
+      ]
+    },
+    "sniper-shooter-2": {
+      "category": "Arcade",
+      "summary": "Jouez une série de missions chronométrées dans un jeu d’espionnage fictif.",
+      "about": [
+        "Jouez une série de missions chronométrées dans un jeu d’espionnage fictif.",
+        "Vérifiez les indications et le chrono avant de commencer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez les indications et le chrono avant de commencer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Vérifiez les indications et le chrono avant de commencer."
+        ]
+      ]
+    },
+    "fnaf-shooter": {
+      "category": "Arcade",
+      "summary": "Explorez des niveaux d’horreur peuplés d’animatroniques fictifs.",
+      "about": [
+        "Explorez des niveaux d’horreur peuplés d’animatroniques fictifs.",
+        "Suivez les indications au début de chaque niveau."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Suivez les indications au début de chaque niveau."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Suivez les indications au début de chaque niveau."
+        ]
+      ]
+    },
+    "the-bodyguard": {
+      "category": "Simulation",
+      "summary": "Relevez des défis de réflexes dans le rôle d’un garde fictif.",
+      "about": [
+        "Relevez des défis de réflexes dans le rôle d’un garde fictif.",
+        "Lisez l’objectif de la manche avant de répondre aux signaux du jeu."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lisez l’objectif de la manche avant de répondre aux signaux du jeu."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Lisez l’objectif de la manche avant de répondre aux signaux du jeu."
+        ]
+      ]
+    },
+    "lion-hunting-3d": {
+      "category": "Simulation",
+      "summary": "Jouez des défis chronométrés dans une forêt 3D.",
+      "about": [
+        "Jouez des défis chronométrés dans une forêt 3D.",
+        "Remplissez l’objectif affiché pour ouvrir la zone suivante."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Remplissez l’objectif affiché pour ouvrir la zone suivante."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Remplissez l’objectif affiché pour ouvrir la zone suivante."
+        ]
+      ]
+    },
+    "lion-hunter-king": {
+      "category": "Simulation",
+      "summary": "Jouez des missions animalières dans une savane fictive.",
+      "about": [
+        "Jouez des missions animalières dans une savane fictive.",
+        "Suivez les indicateurs de score et de progression."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Suivez les indicateurs de score et de progression."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Suivez les indicateurs de score et de progression."
+        ]
+      ]
+    },
+    "lion-king-simulator-wildlife-animal-hunting": {
+      "category": "Simulation",
+      "summary": "Incarnez un lion dans une nature fictive.",
+      "about": [
+        "Incarnez un lion dans une nature fictive.",
+        "Explorez les environs et consultez ses indicateurs d’état."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Explorez les environs et consultez ses indicateurs d’état."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Explorez les environs et consultez ses indicateurs d’état."
+        ]
+      ]
+    },
+    "gunblood": {
+      "category": "Arcade",
+      "summary": "Choisissez un personnage pour de courts duels de western fictifs.",
+      "about": [
+        "Choisissez un personnage pour de courts duels de western fictifs.",
+        "Surveillez le compte à rebours au début de chaque manche."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Surveillez le compte à rebours au début de chaque manche."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Surveillez le compte à rebours au début de chaque manche."
+        ]
+      ]
+    },
+    "police-simulator": {
+      "category": "Simulation",
+      "summary": "Parcourez une ville fictive pour des missions de patrouille.",
+      "about": [
+        "Parcourez une ville fictive pour des missions de patrouille.",
+        "Suivez les marqueurs pour trouver le prochain objectif."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Suivez les marqueurs pour trouver le prochain objectif."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Suivez les marqueurs pour trouver le prochain objectif."
+        ]
+      ]
+    },
+    "steal-car-duel": {
+      "category": "Course",
+      "summary": "Affrontez des défis de voitures colorés et agrandissez votre garage virtuel.",
+      "about": [
+        "Affrontez des défis de voitures colorés et agrandissez votre garage virtuel.",
+        "Comparez les catégories de véhicules au fil de la collection."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez les catégories de véhicules au fil de la collection."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Comparez les catégories de véhicules au fil de la collection."
+        ]
+      ]
+    },
+    "mr-meat-house-of-flesh": {
+      "category": "Réflexion",
+      "summary": "Explorez un manoir fictif délabré dont certains passages sont verrouillés.",
+      "about": [
+        "Explorez un manoir fictif délabré dont certains passages sont verrouillés.",
+        "Cherchez les indices qui ouvrent une nouvelle pièce."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Cherchez les indices qui ouvrent une nouvelle pièce."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Cherchez les indices qui ouvrent une nouvelle pièce."
+        ]
+      ]
+    },
+    "dig-out-of-prison": {
+      "category": "Simulation",
+      "summary": "Découvrez des objets souterrains dans un jeu d’excavation fictif.",
+      "about": [
+        "Découvrez des objets souterrains dans un jeu d’excavation fictif.",
+        "Utilisez les ressources du jeu pour améliorer l’équipement."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez les ressources du jeu pour améliorer l’équipement."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Utilisez les ressources du jeu pour améliorer l’équipement."
+        ]
+      ]
+    },
+    "no-pain-no-gain": {
+      "category": "Simulation",
+      "summary": "Expérimentez avec des pantins dans un bac à sable physique.",
+      "about": [
+        "Expérimentez avec des pantins dans un bac à sable physique.",
+        "Changez un objet pour comparer les simulations."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Changez un objet pour comparer les simulations."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Changez un objet pour comparer les simulations."
+        ]
+      ]
+    },
+    "pato-vs-cops": {
+      "category": "Course",
+      "summary": "Guidez un conducteur canard dans des poursuites dessinées.",
+      "about": [
+        "Guidez un conducteur canard dans des poursuites dessinées.",
+        "Repérez les passages libres près du prochain virage."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez les passages libres près du prochain virage."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Repérez les passages libres près du prochain virage."
+        ]
+      ]
+    },
+    "world-wars-tanks": {
+      "category": "Arcade",
+      "summary": "Pilotez un char stylisé dans des matchs d’arène.",
+      "about": [
+        "Pilotez un char stylisé dans des matchs d’arène.",
+        "Consultez le chrono et le score pour suivre la manche."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Consultez le chrono et le score pour suivre la manche."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Consultez le chrono et le score pour suivre la manche."
+        ]
+      ]
+    },
+    "hazmob-fps": {
+      "category": "Arène",
+      "summary": "Jouez en multijoueur dans des arènes 3D compactes.",
+      "about": [
+        "Jouez en multijoueur dans des arènes 3D compactes.",
+        "Consultez la progression et les contenus débloqués entre les manches."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Consultez la progression et les contenus débloqués entre les manches."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Consultez la progression et les contenus débloqués entre les manches."
+        ]
+      ]
+    },
+    "fragen": {
+      "category": "Arcade",
+      "summary": "Jouez de courts matchs fictifs à la première personne dans plusieurs modes.",
+      "about": [
+        "Jouez de courts matchs fictifs à la première personne dans plusieurs modes.",
+        "Lisez l’objectif de score avant de rejoindre."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lisez l’objectif de score avant de rejoindre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Lisez l’objectif de score avant de rejoindre."
+        ]
+      ]
+    },
+    "battle-shot-elite": {
+      "category": "Arène",
+      "summary": "Rejoignez des manches multijoueurs rapides et suivez votre progression.",
+      "about": [
+        "Rejoignez des manches multijoueurs rapides et suivez votre progression.",
+        "Vérifiez les règles du mode avant le match."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez les règles du mode avant le match."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Vérifiez les règles du mode avant le match."
+        ]
+      ]
+    },
+    "war-of-gun": {
+      "category": "Arcade",
+      "summary": "Explorez des matchs d’action fictifs aux modes variés.",
+      "about": [
+        "Explorez des matchs d’action fictifs aux modes variés.",
+        "Consultez le menu pour voir les modes disponibles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Consultez le menu pour voir les modes disponibles."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Consultez le menu pour voir les modes disponibles."
+        ]
+      ]
+    },
+    "zombie-battle-royale": {
+      "category": "Arcade",
+      "summary": "Participez à une manche fictive avec zombies et rivaux.",
+      "about": [
+        "Participez à une manche fictive avec zombies et rivaux.",
+        "Suivez les indicateurs d’état au fil de la manche."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Suivez les indicateurs d’état au fil de la manche."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Suivez les indicateurs d’état au fil de la manche."
+        ]
+      ]
+    },
+    "mine-blade-online": {
+      "category": "Arène",
+      "summary": "Choisissez un kit pour des duels dans une arène pixelisée.",
+      "about": [
+        "Choisissez un kit pour des duels dans une arène pixelisée.",
+        "Comparez les descriptions des kits avant un match."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez les descriptions des kits avant un match."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Comparez les descriptions des kits avant un match."
+        ]
+      ]
+    },
+    "police-gangster-chase": {
+      "category": "Course",
+      "summary": "Pilotez dans des niveaux de poursuite arcade en ville fictive.",
+      "about": [
+        "Pilotez dans des niveaux de poursuite arcade en ville fictive.",
+        "Consultez le compteur de mission pour suivre votre progression."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Consultez le compteur de mission pour suivre votre progression."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Consultez le compteur de mission pour suivre votre progression."
+        ]
+      ]
+    },
+    "command-strike-fps": {
+      "category": "Arcade",
+      "summary": "Jouez une sélection de missions fictives à la première personne.",
+      "about": [
+        "Jouez une sélection de missions fictives à la première personne.",
+        "Choisissez une mission et lisez ses objectifs avant de commencer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez une mission et lisez ses objectifs avant de commencer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Choisissez une mission et lisez ses objectifs avant de commencer."
+        ]
+      ]
+    },
+    "stickman-warriors-superhero-fight": {
+      "category": "Arcade",
+      "summary": "Choisissez un personnage dessiné de style super-héros pour des duels en 2D.",
+      "about": [
+        "Choisissez un personnage dessiné de style super-héros pour des duels en 2D.",
+        "Essayez diverses capacités en jeu au fil des manches."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Essayez diverses capacités en jeu au fil des manches."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Essayez diverses capacités en jeu au fil des manches."
+        ]
+      ]
+    },
+    "steel-front": {
+      "category": "Arcade",
+      "summary": "Explorez des niveaux fictifs de la Seconde Guerre mondiale avec différents véhicules.",
+      "about": [
+        "Explorez des niveaux fictifs de la Seconde Guerre mondiale avec différents véhicules.",
+        "Consultez les modes disponibles dans le menu."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Consultez les modes disponibles dans le menu."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Consultez les modes disponibles dans le menu."
+        ]
+      ]
+    },
+    "murder-mystery-2-online": {
+      "category": "Réflexion",
+      "summary": "Rejoignez un mystère multijoueur avec des rôles cachés.",
+      "about": [
+        "Rejoignez un mystère multijoueur avec des rôles cachés.",
+        "Lisez votre rôle de départ pour connaître l’objectif."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lisez votre rôle de départ pour connaître l’objectif."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Lisez votre rôle de départ pour connaître l’objectif."
+        ]
+      ]
+    },
+    "bayday-io": {
+      "category": "Simulation",
+      "summary": "Explorez une ville ouverte avec conduite et missions facultatives.",
+      "about": [
+        "Explorez une ville ouverte avec conduite et missions facultatives.",
+        "Choisissez un objectif ou explorez à votre rythme."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez un objectif ou explorez à votre rythme."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Choisissez un objectif ou explorez à votre rythme."
+        ]
+      ]
+    },
+    "grand-city-auto-vi": {
+      "category": "Simulation",
+      "summary": "Explorez une ville ouverte fictive avec divers véhicules et activités.",
+      "about": [
+        "Explorez une ville ouverte fictive avec divers véhicules et activités.",
+        "Repérez les missions indiquées en changeant de quartier."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez les missions indiquées en changeant de quartier."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Repérez les missions indiquées en changeant de quartier."
+        ]
+      ]
+    },
+    "car-theft-city": {
+      "category": "Simulation",
+      "summary": "Explorez un bac à sable de conduite dans une ville fictive.",
+      "about": [
+        "Explorez un bac à sable de conduite dans une ville fictive.",
+        "Comparez la maniabilité des véhicules du jeu."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez la maniabilité des véhicules du jeu."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Comparez la maniabilité des véhicules du jeu."
+        ]
+      ]
+    },
+    "space-wars-battleground": {
+      "category": "Arcade",
+      "summary": "Jouez en équipe avec différents personnages dans des arènes spatiales.",
+      "about": [
+        "Jouez en équipe avec différents personnages dans des arènes spatiales.",
+        "Comparez leurs descriptions avant d’en choisir un."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez leurs descriptions avant d’en choisir un."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Comparez leurs descriptions avant d’en choisir un."
+        ]
+      ]
+    },
+    "army-strike": {
+      "category": "Arcade",
+      "summary": "Jouez une campagne fictive de défense par vagues avec missions et boss.",
+      "about": [
+        "Jouez une campagne fictive de défense par vagues avec missions et boss.",
+        "Lisez l’objectif affiché avant chaque manche."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lisez l’objectif affiché avant chaque manche."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Lisez l’objectif affiché avant chaque manche."
+        ]
+      ]
+    },
+    "miami-outlaw-x": {
+      "category": "Simulation",
+      "summary": "Parcourez une ville fictive et lancez des missions arcade facultatives.",
+      "about": [
+        "Parcourez une ville fictive et lancez des missions arcade facultatives.",
+        "Suivez les marqueurs pour explorer un autre quartier."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Suivez les marqueurs pour explorer un autre quartier."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Suivez les marqueurs pour explorer un autre quartier."
+        ]
+      ]
     }
   }
 }
