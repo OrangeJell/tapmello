@@ -23576,6 +23576,966 @@
           "Redressez votre engin en l’air avant de retrouver la piste."
         ]
       ]
+    },
+    "sprunkybox": {
+      "category": "Simulation",
+      "summary": "Disposez des monstres en feutrine pour créer une musique d’Halloween.",
+      "about": [
+        "Disposez des monstres en feutrine pour créer une musique d’Halloween.",
+        "Essayez différentes combinaisons pour entendre des sons cachés."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Essayez différentes combinaisons pour entendre des sons cachés."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Essayez différentes combinaisons pour entendre des sons cachés."
+        ]
+      ]
+    },
+    "city-hero": {
+      "category": "Jeu de plateforme",
+      "summary": "Balancez-vous entre les toits de la ville fictive de Vice Town.",
+      "about": [
+        "Balancez-vous entre les toits de la ville fictive de Vice Town.",
+        "La corde permet de passer d’un bâtiment à l’autre."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "La corde permet de passer d’un bâtiment à l’autre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "La corde permet de passer d’un bâtiment à l’autre."
+        ]
+      ]
+    },
+    "upgrade-the-cars": {
+      "category": "Course",
+      "summary": "Franchissez des portes qui modifient la valeur de la voiture.",
+      "about": [
+        "Franchissez des portes qui modifient la valeur de la voiture.",
+        "Comparez les effets affichés avant de changer de voie."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez les effets affichés avant de changer de voie."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Comparez les effets affichés avant de changer de voie."
+        ]
+      ]
+    },
+    "fiva-26-soccer": {
+      "category": "Sport",
+      "summary": "Choisissez une sélection pour des matchs de football rapides.",
+      "about": [
+        "Choisissez une sélection pour des matchs de football rapides.",
+        "Utilisez les récompenses entre les matchs pour renforcer l’équipe."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez les récompenses entre les matchs pour renforcer l’équipe."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Utilisez les récompenses entre les matchs pour renforcer l’équipe."
+        ]
+      ]
+    },
+    "rider-rush": {
+      "category": "Course",
+      "summary": "Pilotez une moto futuriste sur des pistes néon.",
+      "about": [
+        "Pilotez une moto futuriste sur des pistes néon.",
+        "Repérez les changements de couleur avant de sauter."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez les changements de couleur avant de sauter."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Repérez les changements de couleur avant de sauter."
+        ]
+      ]
+    },
+    "stickman-team-detroit": {
+      "category": "Arcade",
+      "summary": "Choisissez l’un des trois héros pour des niveaux à défilement horizontal.",
+      "about": [
+        "Choisissez l’un des trois héros pour des niveaux à défilement horizontal.",
+        "Essayez leurs différentes capacités."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Essayez leurs différentes capacités."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Essayez leurs différentes capacités."
+        ]
+      ]
+    },
+    "two-rx7-drifters": {
+      "category": "Course",
+      "summary": "Faites déraper une RX7 dans les virages serrés.",
+      "about": [
+        "Faites déraper une RX7 dans les virages serrés.",
+        "Entraînez-vous seul avant de défier un ami."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Entraînez-vous seul avant de défier un ami."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Entraînez-vous seul avant de défier un ami."
+        ]
+      ]
+    },
+    "drunken-fighters": {
+      "category": "Sport",
+      "summary": "Boxez avec des mouvements de pantin dans un ring dessiné.",
+      "about": [
+        "Boxez avec des mouvements de pantin dans un ring dessiné.",
+        "Retrouvez l’équilibre avant le prochain échange."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Retrouvez l’équilibre avant le prochain échange."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Retrouvez l’équilibre avant le prochain échange."
+        ]
+      ]
+    },
+    "stickman-brawler": {
+      "category": "Arcade",
+      "summary": "Enchaînez les combats d’arène avec un personnage dessiné.",
+      "about": [
+        "Enchaînez les combats d’arène avec un personnage dessiné.",
+        "Utilisez les récompenses pour débloquer des capacités."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez les récompenses pour débloquer des capacités."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Utilisez les récompenses pour débloquer des capacités."
+        ]
+      ]
+    },
+    "ragdoll-football": {
+      "category": "Sport",
+      "summary": "Jouez de courts matchs avec des personnages désarticulés.",
+      "about": [
+        "Jouez de courts matchs avec des personnages désarticulés.",
+        "Suivez le rebond et adaptez-vous à leurs mouvements."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Suivez le rebond et adaptez-vous à leurs mouvements."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Suivez le rebond et adaptez-vous à leurs mouvements."
+        ]
+      ]
+    },
+    "stickman-adventure": {
+      "category": "Jeu de plateforme",
+      "summary": "Explorez des dimensions différentes lors d’une mission de sauvetage.",
+      "about": [
+        "Explorez des dimensions différentes lors d’une mission de sauvetage.",
+        "Cherchez un passage latéral si la route principale s’arrête."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Cherchez un passage latéral si la route principale s’arrête."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Cherchez un passage latéral si la route principale s’arrête."
+        ]
+      ]
+    },
+    "arrow-arena": {
+      "category": "Arène",
+      "summary": "Participez à des duels de tir à l’arc dans une arène pixelisée.",
+      "about": [
+        "Participez à des duels de tir à l’arc dans une arène pixelisée.",
+        "Comparez les améliorations proposées avant d’en choisir une."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez les améliorations proposées avant d’en choisir une."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Comparez les améliorations proposées avant d’en choisir une."
+        ]
+      ]
+    },
+    "vex-3-xmas": {
+      "category": "Jeu de plateforme",
+      "summary": "Courez et sautez dans des niveaux de fête enneigés.",
+      "about": [
+        "Courez et sautez dans des niveaux de fête enneigés.",
+        "Synchronisez vos réceptions avec les obstacles en sucre d’orge."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Synchronisez vos réceptions avec les obstacles en sucre d’orge."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Synchronisez vos réceptions avec les obstacles en sucre d’orge."
+        ]
+      ]
+    },
+    "airport-security": {
+      "category": "Simulation",
+      "summary": "Jouez des manches dans un poste de contrôle fictif.",
+      "about": [
+        "Jouez des manches dans un poste de contrôle fictif.",
+        "Suivez les indications à l’écran pour chaque passager."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Suivez les indications à l’écran pour chaque passager."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Suivez les indications à l’écran pour chaque passager."
+        ]
+      ]
+    },
+    "clash-of-vikings": {
+      "category": "Stratégie",
+      "summary": "Jouez des cartes vikings pour défendre des tours et disputer les voies.",
+      "about": [
+        "Jouez des cartes vikings pour défendre des tours et disputer les voies.",
+        "Vérifiez le coût en magie avant de jouer une carte."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez le coût en magie avant de jouer une carte."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Vérifiez le coût en magie avant de jouer une carte."
+        ]
+      ]
+    },
+    "bob-the-robber-3": {
+      "category": "Réflexion",
+      "summary": "Résolvez les énigmes de gadgets dans la base fictive de Bob.",
+      "about": [
+        "Résolvez les énigmes de gadgets dans la base fictive de Bob.",
+        "Laissez-vous guider par les indications du niveau."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Laissez-vous guider par les indications du niveau."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Laissez-vous guider par les indications du niveau."
+        ]
+      ]
+    },
+    "shell-survivor": {
+      "category": "Arcade",
+      "summary": "Guidez un personnage face à des vagues extraterrestres, vu du dessus.",
+      "about": [
+        "Guidez un personnage face à des vagues extraterrestres, vu du dessus.",
+        "Examinez les améliorations entre les vagues."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Examinez les améliorations entre les vagues."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Examinez les améliorations entre les vagues."
+        ]
+      ]
+    },
+    "cat-chaos-simulator": {
+      "category": "Simulation",
+      "summary": "Explorez maisons et parcs avec un chat espiègle.",
+      "about": [
+        "Explorez maisons et parcs avec un chat espiègle.",
+        "Touchez différents objets pour observer leur mouvement."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Touchez différents objets pour observer leur mouvement."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Touchez différents objets pour observer leur mouvement."
+        ]
+      ]
+    },
+    "uphill-rush-12": {
+      "category": "Course",
+      "summary": "Dévalez des toboggans à spirales et à sauts.",
+      "about": [
+        "Dévalez des toboggans à spirales et à sauts.",
+        "Ajustez votre inclinaison avant de retrouver la piste."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Ajustez votre inclinaison avant de retrouver la piste."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Ajustez votre inclinaison avant de retrouver la piste."
+        ]
+      ]
+    },
+    "stick-war-infinity-duel": {
+      "category": "Arcade",
+      "summary": "Jouez des duels de personnages dessinés sur de petites plateformes.",
+      "about": [
+        "Jouez des duels de personnages dessinés sur de petites plateformes.",
+        "Surveillez les bords pendant vos déplacements."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Surveillez les bords pendant vos déplacements."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Surveillez les bords pendant vos déplacements."
+        ]
+      ]
+    },
+    "squid-runner": {
+      "category": "Arcade",
+      "summary": "Courez jusqu’à l’arrivée à travers des épreuves fictives.",
+      "about": [
+        "Courez jusqu’à l’arrivée à travers des épreuves fictives.",
+        "Observez les pièges mobiles avant de sauter ou de changer de voie."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez les pièges mobiles avant de sauter ou de changer de voie."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Observez les pièges mobiles avant de sauter ou de changer de voie."
+        ]
+      ]
+    },
+    "squidly-game-tug-of-war": {
+      "category": "Sport",
+      "summary": "Coordonnez une équipe dans un tir à la corde animé.",
+      "about": [
+        "Coordonnez une équipe dans un tir à la corde animé.",
+        "Suivez le rythme affiché pour tirer au bon moment."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Suivez le rythme affiché pour tirer au bon moment."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Suivez le rythme affiché pour tirer au bon moment."
+        ]
+      ]
+    },
+    "starving-lion": {
+      "category": "Réflexion",
+      "summary": "Coupez des cordes oscillantes pour nourrir un petit lion.",
+      "about": [
+        "Coupez des cordes oscillantes pour nourrir un petit lion.",
+        "Observez la trajectoire de la nourriture avant de couper."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez la trajectoire de la nourriture avant de couper."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Observez la trajectoire de la nourriture avant de couper."
+        ]
+      ]
+    },
+    "traffic-tour": {
+      "category": "Course",
+      "summary": "Traversez la circulation sur des routes avec virages et obstacles.",
+      "about": [
+        "Traversez la circulation sur des routes avec virages et obstacles.",
+        "Trouvez une voie libre avant de dépasser."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Trouvez une voie libre avant de dépasser."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Trouvez une voie libre avant de dépasser."
+        ]
+      ]
+    },
+    "devil-duck-not-a-troll-game": {
+      "category": "Jeu de plateforme",
+      "summary": "Guidez un canard à travers des niveaux aux pièges imprévus.",
+      "about": [
+        "Guidez un canard à travers des niveaux aux pièges imprévus.",
+        "Après un saut raté, repérez ce qui a changé."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Après un saut raté, repérez ce qui a changé."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Après un saut raté, repérez ce qui a changé."
+        ]
+      ]
+    },
+    "love-tester-3": {
+      "category": "Simulation",
+      "summary": "Saisissez des prénoms pour afficher un score ludique.",
+      "about": [
+        "Saisissez des prénoms pour afficher un score ludique.",
+        "Considérez le score comme un résultat de jeu."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Considérez le score comme un résultat de jeu."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Considérez le score comme un résultat de jeu."
+        ]
+      ]
+    },
+    "car-crash-simulator": {
+      "category": "Simulation",
+      "summary": "Testez des voitures et collisions virtuelles sur des cartes ouvertes.",
+      "about": [
+        "Testez des voitures et collisions virtuelles sur des cartes ouvertes.",
+        "Comparez différents véhicules sur une même carte."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez différents véhicules sur une même carte."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Comparez différents véhicules sur une même carte."
+        ]
+      ]
+    },
+    "simon-super-rabbit": {
+      "category": "Réflexion",
+      "summary": "Rejoignez le lapin Simon dans des défis dessinés.",
+      "about": [
+        "Rejoignez le lapin Simon dans des défis dessinés.",
+        "Suivez les indices visuels pour résoudre chaque énigme."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Suivez les indices visuels pour résoudre chaque énigme."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Suivez les indices visuels pour résoudre chaque énigme."
+        ]
+      ]
+    },
+    "backgammon-narde": {
+      "category": "Jeu de plateau",
+      "summary": "Déplacez vos pions sur un plateau de Narde.",
+      "about": [
+        "Déplacez vos pions sur un plateau de Narde.",
+        "Comparez les coups autorisés après chaque lancer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez les coups autorisés après chaque lancer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Comparez les coups autorisés après chaque lancer."
+        ]
+      ]
+    },
+    "impostor": {
+      "category": "Réflexion",
+      "summary": "Jouez un mystère à rôles à bord d’un vaisseau.",
+      "about": [
+        "Jouez un mystère à rôles à bord d’un vaisseau.",
+        "Lisez le rôle affiché au début pour connaître votre objectif."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lisez le rôle affiché au début pour connaître votre objectif."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Lisez le rôle affiché au début pour connaître votre objectif."
+        ]
+      ]
+    },
+    "craftmine": {
+      "category": "Simulation",
+      "summary": "Explorez un monde pixelisé en 2D et collectez des matériaux.",
+      "about": [
+        "Explorez un monde pixelisé en 2D et collectez des matériaux.",
+        "Fabriquez des objets utiles quand vos réserves augmentent."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Fabriquez des objets utiles quand vos réserves augmentent."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Fabriquez des objets utiles quand vos réserves augmentent."
+        ]
+      ]
+    },
+    "tnt-blaster": {
+      "category": "Simulation",
+      "summary": "Jouez des missions de démolition dans un monde fait de blocs.",
+      "about": [
+        "Jouez des missions de démolition dans un monde fait de blocs.",
+        "Le jeu attribue des étoiles aux missions terminées."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Le jeu attribue des étoiles aux missions terminées."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Le jeu attribue des étoiles aux missions terminées."
+        ]
+      ]
+    },
+    "rooftop-snipers": {
+      "category": "Arcade",
+      "summary": "Affrontez un rival dans un jeu de physique sur les toits.",
+      "about": [
+        "Affrontez un rival dans un jeu de physique sur les toits.",
+        "La manche se décide quand un personnage tombe de la plateforme."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "La manche se décide quand un personnage tombe de la plateforme."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "La manche se décide quand un personnage tombe de la plateforme."
+        ]
+      ]
+    },
+    "superfighters": {
+      "category": "Arcade",
+      "summary": "Jouez dans des arènes 2D contre l’ordinateur ou un adversaire local.",
+      "about": [
+        "Jouez dans des arènes 2D contre l’ordinateur ou un adversaire local.",
+        "Examinez le terrain avant de choisir une position de départ."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Examinez le terrain avant de choisir une position de départ."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Examinez le terrain avant de choisir une position de départ."
+        ]
+      ]
+    },
+    "drunken-duel": {
+      "category": "Arcade",
+      "summary": "Jouez un duel dessiné avec des personnages désarticulés.",
+      "about": [
+        "Jouez un duel dessiné avec des personnages désarticulés.",
+        "Observez leurs mouvements pendant les manches physiques."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez leurs mouvements pendant les manches physiques."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Observez leurs mouvements pendant les manches physiques."
+        ]
+      ]
+    },
+    "drunken-duel-2": {
+      "category": "Arcade",
+      "summary": "Choisissez le personnage orange ou bleu pour un duel sur les toits.",
+      "about": [
+        "Choisissez le personnage orange ou bleu pour un duel sur les toits.",
+        "La nouvelle arène introduit des obstacles mobiles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "La nouvelle arène introduit des obstacles mobiles."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "La nouvelle arène introduit des obstacles mobiles."
+        ]
+      ]
+    },
+    "dumb-ways-to-die-2-the-games": {
+      "category": "Arcade",
+      "summary": "Enchaînez de courts mini-jeux fantaisistes.",
+      "about": [
+        "Enchaînez de courts mini-jeux fantaisistes.",
+        "Lisez chaque consigne rapidement, car l’objectif change."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lisez chaque consigne rapidement, car l’objectif change."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Lisez chaque consigne rapidement, car l’objectif change."
+        ]
+      ]
+    },
+    "dumb-ways-to-die-3-world-tour": {
+      "category": "Arcade",
+      "summary": "Jouez à des mini-jeux de voyage et reconstruisez Dumbville.",
+      "about": [
+        "Jouez à des mini-jeux de voyage et reconstruisez Dumbville.",
+        "Revenez en ville pour observer les changements."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Revenez en ville pour observer les changements."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Revenez en ville pour observer les changements."
+        ]
+      ]
+    },
+    "dumb-ways-jr-zany-s-hospital": {
+      "category": "Simulation",
+      "summary": "Explorez un hôpital dessiné et prenez soin de ses personnages.",
+      "about": [
+        "Explorez un hôpital dessiné et prenez soin de ses personnages.",
+        "Choisissez une pièce et suivez les indications visuelles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez une pièce et suivez les indications visuelles."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Choisissez une pièce et suivez les indications visuelles."
+        ]
+      ]
+    },
+    "poptropica": {
+      "category": "Réflexion",
+      "summary": "Voyagez d’île en île pour résoudre des énigmes narratives.",
+      "about": [
+        "Voyagez d’île en île pour résoudre des énigmes narratives.",
+        "Parlez aux personnages et examinez les objets collectés."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Parlez aux personnages et examinez les objets collectés."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Parlez aux personnages et examinez les objets collectés."
+        ]
+      ]
     }
   }
 }
