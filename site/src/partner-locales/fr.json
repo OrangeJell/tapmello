@@ -21656,6 +21656,966 @@
           "Tubes et rampes modifient l’approche des sauts."
         ]
       ]
+    },
+    "supermarket-brawl": {
+      "category": "Arcade",
+      "summary": "Survivez à des vagues dans un supermarché animé.",
+      "about": [
+        "Survivez à des vagues dans un supermarché animé.",
+        "Les adversaires arrivent par différents rayons."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez la parade quand l’indicateur annonce un coup."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les adversaires arrivent par différents rayons."
+        ]
+      ]
+    },
+    "uphill-rush-9": {
+      "category": "Course",
+      "summary": "Traversez fermes et villages de l’Ouest à cheval.",
+      "about": [
+        "Traversez fermes et villages de l’Ouest à cheval.",
+        "Plusieurs montures peuvent être débloquées."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Prenez de l’élan avant l’obstacle et stabilisez la réception."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Plusieurs montures peuvent être débloquées."
+        ]
+      ]
+    },
+    "football-duel": {
+      "category": "Sport",
+      "summary": "Alternez tirs au but et arrêts.",
+      "about": [
+        "Alternez tirs au but et arrêts.",
+        "Le but est d’atteindre cinq buts en premier."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Attendez un bon angle avant de tirer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Le but est d’atteindre cinq buts en premier."
+        ]
+      ]
+    },
+    "closed-city": {
+      "category": "Arcade",
+      "summary": "Explorez une ville fictive envahie par des infectés.",
+      "about": [
+        "Explorez une ville fictive envahie par des infectés.",
+        "Les ressources sont limitées dans les quartiers abandonnés."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez les bonus du jeu avant la prochaine vague."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les ressources sont limitées dans les quartiers abandonnés."
+        ]
+      ]
+    },
+    "call-of-tanks": {
+      "category": "Stratégie",
+      "summary": "Déployez des chars dessinés dans un jeu de stratégie en temps réel.",
+      "about": [
+        "Déployez des chars dessinés dans un jeu de stratégie en temps réel.",
+        "La progression débloque des unités et des améliorations de base."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Regardez le coût de chaque unité avant de la déployer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "La progression débloque des unités et des améliorations de base."
+        ]
+      ]
+    },
+    "shot-trigger": {
+      "category": "Arcade",
+      "summary": "Suivez un héros acrobatique dans des niveaux à défilement horizontal.",
+      "about": [
+        "Suivez un héros acrobatique dans des niveaux à défilement horizontal.",
+        "Le jeu ralentit pendant les saltos."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez le repère à l’écran quand le personnage se retourne."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Le jeu ralentit pendant les saltos."
+        ]
+      ]
+    },
+    "cannon-shooter": {
+      "category": "Arcade",
+      "summary": "Projetez des personnages dessinés à travers des portes numériques.",
+      "about": [
+        "Projetez des personnages dessinés à travers des portes numériques.",
+        "Les bonus modifient les unités envoyées."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez les bonus affichés avant de choisir une voie."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les bonus modifient les unités envoyées."
+        ]
+      ]
+    },
+    "football-stars": {
+      "category": "Sport",
+      "summary": "Jouez de courts duels de football inspirés de Bollywood.",
+      "about": [
+        "Jouez de courts duels de football inspirés de Bollywood.",
+        "Marquez avant la fin du temps."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Cherchez un angle dégagé avant de tirer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Marquez avant la fin du temps."
+        ]
+      ]
+    },
+    "stickhole-io": {
+      "category": "Arène",
+      "summary": "Déplacez un trou dans l’arène pour collecter des personnages.",
+      "about": [
+        "Déplacez un trou dans l’arène pour collecter des personnages.",
+        "La taille du trou détermine ceux qui peuvent y entrer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Commencez par de petits groupes pendant le compte à rebours."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "La taille du trou détermine ceux qui peuvent y entrer."
+        ]
+      ]
+    },
+    "sticky-road": {
+      "category": "Course",
+      "summary": "Pilotez des véhicules insolites sur des parcours irréguliers.",
+      "about": [
+        "Pilotez des véhicules insolites sur des parcours irréguliers.",
+        "Pointes et mauvaises réceptions peuvent arrêter la course."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Approchez d’un saut à une vitesse maîtrisée."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Pointes et mauvaises réceptions peuvent arrêter la course."
+        ]
+      ]
+    },
+    "tunnel-run": {
+      "category": "Arcade",
+      "summary": "Foncez dans des tunnels fermés et des tuyaux rotatifs.",
+      "about": [
+        "Foncez dans des tunnels fermés et des tuyaux rotatifs.",
+        "Un choc relance la manche."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez l’ouverture avant que la barrière tournante arrive."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Un choc relance la manche."
+        ]
+      ]
+    },
+    "blue-mushroom-cat-run": {
+      "category": "Arcade",
+      "summary": "Poursuivez un chat voleur sur des parcours colorés.",
+      "about": [
+        "Poursuivez un chat voleur sur des parcours colorés.",
+        "De l’or et des obstacles jalonnent la course."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Trouvez une voie libre avant de ramasser l’or."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "De l’or et des obstacles jalonnent la course."
+        ]
+      ]
+    },
+    "highway-racer": {
+      "category": "Course",
+      "summary": "Pilotez une voiture de course dans la circulation.",
+      "about": [
+        "Pilotez une voiture de course dans la circulation.",
+        "Les collisions interrompent votre trajet."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Attendez un espace pour dépasser avant de changer de voie."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les collisions interrompent votre trajet."
+        ]
+      ]
+    },
+    "helix-jump": {
+      "category": "Arcade",
+      "summary": "Guidez une balle rebondissante dans une tour en spirale.",
+      "about": [
+        "Guidez une balle rebondissante dans une tour en spirale.",
+        "Les zones dangereuses peuvent terminer la partie."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Tournez la tour pour placer une fente sous la balle."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les zones dangereuses peuvent terminer la partie."
+        ]
+      ]
+    },
+    "cursed-treasure-15": {
+      "category": "Stratégie",
+      "summary": "Protégez vos gemmes avec des tours adaptées au terrain.",
+      "about": [
+        "Protégez vos gemmes avec des tours adaptées au terrain.",
+        "Le type de tour et le mana dépendent du terrain."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez le sol avant de choisir un emplacement."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Le type de tour et le mana dépendent du terrain."
+        ]
+      ]
+    },
+    "cursed-treasure-level-pack": {
+      "category": "Stratégie",
+      "summary": "Défendez les gemmes sur quinze cartes supplémentaires.",
+      "about": [
+        "Défendez les gemmes sur quinze cartes supplémentaires.",
+        "Les repaires, cryptes et temples conviennent à des sites différents."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Améliorez les tours qui couvrent les chemins fréquentés."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les repaires, cryptes et temples conviennent à des sites différents."
+        ]
+      ]
+    },
+    "parkour-block-2": {
+      "category": "Jeu de plateforme",
+      "summary": "Courez et sautez sur des rebords étroits au-dessus du vide.",
+      "about": [
+        "Courez et sautez sur des rebords étroits au-dessus du vide.",
+        "La hauteur et l’écart changent selon les plateformes."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez la distance et la hauteur avant de sauter."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "La hauteur et l’écart changent selon les plateformes."
+        ]
+      ]
+    },
+    "parkour-block-xmas-special": {
+      "category": "Jeu de plateforme",
+      "summary": "Sautez sur des plateformes enneigées dans un parcours de fête.",
+      "about": [
+        "Sautez sur des plateformes enneigées dans un parcours de fête.",
+        "Les pièges et les vides coupent les passages."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Arrêtez-vous sur un bloc sûr pour prévoir le saut suivant."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les pièges et les vides coupent les passages."
+        ]
+      ]
+    },
+    "parkour-block-4": {
+      "category": "Jeu de plateforme",
+      "summary": "Atteignez le portail violet au bout du parcours.",
+      "about": [
+        "Atteignez le portail violet au bout du parcours.",
+        "Les niveaux avancés mêlent davantage de pièges et de sauts difficiles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez une réception sûre avant d’aller vers le portail."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les niveaux avancés mêlent davantage de pièges et de sauts difficiles."
+        ]
+      ]
+    },
+    "parkour-block-3d": {
+      "category": "Jeu de plateforme",
+      "summary": "Terminez des épreuves de saut sur blocs en 3D.",
+      "about": [
+        "Terminez des épreuves de saut sur blocs en 3D.",
+        "Les plateformes mobiles changent la zone de réception."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez un cycle du mouvement avant de sauter."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les plateformes mobiles changent la zone de réception."
+        ]
+      ]
+    },
+    "goat-rampage": {
+      "category": "Simulation",
+      "summary": "Explorez une ville voxel dans la peau d’une chèvre.",
+      "about": [
+        "Explorez une ville voxel dans la peau d’une chèvre.",
+        "Les rues contiennent des objets interactifs et des obstacles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Changez de rue si un passage est bloqué."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les rues contiennent des objets interactifs et des obstacles."
+        ]
+      ]
+    },
+    "vex-7": {
+      "category": "Jeu de plateforme",
+      "summary": "Courez et sautez dans des niveaux remplis de pièges.",
+      "about": [
+        "Courez et sautez dans des niveaux remplis de pièges.",
+        "Les pièces débloquent des apparences."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Ramassez les pièces sur les chemins sûrs vers la sortie."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les pièces débloquent des apparences."
+        ]
+      ]
+    },
+    "rolly-vortex": {
+      "category": "Arcade",
+      "summary": "Faites rouler une balle dans un vortex tournant.",
+      "about": [
+        "Faites rouler une balle dans un vortex tournant.",
+        "Les barrières en rotation réduisent les passages sûrs."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Rejoignez une ouverture avant l’arrivée de la barrière."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les barrières en rotation réduisent les passages sûrs."
+        ]
+      ]
+    },
+    "vex-3": {
+      "category": "Jeu de plateforme",
+      "summary": "Guidez un personnage à travers des actes remplis de pièges mobiles.",
+      "about": [
+        "Guidez un personnage à travers des actes remplis de pièges mobiles.",
+        "Certaines plateformes s’effondrent au contact."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Continuez à bouger sur une plateforme instable."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Certaines plateformes s’effondrent au contact."
+        ]
+      ]
+    },
+    "vex-4": {
+      "category": "Jeu de plateforme",
+      "summary": "Traversez des actes qui combinent course, glissade et nage.",
+      "about": [
+        "Traversez des actes qui combinent course, glissade et nage.",
+        "Pièges et plateformes mobiles interrompent les trajets."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Adaptez le mouvement à l’obstacle suivant."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Pièges et plateformes mobiles interrompent les trajets."
+        ]
+      ]
+    },
+    "vex-5": {
+      "category": "Jeu de plateforme",
+      "summary": "Guidez le personnage à travers des actes dangereux.",
+      "about": [
+        "Guidez le personnage à travers des actes dangereux.",
+        "Les drapeaux servent de points de reprise."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Rejoignez un drapeau avant le passage difficile suivant."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les drapeaux servent de points de reprise."
+        ]
+      ]
+    },
+    "vex-6": {
+      "category": "Jeu de plateforme",
+      "summary": "Traversez des niveaux rythmés par des mécanismes mobiles.",
+      "about": [
+        "Traversez des niveaux rythmés par des mécanismes mobiles.",
+        "Les essais aident à repérer quand un passage s’ouvre."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez un mouvement complet avant de traverser."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les essais aident à repérer quand un passage s’ouvre."
+        ]
+      ]
+    },
+    "moto-x3m-spooky-land": {
+      "category": "Course",
+      "summary": "Pilotez sur des pistes de motocross d’Halloween.",
+      "about": [
+        "Pilotez sur des pistes de motocross d’Halloween.",
+        "Rampes et pièges mobiles ponctuent le chrono."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Redressez la moto en l’air avant l’atterrissage."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Rampes et pièges mobiles ponctuent le chrono."
+        ]
+      ]
+    },
+    "bob-the-robber": {
+      "category": "Réflexion",
+      "summary": "Trouvez les preuves cachées dans les bâtiments fictifs de Bob.",
+      "about": [
+        "Trouvez les preuves cachées dans les bâtiments fictifs de Bob.",
+        "Chaque salle propose des énigmes et des passages à synchroniser."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Cherchez l’objet qui ouvre la salle suivante."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Chaque salle propose des énigmes et des passages à synchroniser."
+        ]
+      ]
+    },
+    "bob-the-robber-2": {
+      "category": "Réflexion",
+      "summary": "Résolvez de nouveaux niveaux d’infiltration avec Bob.",
+      "about": [
+        "Résolvez de nouveaux niveaux d’infiltration avec Bob.",
+        "La suite ajoute des tenues, des gadgets et des salles plus complexes."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lisez les indications avant de choisir un gadget."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "La suite ajoute des tenues, des gadgets et des salles plus complexes."
+        ]
+      ]
+    },
+    "bob-the-robber-4-season-1-france": {
+      "category": "Réflexion",
+      "summary": "Explorez les galeries parisiennes de Bob.",
+      "about": [
+        "Explorez les galeries parisiennes de Bob.",
+        "Portes, interrupteurs et lasers relient les salles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Cherchez des indices près des portes verrouillées du jeu."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Portes, interrupteurs et lasers relient les salles."
+        ]
+      ]
+    },
+    "bob-the-robber-4-season-2-russia": {
+      "category": "Réflexion",
+      "summary": "Explorez les domaines fictifs de la saison russe de Bob.",
+      "about": [
+        "Explorez les domaines fictifs de la saison russe de Bob.",
+        "Les salles mêlent plateforme et séquences d’énigmes."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lisez l’objectif avant d’actionner les objets de la pièce."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les salles mêlent plateforme et séquences d’énigmes."
+        ]
+      ]
+    },
+    "bob-the-robber-4-season-3-japan": {
+      "category": "Réflexion",
+      "summary": "Résolvez des énigmes sur les toits et dans les couloirs de la saison japonaise.",
+      "about": [
+        "Résolvez des énigmes sur les toits et dans les couloirs de la saison japonaise.",
+        "Portes coulissantes et lasers structurent les décors fictifs."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez les éléments de l’énigme suivante avant d’avancer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Portes coulissantes et lasers structurent les décors fictifs."
+        ]
+      ]
+    },
+    "fall-bean-2": {
+      "category": "Arcade",
+      "summary": "Faites courir un personnage haricot dans des arènes colorées.",
+      "about": [
+        "Faites courir un personnage haricot dans des arènes colorées.",
+        "Les manches ajoutent des obstacles et plateformes mobiles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Sautez quand la zone de réception est libre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les manches ajoutent des obstacles et plateformes mobiles."
+        ]
+      ]
+    },
+    "street-escape": {
+      "category": "Course",
+      "summary": "Prolongez votre course de dérapage dans une ville dessinée.",
+      "about": [
+        "Prolongez votre course de dérapage dans une ville dessinée.",
+        "Les pièces débloquent d’autres véhicules."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Ajustez le dérapage avant le virage suivant."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les pièces débloquent d’autres véhicules."
+        ]
+      ]
+    },
+    "parking-fury-3d-night-city": {
+      "category": "Simulation",
+      "summary": "Roulez dans une ville éclairée et accomplissez des missions de stationnement.",
+      "about": [
+        "Roulez dans une ville éclairée et accomplissez des missions de stationnement.",
+        "Les arrêts réussis débloquent d’autres destinations."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Ralentissez et alignez-vous avant la place marquée."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les arrêts réussis débloquent d’autres destinations."
+        ]
+      ]
+    },
+    "pixel-smash-duel": {
+      "category": "Arcade",
+      "summary": "Affrontez un rival dans une arène pixelisée à physique de pantin.",
+      "about": [
+        "Affrontez un rival dans une arène pixelisée à physique de pantin.",
+        "Poussez l’autre personnage hors du ring pour gagner."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Gardez assez de place près du bord pour vous rattraper."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Poussez l’autre personnage hors du ring pour gagner."
+        ]
+      ]
+    },
+    "riders-downhill-racing": {
+      "category": "Course",
+      "summary": "Dévalez des pentes raides et des pistes accidentées.",
+      "about": [
+        "Dévalez des pentes raides et des pistes accidentées.",
+        "Rampes et reliefs demandent des réceptions maîtrisées."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lisez la prochaine pente avant de choisir votre vitesse."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Rampes et reliefs demandent des réceptions maîtrisées."
+        ]
+      ]
+    },
+    "car-eats-car-underwater-adventure": {
+      "category": "Course",
+      "summary": "Pilotez une voiture dessinée sur des routes sous-marines.",
+      "about": [
+        "Pilotez une voiture dessinée sur des routes sous-marines.",
+        "Collines et obstacles mécaniques coupent le parcours."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Équilibrez la voiture avant de retomber après un saut."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Collines et obstacles mécaniques coupent le parcours."
+        ]
+      ]
+    },
+    "cycle-racing-game": {
+      "category": "Course",
+      "summary": "Faites une course de VTT sur une piste étroite en vue subjective.",
+      "about": [
+        "Faites une course de VTT sur une piste étroite en vue subjective.",
+        "Les rivaux et les bas-côtés rendent les dépassements difficiles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Regardez au-delà du virage avant de doubler."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les rivaux et les bas-côtés rendent les dépassements difficiles."
+        ]
+      ]
     }
   }
 }
