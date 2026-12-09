@@ -25496,6 +25496,966 @@
           "Essayez une amélioration après les premiers gains."
         ]
       ]
+    },
+    "tennis-orbit": {
+      "category": "Sport",
+      "summary": "Lancez une balle de tennis au-dessus des villes, puis dans l’espace.",
+      "about": [
+        "Lancez une balle de tennis au-dessus des villes, puis dans l’espace.",
+        "Arrêtez la jauge au bon moment, puis touchez pour modifier le rebond."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Arrêtez la jauge au bon moment, puis touchez pour modifier le rebond."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Arrêtez la jauge au bon moment, puis touchez pour modifier le rebond."
+        ]
+      ]
+    },
+    "brainrot-park": {
+      "category": "Simulation",
+      "summary": "Créez un zoo rempli de créatures insolites.",
+      "about": [
+        "Créez un zoo rempli de créatures insolites.",
+        "Fusionnez les créatures identiques pour libérer de la place."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Fusionnez les créatures identiques pour libérer de la place."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Fusionnez les créatures identiques pour libérer de la place."
+        ]
+      ]
+    },
+    "steal-a-fish": {
+      "category": "Simulation",
+      "summary": "Créez un aquarium en collectionnant des poissons dans un monde 3D coloré.",
+      "about": [
+        "Créez un aquarium en collectionnant des poissons dans un monde 3D coloré.",
+        "Ajoutez vos prises pour enrichir la collection."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Ajoutez vos prises pour enrichir la collection."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Ajoutez vos prises pour enrichir la collection."
+        ]
+      ]
+    },
+    "steal-brainrot-eggs": {
+      "category": "Simulation",
+      "summary": "Faites éclore des œufs mystères pour peupler votre base.",
+      "about": [
+        "Faites éclore des œufs mystères pour peupler votre base.",
+        "Rapportez un œuf et attendez l’éclosion."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Rapportez un œuf et attendez l’éclosion."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Rapportez un œuf et attendez l’éclosion."
+        ]
+      ]
+    },
+    "obby-supercar-race-on-keyboard": {
+      "category": "Course",
+      "summary": "Collectionnez des voitures et courez sur des pistes Obby colorées.",
+      "about": [
+        "Collectionnez des voitures et courez sur des pistes Obby colorées.",
+        "Essayez une autre voiture à mesure que votre collection grandit."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Essayez une autre voiture à mesure que votre collection grandit."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Essayez une autre voiture à mesure que votre collection grandit."
+        ]
+      ]
+    },
+    "obby-1-double-jump": {
+      "category": "Jeu de plateforme",
+      "summary": "Traversez les obstacles avant et après le déblocage du double saut.",
+      "about": [
+        "Traversez les obstacles avant et après le déblocage du double saut.",
+        "Utilisez le second saut pour les plateformes hors de portée."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez le second saut pour les plateformes hors de portée."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Utilisez le second saut pour les plateformes hors de portée."
+        ]
+      ]
+    },
+    "1-speed-keyboard-lucky-escape": {
+      "category": "Jeu de plateforme",
+      "summary": "Propulsez un coureur cubique sur un clavier géant.",
+      "about": [
+        "Propulsez un coureur cubique sur un clavier géant.",
+        "Atteignez des touches plus éloignées pour de meilleures trouvailles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Atteignez des touches plus éloignées pour de meilleures trouvailles."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Atteignez des touches plus éloignées pour de meilleures trouvailles."
+        ]
+      ]
+    },
+    "tower-of-hell-obby-blox": {
+      "category": "Jeu de plateforme",
+      "summary": "Grimpez une tour dont les étages deviennent plus difficiles.",
+      "about": [
+        "Grimpez une tour dont les étages deviennent plus difficiles.",
+        "Alignez le saut suivant depuis un appui sûr."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Alignez le saut suivant depuis un appui sûr."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Alignez le saut suivant depuis un appui sûr."
+        ]
+      ]
+    },
+    "roblox-parkour-adventure": {
+      "category": "Jeu de plateforme",
+      "summary": "Guidez un avatar cubique à travers des obstacles 3D.",
+      "about": [
+        "Guidez un avatar cubique à travers des obstacles 3D.",
+        "Repérez les plateformes étroites et les sections à escalader."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez les plateformes étroites et les sections à escalader."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Repérez les plateformes étroites et les sections à escalader."
+        ]
+      ]
+    },
+    "zombie-dash": {
+      "category": "Arcade",
+      "summary": "Courez sur des pistes low-poly semées d’obstacles mobiles.",
+      "about": [
+        "Courez sur des pistes low-poly semées d’obstacles mobiles.",
+        "Choisissez une voie libre dès que le danger apparaît."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez une voie libre dès que le danger apparaît."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Choisissez une voie libre dès que le danger apparaît."
+        ]
+      ]
+    },
+    "horror-nun-2": {
+      "category": "Réflexion",
+      "summary": "Explorez des couloirs inquiétants dans une suite d’horreur fictive.",
+      "about": [
+        "Explorez des couloirs inquiétants dans une suite d’horreur fictive.",
+        "Fouillez les pièces voisines pour trouver les objets utiles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Fouillez les pièces voisines pour trouver les objets utiles."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Fouillez les pièces voisines pour trouver les objets utiles."
+        ]
+      ]
+    },
+    "granny-2-asylum-horror-house": {
+      "category": "Réflexion",
+      "summary": "Explorez un asile fictif inquiétant et résolvez ses énigmes d’évasion.",
+      "about": [
+        "Explorez un asile fictif inquiétant et résolvez ses énigmes d’évasion.",
+        "Examinez les objets signalés comme interactifs."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Examinez les objets signalés comme interactifs."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Examinez les objets signalés comme interactifs."
+        ]
+      ]
+    },
+    "granny-3-return-the-school": {
+      "category": "Réflexion",
+      "summary": "Cherchez une sortie dans une école hantée.",
+      "about": [
+        "Cherchez une sortie dans une école hantée.",
+        "Gardez en mémoire les indices des salles de classe."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Gardez en mémoire les indices des salles de classe."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Gardez en mémoire les indices des salles de classe."
+        ]
+      ]
+    },
+    "squid-challenge": {
+      "category": "Arcade",
+      "summary": "Enchaînez des défis de réflexes fictifs.",
+      "about": [
+        "Enchaînez des défis de réflexes fictifs.",
+        "Lisez la règle de chaque manche avant de jouer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lisez la règle de chaque manche avant de jouer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Lisez la règle de chaque manche avant de jouer."
+        ]
+      ]
+    },
+    "squid-escape-game": {
+      "category": "Réflexion",
+      "summary": "Résolvez des énigmes pour sortir d’un tournoi fictif.",
+      "about": [
+        "Résolvez des énigmes pour sortir d’un tournoi fictif.",
+        "Utilisez les indices visibles pour choisir le passage suivant."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez les indices visibles pour choisir le passage suivant."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Utilisez les indices visibles pour choisir le passage suivant."
+        ]
+      ]
+    },
+    "squid-battle-simulator": {
+      "category": "Stratégie",
+      "summary": "Disposez votre équipe avant la simulation de combat dessinée.",
+      "about": [
+        "Disposez votre équipe avant la simulation de combat dessinée.",
+        "Essayez plusieurs formations et comparez les résultats."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Essayez plusieurs formations et comparez les résultats."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Essayez plusieurs formations et comparez les résultats."
+        ]
+      ]
+    },
+    "brawl-stars-mega-simulator": {
+      "category": "Arcade",
+      "summary": "Jouez des manches courtes avec des combattants colorés.",
+      "about": [
+        "Jouez des manches courtes avec des combattants colorés.",
+        "Consultez les récompenses entre les matchs."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Consultez les récompenses entre les matchs."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Consultez les récompenses entre les matchs."
+        ]
+      ]
+    },
+    "steal-animal-eggs-online": {
+      "category": "Simulation",
+      "summary": "Ramassez des œufs pour agrandir une collection d’animaux.",
+      "about": [
+        "Ramassez des œufs pour agrandir une collection d’animaux.",
+        "Choisissez quel nouvel œuf rapporter après chaque sortie."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez quel nouvel œuf rapporter après chaque sortie."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Choisissez quel nouvel œuf rapporter après chaque sortie."
+        ]
+      ]
+    },
+    "cats-crash-arena-turbo-stars": {
+      "category": "Stratégie",
+      "summary": "Assemblez un robot dessiné et lancez des matchs d’arène.",
+      "about": [
+        "Assemblez un robot dessiné et lancez des matchs d’arène.",
+        "Changez les pièces pour comparer les configurations."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Changez les pièces pour comparer les configurations."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Changez les pièces pour comparer les configurations."
+        ]
+      ]
+    },
+    "tank-stars": {
+      "category": "Stratégie",
+      "summary": "Jouez à tour de rôle dans un jeu de chars en 2D.",
+      "about": [
+        "Jouez à tour de rôle dans un jeu de chars en 2D.",
+        "Utilisez les commandes affichées pour choisir votre action."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez les commandes affichées pour choisir votre action."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Utilisez les commandes affichées pour choisir votre action."
+        ]
+      ]
+    },
+    "arrow-count-master": {
+      "category": "Arcade",
+      "summary": "Guidez des flèches à travers des portes numérotées.",
+      "about": [
+        "Guidez des flèches à travers des portes numérotées.",
+        "Comparez les additions et multiplicateurs avant de choisir."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez les additions et multiplicateurs avant de choisir."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Comparez les additions et multiplicateurs avant de choisir."
+        ]
+      ]
+    },
+    "stickman-dismount-simulator": {
+      "category": "Simulation",
+      "summary": "Créez des installations de pantins avec rampes et véhicules.",
+      "about": [
+        "Créez des installations de pantins avec rampes et véhicules.",
+        "Changez une pièce à la fois pour comparer les trajectoires."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Changez une pièce à la fois pour comparer les trajectoires."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Changez une pièce à la fois pour comparer les trajectoires."
+        ]
+      ]
+    },
+    "gun-racing": {
+      "category": "Course",
+      "summary": "Courez sur des pistes arcade avec des bonus de véhicule.",
+      "about": [
+        "Courez sur des pistes arcade avec des bonus de véhicule.",
+        "Repérez une portion dégagée pour accélérer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez une portion dégagée pour accélérer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Repérez une portion dégagée pour accélérer."
+        ]
+      ]
+    },
+    "chicken-strike": {
+      "category": "Arcade",
+      "summary": "Disputez des matchs dans des arènes de poulets dessinés.",
+      "about": [
+        "Disputez des matchs dans des arènes de poulets dessinés.",
+        "Vérifiez le personnage et les récompenses entre les manches."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez le personnage et les récompenses entre les manches."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Vérifiez le personnage et les récompenses entre les manches."
+        ]
+      ]
+    },
+    "frontwars-io": {
+      "category": "Stratégie",
+      "summary": "Partez d’un petit territoire sur une carte partagée.",
+      "about": [
+        "Partez d’un petit territoire sur une carte partagée.",
+        "Observez les frontières et alliances quand les autres joueurs s’étendent."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez les frontières et alliances quand les autres joueurs s’étendent."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Observez les frontières et alliances quand les autres joueurs s’étendent."
+        ]
+      ]
+    },
+    "vortex-9": {
+      "category": "Arcade",
+      "summary": "Jouez en équipe dans des arènes 3D stylisées.",
+      "about": [
+        "Jouez en équipe dans des arènes 3D stylisées.",
+        "Vérifiez l’objectif du mode choisi avant le match."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez l’objectif du mode choisi avant le match."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Vérifiez l’objectif du mode choisi avant le match."
+        ]
+      ]
+    },
+    "moto-space-racing-2-player": {
+      "category": "Course",
+      "summary": "Pilotez des motos sur des pistes futuristes, seul ou à deux.",
+      "about": [
+        "Pilotez des motos sur des pistes futuristes, seul ou à deux.",
+        "Choisissez un mode avant le départ."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez un mode avant le départ."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Choisissez un mode avant le départ."
+        ]
+      ]
+    },
+    "office-brawl-room-smash": {
+      "category": "Arcade",
+      "summary": "Jouez dans un bureau dessiné rempli d’objets cassables.",
+      "about": [
+        "Jouez dans un bureau dessiné rempli d’objets cassables.",
+        "Interagissez avec plusieurs accessoires pour voir leurs réactions."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Interagissez avec plusieurs accessoires pour voir leurs réactions."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Interagissez avec plusieurs accessoires pour voir leurs réactions."
+        ]
+      ]
+    },
+    "annoying-boss-punch-game": {
+      "category": "Arcade",
+      "summary": "Explorez la physique exagérée d’un bureau burlesque.",
+      "about": [
+        "Explorez la physique exagérée d’un bureau burlesque.",
+        "Essayez un autre objet du jeu pour voir une nouvelle animation."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Essayez un autre objet du jeu pour voir une nouvelle animation."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Essayez un autre objet du jeu pour voir une nouvelle animation."
+        ]
+      ]
+    },
+    "crazy-aunty-slap-punch": {
+      "category": "Arcade",
+      "summary": "Jouez de courtes scènes dessinées avec des outils farfelus.",
+      "about": [
+        "Jouez de courtes scènes dessinées avec des outils farfelus.",
+        "Essayez divers objets pour voir leurs effets animés."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Essayez divers objets pour voir leurs effets animés."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Essayez divers objets pour voir leurs effets animés."
+        ]
+      ]
+    },
+    "they-are-coming": {
+      "category": "Stratégie",
+      "summary": "Défendez une zone de sécurité face à plusieurs vagues de zombies.",
+      "about": [
+        "Défendez une zone de sécurité face à plusieurs vagues de zombies.",
+        "Recherchez les améliorations disponibles entre les vagues."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Recherchez les améliorations disponibles entre les vagues."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Recherchez les améliorations disponibles entre les vagues."
+        ]
+      ]
+    },
+    "zombie-rush": {
+      "category": "Arcade",
+      "summary": "Déplacez-vous dans une arène 2D durant des vagues de zombies.",
+      "about": [
+        "Déplacez-vous dans une arène 2D durant des vagues de zombies.",
+        "Gardez un passage libre quand l’arène se remplit."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Gardez un passage libre quand l’arène se remplit."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Gardez un passage libre quand l’arène se remplit."
+        ]
+      ]
+    },
+    "knifeio": {
+      "category": "Arène",
+      "summary": "Déplacez un personnage entouré d’objets en orbite dans une arène stylisée.",
+      "about": [
+        "Déplacez un personnage entouré d’objets en orbite dans une arène stylisée.",
+        "Collectez des objets pour agrandir cette orbite."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Collectez des objets pour agrandir cette orbite."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Collectez des objets pour agrandir cette orbite."
+        ]
+      ]
+    },
+    "murder-mystery": {
+      "category": "Réflexion",
+      "summary": "Explorez de petites cartes dans un jeu de déduction à rôles.",
+      "about": [
+        "Explorez de petites cartes dans un jeu de déduction à rôles.",
+        "Lisez votre rôle secret et l’objectif affiché au départ."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lisez votre rôle secret et l’objectif affiché au départ."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Lisez votre rôle secret et l’objectif affiché au départ."
+        ]
+      ]
+    },
+    "prison-break": {
+      "category": "Simulation",
+      "summary": "Gérez un établissement fictif avec construction et personnel.",
+      "about": [
+        "Gérez un établissement fictif avec construction et personnel.",
+        "Vérifiez les besoins du jeu avant d’ajouter un bâtiment."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez les besoins du jeu avant d’ajouter un bâtiment."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Vérifiez les besoins du jeu avant d’ajouter un bâtiment."
+        ]
+      ]
+    },
+    "mall-fury": {
+      "category": "Arcade",
+      "summary": "Explorez un centre commercial dessiné rempli d’objets cassables.",
+      "about": [
+        "Explorez un centre commercial dessiné rempli d’objets cassables.",
+        "Ramassez des pièces en traversant les salles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Ramassez des pièces en traversant les salles."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Ramassez des pièces en traversant les salles."
+        ]
+      ]
+    },
+    "robber-run": {
+      "category": "Réflexion",
+      "summary": "Résolvez les énigmes des salles dans une aventure fictive d’infiltration.",
+      "about": [
+        "Résolvez les énigmes des salles dans une aventure fictive d’infiltration.",
+        "Cherchez les indices interactifs si une porte est verrouillée."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Cherchez les indices interactifs si une porte est verrouillée."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Cherchez les indices interactifs si une porte est verrouillée."
+        ]
+      ]
+    },
+    "soyjak-siege": {
+      "category": "Arcade",
+      "summary": "Protégez une gemme dans une arène arcade vue du dessus.",
+      "about": [
+        "Protégez une gemme dans une arène arcade vue du dessus.",
+        "Choisissez une amélioration entre les vagues."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez une amélioration entre les vagues."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Choisissez une amélioration entre les vagues."
+        ]
+      ]
+    },
+    "tapshot-io": {
+      "category": "Arène",
+      "summary": "Jouez des manches multijoueurs chronométrées dans des dépôts cubiques.",
+      "about": [
+        "Jouez des manches multijoueurs chronométrées dans des dépôts cubiques.",
+        "Consultez le chrono et le classement pour suivre votre progression."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Consultez le chrono et le classement pour suivre votre progression."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Consultez le chrono et le classement pour suivre votre progression."
+        ]
+      ]
+    },
+    "veck-io": {
+      "category": "Arène",
+      "summary": "Disputez des manches rapides sur des cartes 3D compactes.",
+      "about": [
+        "Disputez des manches rapides sur des cartes 3D compactes.",
+        "Vérifiez le mode sélectionné avant la prochaine manche."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez le mode sélectionné avant la prochaine manche."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Vérifiez le mode sélectionné avant la prochaine manche."
+        ]
+      ]
     }
   }
 }
