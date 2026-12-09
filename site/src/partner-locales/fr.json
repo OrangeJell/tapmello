@@ -20696,6 +20696,966 @@
           "Toutes les cinq vagues."
         ]
       ]
+    },
+    "parkour-block-5": {
+      "category": "Jeu de plateforme",
+      "summary": "Sautez de bloc en bloc au-dessus de la lave.",
+      "about": [
+        "Sautez de bloc en bloc au-dessus de la lave.",
+        "Les sauts en vue subjective dépendent de la distance et de l’élan."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Alignez-vous sur le bloc suivant."
+        ],
+        [
+          "Étape suivante",
+          "Sautez du bord vers le milieu du bloc."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les sauts en vue subjective dépendent de la distance et de l’élan."
+        ]
+      ]
+    },
+    "uphill-rush-8": {
+      "category": "Course",
+      "summary": "Dévalez les toboggans d’une île en bouée.",
+      "about": [
+        "Dévalez les toboggans d’une île en bouée.",
+        "La vitesse et l’équilibre influencent la réception."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Prenez de l’élan avant une rampe."
+        ],
+        [
+          "Étape suivante",
+          "Redressez votre bouée en l’air."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "La vitesse et l’équilibre influencent la réception."
+        ]
+      ]
+    },
+    "uphill-rush-10": {
+      "category": "Course",
+      "summary": "Faites la course sur un parcours d’eau urbain.",
+      "about": [
+        "Faites la course sur un parcours d’eau urbain.",
+        "Rampes et barrières jalonnent la rivière."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Accélérez vers les rampes dégagées."
+        ],
+        [
+          "Étape suivante",
+          "Rééquilibrez votre véhicule avant de regagner la piste."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Rampes et barrières jalonnent la rivière."
+        ]
+      ]
+    },
+    "football-masters": {
+      "category": "Sport",
+      "summary": "Jouez de courts matchs de foot à un contre un ou deux contre deux.",
+      "about": [
+        "Jouez de courts matchs de foot à un contre un ou deux contre deux.",
+        "Les matchs rapides et tournois suivent des formats différents."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Choisissez le nombre de joueurs sur le terrain."
+        ],
+        [
+          "Étape suivante",
+          "Placez-vous dans un espace dégagé avant de tirer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les matchs rapides et tournois suivent des formats différents."
+        ]
+      ]
+    },
+    "penalty-shooters-3": {
+      "category": "Sport",
+      "summary": "Tirez et arrêtez des penalties.",
+      "about": [
+        "Tirez et arrêtez des penalties.",
+        "Tier Challenge et World Cup organisent les matchs différemment."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Observez le repère avant de tirer."
+        ],
+        [
+          "Étape suivante",
+          "En défense, réagissez dès que la cible apparaît."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Tier Challenge et World Cup organisent les matchs différemment."
+        ]
+      ]
+    },
+    "8-ball-pool-challenge": {
+      "category": "Sport",
+      "summary": "Jouez au billard huit contre l’ordinateur.",
+      "about": [
+        "Jouez au billard huit contre l’ordinateur.",
+        "La bille 8 se joue après votre groupe de billes."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Alignez la queue sur un angle dégagé."
+        ],
+        [
+          "Étape suivante",
+          "Dosez la force pour préparer le prochain coup."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "La bille 8 se joue après votre groupe de billes."
+        ]
+      ]
+    },
+    "slither-io": {
+      "category": "Arène",
+      "summary": "Faites grandir un serpent en ramassant de la nourriture lumineuse.",
+      "about": [
+        "Faites grandir un serpent en ramassant de la nourriture lumineuse.",
+        "Toucher le corps d’un autre serpent met fin à la partie."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Commencez dans une zone dégagée."
+        ],
+        [
+          "Étape suivante",
+          "Gardez de la place pour vous écarter."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Toucher le corps d’un autre serpent met fin à la partie."
+        ]
+      ]
+    },
+    "turbo-stunt-racing": {
+      "category": "Course",
+      "summary": "Pilotez sur des rampes et pistes à obstacles en 3D.",
+      "about": [
+        "Pilotez sur des rampes et pistes à obstacles en 3D.",
+        "Les figures aériennes peuvent rapporter un bonus."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Repérez une approche dégagée vers la rampe."
+        ],
+        [
+          "Étape suivante",
+          "Stabilisez la voiture avant le virage suivant."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les figures aériennes peuvent rapporter un bonus."
+        ]
+      ]
+    },
+    "vex-8": {
+      "category": "Jeu de plateforme",
+      "summary": "Menez le personnage aux portails verts à travers neuf actes.",
+      "about": [
+        "Menez le personnage aux portails verts à travers neuf actes.",
+        "Plateformes et scies mobiles imposent le bon timing."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Observez un cycle du piège avant d’avancer."
+        ],
+        [
+          "Étape suivante",
+          "Sautez et glissez jusqu’au portail."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Plateformes et scies mobiles imposent le bon timing."
+        ]
+      ]
+    },
+    "vex-9": {
+      "category": "Jeu de plateforme",
+      "summary": "Traversez des actes avec pointes, lames et passages en jetpack.",
+      "about": [
+        "Traversez des actes avec pointes, lames et passages en jetpack.",
+        "Chaque niveau cache son arrivée au-delà des pièges."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Repérez la prochaine zone sûre."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez le jetpack dans les passages qui le proposent."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Chaque niveau cache son arrivée au-delà des pièges."
+        ]
+      ]
+    },
+    "vex-hyper-dash": {
+      "category": "Jeu de plateforme",
+      "summary": "Synchronisez vos sauts dans une course automatique.",
+      "about": [
+        "Synchronisez vos sauts dans une course automatique.",
+        "Pointes et vides interrompent le parcours."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Regardez au-delà de l’obstacle le plus proche."
+        ],
+        [
+          "Étape suivante",
+          "Sautez quand la réception est dégagée."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Pointes et vides interrompent le parcours."
+        ]
+      ]
+    },
+    "sand-blast-block-game": {
+      "category": "Réflexion",
+      "summary": "Placez des formes qui se changent en sable coloré.",
+      "about": [
+        "Placez des formes qui se changent en sable coloré.",
+        "Le sable coule et modifie les tas."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Laissez de la place pour les pièces suivantes."
+        ],
+        [
+          "Étape suivante",
+          "Reliez les couleurs d’un bord à l’autre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Le sable coule et modifie les tas."
+        ]
+      ]
+    },
+    "suv-traffic-racer": {
+      "category": "Course",
+      "summary": "Pilotez un SUV sur une autoroute chargée.",
+      "about": [
+        "Pilotez un SUV sur une autoroute chargée.",
+        "La distance compte tant que vous évitez les voitures."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Vérifiez les voies voisines avant de changer."
+        ],
+        [
+          "Étape suivante",
+          "Dépassez les voitures lentes par une voie libre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "La distance compte tant que vous évitez les voitures."
+        ]
+      ]
+    },
+    "car-eats-car-2": {
+      "category": "Course",
+      "summary": "Conduisez une voiture-jouet sur des terrains accidentés avec des ennemis.",
+      "about": [
+        "Conduisez une voiture-jouet sur des terrains accidentés avec des ennemis.",
+        "Les améliorations aident sur les niveaux suivants."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Équilibrez la voiture dans les fortes pentes."
+        ],
+        [
+          "Étape suivante",
+          "Dépensez vos récompenses dans des améliorations utiles."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les améliorations aident sur les niveaux suivants."
+        ]
+      ]
+    },
+    "idle-hotel-empire": {
+      "category": "Simulation",
+      "summary": "Développez un hôtel qui ne compte qu’un étage au départ.",
+      "about": [
+        "Développez un hôtel qui ne compte qu’un étage au départ.",
+        "Le personnel prend en charge les tâches courantes."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Terminez les premières missions pour gagner de l’argent."
+        ],
+        [
+          "Étape suivante",
+          "Améliorez les étages fréquentés et embauchez."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Le personnel prend en charge les tâches courantes."
+        ]
+      ]
+    },
+    "idle-town-billionaire": {
+      "category": "Simulation",
+      "summary": "Achetez des parcelles et ouvrez des entreprises rentables.",
+      "about": [
+        "Achetez des parcelles et ouvrez des entreprises rentables.",
+        "Une fois lancées, elles génèrent des revenus."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Achetez un terrain avec le capital de départ."
+        ],
+        [
+          "Étape suivante",
+          "Réinvestissez dans une amélioration ou une autre activité."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Une fois lancées, elles génèrent des revenus."
+        ]
+      ]
+    },
+    "ragdoll-bounce": {
+      "category": "Arcade",
+      "summary": "Faites rebondir un pantin entre des poteaux élevés.",
+      "about": [
+        "Faites rebondir un pantin entre des poteaux élevés.",
+        "Retomber sur un poteau prolonge la partie."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Suivez la trajectoire descendante du pantin."
+        ],
+        [
+          "Étape suivante",
+          "Cliquez au bon moment pour atteindre le poteau suivant."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Retomber sur un poteau prolonge la partie."
+        ]
+      ]
+    },
+    "drift-donut": {
+      "category": "Course",
+      "summary": "Maintenez une voiture en dérapage sur de fines pistes circulaires.",
+      "about": [
+        "Maintenez une voiture en dérapage sur de fines pistes circulaires.",
+        "Rester sur la route courbe prolonge la partie."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Engagez le virage avant d’atteindre le bord."
+        ],
+        [
+          "Étape suivante",
+          "Corrigez légèrement la direction pour garder le dérapage."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Rester sur la route courbe prolonge la partie."
+        ]
+      ]
+    },
+    "soccer-euro-cup-2025": {
+      "category": "Sport",
+      "summary": "Choisissez une équipe et disputez des matchs européens.",
+      "about": [
+        "Choisissez une équipe et disputez des matchs européens.",
+        "Le jeu propose des adversaires informatiques et du jeu local."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Placez votre joueur pour recevoir le ballon."
+        ],
+        [
+          "Étape suivante",
+          "Visez un espace libre avant de tirer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Le jeu propose des adversaires informatiques et du jeu local."
+        ]
+      ]
+    },
+    "highway-traffic": {
+      "category": "Course",
+      "summary": "Faufilez-vous dans la circulation selon plusieurs modes.",
+      "about": [
+        "Faufilez-vous dans la circulation selon plusieurs modes.",
+        "Le sens unique et le double sens changent les dépassements."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Observez la vitesse des véhicules voisins."
+        ],
+        [
+          "Étape suivante",
+          "Changez de voie seulement si vous avez de la place."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Le sens unique et le double sens changent les dépassements."
+        ]
+      ]
+    },
+    "turbo-race-3d": {
+      "category": "Course",
+      "summary": "Parcourez trois univers de course et remplissez leurs missions.",
+      "about": [
+        "Parcourez trois univers de course et remplissez leurs missions.",
+        "Les objectifs vont de l’esquive au contre-la-montre."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Lisez l’objectif avant de partir."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez les accélérateurs quand la voie est libre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les objectifs vont de l’esquive au contre-la-montre."
+        ]
+      ]
+    },
+    "click-click-clicker": {
+      "category": "Jeu de clic",
+      "summary": "Transformez les clics en revenu pour vos améliorations.",
+      "about": [
+        "Transformez les clics en revenu pour vos améliorations.",
+        "Les améliorations accélèrent les gains."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Cliquez pour constituer votre solde de départ."
+        ],
+        [
+          "Étape suivante",
+          "Achetez une amélioration avant de recommencer à cliquer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les améliorations accélèrent les gains."
+        ]
+      ]
+    },
+    "dangerous-road": {
+      "category": "Course",
+      "summary": "Gardez la voiture sur une route sinueuse suspendue.",
+      "about": [
+        "Gardez la voiture sur une route sinueuse suspendue.",
+        "Le vent et les zones glissantes peuvent la dévier."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Anticipez les virages serrés."
+        ],
+        [
+          "Étape suivante",
+          "Corrigez la direction avant le bord."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Le vent et les zones glissantes peuvent la dévier."
+        ]
+      ]
+    },
+    "endless-tunnel": {
+      "category": "Arcade",
+      "summary": "Guidez un cube dans un tunnel sans arrivée fixe.",
+      "about": [
+        "Guidez un cube dans un tunnel sans arrivée fixe.",
+        "Les obstacles laissent de fines ouvertures."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Examinez la prochaine disposition avant de tourner."
+        ],
+        [
+          "Étape suivante",
+          "Alignez le cube avec un passage."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les obstacles laissent de fines ouvertures."
+        ]
+      ]
+    },
+    "slope-emoji-2": {
+      "category": "Arcade",
+      "summary": "Faites rouler un emoji sur des pentes sans fin.",
+      "about": [
+        "Faites rouler un emoji sur des pentes sans fin.",
+        "La vitesse rend virages et obstacles plus difficiles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Repérez le prochain virage."
+        ],
+        [
+          "Étape suivante",
+          "Ramassez les objets lumineux sur les passages sûrs."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "La vitesse rend virages et obstacles plus difficiles."
+        ]
+      ]
+    },
+    "bob-the-robber-5-temple-adventure": {
+      "category": "Jeu de plateforme",
+      "summary": "Guidez Bob dans un temple gardé et piégé.",
+      "about": [
+        "Guidez Bob dans un temple gardé et piégé.",
+        "Chaque salle mêle timing et réflexion."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Observez le trajet d’un garde avant d’avancer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez les passages sûrs pour traverser la salle."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Chaque salle mêle timing et réflexion."
+        ]
+      ]
+    },
+    "mad-dash": {
+      "category": "Jeu de plateforme",
+      "summary": "Sautez et foncez vers des portails surélevés.",
+      "about": [
+        "Sautez et foncez vers des portails surélevés.",
+        "Une ruée en l’air permet d’atteindre des plateformes éloignées."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Repérez la prochaine réception avant de sauter."
+        ],
+        [
+          "Étape suivante",
+          "Foncez en l’air pour rejoindre le chemin du portail."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Une ruée en l’air permet d’atteindre des plateformes éloignées."
+        ]
+      ]
+    },
+    "wormsarenaio": {
+      "category": "Arène",
+      "summary": "Faites grandir un ver dans une arène chronométrée.",
+      "about": [
+        "Faites grandir un ver dans une arène chronométrée.",
+        "La nourriture augmente la taille et le score."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Déplacez la souris vers les aliments."
+        ],
+        [
+          "Étape suivante",
+          "Maintenez le bouton gauche pour accélérer si la voie est libre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "La nourriture augmente la taille et le score."
+        ]
+      ]
+    },
+    "tennis-masters": {
+      "category": "Sport",
+      "summary": "Jouez au tennis en simple contre l’ordinateur ou un ami.",
+      "about": [
+        "Jouez au tennis en simple contre l’ordinateur ou un ami.",
+        "Les matchs amicaux et tournois ont des formats différents."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Déplacez-vous latéralement vers le rebond."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez un renvoi normal ou un smash."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les matchs amicaux et tournois ont des formats différents."
+        ]
+      ]
+    },
+    "king-kong-kart-racing": {
+      "category": "Course",
+      "summary": "Pilotez un kart et ramassez du carburant pour prolonger la course.",
+      "about": [
+        "Pilotez un kart et ramassez du carburant pour prolonger la course.",
+        "L’herbe ralentit le kart et le nitro l’accélère."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez le plan pour anticiper les virages."
+        ],
+        [
+          "Étape suivante",
+          "Prenez les bidons sur une trajectoire dégagée."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "L’herbe ralentit le kart et le nitro l’accélère."
+        ]
+      ]
+    },
+    "cosmic-aviator": {
+      "category": "Arcade",
+      "summary": "Pilotez un vaisseau dans un corridor spatial sans fin.",
+      "about": [
+        "Pilotez un vaisseau dans un corridor spatial sans fin.",
+        "Les barrières occupent différentes parties du passage."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Repérez la prochaine ouverture en approchant."
+        ],
+        [
+          "Étape suivante",
+          "Passez dans l’espace libre puis préparez-vous au suivant."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les barrières occupent différentes parties du passage."
+        ]
+      ]
+    },
+    "tomb-of-the-mask-color": {
+      "category": "Réflexion",
+      "summary": "Foncez dans des labyrinthes néon pour colorier chaque passage.",
+      "about": [
+        "Foncez dans des labyrinthes néon pour colorier chaque passage.",
+        "Le niveau se termine quand toutes les cases requises sont peintes."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Choisissez une direction vers une case sans couleur."
+        ],
+        [
+          "Étape suivante",
+          "Revérifiez les embranchements que vous avez laissés."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Le niveau se termine quand toutes les cases requises sont peintes."
+        ]
+      ]
+    },
+    "idle-farming-business": {
+      "category": "Simulation",
+      "summary": "Transformez une petite parcelle en exploitation automatisée.",
+      "about": [
+        "Transformez une petite parcelle en exploitation automatisée.",
+        "Les récoltes financent de nouvelles cultures et améliorations."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Plantez la première culture."
+        ],
+        [
+          "Étape suivante",
+          "Réinvestissez les recettes pour améliorer la production."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les récoltes financent de nouvelles cultures et améliorations."
+        ]
+      ]
+    },
+    "mergest-kingdom": {
+      "category": "Stratégie",
+      "summary": "Restaurez un royaume en fusionnant ressources et bâtiments.",
+      "about": [
+        "Restaurez un royaume en fusionnant ressources et bâtiments.",
+        "Des objets identiques se combinent en objets plus avancés."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Gardez les pièces apparentées ensemble."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez les fusions pour développer de nouvelles zones."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Des objets identiques se combinent en objets plus avancés."
+        ]
+      ]
+    },
+    "classic-backgammon": {
+      "category": "Jeu de plateau",
+      "summary": "Soyez le premier à sortir tous vos pions après les avoir ramenés chez vous.",
+      "about": [
+        "Soyez le premier à sortir tous vos pions après les avoir ramenés chez vous.",
+        "Les dés déterminent les déplacements possibles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Comparez les coups valides avant de choisir."
+        ],
+        [
+          "Étape suivante",
+          "Ramenez tous vos pions avant de les sortir."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les dés déterminent les déplacements possibles."
+        ]
+      ]
+    },
+    "volley-random": {
+      "category": "Sport",
+      "summary": "Renvoyez le ballon au-dessus du filet dans un volley aux rebonds imprévisibles.",
+      "about": [
+        "Renvoyez le ballon au-dessus du filet dans un volley aux rebonds imprévisibles.",
+        "Le rebond change le rythme de chaque échange."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Observez la hauteur du ballon avant de sauter."
+        ],
+        [
+          "Étape suivante",
+          "Frappez au bon moment pour l’envoyer chez l’adversaire."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Le rebond change le rythme de chaque échange."
+        ]
+      ]
+    },
+    "cursed-treasure-2": {
+      "category": "Stratégie",
+      "summary": "Protégez vos gemmes avec des tours le long des chemins.",
+      "about": [
+        "Protégez vos gemmes avec des tours le long des chemins.",
+        "Les vagues suivantes envoient des ennemis et boss plus puissants."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Placez les tours pour couvrir les chemins."
+        ],
+        [
+          "Étape suivante",
+          "Améliorez la défense quand les vagues se corsent."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les vagues suivantes envoient des ennemis et boss plus puissants."
+        ]
+      ]
+    },
+    "pou": {
+      "category": "Simulation",
+      "summary": "Occupez-vous d’un animal extraterrestre et jouez à des mini-jeux.",
+      "about": [
+        "Occupez-vous d’un animal extraterrestre et jouez à des mini-jeux.",
+        "Nourrir et laver Pou assure son bien-être."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Vérifiez d’abord ses besoins."
+        ],
+        [
+          "Étape suivante",
+          "Jouez à un mini-jeu pour gagner des récompenses."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Nourrir et laver Pou assure son bien-être."
+        ]
+      ]
+    },
+    "blobade": {
+      "category": "Arène",
+      "summary": "Faites grandir un blob dans une arène qui rétrécit.",
+      "about": [
+        "Faites grandir un blob dans une arène qui rétrécit.",
+        "Les coffres contiennent de la nourriture qui renforce le blob."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Mangez avant d’affronter des rivaux plus grands."
+        ],
+        [
+          "Étape suivante",
+          "Rapprochez-vous du centre quand la limite avance."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Les coffres contiennent de la nourriture qui renforce le blob."
+        ]
+      ]
+    },
+    "moto-x3m-pool-party": {
+      "category": "Course",
+      "summary": "Pilotez une moto contre la montre sur des pistes de piscine.",
+      "about": [
+        "Pilotez une moto contre la montre sur des pistes de piscine.",
+        "Tubes et rampes modifient l’approche des sauts."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Prenez de la vitesse avant une rampe dégagée."
+        ],
+        [
+          "Étape suivante",
+          "Inclinez la moto pour stabiliser la réception."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Tubes et rampes modifient l’approche des sauts."
+        ]
+      ]
     }
   }
 }

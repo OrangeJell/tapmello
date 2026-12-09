@@ -42246,5 +42246,2653 @@
         ]
       }
     }
+  },
+  {
+    "id": "parkour-block-5",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Parkour Block 5",
+    "category": {
+      "en": "Lava block precision jumps"
+    },
+    "source": "https://1games.io/parkour-block-5",
+    "url": "https://html5.gamedistribution.com/e18b34214db742c4a97cc80650fc02dd/?gd_sdk_referrer_url=https://1games.io/parkour-block-5",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/parkour-block-5-icon.jpg",
+      "artwork": "/assets/1games/parkour-block-5-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/parkour-block-5/parkour-block-5-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/parkour-block-5/parkour-block-5.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Cross block platforms above lava.",
+        "about": [
+          "Cross block platforms above lava.",
+          "First-person jumps depend on distance and momentum."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Line up with the next block."
+          ],
+          [
+            "Next move",
+            "Jump from the edge and aim for the center."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "First-person jumps depend on distance and momentum."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "uphill-rush-8",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Uphill Rush 8",
+    "category": {
+      "en": "Island water-slide sprints"
+    },
+    "source": "https://1games.io/uphill-rush-8",
+    "url": "https://html5.gamedistribution.com/16c1f72a94d24be7afb1bcd5f45914b1/?gd_sdk_referrer_url=https://1games.io/uphill-rush-8",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/uphill-rush-8-icon.jpg",
+      "artwork": "/assets/1games/uphill-rush-8-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 340,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/uphill-rush-8/uphill-rush-8-2-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/uphill-rush-8/uphill-rush-8-2.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "water-games",
+        "stunt-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Race floats down island water slides.",
+        "about": [
+          "Race floats down island water slides.",
+          "Speed and balance affect landings after stunts."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Build speed before a ramp."
+          ],
+          [
+            "Next move",
+            "Straighten your ride in the air."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Speed and balance affect landings after stunts."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "uphill-rush-10",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Uphill Rush 10",
+    "category": {
+      "en": "Metropolitan river stunt racing"
+    },
+    "source": "https://1games.io/uphill-rush-10",
+    "url": "https://html5.gamedistribution.com/5d174234c8984f6e902e8945126217ba/?gd_sdk_referrer_url=https://1games.io/uphill-rush-10",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/uphill-rush-10-icon.jpg",
+      "artwork": "/assets/1games/uphill-rush-10-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 340,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/uphill-rush-10/uphill-rush-10-2-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/uphill-rush-10/uphill-rush-10-2.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "obstacles-games",
+        "stunt-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Race through a city-themed water course.",
+        "about": [
+          "Race through a city-themed water course.",
+          "Ramps and barriers interrupt the river track."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Accelerate toward clear ramps."
+          ],
+          [
+            "Next move",
+            "Adjust your balance before returning to the track."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Ramps and barriers interrupt the river track."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "football-masters",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Football Masters",
+    "category": {
+      "en": "One-on-one and two-on-two football"
+    },
+    "source": "https://1games.io/football-masters",
+    "url": "https://html5.gamedistribution.com/38396a4cf1064adc961e704c9893a494/?gd_sdk_referrer_url=https://1games.io/football-masters",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/football-masters-icon.png",
+      "artwork": "/assets/1games/football-masters-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/football-masters/football-masters-5-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/football-masters/football-masters-5-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "2-player-soccer"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play short football matches in one-on-one or two-on-two formats.",
+        "about": [
+          "Play short football matches in one-on-one or two-on-two formats.",
+          "Quick matches and tournaments offer different formats."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Choose how many players will be on the pitch."
+          ],
+          [
+            "Next move",
+            "Move into position for a clear shot."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Quick matches and tournaments offer different formats."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "penalty-shooters-3",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Penalty Shooters 3",
+    "category": {
+      "en": "Tier and cup penalty shootouts"
+    },
+    "source": "https://1games.io/penalty-shooters-3",
+    "url": "https://html5.gamedistribution.com/ac793d41fb5845e59afaad6292e141e1/?gd_sdk_referrer_url=https://1games.io/penalty-shooters-3",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/penalty-shooters-3-icon.jpg",
+      "artwork": "/assets/1games/penalty-shooters-3-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 340,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/penalty-shooters-3/penalty-shooters-3-1-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/penalty-shooters-3/penalty-shooters-3-1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Take penalties and make saves in shootouts.",
+        "about": [
+          "Take penalties and make saves in shootouts.",
+          "Tier Challenge and World Cup organize matches differently."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Watch the aiming indicator before shooting."
+          ],
+          [
+            "Next move",
+            "On defense, react when the target appears."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Tier Challenge and World Cup organize matches differently."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "8-ball-pool-challenge",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "8 Ball Pool Challenge",
+    "category": {
+      "en": "Eight-ball cue strategy"
+    },
+    "source": "https://1games.io/8-ball-pool-challenge",
+    "url": "https://html5.gamedistribution.com/50a8e5775cf8476992f756811468bcbd/?gd_sdk_referrer_url=https://1games.io/8-ball-pool-challenge",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/8-ball-pool-challenge-icon.jpg",
+      "artwork": "/assets/1games/8-ball-pool-challenge-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/8-ball-pool-challenge/8-ball-pool-challenge-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/8-ball-pool-challenge/8-ball-pool-challenge.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play eight-ball pool against computer opponents.",
+        "about": [
+          "Play eight-ball pool against computer opponents.",
+          "The 8-ball follows your assigned group of balls."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Aim the cue at an open pocket angle."
+          ],
+          [
+            "Next move",
+            "Manage power to leave a good next shot."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "The 8-ball follows your assigned group of balls."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "slither-io",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Slither.io",
+    "category": {
+      "en": "Glowing-food snake arena"
+    },
+    "source": "https://1games.io/slither-io",
+    "url": "https://html5.gamedistribution.com/24c7905f9e6b4b00bb7f1b7b1751b657/?gd_sdk_referrer_url=https://1games.io/slither-io",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/slither-io-icon.png",
+      "artwork": "/assets/1games/slither-io-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/slither-io/slither.io-1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/slither-io/slither.io-1-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Grow a snake by collecting glowing food.",
+        "about": [
+          "Grow a snake by collecting glowing food.",
+          "Hitting another snake’s body ends the run."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Gather food in open space first."
+          ],
+          [
+            "Next move",
+            "Leave yourself room to turn away from rivals."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Hitting another snake’s body ends the run."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "turbo-stunt-racing",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Turbo Stunt Racing",
+    "category": {
+      "en": "3D ramp racing and stunt bonuses"
+    },
+    "source": "https://1games.io/turbo-stunt-racing",
+    "url": "https://html5.gamedistribution.com/7eccd8515acf46ed965dcf7d22fd00f1/?gd_sdk_referrer_url=https://1games.io/turbo-stunt-racing",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/turbo-stunt-racing-icon.jpg",
+      "artwork": "/assets/1games/turbo-stunt-racing-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/turbo-stunt-racing/turbo-stunt-racing-31-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/turbo-stunt-racing/turbo-stunt-racing-31.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "stunt-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Race cars across 3D ramps and obstacle tracks.",
+        "about": [
+          "Race cars across 3D ramps and obstacle tracks.",
+          "Aerial tricks can earn cash bonuses."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Find a clear approach to the ramp."
+          ],
+          [
+            "Next move",
+            "Settle your car before the next turn."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Aerial tricks can earn cash bonuses."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "vex-8",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Vex 8",
+    "category": {
+      "en": "Nine-act stick-figure parkour"
+    },
+    "source": "https://1games.io/vex-8",
+    "url": "https://html5.gamedistribution.com/949009d40a2846f89f887de2285d6c28/?gd_sdk_referrer_url=https://1games.io/vex-8",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/vex-8-icon.jpg",
+      "artwork": "/assets/1games/vex-8-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/vex-8/vex-81-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/vex-8/vex-81-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a stick figure to green portals across nine acts.",
+        "about": [
+          "Guide a stick figure to green portals across nine acts.",
+          "Moving platforms and rotating saws change your timing."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Watch a hazard cycle before moving."
+          ],
+          [
+            "Next move",
+            "Use jumps and slides to reach the portal."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Moving platforms and rotating saws change your timing."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "vex-9",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Vex 9",
+    "category": {
+      "en": "Jetpack-assisted stick-figure trials"
+    },
+    "source": "https://1games.io/vex-9",
+    "url": "https://html5.gamedistribution.com/8d034584a63642dcb89fa3d24ed6e1b1/?gd_sdk_referrer_url=https://1games.io/vex-9",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/vex-9-icon.jpg",
+      "artwork": "/assets/1games/vex-9-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/vex-9/vex-9-5-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/vex-9/vex-9-5-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Run through acts with spikes, blades and jetpack sections.",
+        "about": [
+          "Run through acts with spikes, blades and jetpack sections.",
+          "Each stage has a finish beyond its traps."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read where the next safe landing is."
+          ],
+          [
+            "Next move",
+            "Use the jetpack in sections that provide it."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Each stage has a finish beyond its traps."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "vex-hyper-dash",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Vex Hyper Dash",
+    "category": {
+      "en": "Automatic stick-figure hurdle runs"
+    },
+    "source": "https://1games.io/vex-hyper-dash",
+    "url": "https://html5.gamedistribution.com/169c01c96fb5407680dfea26391d01d2/?gd_sdk_referrer_url=https://1games.io/vex-hyper-dash",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/vex-hyper-dash-icon.jpg",
+      "artwork": "/assets/1games/vex-hyper-dash-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/vex-hyper-dash/vex-hyper-dash-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/vex-hyper-dash/vex-hyper-dash.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Time jumps in an automatic stick-figure run.",
+        "about": [
+          "Time jumps in an automatic stick-figure run.",
+          "Spikes and gaps interrupt the moving course."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Look past the nearest obstacle."
+          ],
+          [
+            "Next move",
+            "Jump only when the landing path is clear."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Spikes and gaps interrupt the moving course."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "sand-blast-block-game",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Sand Blast - Block Game",
+    "category": {
+      "en": "Flowing sand block puzzle"
+    },
+    "source": "https://1games.io/sand-blast-block-game",
+    "url": "https://html5.gamedistribution.com/6c1ccfb8c3184d4c95ff40ee41bb2a50/?gd_sdk_referrer_url=https://1games.io/sand-blast-block-game",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/sand-blast-block-game-icon.png",
+      "artwork": "/assets/1games/sand-blast-block-game-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/sand-blast-block-game/sand-blast-block-game-5-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/sand-blast-block-game/sand-blast-block-game-5-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "color-matching-games",
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Place shapes that break into colored sand.",
+        "about": [
+          "Place shapes that break into colored sand.",
+          "Sand flows downward and changes the shape of each pile."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Leave gaps for later pieces."
+          ],
+          [
+            "Next move",
+            "Build connected color bands across the board."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Sand flows downward and changes the shape of each pile."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "suv-traffic-racer",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "SUV Traffic Racer",
+    "category": {
+      "en": "SUV highway overtaking"
+    },
+    "source": "https://1games.io/suv-traffic-racer",
+    "url": "https://html5.gamedistribution.com/c45a958be3234a72abeea9deb66a5632/?gd_sdk_referrer_url=https://1games.io/suv-traffic-racer",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/suv-traffic-racer-icon.png",
+      "artwork": "/assets/1games/suv-traffic-racer-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/suv-traffic-racer/suv-traffic-racer-5-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/suv-traffic-racer/suv-traffic-racer-5-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive an SUV through busy highway lanes.",
+        "about": [
+          "Drive an SUV through busy highway lanes.",
+          "The run rewards distance while you avoid traffic."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Check adjacent lanes before moving."
+          ],
+          [
+            "Next move",
+            "Use a clear lane to get past slower cars."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "The run rewards distance while you avoid traffic."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "car-eats-car-2",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Car Eats Car 2",
+    "category": {
+      "en": "Toy-car survival driving"
+    },
+    "source": "https://1games.io/car-eats-car-2",
+    "url": "https://html5.gamedistribution.com/80489c0e24a24d00b84852d27543b09f/?gd_sdk_referrer_url=https://1games.io/car-eats-car-2",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/car-eats-car-2-icon.jpg",
+      "artwork": "/assets/1games/car-eats-car-2-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/car-eats-car-2/car-eats-car-2-5-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/car-eats-car-2/car-eats-car-2-5.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive a toy car through rough terrain and enemy encounters.",
+        "about": [
+          "Drive a toy car through rough terrain and enemy encounters.",
+          "Upgrades change how the car handles later challenges."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Balance the car on steep slopes."
+          ],
+          [
+            "Next move",
+            "Spend earned rewards on useful upgrades."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Upgrades change how the car handles later challenges."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "idle-hotel-empire",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Idle Hotel Empire",
+    "category": {
+      "en": "Idle multi-floor hotel management"
+    },
+    "source": "https://1games.io/idle-hotel-empire",
+    "url": "https://html5.gamedistribution.com/f38a0b6ddb56479387d50472b9dc2171/?gd_sdk_referrer_url=https://1games.io/idle-hotel-empire",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/idle-hotel-empire-icon.jpg",
+      "artwork": "/assets/1games/idle-hotel-empire-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/idle-hotel-empire/idle-hotel-empire-2-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/idle-hotel-empire/idle-hotel-empire-2-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Grow a one-floor hotel into a larger business.",
+        "about": [
+          "Grow a one-floor hotel into a larger business.",
+          "Staff can handle routine work as the hotel grows."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Complete early tasks to earn money."
+          ],
+          [
+            "Next move",
+            "Upgrade busy floors and hire help."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Staff can handle routine work as the hotel grows."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "idle-town-billionaire",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Idle Town Billionaire",
+    "category": {
+      "en": "Property and business income"
+    },
+    "source": "https://1games.io/idle-town-billionaire",
+    "url": "https://html5.gamedistribution.com/f0c4490e0dce48b08c119294c1338483/?gd_sdk_referrer_url=https://1games.io/idle-town-billionaire",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/idle-town-billionaire-icon.jpg",
+      "artwork": "/assets/1games/idle-town-billionaire-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/idle-town-billionaire/idle-town-billionaire-5-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/idle-town-billionaire/idle-town-billionaire-5.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Buy plots and build income-producing businesses.",
+        "about": [
+          "Buy plots and build income-producing businesses.",
+          "Businesses generate money after you launch them."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Use your starting cash on a plot."
+          ],
+          [
+            "Next move",
+            "Reinvest income in upgrades or another business."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Businesses generate money after you launch them."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "ragdoll-bounce",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Ragdoll Bounce",
+    "category": {
+      "en": "High-pole ragdoll bouncing"
+    },
+    "source": "https://1games.io/ragdoll-bounce",
+    "url": "https://html5.gamedistribution.com/6514adb546b24845b1bc0ba1cbeb42ee/?gd_sdk_referrer_url=https://1games.io/ragdoll-bounce",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/ragdoll-bounce-icon.jpg",
+      "artwork": "/assets/1games/ragdoll-bounce-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/ragdoll-bounce/ragdoll-bounce-2-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/ragdoll-bounce/ragdoll-bounce-2.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Bounce a tumbling ragdoll between high poles.",
+        "about": [
+          "Bounce a tumbling ragdoll between high poles.",
+          "Landing on a pole keeps the run going."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Watch the ragdoll’s downward path."
+          ],
+          [
+            "Next move",
+            "Time a click to reach the next pole."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Landing on a pole keeps the run going."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "drift-donut",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Drift Donut",
+    "category": {
+      "en": "Circular-track drift control"
+    },
+    "source": "https://1games.io/drift-donut",
+    "url": "https://html5.gamedistribution.com/f607d2f790ab400e95203e720e8061c1/?gd_sdk_referrer_url=https://1games.io/drift-donut",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/drift-donut-icon.jpg",
+      "artwork": "/assets/1games/drift-donut-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/drift-donut/drift-donut-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/drift-donut/drift-donut.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Keep a car drifting on narrow circular tracks.",
+        "about": [
+          "Keep a car drifting on narrow circular tracks.",
+          "Staying on the curved road extends the run."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Turn into the curve before reaching the edge."
+          ],
+          [
+            "Next move",
+            "Make small corrections to hold the drift."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Staying on the curved road extends the run."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "soccer-euro-cup-2025",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Soccer Euro Cup 2025",
+    "category": {
+      "en": "European football team competition"
+    },
+    "source": "https://1games.io/soccer-euro-cup-2025",
+    "url": "https://html5.gamedistribution.com/608b965aa08644ceabb138d27d8661af/?gd_sdk_referrer_url=https://1games.io/soccer-euro-cup-2025",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/soccer-euro-cup-2025-icon.png",
+      "artwork": "/assets/1games/soccer-euro-cup-2025-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/soccer-euro-cup-2025/soccer-euro-cup-2025-5-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/soccer-euro-cup-2025/soccer-euro-cup-2025-5.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "2-player-soccer"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Choose a team and compete in European football matches.",
+        "about": [
+          "Choose a team and compete in European football matches.",
+          "The game offers computer and local competition."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Position your player to receive the ball."
+          ],
+          [
+            "Next move",
+            "Aim for open space before shooting."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "The game offers computer and local competition."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "highway-traffic",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Highway Traffic",
+    "category": {
+      "en": "Multi-mode highway overtaking"
+    },
+    "source": "https://1games.io/highway-traffic",
+    "url": "https://html5.gamedistribution.com/7c151f5e29eb40a591edfe1823e1d0ea/?gd_sdk_referrer_url=https://1games.io/highway-traffic",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/highway-traffic-icon.png",
+      "artwork": "/assets/1games/highway-traffic-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/highway-traffic/highway-traffic-5-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/highway-traffic/highway-traffic-5.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Weave through highway traffic in several driving modes.",
+        "about": [
+          "Weave through highway traffic in several driving modes.",
+          "One-way and two-way traffic change the passing conditions."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Check how fast nearby vehicles are moving."
+          ],
+          [
+            "Next move",
+            "Change lanes only when you have room."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "One-way and two-way traffic change the passing conditions."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "turbo-race-3d",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Turbo Race 3D",
+    "category": {
+      "en": "Three-world racing missions"
+    },
+    "source": "https://1games.io/turbo-race-3d",
+    "url": "https://html5.gamedistribution.com/6b93a7631e0d41d59cd4d661b46ccf90/?gd_sdk_referrer_url=https://1games.io/turbo-race-3d",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/turbo-race-3d-icon.jpg",
+      "artwork": "/assets/1games/turbo-race-3d-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/turbo-race-3d/turbo-race-3d-3-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/turbo-race-3d/turbo-race-3d-3-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive through three racing worlds and finish each mission.",
+        "about": [
+          "Drive through three racing worlds and finish each mission.",
+          "Goals range from avoiding obstacles to beating the clock."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the current mission before starting."
+          ],
+          [
+            "Next move",
+            "Use track boosts when the road is clear."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Goals range from avoiding obstacles to beating the clock."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "click-click-clicker",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Click Click Clicker",
+    "category": {
+      "en": "Click-powered income upgrades"
+    },
+    "source": "https://1games.io/click-click-clicker",
+    "url": "https://html5.gamedistribution.com/dcd7af4a07514cdea7f7b7ca60537daf/?gd_sdk_referrer_url=https://1games.io/click-click-clicker",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/click-click-clicker-icon.jpg",
+      "artwork": "/assets/1games/click-click-clicker-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/click-click-clicker/click-click-clicker-3-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/click-click-clicker/click-click-clicker-3-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Turn repeated clicks into upgrade income.",
+        "about": [
+          "Turn repeated clicks into upgrade income.",
+          "Upgrades increase how quickly you earn."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Click to build your starting balance."
+          ],
+          [
+            "Next move",
+            "Buy an upgrade before the next round of clicking."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Upgrades increase how quickly you earn."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "dangerous-road",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Dangerous Road",
+    "category": {
+      "en": "Suspended-road hazard driving"
+    },
+    "source": "https://1games.io/dangerous-road",
+    "url": "https://html5.gamedistribution.com/59dcc6ee78754423bf203572d26587ed/?gd_sdk_referrer_url=https://1games.io/dangerous-road",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/dangerous-road-icon.png",
+      "artwork": "/assets/1games/dangerous-road-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/dangerous-road/dangerous-road-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/dangerous-road/dangerous-road.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Keep a car on a suspended winding road.",
+        "about": [
+          "Keep a car on a suspended winding road.",
+          "Wind and slippery patches can push the car off course."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Look ahead for tight bends."
+          ],
+          [
+            "Next move",
+            "Correct your steering before the edge."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Wind and slippery patches can push the car off course."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "endless-tunnel",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Endless Tunnel",
+    "category": {
+      "en": "Endless cube tunnel navigation"
+    },
+    "source": "https://1games.io/endless-tunnel",
+    "url": "https://html5.gamedistribution.com/0a9d64ab961d44c492509108d7f31cf4/?gd_sdk_referrer_url=https://1games.io/endless-tunnel",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/endless-tunnel-icon.png",
+      "artwork": "/assets/1games/endless-tunnel-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/endless-tunnel/endless-tunnel-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/endless-tunnel/endless-tunnel.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a cube through a tunnel with no fixed finish.",
+        "about": [
+          "Guide a cube through a tunnel with no fixed finish.",
+          "Obstacles leave narrow openings as you advance."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Watch the next pattern before steering."
+          ],
+          [
+            "Next move",
+            "Line up the cube with a gap."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Obstacles leave narrow openings as you advance."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "slope-emoji-2",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Slope Emoji 2",
+    "category": {
+      "en": "Emoji downhill obstacle runs"
+    },
+    "source": "https://1games.io/slope-emoji-2",
+    "url": "https://html5.gamedistribution.com/566a3a6a293f464299216a53166aa2d7/?gd_sdk_referrer_url=https://1games.io/slope-emoji-2",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/slope-emoji-2-icon.jpg",
+      "artwork": "/assets/1games/slope-emoji-2-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/slope-emoji-2/slope-emoji-2-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/slope-emoji-2/slope-emoji-2-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Roll an emoji down endless slopes.",
+        "about": [
+          "Roll an emoji down endless slopes.",
+          "Turns and obstacles become harder at higher speed."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Scan for the next bend."
+          ],
+          [
+            "Next move",
+            "Collect glowing items when they lie on a safe path."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Turns and obstacles become harder at higher speed."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bob-the-robber-5-temple-adventure",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Bob the Robber 5 Temple Adventure",
+    "category": {
+      "en": "Temple stealth platform puzzles"
+    },
+    "source": "https://1games.io/bob-the-robber-5-temple-adventure",
+    "url": "https://html5.gamedistribution.com/2b89b70d201b443991360f2ba5622c17/?gd_sdk_referrer_url=https://1games.io/bob-the-robber-5-temple-adventure",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/bob-the-robber-5-temple-adventure-icon.jpg",
+      "artwork": "/assets/1games/bob-the-robber-5-temple-adventure-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/bob-the-robber-5-temple-adventure/bob-the-robber-5-temple-adventure-31-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/bob-the-robber-5-temple-adventure/bob-the-robber-5-temple-adventure-31.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "logic",
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide Bob through a temple filled with guards and traps.",
+        "about": [
+          "Guide Bob through a temple filled with guards and traps.",
+          "Each room combines timing with puzzle solving."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Observe a guard’s route before moving."
+          ],
+          [
+            "Next move",
+            "Use the room’s safe passages to get through."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Each room combines timing with puzzle solving."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "mad-dash",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Mad Dash",
+    "category": {
+      "en": "Midair dash platform puzzles"
+    },
+    "source": "https://1games.io/mad-dash",
+    "url": "https://html5.gamedistribution.com/daf0cb6dcebd4de9bf128de4c9c2c33f/?gd_sdk_referrer_url=https://1games.io/mad-dash",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/mad-dash-icon.png",
+      "artwork": "/assets/1games/mad-dash-cover.webp",
+      "artworkWidth": 744,
+      "artworkHeight": 558,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/mad-dash/mad-dash-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/mad-dash/mad-dash.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Jump and dash to gates above the floor.",
+        "about": [
+          "Jump and dash to gates above the floor.",
+          "A midair dash lets you reach farther platforms."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Identify the next landing spot before jumping."
+          ],
+          [
+            "Next move",
+            "Dash while airborne to reach the gate’s route."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "A midair dash lets you reach farther platforms."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "wormsarenaio",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "WormsArena.io",
+    "category": {
+      "en": "Timed worm growth arena"
+    },
+    "source": "https://1games.io/wormsarenaio",
+    "url": "https://html5.gamedistribution.com/de5f668c21a7489ebc62f932efb75f78/?gd_sdk_referrer_url=https://1games.io/wormsarenaio",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/wormsarenaio-icon.jpg",
+      "artwork": "/assets/1games/wormsarenaio-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/wormsarenaio/wormsarenaio-3-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/wormsarenaio/wormsarenaio-3.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "endless-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Grow a worm in a timed competitive arena.",
+        "about": [
+          "Grow a worm in a timed competitive arena.",
+          "Collecting food increases your size and score."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Move the mouse to steer toward food."
+          ],
+          [
+            "Next move",
+            "Hold the left mouse button to accelerate when there is room."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Collecting food increases your size and score."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "tennis-masters",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Tennis Masters",
+    "category": {
+      "en": "Friendly and tournament tennis"
+    },
+    "source": "https://1games.io/tennis-masters",
+    "url": "https://html5.gamedistribution.com/cfd23874aad14e9daa2228891622d579/?gd_sdk_referrer_url=https://1games.io/tennis-masters",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/tennis-masters-icon.jpg",
+      "artwork": "/assets/1games/tennis-masters-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/tennis-masters/tennis-masters-3-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/tennis-masters/tennis-masters-3.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play singles tennis against the computer or a friend.",
+        "about": [
+          "Play singles tennis against the computer or a friend.",
+          "Friendly matches and tournaments offer different formats."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Move left or right to reach the bounce."
+          ],
+          [
+            "Next move",
+            "Choose a regular return or a smash."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Friendly matches and tournaments offer different formats."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "king-kong-kart-racing",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "King Kong Kart Racing",
+    "category": {
+      "en": "Fuel-collection kart racing"
+    },
+    "source": "https://1games.io/king-kong-kart-racing",
+    "url": "https://html5.gamedistribution.com/1ca3b7cf04f044af9df1932881beb239/?gd_sdk_referrer_url=https://gamedistribution.com/games/king-kong-kart-racing/?gd_sdk_referrer_url=https://1games.io/king-kong-kart-racing",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/king-kong-kart-racing-icon.jpg",
+      "artwork": "/assets/1games/king-kong-kart-racing-cover.webp",
+      "artworkWidth": 500,
+      "artworkHeight": 300,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/king-kong-kart-racing/king-kong-kart-racing-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/king-kong-kart-racing/king-kong-kart-racing.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "obstacles-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Race a kart and collect fuel to extend the run.",
+        "about": [
+          "Race a kart and collect fuel to extend the run.",
+          "Grass slows your kart and nitro adds speed."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Follow the track map to anticipate bends."
+          ],
+          [
+            "Next move",
+            "Take fuel cans along a clear lane."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Grass slows your kart and nitro adds speed."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "cosmic-aviator",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Cosmic Aviator",
+    "category": {
+      "en": "Endless spacecraft navigation"
+    },
+    "source": "https://1games.io/cosmic-aviator",
+    "url": "https://html5.gamedistribution.com/bf350eaaebfc49c0bb1fdf017ebcbe87/?gd_sdk_referrer_url=https://gamedistribution.com/games/cosmic-aviator/?gd_sdk_referrer_url=https://1games.io/cosmic-aviator",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/cosmic-aviator-icon.png",
+      "artwork": "/assets/1games/cosmic-aviator-cover.webp",
+      "artworkWidth": 1007,
+      "artworkHeight": 624,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/cosmic-aviator/cosmic-aviator-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/cosmic-aviator/cosmic-aviator.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Fly a spacecraft through an endless cosmic corridor.",
+        "about": [
+          "Fly a spacecraft through an endless cosmic corridor.",
+          "Barriers can block different parts of the route."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Check the next opening as it approaches."
+          ],
+          [
+            "Next move",
+            "Steer through the gap and stay ready for the next one."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Barriers can block different parts of the route."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "tomb-of-the-mask-color",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Tomb of the Mask Color",
+    "category": {
+      "en": "Maze coloring by dashing"
+    },
+    "source": "https://1games.io/tomb-of-the-mask-color",
+    "url": "https://html5.gamedistribution.com/7f9d6adb9d1c4319853b7d9fc88f6d6d/?gd_sdk_referrer_url=https://1games.io/tomb-of-the-mask-color",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/tomb-of-the-mask-color-icon.png",
+      "artwork": "/assets/1games/tomb-of-the-mask-color-cover.png",
+      "artworkWidth": 1024,
+      "artworkHeight": 500,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/tomb-of-the-mask-color/tomb-of-the-mask-color-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/tomb-of-the-mask-color/tomb-of-the-mask-color.png",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Dash through neon mazes to color every passage.",
+        "about": [
+          "Dash through neon mazes to color every passage.",
+          "A stage ends when all required spaces are painted."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Choose a direction toward an uncolored tile."
+          ],
+          [
+            "Next move",
+            "Check any branches you missed before finishing."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "A stage ends when all required spaces are painted."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "idle-farming-business",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Idle Farming Business",
+    "category": {
+      "en": "Automated crop production"
+    },
+    "source": "https://1games.io/idle-farming-business",
+    "url": "https://html5.gamedistribution.com/f687697ca011407aad07979006422fa4/?gd_sdk_referrer_url=https://1games.io/idle-farming-business",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/idle-farming-business-icon.jpg",
+      "artwork": "/assets/1games/idle-farming-business-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/idle-farming-business/idle-farming-business-3-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/idle-farming-business/idle-farming-business-3.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Grow a small plot into an automated farm business.",
+        "about": [
+          "Grow a small plot into an automated farm business.",
+          "Harvest income can fund new crops and upgrades."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Start by planting the first crop."
+          ],
+          [
+            "Next move",
+            "Reinvest harvest earnings to improve production."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Harvest income can fund new crops and upgrades."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "mergest-kingdom",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Mergest Kingdom",
+    "category": {
+      "en": "Kingdom resource merging"
+    },
+    "source": "https://1games.io/mergest-kingdom",
+    "url": "https://html5.gamedistribution.com/b5203bfef51242c39690c761321d769f/?gd_sdk_referrer_url=https://1games.io/mergest-kingdom",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/mergest-kingdom-icon.jpg",
+      "artwork": "/assets/1games/mergest-kingdom-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 340,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/mergest-kingdom/the-mergest-kingdom-2-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/mergest-kingdom/the-mergest-kingdom-2.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "strategy"
+      ],
+      "tags": [
+        "resource-management-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Restore a kingdom by merging resources and buildings.",
+        "about": [
+          "Restore a kingdom by merging resources and buildings.",
+          "Matching objects combine into more advanced items."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Keep related pieces close together."
+          ],
+          [
+            "Next move",
+            "Use the merged items to develop new areas."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Matching objects combine into more advanced items."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "classic-backgammon",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Classic Backgammon",
+    "category": {
+      "en": "Dice-driven backgammon racing"
+    },
+    "source": "https://1games.io/classic-backgammon",
+    "url": "https://html5.gamedistribution.com/d96dc07738f248c49ae51c61facd4286/?gd_sdk_referrer_url=https://1games.io/classic-backgammon",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/classic-backgammon-icon.jpg",
+      "artwork": "/assets/1games/classic-backgammon-cover.webp",
+      "artworkWidth": 640,
+      "artworkHeight": 400,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/classic-backgammon/classic-backgammon-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/classic-backgammon/classic-backgammon.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "board"
+      ],
+      "tags": [
+        "2-player-board"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Race to bear off all your checkers in a dice-driven board game.",
+        "about": [
+          "Race to bear off all your checkers in a dice-driven board game.",
+          "Dice rolls determine the available moves."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Compare legal moves before committing."
+          ],
+          [
+            "Next move",
+            "Bring all your checkers home before bearing them off."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Dice rolls determine the available moves."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "volley-random",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Volley Random",
+    "category": {
+      "en": "Ragdoll volleyball rallies"
+    },
+    "source": "https://1games.io/volley-random",
+    "url": "https://html5.gamedistribution.com/b6f03bdc505e4d78a17379a5a83e206b/?gd_sdk_referrer_url=https://1games.io/volley-random",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/volley-random-icon.jpg",
+      "artwork": "/assets/1games/volley-random-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/volley-random/volley-random-3-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/volley-random/volley-random-3-jpeg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "2-player-sports"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Return the ball over the net in a physics-based volleyball match.",
+        "about": [
+          "Return the ball over the net in a physics-based volleyball match.",
+          "Unpredictable bounces change each rally."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Watch the ball’s height before jumping."
+          ],
+          [
+            "Next move",
+            "Time the hit to send it toward the other side."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Unpredictable bounces change each rally."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "cursed-treasure-2",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Cursed Treasure 2",
+    "category": {
+      "en": "Gem-protection tower defense"
+    },
+    "source": "https://1games.io/cursed-treasure-2",
+    "url": "https://html5.gamedistribution.com/fd659a85ea0848c997c016e033b26799/?gd_sdk_referrer_url=https://1games.io/cursed-treasure-2",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/cursed-treasure-2-icon.jpg",
+      "artwork": "/assets/1games/cursed-treasure-2-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/cursed-treasure-2/cursed-treasure-2-3-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/cursed-treasure-2/cursed-treasure-2-3-jpeg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "strategy"
+      ],
+      "tags": [
+        "defense-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Protect gems with towers along fantasy paths.",
+        "about": [
+          "Protect gems with towers along fantasy paths.",
+          "Later waves send stronger enemies and bosses."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Place towers where paths stay in range."
+          ],
+          [
+            "Next move",
+            "Upgrade defenses as the waves get harder."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Later waves send stronger enemies and bosses."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "pou",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Pou",
+    "category": {
+      "en": "Alien pet care and minigames"
+    },
+    "source": "https://1games.io/pou",
+    "url": "https://html5.gamedistribution.com/rvvASMiM/d1362abc246f43bdb5c26643aec2b61b/index.html?gd_sdk_referrer_url=https://1games.io/pou",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/pou-icon.png",
+      "artwork": "/assets/1games/pou-cover.webp",
+      "artworkWidth": 670,
+      "artworkHeight": 442,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/pou/pou-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/pou/pou.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [
+        "pet-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Care for an alien pet and play minigames.",
+        "about": [
+          "Care for an alien pet and play minigames.",
+          "Feeding and cleaning keep Pou comfortable."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Check what your pet needs first."
+          ],
+          [
+            "Next move",
+            "Play a minigame to earn rewards."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Feeding and cleaning keep Pou comfortable."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "blobade",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Blobade",
+    "category": {
+      "en": "Shrinking blob battle arena"
+    },
+    "source": "https://1games.io/blobade",
+    "url": "https://1games.io/game/blobade/?v=26082601",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/blobade-icon.png",
+      "artwork": "/assets/1games/blobade-cover.webp",
+      "artworkWidth": 413,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/blobade/blobade-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/blobade/blobade.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Grow a little blob in a shrinking arena.",
+        "about": [
+          "Grow a little blob in a shrinking arena.",
+          "Chests contain food that helps build strength."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Collect food before confronting bigger rivals."
+          ],
+          [
+            "Next move",
+            "Move inward as the boundary closes."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Chests contain food that helps build strength."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "moto-x3m-pool-party",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Moto X3M Pool Party",
+    "category": {
+      "en": "Summer pool motocross trials"
+    },
+    "source": "https://1games.io/moto-x3m-pool-party",
+    "url": "https://html5.gamedistribution.com/f804d079d19f44d3b951ead4588e974a/?gd_sdk_referrer_url=https://1games.io/moto-x3m-pool-party",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/moto-x3m-pool-party-icon.png",
+      "artwork": "/assets/1games/moto-x3m-pool-party-cover.webp",
+      "artworkWidth": 1196,
+      "artworkHeight": 626,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/moto-x3m-pool-party/moto-x3m-pool-party-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/moto-x3m-pool-party/moto-x3m-pool-party.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "bike-racing-games",
+        "stunt-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Race a motorbike against the clock on summer pool tracks.",
+        "about": [
+          "Race a motorbike against the clock on summer pool tracks.",
+          "Tubes and ramps change the approach to each jump."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Build speed on a clear stretch before a ramp."
+          ],
+          [
+            "Next move",
+            "Tilt the bike into a stable landing."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Tubes and ramps change the approach to each jump."
+          ]
+        ]
+      }
+    }
   }
 ]
