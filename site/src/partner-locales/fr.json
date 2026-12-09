@@ -20216,6 +20216,486 @@
           "Il doit être debout au-dessus du trou."
         ]
       ]
+    },
+    "park-fever": {
+      "category": "Parking et files de passagers",
+      "summary": "Envoyez des véhicules charger les passagers de la même couleur.",
+      "about": [
+        "Les flèches indiquent le sens des véhicules.",
+        "La taille détermine le nombre de places."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Regardez la couleur en tête de file."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez un véhicule assorti dont le passage est libre."
+        ]
+      ],
+      "faq": [
+        [
+          "Quand un véhicule repart-il ?",
+          "Dès qu’il est plein."
+        ]
+      ]
+    },
+    "bubble-plopper": {
+      "category": "Bulles classiques et chronométrées",
+      "summary": "Tirez des bulles pour retirer des groupes assortis dans deux modes.",
+      "about": [
+        "Trois bulles de même couleur ou plus éclatent ensemble.",
+        "Time Attack impose un compte à rebours."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Visez la couleur de la bulle chargée."
+        ],
+        [
+          "Étape suivante",
+          "Cherchez un tir qui retire un grand groupe."
+        ]
+      ],
+      "faq": [
+        [
+          "Quel est le but en mode Classic ?",
+          "Empêcher les bulles de remplir l’écran."
+        ]
+      ]
+    },
+    "parkour-block-7": {
+      "category": "Parkour de lave en vue subjective",
+      "summary": "Sautez sur des blocs au-dessus de la lave en vue subjective.",
+      "about": [
+        "La vitesse et le timing déterminent la réception.",
+        "Les parcours deviennent plus difficiles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Centrez la vue sur la prochaine plateforme."
+        ],
+        [
+          "Étape suivante",
+          "Sautez au bord du bloc actuel."
+        ]
+      ],
+      "faq": [
+        [
+          "Que se passe-t-il en cas de chute ?",
+          "Vous perdez la tentative."
+        ]
+      ]
+    },
+    "uphill-rush-7-waterpark": {
+      "category": "Tours acrobatiques de parc aquatique",
+      "summary": "Pilotez une bouée sur des toboggans avec boucles et jets d’eau.",
+      "about": [
+        "La vitesse change votre approche des obstacles.",
+        "Les vies sont limitées."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Accélérez avec Haut ou W."
+        ],
+        [
+          "Étape suivante",
+          "Inclinez la bouée pour garder l’équilibre en l’air."
+        ]
+      ],
+      "faq": [
+        [
+          "Y a-t-il une limite de temps ?",
+          "Le défi consiste à finir les tours avant d’épuiser les vies."
+        ]
+      ]
+    },
+    "extreme-run-3d": {
+      "category": "Parcours néon à la première personne",
+      "summary": "Traversez des pistes sinueuses en vue subjective.",
+      "about": [
+        "Les virages serrés laissent peu de temps pour réagir.",
+        "Les niveaux suivants sont plus longs et plus chargés."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Repérez la prochaine courbe ou barrière."
+        ],
+        [
+          "Étape suivante",
+          "Corrigez votre position avant une section étroite."
+        ]
+      ],
+      "faq": [
+        [
+          "Y a-t-il des adversaires ?",
+          "Le défi est de terminer le parcours."
+        ]
+      ]
+    },
+    "vex-challenges": {
+      "category": "Épreuves de plateforme en dix secondes",
+      "summary": "Conduisez le personnage à l’arrivée avant la fin du compte à rebours.",
+      "about": [
+        "Les pointes peuvent mettre fin à l’essai.",
+        "Un parcours contient trois étoiles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Repérez les zones où vous pouvez atterrir."
+        ],
+        [
+          "Étape suivante",
+          "Trouvez un chemin court passant par les étoiles."
+        ]
+      ],
+      "faq": [
+        [
+          "Combien de temps a-t-on ?",
+          "Dix secondes par défi."
+        ]
+      ]
+    },
+    "downhill-chill": {
+      "category": "Course de ski alpin",
+      "summary": "Dirigez votre skieur entre les obstacles pour bien vous classer.",
+      "about": [
+        "Les sauts changent l’équilibre.",
+        "Les accélérations aident à gagner du terrain."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Lisez la pente avant de contourner un obstacle."
+        ],
+        [
+          "Étape suivante",
+          "Stabilisez le skieur avant la réception."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment obtient-on les étoiles ?",
+          "Le classement à l’arrivée détermine la note."
+        ]
+      ]
+    },
+    "coreball-game": {
+      "category": "Tirs cadencés sur un noyau rotatif",
+      "summary": "Fixez de petites balles à un noyau tournant sans toucher les balles déjà posées.",
+      "about": [
+        "La vitesse varie selon les niveaux.",
+        "Chaque manche donne un lot de balles à placer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Attendez qu’un espace libre arrive."
+        ],
+        [
+          "Étape suivante",
+          "Cliquez une fois pour tirer dans cet espace."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu’est-ce qui termine la partie prématurément ?",
+          "Un tir touche une autre balle."
+        ]
+      ]
+    },
+    "basket-champs": {
+      "category": "Tournoi de basket en cinq tirs",
+      "summary": "Représentez une sélection dans un tournoi de tirs au panier.",
+      "about": [
+        "Chaque duel donne cinq lancers.",
+        "Certains paniers se déplacent."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Observez le panier avant de choisir l’angle."
+        ],
+        [
+          "Étape suivante",
+          "Dosez la force pour atteindre le cercle."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment passer la phase de groupe ?",
+          "Terminez parmi les quatre équipes les mieux classées."
+        ]
+      ]
+    },
+    "duckpark-io": {
+      "category": "Course de canards sur toboggan",
+      "summary": "Pilotez un canard sur un toboggan sinueux jusqu’à la baignoire.",
+      "about": [
+        "Les barrières ralentissent la glisse.",
+        "Les bonus de vitesse donnent un bref élan."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Restez sur la piste dans les virages serrés."
+        ],
+        [
+          "Étape suivante",
+          "Profitez des passages libres pour doubler."
+        ]
+      ],
+      "faq": [
+        [
+          "Où est l’arrivée ?",
+          "Dans la baignoire au bout du toboggan."
+        ]
+      ]
+    },
+    "color-tunnel": {
+      "category": "Esquive sans fin en tunnel",
+      "summary": "Déplacez-vous autour d’un tunnel coloré pour éviter les barrières de plus en plus vite.",
+      "about": [
+        "L’avancée est automatique.",
+        "Les ouvertures bougent à l’approche des obstacles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Repérez tôt la prochaine ouverture."
+        ],
+        [
+          "Étape suivante",
+          "Tournez vers le passage avant la barrière."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment marquer davantage ?",
+          "Survivez plus longtemps."
+        ]
+      ]
+    },
+    "fall-beans": {
+      "category": "Qualifications en course d’obstacles",
+      "summary": "Courez contre d’autres joueurs et traversez les obstacles mobiles pour vous qualifier.",
+      "about": [
+        "Les circuits peuvent comporter des marteaux et des barres tournantes.",
+        "Terminer des courses rapporte de l’expérience."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Attendez que l’obstacle libère le passage."
+        ],
+        [
+          "Étape suivante",
+          "Sautez à travers l’ouverture et courez vers l’arrivée."
+        ]
+      ],
+      "faq": [
+        [
+          "Qu’obtient-on en montant de niveau ?",
+          "Des récompenses comme des costumes et des danses."
+        ]
+      ]
+    },
+    "basketball-legends": {
+      "category": "Basket arcade et tirs spéciaux",
+      "summary": "Marquez et défendez dans des matchs rapides, seul ou avec des amis.",
+      "about": [
+        "La jauge se remplit pour débloquer un super tir.",
+        "Les bonus du terrain ont des effets temporaires."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Déplacez-vous vers une zone libre avant de tirer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez le super tir lorsqu’une occasion se présente."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on jouer seul ?",
+          "Oui, contre des adversaires contrôlés par le jeu."
+        ]
+      ]
+    },
+    "moto-x3m-winter": {
+      "category": "Motocross hivernal contre la montre",
+      "summary": "Pilotez sur des pistes glacées et cherchez à terminer rapidement.",
+      "about": [
+        "Les rampes permettent de faire des saltos.",
+        "Un meilleur temps améliore le résultat en étoiles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Accélérez avec Haut et équilibrez avec les flèches latérales."
+        ],
+        [
+          "Étape suivante",
+          "Redressez la moto avant d’atterrir."
+        ]
+      ],
+      "faq": [
+        [
+          "Les figures aident-elles le chrono ?",
+          "Les saltos peuvent réduire le temps enregistré."
+        ]
+      ]
+    },
+    "motor-tour": {
+      "category": "Défis moto sur autoroute",
+      "summary": "Traversez la circulation en mode carrière, course ou défi.",
+      "about": [
+        "Les objectifs varient selon le mode.",
+        "Les récompenses servent à acheter ou améliorer les motos."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Observez les files avant de changer de voie."
+        ],
+        [
+          "Étape suivante",
+          "Dépassez par une voie dégagée."
+        ]
+      ],
+      "faq": [
+        [
+          "Que changent les améliorations ?",
+          "Elles peuvent améliorer l’accélération."
+        ]
+      ]
+    },
+    "getting-over-snow": {
+      "category": "Escalade au marteau dans la neige",
+      "summary": "Grimpez une montagne enneigée au marteau pour rejoindre les animaux en cage.",
+      "about": [
+        "Des pointes et des vides coupent le chemin.",
+        "Les gemmes peuvent débloquer des récompenses."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Maintenez le bouton pour régler la longueur du marteau."
+        ],
+        [
+          "Étape suivante",
+          "Relâchez quand il peut atteindre la surface suivante."
+        ]
+      ],
+      "faq": [
+        [
+          "Y a-t-il un mode sans fin ?",
+          "Oui, en plus des niveaux de sauvetage."
+        ]
+      ]
+    },
+    "ball-eating-simulator": {
+      "category": "Arène de balles et de taille",
+      "summary": "Ramassez de la nourriture et faites grandir votre balle dans l’arène.",
+      "about": [
+        "Les grandes balles peuvent absorber les petites.",
+        "La nourriture est répartie sur le terrain."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Ramassez les petits aliments avant de poursuivre un rival."
+        ],
+        [
+          "Étape suivante",
+          "Écartez-vous à l’approche d’une balle plus grande."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment monter au classement ?",
+          "Continuez à manger et à gagner des points."
+        ]
+      ]
+    },
+    "soccer-tournament": {
+      "category": "Football de table au tour par tour",
+      "summary": "Visez le ballon avec vos pions dans des matchs tactiques au tour par tour.",
+      "about": [
+        "Les équipes et formations sont réglables.",
+        "Les modes Score et Time ont des objectifs différents."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Choisissez un pion et visez le ballon."
+        ],
+        [
+          "Étape suivante",
+          "Dosez la force pour une passe ou un tir."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on jouer avec un ami ?",
+          "Le jeu propose des matchs en solo et à deux."
+        ]
+      ]
+    },
+    "dynamons-6": {
+      "category": "Entraînement de créatures élémentaires",
+      "summary": "Choisissez une créature de départ et entraînez une équipe élémentaire.",
+      "about": [
+        "Le feu, l’eau et l’herbe font partie des éléments.",
+        "L’exploration peut révéler des récompenses cachées."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Prenez l’une des créatures de départ proposées."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez un élément adapté à l’adversaire."
+        ]
+      ],
+      "faq": [
+        [
+          "Les créatures peuvent-elles évoluer ?",
+          "L’entraînement et la progression permettent des évolutions."
+        ]
+      ]
+    },
+    "night-shift": {
+      "category": "Survie aux vagues dans un laboratoire",
+      "summary": "Défendez la cour du laboratoire contre des vagues de zombies et de drones.",
+      "about": [
+        "Les ennemis arrivent de plusieurs directions.",
+        "Un bonus est disponible entre les vagues."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Surveillez tous les côtés au début d’une vague."
+        ],
+        [
+          "Étape suivante",
+          "Consultez l’armurerie robotisée pendant la pause."
+        ]
+      ],
+      "faq": [
+        [
+          "Quand arrive un boss ?",
+          "Toutes les cinq vagues."
+        ]
+      ]
     }
   }
 }

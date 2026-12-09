@@ -40910,5 +40910,1341 @@
         ]
       }
     }
+  },
+  {
+    "id": "park-fever",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Park Fever",
+    "category": {
+      "en": "Passenger queue parking"
+    },
+    "source": "https://1games.io/park-fever",
+    "url": "https://html5.gamedistribution.com/b434d014d65640d8a1582af70665f0d5/?gd_sdk_referrer_url=https://1games.io/park-fever",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/park-fever-icon.png",
+      "artwork": "/assets/1games/park-fever-cover.webp",
+      "artworkWidth": 352,
+      "artworkHeight": 218,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/park-fever/park-fever-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/park-fever/park-fever.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic",
+        "color-matching-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Send vehicles to a pickup zone to board passengers of matching colors.",
+        "about": [
+          "Arrows show which way vehicles can move.",
+          "Sizes determine how many riders fit."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Check the color at the front of the queue."
+          ],
+          [
+            "Next move",
+            "Select a matching vehicle that has a clear path."
+          ]
+        ],
+        "faq": [
+          [
+            "When does a vehicle leave?",
+            "It departs when full."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bubble-plopper",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Bubble Plopper",
+    "category": {
+      "en": "Classic and timed bubble popping"
+    },
+    "source": "https://1games.io/bubble-plopper",
+    "url": "https://html5.gamedistribution.com/1b3229bbbf6d4c519e216e8228b5d0a8/?gd_sdk_referrer_url=https://1games.io/bubble-plopper",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/bubble-plopper-icon.png",
+      "artwork": "/assets/1games/bubble-plopper-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/bubble-plopper/bubble-plopper-3-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/bubble-plopper/bubble-plopper-3.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "bubble-shooter"
+      ],
+      "tags": [
+        "color-matching-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Shoot bubbles to clear matching clusters in two game modes.",
+        "about": [
+          "Three or more matching bubbles pop together.",
+          "Time Attack has a countdown."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Aim the loaded bubble at the same color."
+          ],
+          [
+            "Next move",
+            "Look for a shot that clears a large cluster."
+          ]
+        ],
+        "faq": [
+          [
+            "What is the Classic goal?",
+            "Keep bubbles from filling the screen."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "parkour-block-7",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Parkour Block 7",
+    "category": {
+      "en": "First-person lava parkour"
+    },
+    "source": "https://1games.io/parkour-block-7",
+    "url": "https://html5.gamedistribution.com/13215160b460481492b582a5081b49a1/?gd_sdk_referrer_url=https://1games.io/parkour-block-7",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/parkour-block-7-icon.jpg",
+      "artwork": "/assets/1games/parkour-block-7-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/parkour-block-7/parkour-block-7-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/parkour-block-7/parkour-block-7.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Jump across block platforms above lava in first person.",
+        "about": [
+          "Landings depend on speed and timing.",
+          "The layouts become harder as you progress."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Center your view on the next platform."
+          ],
+          [
+            "Next move",
+            "Time your jump at the edge of the current block."
+          ]
+        ],
+        "faq": [
+          [
+            "What happens if I fall?",
+            "You lose that attempt."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "uphill-rush-7-waterpark",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Uphill Rush 7: Waterpark",
+    "category": {
+      "en": "Waterpark stunt laps"
+    },
+    "source": "https://1games.io/uphill-rush-7-waterpark",
+    "url": "https://html5.gamedistribution.com/f226ec3881e14d52983a0b57003b4d6e/?gd_sdk_referrer_url=https://1games.io/uphill-rush-7-waterpark",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/uphill-rush-7-waterpark-icon.png",
+      "artwork": "/assets/1games/uphill-rush-7-waterpark-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/uphill-rush-7-waterpark/uphill-rush-7-waterpark-2-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/uphill-rush-7-waterpark/uphill-rush-7-waterpark-2.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "water-games",
+        "stunt-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Race floats through water slides with loops and water jets.",
+        "about": [
+          "Speed changes how you approach each feature.",
+          "You have a limited supply of lives."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Accelerate with Up or W."
+          ],
+          [
+            "Next move",
+            "Use the lean controls to balance in the air."
+          ]
+        ],
+        "faq": [
+          [
+            "Is there a time limit?",
+            "The challenge is finishing the laps without losing all your lives."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "extreme-run-3d",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Extreme Run 3D",
+    "category": {
+      "en": "Neon first-person obstacle tracks"
+    },
+    "source": "https://1games.io/extreme-run-3d",
+    "url": "https://html5.gamedistribution.com/332fed0d374c4401934cf5b19b7a85b1/?gd_sdk_referrer_url=https://1games.io/extreme-run-3d",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/extreme-run-3d-icon.png",
+      "artwork": "/assets/1games/extreme-run-3d-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/extreme-run-3d/extreme-run-3d-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/extreme-run-3d/extreme-run-3d-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "obstacles-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer through winding neon routes from a first-person view.",
+        "about": [
+          "Sharp bends give you little time to react.",
+          "Later levels combine longer tracks with more hazards."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Look ahead for the next bend or barrier."
+          ],
+          [
+            "Next move",
+            "Correct your position before entering a tight section."
+          ]
+        ],
+        "faq": [
+          [
+            "Do I race opponents?",
+            "The challenge is clearing the course."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "vex-challenges",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "VEX Challenges",
+    "category": {
+      "en": "Ten-second platform trials"
+    },
+    "source": "https://1games.io/vex-challenges",
+    "url": "https://html5.gamedistribution.com/b657d0d7da2e46919d24862aa1f3e758/?gd_sdk_referrer_url=https://gamedistribution.com/games/vex-challenges/?gd_sdk_referrer_url=https://1games.io/vex-challenges",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/vex-challenges-icon.jpg",
+      "artwork": "/assets/1games/vex-challenges-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/vex-challenges/vex-challenges-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/vex-challenges/vex-challenges-jpeg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Race a stick figure to the finish before the countdown ends.",
+        "about": [
+          "Spikes can end an attempt.",
+          "Three stars are available on a course."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Look for safe landing spots."
+          ],
+          [
+            "Next move",
+            "Plan a short route that passes the stars."
+          ]
+        ],
+        "faq": [
+          [
+            "How long do I get?",
+            "Ten seconds per challenge."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "downhill-chill",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Downhill Chill",
+    "category": {
+      "en": "Downhill ski racing"
+    },
+    "source": "https://1games.io/downhill-chill",
+    "url": "https://html5.gamedistribution.com/ecc0e47c0f8042dd98636bd7288ae9e8/?gd_sdk_referrer_url=https://gamedistribution.com/games/downhill-chill/?gd_sdk_referrer_url=https://1games.io/downhill-chill",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/downhill-chill-icon.jpg",
+      "artwork": "/assets/1games/downhill-chill-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 516,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/downhill-chill/downhill-chill-2-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/downhill-chill/downhill-chill-2-jpeg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "reaction-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer a skier around obstacles and aim for a high finish position.",
+        "about": [
+          "Jumps change your balance.",
+          "Boosts can help you gain ground."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the slope before moving around an obstacle."
+          ],
+          [
+            "Next move",
+            "Steady the skier before landing."
+          ]
+        ],
+        "faq": [
+          [
+            "How are stars awarded?",
+            "Your finish position affects the star rating."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "coreball-game",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Coreball Game",
+    "category": {
+      "en": "Rotating core timing shots"
+    },
+    "source": "https://1games.io/coreball-game",
+    "url": "https://1games.io/game/coreball-game/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/coreball-game-icon.png",
+      "artwork": "/assets/1games/coreball-game-cover.webp",
+      "artworkWidth": 963,
+      "artworkHeight": 556,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/coreball-game/coreball_game-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/coreball-game/coreball_game.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "timing-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Attach small balls to a spinning core without hitting balls already on it.",
+        "about": [
+          "Rotation speed can change by level.",
+          "Each round has a set of balls to place."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Wait until an open gap approaches."
+          ],
+          [
+            "Next move",
+            "Click once to shoot into the gap."
+          ]
+        ],
+        "faq": [
+          [
+            "What ends the round early?",
+            "A shot collides with another ball."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "basket-champs",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Basket Champs",
+    "category": {
+      "en": "Five-shot basketball tournaments"
+    },
+    "source": "https://1games.io/basket-champs",
+    "url": "https://html5.gamedistribution.com/9346ec9f43664c4691fe55e8a5b2303b/?gd_sdk_referrer_url=https://1games.io/basket-champs",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/basket-champs-icon.jpg",
+      "artwork": "/assets/1games/basket-champs-cover.webp",
+      "artworkWidth": 600,
+      "artworkHeight": 340,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/basket-champs/basket-champs-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/basket-champs/basket-champs.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Represent a national team in a tournament decided by shooting contests.",
+        "about": [
+          "Each matchup gives you five throws.",
+          "Some hoops move between attempts."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Watch the hoop before choosing an angle."
+          ],
+          [
+            "Next move",
+            "Adjust power to reach the basket cleanly."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I advance from the group?",
+            "Finish among the four highest-scoring teams."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "duckpark-io",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "DuckPark.io",
+    "category": {
+      "en": "Rubber-duck slide racing"
+    },
+    "source": "https://1games.io/duckpark-io",
+    "url": "https://html5.gamedistribution.com/0a7b14bd07ac46029ebc8939cce18079/?gd_sdk_referrer_url=https://1games.io/duckpark-io",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/duckpark-io-icon.png",
+      "artwork": "/assets/1games/duckpark-io-cover.webp",
+      "artworkWidth": 1093,
+      "artworkHeight": 628,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/duckpark-io/duckpark-io-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/duckpark-io/duckpark-io.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "water-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Steer a duck through a twisting slide to reach the bathtub first.",
+        "about": [
+          "Barriers can slow your slide.",
+          "Speed boosts give a temporary burst."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Stay on the track through sharp turns."
+          ],
+          [
+            "Next move",
+            "Use an open route to pass other ducks."
+          ]
+        ],
+        "faq": [
+          [
+            "Where is the finish?",
+            "The bathtub at the end of the slide."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "color-tunnel",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Color Tunnel",
+    "category": {
+      "en": "Endless rotating tunnel dodging"
+    },
+    "source": "https://1games.io/color-tunnel",
+    "url": "https://html5.gamedistribution.com/b067ade7a13a4d50bc3f65e2401b55c8/?gd_sdk_referrer_url=https://1games.io/color-tunnel",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/color-tunnel-icon.jpg",
+      "artwork": "/assets/1games/color-tunnel-cover.webp",
+      "artworkWidth": 602,
+      "artworkHeight": 402,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/color-tunnel/color-tunnel-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/color-tunnel/color-tunnel.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "endless-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Move around a colorful tunnel to avoid barriers at increasing speed.",
+        "about": [
+          "Forward motion is automatic.",
+          "Openings shift as obstacles approach."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Look for the next opening early."
+          ],
+          [
+            "Next move",
+            "Rotate toward the gap before reaching the barrier."
+          ]
+        ],
+        "faq": [
+          [
+            "What drives the score?",
+            "Surviving longer pushes the score higher."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fall-beans",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Fall Beans",
+    "category": {
+      "en": "Multiplayer obstacle knockouts"
+    },
+    "source": "https://1games.io/fall-beans",
+    "url": "https://html5.gamedistribution.com/0c40957bce184db89397e829384d38c5/?gd_sdk_referrer_url=https://1games.io/fall-beans",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fall-beans-icon.jpg",
+      "artwork": "/assets/1games/fall-beans-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fall-beans/fall-beans-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/fall-beans/fall-beans.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Race other runners through moving obstacles and aim to qualify.",
+        "about": [
+          "Courses can feature hammers and spinning beams.",
+          "Completing races earns experience."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Wait for a moving obstacle to clear."
+          ],
+          [
+            "Next move",
+            "Jump through the gap and run toward the finish."
+          ]
+        ],
+        "faq": [
+          [
+            "What do levels unlock?",
+            "Rewards can include costumes and dance moves."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "basketball-legends",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Basketball Legends",
+    "category": {
+      "en": "Arcade hoops and super shots"
+    },
+    "source": "https://1games.io/basketball-legends",
+    "url": "https://html5.gamedistribution.com/3dbd133d0cd9468bafdf2c9812290f4b/?gd_sdk_referrer_url=https://1games.io/basketball-legends",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/basketball-legends-icon.png",
+      "artwork": "/assets/1games/basketball-legends-cover.webp",
+      "artworkWidth": 709,
+      "artworkHeight": 394,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/basketball-legends/basketball-legends-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/basketball-legends/basketball-legends.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "2-player-basketball",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Score and defend in quick basketball games alone or with friends.",
+        "about": [
+          "The power meter builds toward a super shot.",
+          "Court pickups can give temporary boosts."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Move into a clear position before shooting."
+          ],
+          [
+            "Next move",
+            "Use the charged shot when a scoring opportunity opens."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I play solo?",
+            "Yes, you can face computer opponents."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "moto-x3m-winter",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Moto X3M Winter",
+    "category": {
+      "en": "Winter motocross time trials"
+    },
+    "source": "https://1games.io/moto-x3m-winter",
+    "url": "https://html5.gamedistribution.com/bcacf81441bd4c7799a622171116ea9d/?gd_sdk_referrer_url=https://1games.io/moto-x3m-winter",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/moto-x3m-winter-icon.png",
+      "artwork": "/assets/1games/moto-x3m-winter-cover.webp",
+      "artworkWidth": 1192,
+      "artworkHeight": 628,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/moto-x3m-winter/moto-x3m-winter-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/moto-x3m-winter/moto-x3m-winter.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "bike-racing-games",
+        "stunt-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Ride a motorcycle through icy stunt tracks and chase a fast finish.",
+        "about": [
+          "Ramps give you time to perform flips.",
+          "Finishing quickly improves the star result."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Accelerate with Up and balance with Left or Right."
+          ],
+          [
+            "Next move",
+            "Level the bike before landing."
+          ]
+        ],
+        "faq": [
+          [
+            "Can tricks help my time?",
+            "Flips can shorten the recorded time."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "motor-tour",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Motor Tour",
+    "category": {
+      "en": "Highway motorcycle challenges"
+    },
+    "source": "https://1games.io/motor-tour",
+    "url": "https://html5.gamedistribution.com/635b4ece400845cea372258dee3882b8/?gd_sdk_referrer_url=https://1games.io/motor-tour",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/motor-tour-icon.jpg",
+      "artwork": "/assets/1games/motor-tour-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/motor-tour/motor-tour-1-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/motor-tour/motor-tour-1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "driving"
+      ],
+      "tags": [
+        "bike-racing-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Ride through highway traffic in career, race and other challenges.",
+        "about": [
+          "Different modes set different objectives.",
+          "Ride rewards can be spent on bikes."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Watch traffic lanes before moving over."
+          ],
+          [
+            "Next move",
+            "Use an open lane to pass and build distance."
+          ]
+        ],
+        "faq": [
+          [
+            "What do upgrades change?",
+            "They can improve performance such as acceleration."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "getting-over-snow",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Getting Over Snow",
+    "category": {
+      "en": "Hammer reach mountain climbing"
+    },
+    "source": "https://1games.io/getting-over-snow",
+    "url": "https://html5.gamedistribution.com/9d57f7222d1442a2aa445aad77362bc8/?gd_sdk_referrer_url=https://gamedistribution.com/games/getting-over-snow/?gd_sdk_referrer_url=https://1games.io/getting-over-snow",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/getting-over-snow-icon.png",
+      "artwork": "/assets/1games/getting-over-snow-cover.webp",
+      "artworkWidth": 1014,
+      "artworkHeight": 622,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/getting-over-snow/getting-over-snow-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/getting-over-snow/getting-over-snow.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Use a hammer to climb a snowy mountain and reach caged animals.",
+        "about": [
+          "Spikes and gaps interrupt the route.",
+          "Gems can unlock rewards."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Hold the mouse button to adjust the hammer length."
+          ],
+          [
+            "Next move",
+            "Release when the hammer can reach the next surface."
+          ]
+        ],
+        "faq": [
+          [
+            "Is there an endless mode?",
+            "Yes, alongside the rescue levels."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "ball-eating-simulator",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Ball Eating Simulator",
+    "category": {
+      "en": "Size-based ball arena"
+    },
+    "source": "https://1games.io/ball-eating-simulator",
+    "url": "https://html5.gamedistribution.com/fe35e6c4bc224b70ab0040a80074dbe3/?gd_sdk_referrer_url=https://gamedistribution.com/games/ball-eating-simulator/?gd_sdk_referrer_url=https://1games.io/ball-eating-simulator",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/ball-eating-simulator-icon.png",
+      "artwork": "/assets/1games/ball-eating-simulator-cover.webp",
+      "artworkWidth": 1111,
+      "artworkHeight": 737,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/ball-eating-simulator/ball-eating-simulator2-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/ball-eating-simulator/ball-eating-simulator2.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Collect food and grow a ball while competing for space in the arena.",
+        "about": [
+          "Larger players can absorb smaller ones.",
+          "Food is scattered across the board."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Gather small items before chasing opponents."
+          ],
+          [
+            "Next move",
+            "Steer away when a larger ball approaches."
+          ]
+        ],
+        "faq": [
+          [
+            "How do I climb the standings?",
+            "Keep collecting food and growing your score."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "soccer-tournament",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Soccer Tournament",
+    "category": {
+      "en": "Turn-based tabletop football"
+    },
+    "source": "https://1games.io/soccer-tournament",
+    "url": "https://html5.gamedistribution.com/66da87c150bf4e7c9f2abef8cdbd2f7a/?gd_sdk_referrer_url=https://1games.io/soccer-tournament",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/soccer-tournament-icon.jpg",
+      "artwork": "/assets/1games/soccer-tournament-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/soccer-tournament/soccer-tournament-5-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/soccer-tournament/soccer-tournament-5-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "turnbased-games",
+        "2-player-soccer"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Aim pieces at the ball in tactical, turn-based football matches.",
+        "about": [
+          "Teams and formations can be adjusted.",
+          "Score and Time modes use different goals."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Select a piece and aim it at the ball."
+          ],
+          [
+            "Next move",
+            "Set the shot power for the pass or strike."
+          ]
+        ],
+        "faq": [
+          [
+            "Can I play with a friend?",
+            "The game supports solo and two-player matches."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "dynamons-6",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Dynamons 6",
+    "category": {
+      "en": "Elemental creature training"
+    },
+    "source": "https://1games.io/dynamons-6",
+    "url": "https://html5.gamedistribution.com/b0769a73fd0d4565b292ebd4254c42ac/?gd_sdk_referrer_url=https://1games.io/dynamons-6",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/dynamons-6-icon.jpg",
+      "artwork": "/assets/1games/dynamons-6-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/dynamons-6/dynamons-6-3-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/dynamons-6/dynamons-6-3-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "adventure"
+      ],
+      "tags": [
+        "turnbased-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Choose a starter and train a team of elemental creatures.",
+        "about": [
+          "Fire, water and grass are among the elements.",
+          "Exploration can reveal hidden rewards."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Pick one of the recommended starters."
+          ],
+          [
+            "Next move",
+            "Use an element that suits the current opponent."
+          ]
+        ],
+        "faq": [
+          [
+            "Can my creatures evolve?",
+            "Training and progression can lead to evolution."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "night-shift",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Night Shift",
+    "category": {
+      "en": "Laboratory zombie-wave survival"
+    },
+    "source": "https://1games.io/night-shift",
+    "url": "https://html5.gamedistribution.com/50b4da50954d4113a7d4cd710bf339f4/?gd_sdk_referrer_url=https://1games.io/night-shift",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/night-shift-icon.webp",
+      "artwork": "/assets/1games/night-shift-cover.webp",
+      "artworkWidth": 352,
+      "artworkHeight": 218,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/night-shift/night-shift-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/night-shift/night-shift.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "shooting"
+      ],
+      "tags": [
+        "horde-survival-games",
+        "defense-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Defend a laboratory yard from waves of zombies and drones.",
+        "about": [
+          "Different enemies enter from different directions.",
+          "Between waves, you can choose a perk."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Watch all sides of the yard as a wave begins."
+          ],
+          [
+            "Next move",
+            "Use the robot armory during the break."
+          ]
+        ],
+        "faq": [
+          [
+            "When does a boss appear?",
+            "Every fifth wave features a boss."
+          ]
+        ]
+      }
+    }
   }
 ]
