@@ -22616,6 +22616,966 @@
           "Les rivaux et les bas-côtés rendent les dépassements difficiles."
         ]
       ]
+    },
+    "backyard-dig-hole-3d-simulator": {
+      "category": "Simulation",
+      "summary": "Creusez sous le jardin pour découvrir des ressources.",
+      "about": [
+        "Creusez sous le jardin pour découvrir des ressources.",
+        "Améliorez vos outils pour atteindre les couches profondes."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Améliorez vos outils pour atteindre les couches profondes."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Améliorez vos outils pour atteindre les couches profondes."
+        ]
+      ]
+    },
+    "basket-battle": {
+      "category": "Sport",
+      "summary": "Enchaînez les dunks face à des rivaux sur des terrains à obstacles.",
+      "about": [
+        "Enchaînez les dunks face à des rivaux sur des terrains à obstacles.",
+        "Alignez votre approche avant de sauter vers le panier."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Alignez votre approche avant de sauter vers le panier."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Alignez votre approche avant de sauter vers le panier."
+        ]
+      ]
+    },
+    "basketball-challenge": {
+      "category": "Sport",
+      "summary": "Réussissez des tirs précis pour remplir les missions de basket.",
+      "about": [
+        "Réussissez des tirs précis pour remplir les missions de basket.",
+        "Enchaînez les paniers réussis pour prolonger votre série."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Enchaînez les paniers réussis pour prolonger votre série."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Enchaînez les paniers réussis pour prolonger votre série."
+        ]
+      ]
+    },
+    "blocky-runner": {
+      "category": "Arcade",
+      "summary": "Parcourez des pistes voxel colorées pour battre votre record.",
+      "about": [
+        "Parcourez des pistes voxel colorées pour battre votre record.",
+        "Repérez le prochain obstacle dès qu’il apparaît."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez le prochain obstacle dès qu’il apparaît."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Repérez le prochain obstacle dès qu’il apparaît."
+        ]
+      ]
+    },
+    "blocky-xtreme": {
+      "category": "Course",
+      "summary": "Pilotez une moto sur des rampes et des parcours de blocs.",
+      "about": [
+        "Pilotez une moto sur des rampes et des parcours de blocs.",
+        "Équilibrez la moto avant d’atterrir sur la plateforme suivante."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Équilibrez la moto avant d’atterrir sur la plateforme suivante."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Équilibrez la moto avant d’atterrir sur la plateforme suivante."
+        ]
+      ]
+    },
+    "bomb-head-hot-potato": {
+      "category": "Arcade",
+      "summary": "Passez la patate chaude avant la fin du compte à rebours.",
+      "about": [
+        "Passez la patate chaude avant la fin du compte à rebours.",
+        "Surveillez la personne qui la porte et le temps restant."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Surveillez la personne qui la porte et le temps restant."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Surveillez la personne qui la porte et le temps restant."
+        ]
+      ]
+    },
+    "boxing-gang-stars": {
+      "category": "Sport",
+      "summary": "Boxez dans un ring animé avec des mouvements de pantin.",
+      "about": [
+        "Boxez dans un ring animé avec des mouvements de pantin.",
+        "Retrouvez votre équilibre entre les échanges."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Retrouvez votre équilibre entre les échanges."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Retrouvez votre équilibre entre les échanges."
+        ]
+      ]
+    },
+    "clean-house-clearing-trash-and-dirt": {
+      "category": "Simulation",
+      "summary": "Remettez des pièces en état en ramassant déchets et saleté.",
+      "about": [
+        "Remettez des pièces en état en ramassant déchets et saleté.",
+        "Terminez une zone avant de passer à la suivante."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Terminez une zone avant de passer à la suivante."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Terminez une zone avant de passer à la suivante."
+        ]
+      ]
+    },
+    "colossatron": {
+      "category": "Stratégie",
+      "summary": "Construisez un serpent robotique avec des noyaux colorés.",
+      "about": [
+        "Construisez un serpent robotique avec des noyaux colorés.",
+        "Combinez les modules assortis pour modifier ses capacités."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Combinez les modules assortis pour modifier ses capacités."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Combinez les modules assortis pour modifier ses capacités."
+        ]
+      ]
+    },
+    "dan-the-man": {
+      "category": "Jeu de plateforme",
+      "summary": "Courez et sautez avec Dan dans des niveaux rétro.",
+      "about": [
+        "Courez et sautez avec Dan dans des niveaux rétro.",
+        "Repérez la plateforme suivante et ses ennemis avant de sauter."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez la plateforme suivante et ses ennemis avant de sauter."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Repérez la plateforme suivante et ses ennemis avant de sauter."
+        ]
+      ]
+    },
+    "escape-the-alien-prison": {
+      "category": "Réflexion",
+      "summary": "Explorez une prison extraterrestre fictive et trouvez une sortie.",
+      "about": [
+        "Explorez une prison extraterrestre fictive et trouvez une sortie.",
+        "Cherchez un détour dans les couloirs latéraux."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Cherchez un détour dans les couloirs latéraux."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Cherchez un détour dans les couloirs latéraux."
+        ]
+      ]
+    },
+    "flip-spot": {
+      "category": "Jeu de plateforme",
+      "summary": "Élancez-vous depuis des plateformes et faites des saltos.",
+      "about": [
+        "Élancez-vous depuis des plateformes et faites des saltos.",
+        "Préparez votre réception avant une rotation de plus."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Préparez votre réception avant une rotation de plus."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Préparez votre réception avant une rotation de plus."
+        ]
+      ]
+    },
+    "football-3d": {
+      "category": "Sport",
+      "summary": "Tirez et arrêtez des penalties en 3D.",
+      "about": [
+        "Tirez et arrêtez des penalties en 3D.",
+        "Regardez le repère de visée avant de tirer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Regardez le repère de visée avant de tirer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Regardez le repère de visée avant de tirer."
+        ]
+      ]
+    },
+    "football-brawl": {
+      "category": "Sport",
+      "summary": "Jouez des duels de football de côté avec des capacités propres aux personnages.",
+      "about": [
+        "Jouez des duels de football de côté avec des capacités propres aux personnages.",
+        "Attendez que le ballon rebondisse à portée avant d’attaquer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Attendez que le ballon rebondisse à portée avant d’attaquer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Attendez que le ballon rebondisse à portée avant d’attaquer."
+        ]
+      ]
+    },
+    "good-to-drive": {
+      "category": "Réflexion",
+      "summary": "Choisissez un véhicule pour traverser chaque parcours.",
+      "about": [
+        "Choisissez un véhicule pour traverser chaque parcours.",
+        "Adaptez sa conduite au terrain visible."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Adaptez sa conduite au terrain visible."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Adaptez sa conduite au terrain visible."
+        ]
+      ]
+    },
+    "island-expander": {
+      "category": "Simulation",
+      "summary": "Agrandissez une petite île en collectant et transformant les matériaux.",
+      "about": [
+        "Agrandissez une petite île en collectant et transformant les matériaux.",
+        "Fabriquez d’abord des outils pour faciliter la collecte."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Fabriquez d’abord des outils pour faciliter la collecte."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Fabriquez d’abord des outils pour faciliter la collecte."
+        ]
+      ]
+    },
+    "math-obby": {
+      "category": "Jeu de plateforme",
+      "summary": "Résolvez des calculs pour choisir un chemin dans un parcours 3D.",
+      "about": [
+        "Résolvez des calculs pour choisir un chemin dans un parcours 3D.",
+        "Trouvez le résultat avant de sauter vers sa porte."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Trouvez le résultat avant de sauter vers sa porte."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Trouvez le résultat avant de sauter vers sa porte."
+        ]
+      ]
+    },
+    "mega-ramp-bike-racing-tracks": {
+      "category": "Course",
+      "summary": "Pilotez une moto sur des rampes suspendues.",
+      "about": [
+        "Pilotez une moto sur des rampes suspendues.",
+        "Alignez les roues avec la plateforme de réception."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Alignez les roues avec la plateforme de réception."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Alignez les roues avec la plateforme de réception."
+        ]
+      ]
+    },
+    "mega-ramp-car-stunts-gt-racing": {
+      "category": "Course",
+      "summary": "Pilotez des supercars sur des boucles et de grandes rampes aériennes.",
+      "about": [
+        "Pilotez des supercars sur des boucles et de grandes rampes aériennes.",
+        "Prenez assez de vitesse avant de franchir le vide."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Prenez assez de vitesse avant de franchir le vide."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Prenez assez de vitesse avant de franchir le vide."
+        ]
+      ]
+    },
+    "my-perfect-farm": {
+      "category": "Simulation",
+      "summary": "Développez une ferme grâce aux cultures, au bétail et aux clients.",
+      "about": [
+        "Développez une ferme grâce aux cultures, au bétail et aux clients.",
+        "Réinvestissez les ventes dans des installations et de nouvelles terres."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Réinvestissez les ventes dans des installations et de nouvelles terres."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Réinvestissez les ventes dans des installations et de nouvelles terres."
+        ]
+      ]
+    },
+    "nitro-speed-2-underground": {
+      "category": "Course",
+      "summary": "Pilotez des voitures de sport dans une ville éclairée la nuit.",
+      "about": [
+        "Pilotez des voitures de sport dans une ville éclairée la nuit.",
+        "Choisissez une course, un défi de dérapage ou une balade."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez une course, un défi de dérapage ou une balade."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Choisissez une course, un défi de dérapage ou une balade."
+        ]
+      ]
+    },
+    "offroad-crash-climber-4x4": {
+      "category": "Course",
+      "summary": "Grimpez des pentes accidentées au volant d’un 4×4.",
+      "about": [
+        "Grimpez des pentes accidentées au volant d’un 4×4.",
+        "Équilibrez le véhicule avant de franchir une crête."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Équilibrez le véhicule avant de franchir une crête."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Équilibrez le véhicule avant de franchir une crête."
+        ]
+      ]
+    },
+    "parking-adventure": {
+      "category": "Arcade",
+      "summary": "Repérez les places libres pendant que la voiture avance seule.",
+      "about": [
+        "Repérez les places libres pendant que la voiture avance seule.",
+        "Maintenez pour vous garer, puis relâchez pour finir."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Maintenez pour vous garer, puis relâchez pour finir."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Maintenez pour vous garer, puis relâchez pour finir."
+        ]
+      ]
+    },
+    "racing-in-city": {
+      "category": "Course",
+      "summary": "Traversez des rues chargées et visez un meilleur score.",
+      "about": [
+        "Traversez des rues chargées et visez un meilleur score.",
+        "Lisez la circulation avant de changer de voie."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lisez la circulation avant de changer de voie."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Lisez la circulation avant de changer de voie."
+        ]
+      ]
+    },
+    "ragdoll-mega-dunk": {
+      "category": "Sport",
+      "summary": "Projetez un basketteur désarticulé vers le panier.",
+      "about": [
+        "Projetez un basketteur désarticulé vers le panier.",
+        "Ajustez l’angle de départ pour franchir les obstacles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Ajustez l’angle de départ pour franchir les obstacles."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Ajustez l’angle de départ pour franchir les obstacles."
+        ]
+      ]
+    },
+    "ragdoll-sandbox": {
+      "category": "Simulation",
+      "summary": "Disposez ventilateurs, tremplins et accessoires dans un bac à sable physique.",
+      "about": [
+        "Disposez ventilateurs, tremplins et accessoires dans un bac à sable physique.",
+        "Déplacez un objet à la fois pour voir ce qui change."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Déplacez un objet à la fois pour voir ce qui change."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Déplacez un objet à la fois pour voir ce qui change."
+        ]
+      ]
+    },
+    "rocket-racing": {
+      "category": "Course",
+      "summary": "Courez sur des pistes arcade en mode Aventure ou Multijoueur.",
+      "about": [
+        "Courez sur des pistes arcade en mode Aventure ou Multijoueur.",
+        "Gardez les boosts pour une portion que vous maîtrisez."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Gardez les boosts pour une portion que vous maîtrisez."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Gardez les boosts pour une portion que vous maîtrisez."
+        ]
+      ]
+    },
+    "run-boys": {
+      "category": "Arcade",
+      "summary": "Guidez un coureur costumé sur un parcours encombré.",
+      "about": [
+        "Guidez un coureur costumé sur un parcours encombré.",
+        "Attendez que les pièges mobiles libèrent le passage."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Attendez que les pièges mobiles libèrent le passage."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Attendez que les pièges mobiles libèrent le passage."
+        ]
+      ]
+    },
+    "sausage-run": {
+      "category": "Arcade",
+      "summary": "Guidez une saucisse qui court dans une cuisine dessinée.",
+      "about": [
+        "Guidez une saucisse qui court dans une cuisine dessinée.",
+        "Adaptez vos mouvements aux obstacles qui oscillent ou s’abaissent."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Adaptez vos mouvements aux obstacles qui oscillent ou s’abaissent."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Adaptez vos mouvements aux obstacles qui oscillent ou s’abaissent."
+        ]
+      ]
+    },
+    "sea-survivor": {
+      "category": "Arcade",
+      "summary": "Pilotez un navire dessiné dans une arène maritime animée.",
+      "about": [
+        "Pilotez un navire dessiné dans une arène maritime animée.",
+        "Surveillez les indicateurs à l’arrivée d’une vague."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Surveillez les indicateurs à l’arrivée d’une vague."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Surveillez les indicateurs à l’arrivée d’une vague."
+        ]
+      ]
+    },
+    "slippery-drift-racing": {
+      "category": "Course",
+      "summary": "Dérapez dans des virages serrés sur des pistes glissantes.",
+      "about": [
+        "Dérapez dans des virages serrés sur des pistes glissantes.",
+        "Corrigez doucement la direction pour garder l’élan."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Corrigez doucement la direction pour garder l’élan."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Corrigez doucement la direction pour garder l’élan."
+        ]
+      ]
+    },
+    "snakelands-io": {
+      "category": "Arène",
+      "summary": "Collectez des ressources pour agrandir votre serpent dans l’arène.",
+      "about": [
+        "Collectez des ressources pour agrandir votre serpent dans l’arène.",
+        "Gardez de la place pour tourner quand un rival approche."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Gardez de la place pour tourner quand un rival approche."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Gardez de la place pour tourner quand un rival approche."
+        ]
+      ]
+    },
+    "sneaky-friends": {
+      "category": "Arcade",
+      "summary": "Jouez à cache-cache dans une école fictive et inquiétante.",
+      "about": [
+        "Jouez à cache-cache dans une école fictive et inquiétante.",
+        "Vérifiez votre rôle avant le début de la manche."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez votre rôle avant le début de la manche."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Vérifiez votre rôle avant le début de la manche."
+        ]
+      ]
+    },
+    "spaceio": {
+      "category": "Arène",
+      "summary": "Pilotez un vaisseau dans une arène de rivaux et d’astéroïdes.",
+      "about": [
+        "Pilotez un vaisseau dans une arène de rivaux et d’astéroïdes.",
+        "Gardez un passage libre quand les débris se déplacent."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Gardez un passage libre quand les débris se déplacent."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Gardez un passage libre quand les débris se déplacent."
+        ]
+      ]
+    },
+    "stack-ball": {
+      "category": "Arcade",
+      "summary": "Faites tomber une balle à travers des niveaux cassables.",
+      "about": [
+        "Faites tomber une balle à travers des niveaux cassables.",
+        "Attendez une section sûre et évitez les zones noires."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Attendez une section sûre et évitez les zones noires."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Attendez une section sûre et évitez les zones noires."
+        ]
+      ]
+    },
+    "street-wheelie": {
+      "category": "Course",
+      "summary": "Gardez la roue avant levée sur les routes de la ville.",
+      "about": [
+        "Gardez la roue avant levée sur les routes de la ville.",
+        "Corrigez légèrement l’équilibre pour ne pas basculer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Corrigez légèrement l’équilibre pour ne pas basculer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Corrigez légèrement l’équilibre pour ne pas basculer."
+        ]
+      ]
+    },
+    "tag-run": {
+      "category": "Jeu de plateforme",
+      "summary": "Jouez au chat sur des plateformes flottantes, en solo ou en local.",
+      "about": [
+        "Jouez au chat sur des plateformes flottantes, en solo ou en local.",
+        "Repérez qui porte l’objet avant de changer de plateforme."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez qui porte l’objet avant de changer de plateforme."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Repérez qui porte l’objet avant de changer de plateforme."
+        ]
+      ]
+    },
+    "stunt-simulator": {
+      "category": "Simulation",
+      "summary": "Essayez des véhicules variés dans des espaces de conduite et de cascades.",
+      "about": [
+        "Essayez des véhicules variés dans des espaces de conduite et de cascades.",
+        "Comparez leur comportement sur la même rampe."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez leur comportement sur la même rampe."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Comparez leur comportement sur la même rampe."
+        ]
+      ]
+    },
+    "super-slime-black-hole": {
+      "category": "Arcade",
+      "summary": "Faites grandir un slime en avalant les objets du terrain.",
+      "about": [
+        "Faites grandir un slime en avalant les objets du terrain.",
+        "Commencez par les petits objets avant les gros."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Commencez par les petits objets avant les gros."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Commencez par les petits objets avant les gros."
+        ]
+      ]
+    },
+    "uphill-rush-11": {
+      "category": "Course",
+      "summary": "Dévalez des toboggans insulaires avec boucles et sauts.",
+      "about": [
+        "Dévalez des toboggans insulaires avec boucles et sauts.",
+        "Redressez votre engin en l’air avant de retrouver la piste."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Redressez votre engin en l’air avant de retrouver la piste."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Redressez votre engin en l’air avant de retrouver la piste."
+        ]
+      ]
     }
   }
 }
