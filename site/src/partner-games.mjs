@@ -32,6 +32,10 @@ export const partnerGames = catalogue.map(game => {
   assert.ok(!ids.has(id), 'Duplicate partner game: ' + id);
   ids.add(id);
   assert.ok(isText(game.title) && URL.canParse(game.url) && new URL(game.url).protocol === 'https:', 'Game title and HTTPS embed: ' + id);
+  if (game.externalPlay) {
+    assert.ok(provider === '1games' && game.url === game.source && new URL(game.url).origin === 'https://1games.io',
+      'External play uses the original 1Games page: ' + id);
+  }
   assert.ok(asset(media.icon) && asset(media.artwork) && (!media.preview || asset(media.preview)), 'Playable media paths: ' + id);
   assert.ok([game.width, game.height, media.artworkWidth, media.artworkHeight].every(n => Number.isInteger(n) && n > 0), 'Image dimensions: ' + id);
   if (provider === '1games' && media.screenshots !== undefined) {

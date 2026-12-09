@@ -324,7 +324,13 @@ for (const lang of ['en']) {
     const { tags } = taxonomyFor(game);
     for (const id of tags) assert.ok(player.includes(`href="${tagPath(lang, id)}"`), `Game tag: ${id}/${gamePath}`);
     const frameUrl = player.match(/<iframe\b[^>]*\bsrc="([^"]+)"/)?.[1];
-    assert.equal(frameUrl?.replaceAll('&amp;', '&'), game.url, `Exact partner link: ${gamePath}`);
+    if (game.externalPlay) {
+      assert.equal(frameUrl, undefined, `External game has no embedded frame: ${gamePath}`);
+      const playUrl = player.match(/<a class="detail-play" href="([^"]+)" target="_blank" rel="noopener">/)?.[1];
+      assert.equal(playUrl?.replaceAll('&amp;', '&'), game.source, `External play link: ${gamePath}`);
+    } else {
+      assert.equal(frameUrl?.replaceAll('&amp;', '&'), game.url, `Exact partner link: ${gamePath}`);
+    }
   }
   const mahjong = await readFile(path.join(dist, prefix, 'mahjong.html'), 'utf8');
   assert.equal((mahjong.match(/class="game-guide-link"/g) || []).length, 7, 'seven guides');

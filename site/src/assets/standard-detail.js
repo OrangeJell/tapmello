@@ -218,6 +218,10 @@ barBack.addEventListener('click', () => returnToDetails?.());
 helpButton.hidden = false;
 
 startGame.addEventListener('click', () => {
+  if (startGame instanceof HTMLAnchorElement) {
+    player.dispatchEvent(new Event('game-played'));
+    return;
+  }
   if (started) return;
   started = true;
   player.dispatchEvent(new Event('game-played'));

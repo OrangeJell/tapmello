@@ -27416,6 +27416,966 @@
           "Suivez les marqueurs pour explorer un autre quartier."
         ]
       ]
+    },
+    "hill-climb-race-egg": {
+      "category": "Course",
+      "summary": "Traversez des pentes raides avec un œuf à l’arrière du véhicule.",
+      "about": [
+        "Traversez des pentes raides avec un œuf à l’arrière du véhicule.",
+        "Ralentissez avant les crêtes pour garder l’œuf à bord."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Ralentissez avant les crêtes pour garder l’œuf à bord."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Ralentissez avant les crêtes pour garder l’œuf à bord."
+        ]
+      ]
+    },
+    "armor-clash": {
+      "category": "Arène",
+      "summary": "Pilotez un char dans une arène vue du dessus, face à des blindés rivaux.",
+      "about": [
+        "Pilotez un char dans une arène vue du dessus, face à des blindés rivaux.",
+        "Survivez aux manches pour obtenir des améliorations."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Survivez aux manches pour obtenir des améliorations."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Survivez aux manches pour obtenir des améliorations."
+        ]
+      ]
+    },
+    "tomb-of-the-mask": {
+      "category": "Arcade",
+      "summary": "Grimpez dans un labyrinthe en pixels rempli de pointes et de pastilles.",
+      "about": [
+        "Grimpez dans un labyrinthe en pixels rempli de pointes et de pastilles.",
+        "Glissez jusqu’au prochain mur et anticipez votre point d’arrêt."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Glissez jusqu’au prochain mur et anticipez votre point d’arrêt."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Glissez jusqu’au prochain mur et anticipez votre point d’arrêt."
+        ]
+      ]
+    },
+    "pew-pew-dose": {
+      "category": "Arcade",
+      "summary": "Faufilez-vous dans l’arène pendant que des vagues d’ennemis se rapprochent.",
+      "about": [
+        "Faufilez-vous dans l’arène pendant que des vagues d’ennemis se rapprochent.",
+        "Restez mobile et choisissez des améliorations adaptées à la prochaine vague."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Restez mobile et choisissez des améliorations adaptées à la prochaine vague."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Restez mobile et choisissez des améliorations adaptées à la prochaine vague."
+        ]
+      ]
+    },
+    "buckshot-roulette": {
+      "category": "Stratégie",
+      "summary": "Affrontez le croupier dans une partie fictive au tour par tour avec des cartouches cachées.",
+      "about": [
+        "Affrontez le croupier dans une partie fictive au tour par tour avec des cartouches cachées.",
+        "Tenez compte des objets du jeu et des cartouches à blanc annoncées."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Tenez compte des objets du jeu et des cartouches à blanc annoncées."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Tenez compte des objets du jeu et des cartouches à blanc annoncées."
+        ]
+      ]
+    },
+    "bank-robbery": {
+      "category": "Arcade",
+      "summary": "Traversez un braquage fictif sous forme de vagues en vue subjective.",
+      "about": [
+        "Traversez un braquage fictif sous forme de vagues en vue subjective.",
+        "Terminez les vagues et dépensez vos points en équipement entre les manches."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Terminez les vagues et dépensez vos points en équipement entre les manches."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Terminez les vagues et dépensez vos points en équipement entre les manches."
+        ]
+      ]
+    },
+    "sniper-combat-3d": {
+      "category": "Arcade",
+      "summary": "Enchaînez les missions chronométrées dans un jeu fictif en vue subjective.",
+      "about": [
+        "Enchaînez les missions chronométrées dans un jeu fictif en vue subjective.",
+        "Lisez l’objectif de chaque manche et gardez un œil sur le chrono."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lisez l’objectif de chaque manche et gardez un œil sur le chrono."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Lisez l’objectif de chaque manche et gardez un œil sur le chrono."
+        ]
+      ]
+    },
+    "commando-gun-shooting": {
+      "category": "Arcade",
+      "summary": "Parcourez une série de scénarios militaires fictifs dans un jeu en 3D.",
+      "about": [
+        "Parcourez une série de scénarios militaires fictifs dans un jeu en 3D.",
+        "Suivez l’objectif affiché à chaque niveau pour avancer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Suivez l’objectif affiché à chaque niveau pour avancer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Suivez l’objectif affiché à chaque niveau pour avancer."
+        ]
+      ]
+    },
+    "sniper-vs-99-players": {
+      "category": "Arène",
+      "summary": "Jouez une manche asymétrique entre un défenseur de tour et une foule de coureurs.",
+      "about": [
+        "Jouez une manche asymétrique entre un défenseur de tour et une foule de coureurs.",
+        "Suivez l’objectif de votre rôle et débloquez des apparences en jouant."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Suivez l’objectif de votre rôle et débloquez des apparences en jouant."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Suivez l’objectif de votre rôle et débloquez des apparences en jouant."
+        ]
+      ]
+    },
+    "swat-ops-bodycamera": {
+      "category": "Arène",
+      "summary": "Participez à un match fictif avec un cadrage de caméra-piéton.",
+      "about": [
+        "Participez à un match fictif avec un cadrage de caméra-piéton.",
+        "Surveillez le temps et ajustez votre équipement dans le menu du jeu."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Surveillez le temps et ajustez votre équipement dans le menu du jeu."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Surveillez le temps et ajustez votre équipement dans le menu du jeu."
+        ]
+      ]
+    },
+    "plants-vs-brainrots": {
+      "category": "Stratégie",
+      "summary": "Cultivez des plantes pour protéger le jardin des vagues de Brainrots.",
+      "about": [
+        "Cultivez des plantes pour protéger le jardin des vagues de Brainrots.",
+        "Répartissez les plantes défensives sur les différentes voies."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Répartissez les plantes défensives sur les différentes voies."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Répartissez les plantes défensives sur les différentes voies."
+        ]
+      ]
+    },
+    "fish-it": {
+      "category": "Simulation",
+      "summary": "Pêchez d’île en île pour étoffer votre collection de prises.",
+      "about": [
+        "Pêchez d’île en île pour étoffer votre collection de prises.",
+        "Lancez la ligne, remontez vos prises et améliorez le matériel pour viser des poissons rares."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lancez la ligne, remontez vos prises et améliorez le matériel pour viser des poissons rares."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Lancez la ligne, remontez vos prises et améliorez le matériel pour viser des poissons rares."
+        ]
+      ]
+    },
+    "race-survival-arena-king": {
+      "category": "Course",
+      "summary": "Affrontez les autres voitures sur un sol qui disparaît sous leurs roues.",
+      "about": [
+        "Affrontez les autres voitures sur un sol qui disparaît sous leurs roues.",
+        "Visez les dalles intactes et gardez assez de place pour tourner."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Visez les dalles intactes et gardez assez de place pour tourner."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Visez les dalles intactes et gardez assez de place pour tourner."
+        ]
+      ]
+    },
+    "animal-trail-3d": {
+      "category": "Jeu de plateforme",
+      "summary": "Guidez un animal le long de sentiers forestiers sinueux en 3D.",
+      "about": [
+        "Guidez un animal le long de sentiers forestiers sinueux en 3D.",
+        "Surveillez le chemin et réagissez quand un obstacle apparaît."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Surveillez le chemin et réagissez quand un obstacle apparaît."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Surveillez le chemin et réagissez quand un obstacle apparaît."
+        ]
+      ]
+    },
+    "exit-8": {
+      "category": "Réflexion",
+      "summary": "Repérez ce qui change dans un passage souterrain qui se répète.",
+      "about": [
+        "Repérez ce qui change dans un passage souterrain qui se répète.",
+        "Comparez chaque passage au couloir normal et faites demi-tour si quelque chose cloche."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez chaque passage au couloir normal et faites demi-tour si quelque chose cloche."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Comparez chaque passage au couloir normal et faites demi-tour si quelque chose cloche."
+        ]
+      ]
+    },
+    "cat-freddy": {
+      "category": "Réflexion",
+      "summary": "Explorez une maison étrange dont le mystère tourne autour d’un chat.",
+      "about": [
+        "Explorez une maison étrange dont le mystère tourne autour d’un chat.",
+        "Inspectez les pièces et interagissez avec les objets qui attirent l’œil."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Inspectez les pièces et interagissez avec les objets qui attirent l’œil."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Inspectez les pièces et interagissez avec les objets qui attirent l’œil."
+        ]
+      ]
+    },
+    "obby-tower-of-hell": {
+      "category": "Jeu de plateforme",
+      "summary": "Grimpez dans une tour aux obstacles mobiles et plateformes changeantes.",
+      "about": [
+        "Grimpez dans une tour aux obstacles mobiles et plateformes changeantes.",
+        "Préparez chaque saut, car une chute peut vous ramener au départ."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Préparez chaque saut, car une chute peut vous ramener au départ."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Préparez chaque saut, car une chute peut vous ramener au départ."
+        ]
+      ]
+    },
+    "supermarket-simulator": {
+      "category": "Simulation",
+      "summary": "Gérez au quotidien les stocks, les prix et les clients d’un supermarché.",
+      "about": [
+        "Gérez au quotidien les stocks, les prix et les clients d’un supermarché.",
+        "Réapprovisionnez les rayons et utilisez les recettes pour agrandir le magasin."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Réapprovisionnez les rayons et utilisez les recettes pour agrandir le magasin."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Réapprovisionnez les rayons et utilisez les recettes pour agrandir le magasin."
+        ]
+      ]
+    },
+    "blocky-cars": {
+      "category": "Simulation",
+      "summary": "Construisez un véhicule en blocs et conduisez-le dans des arènes multijoueurs.",
+      "about": [
+        "Construisez un véhicule en blocs et conduisez-le dans des arènes multijoueurs.",
+        "Essayez plusieurs assemblages à l’atelier et comparez leur maniabilité."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Essayez plusieurs assemblages à l’atelier et comparez leur maniabilité."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Essayez plusieurs assemblages à l’atelier et comparez leur maniabilité."
+        ]
+      ]
+    },
+    "squad-brawls": {
+      "category": "Arène",
+      "summary": "Rejoignez des combats d’équipe rapides dans plusieurs modes de jeu.",
+      "about": [
+        "Rejoignez des combats d’équipe rapides dans plusieurs modes de jeu.",
+        "Vérifiez l’objectif du mode et coordonnez-vous avec votre équipe."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez l’objectif du mode et coordonnez-vous avec votre équipe."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Vérifiez l’objectif du mode et coordonnez-vous avec votre équipe."
+        ]
+      ]
+    },
+    "capybara-evolution-clicker": {
+      "category": "Jeu de clic",
+      "summary": "Faites évoluer un capybara étape par étape dans un jeu incrémental.",
+      "about": [
+        "Faites évoluer un capybara étape par étape dans un jeu incrémental.",
+        "Touchez l’écran pour gagner des points et achetez des améliorations pour progresser plus vite."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Touchez l’écran pour gagner des points et achetez des améliorations pour progresser plus vite."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Touchez l’écran pour gagner des points et achetez des améliorations pour progresser plus vite."
+        ]
+      ]
+    },
+    "only-way-is-down": {
+      "category": "Jeu de plateforme",
+      "summary": "Incarnez un chat et trouvez un chemin pour redescendre des toits.",
+      "about": [
+        "Incarnez un chat et trouvez un chemin pour redescendre des toits.",
+        "Alignez vos sauts pour atteindre la prochaine surface sûre."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Alignez vos sauts pour atteindre la prochaine surface sûre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Alignez vos sauts pour atteindre la prochaine surface sûre."
+        ]
+      ]
+    },
+    "money-factory": {
+      "category": "Simulation",
+      "summary": "Montez une usine où les machines produisent de l’argent pour financer de nouveaux équipements.",
+      "about": [
+        "Montez une usine où les machines produisent de l’argent pour financer de nouveaux équipements.",
+        "Réinvestissez dans les machines qui augmentent la cadence de production."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Réinvestissez dans les machines qui augmentent la cadence de production."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Réinvestissez dans les machines qui augmentent la cadence de production."
+        ]
+      ]
+    },
+    "slippery-slope": {
+      "category": "Course",
+      "summary": "Conduisez sur des pistes suspendues avec des pentes raides et des virages serrés.",
+      "about": [
+        "Conduisez sur des pistes suspendues avec des pentes raides et des virages serrés.",
+        "Adaptez votre vitesse avant de tourner pour rester sur la piste."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Adaptez votre vitesse avant de tourner pour rester sur la piste."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Adaptez votre vitesse avant de tourner pour rester sur la piste."
+        ]
+      ]
+    },
+    "watermelon-drop": {
+      "category": "Réflexion",
+      "summary": "Faites tomber les fruits dans le bac pour agrandir ceux qui se touchent et se ressemblent.",
+      "about": [
+        "Faites tomber les fruits dans le bac pour agrandir ceux qui se touchent et se ressemblent.",
+        "Examinez la pile avant chaque lancer et gardez de la place pour les prochaines fusions."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Examinez la pile avant chaque lancer et gardez de la place pour les prochaines fusions."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Examinez la pile avant chaque lancer et gardez de la place pour les prochaines fusions."
+        ]
+      ]
+    },
+    "cash-cleaner-simulator": {
+      "category": "Simulation",
+      "summary": "Aspirez les billets éparpillés dans des pièces virtuelles en désordre.",
+      "about": [
+        "Aspirez les billets éparpillés dans des pièces virtuelles en désordre.",
+        "Progressez zone par zone en vérifiant les coins en plus du sol dégagé."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Progressez zone par zone en vérifiant les coins en plus du sol dégagé."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Progressez zone par zone en vérifiant les coins en plus du sol dégagé."
+        ]
+      ]
+    },
+    "knockout": {
+      "category": "Arcade",
+      "summary": "Faites glisser des manchots dans une arène gelée et restez sur la glace.",
+      "about": [
+        "Faites glisser des manchots dans une arène gelée et restez sur la glace.",
+        "Orientez votre glissade en anticipant la trajectoire des autres manchots."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Orientez votre glissade en anticipant la trajectoire des autres manchots."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Orientez votre glissade en anticipant la trajectoire des autres manchots."
+        ]
+      ]
+    },
+    "pirate-world": {
+      "category": "Arcade",
+      "summary": "Naviguez d’île en île pour chercher des trésors et affronter des navires rivaux.",
+      "about": [
+        "Naviguez d’île en île pour chercher des trésors et affronter des navires rivaux.",
+        "Fixez un cap vers de nouveaux rivages et surveillez les autres navires."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Fixez un cap vers de nouveaux rivages et surveillez les autres navires."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Fixez un cap vers de nouveaux rivages et surveillez les autres navires."
+        ]
+      ]
+    },
+    "obby-but-youre-on-a-bike": {
+      "category": "Jeu de plateforme",
+      "summary": "Traversez des plateformes étroites et des parcours d’obstacles à vélo.",
+      "about": [
+        "Traversez des plateformes étroites et des parcours d’obstacles à vélo.",
+        "Dosez votre vitesse et alignez les roues avant de sauter."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Dosez votre vitesse et alignez les roues avant de sauter."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Dosez votre vitesse et alignez les roues avant de sauter."
+        ]
+      ]
+    },
+    "chameleon-hideout": {
+      "category": "Arcade",
+      "summary": "Camouflez-vous pour échapper aux robots dans une arène en 3D.",
+      "about": [
+        "Camouflez-vous pour échapper aux robots dans une arène en 3D.",
+        "Trouvez un endroit où votre couleur se fond dans le décor et tenez jusqu’à la fin du chrono."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Trouvez un endroit où votre couleur se fond dans le décor et tenez jusqu’à la fin du chrono."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Trouvez un endroit où votre couleur se fond dans le décor et tenez jusqu’à la fin du chrono."
+        ]
+      ]
+    },
+    "draw-joust": {
+      "category": "Réflexion",
+      "summary": "Dessinez un châssis et testez-le dans un duel régi par la physique.",
+      "about": [
+        "Dessinez un châssis et testez-le dans un duel régi par la physique.",
+        "Retouchez le châssis entre les manches pour équilibrer portée et stabilité."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Retouchez le châssis entre les manches pour équilibrer portée et stabilité."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Retouchez le châssis entre les manches pour équilibrer portée et stabilité."
+        ]
+      ]
+    },
+    "crossroad": {
+      "category": "Arcade",
+      "summary": "Traversez des routes fréquentées et passez les obstacles pas à pas.",
+      "about": [
+        "Traversez des routes fréquentées et passez les obstacles pas à pas.",
+        "Observez le sens de circulation et avancez quand un créneau s’ouvre."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez le sens de circulation et avancez quand un créneau s’ouvre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Observez le sens de circulation et avancez quand un créneau s’ouvre."
+        ]
+      ]
+    },
+    "your-life-simulator": {
+      "category": "Simulation",
+      "summary": "Organisez le quotidien d’un personnage qui passe la plupart de son temps dans sa chambre.",
+      "about": [
+        "Organisez le quotidien d’un personnage qui passe la plupart de son temps dans sa chambre.",
+        "Répartissez le temps entre repas, sommeil et travail selon ses besoins."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Répartissez le temps entre repas, sommeil et travail selon ses besoins."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Répartissez le temps entre repas, sommeil et travail selon ses besoins."
+        ]
+      ]
+    },
+    "volley-io": {
+      "category": "Sport",
+      "summary": "Faites durer l’échange de volley avec des personnages souples comme de la gelée.",
+      "about": [
+        "Faites durer l’échange de volley avec des personnages souples comme de la gelée.",
+        "Sautez au bon moment pour renvoyer le ballon par-dessus le filet."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Sautez au bon moment pour renvoyer le ballon par-dessus le filet."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Sautez au bon moment pour renvoyer le ballon par-dessus le filet."
+        ]
+      ]
+    },
+    "bus-simulator-evo": {
+      "category": "Simulation",
+      "summary": "Conduisez des bus sur des lignes urbaines et desservez les arrêts.",
+      "about": [
+        "Conduisez des bus sur des lignes urbaines et desservez les arrêts.",
+        "Ralentissez à l’approche et alignez le bus le long du trottoir."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Ralentissez à l’approche et alignez le bus le long du trottoir."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Ralentissez à l’approche et alignez le bus le long du trottoir."
+        ]
+      ]
+    },
+    "build-a-car": {
+      "category": "Simulation",
+      "summary": "Assemblez un véhicule personnalisé et mettez-le à l’épreuve sur la route.",
+      "about": [
+        "Assemblez un véhicule personnalisé et mettez-le à l’épreuve sur la route.",
+        "Changez les pièces après un essai pour améliorer la tenue sur le parcours."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Changez les pièces après un essai pour améliorer la tenue sur le parcours."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Changez les pièces après un essai pour améliorer la tenue sur le parcours."
+        ]
+      ]
+    },
+    "truck-simulator-european-roads": {
+      "category": "Simulation",
+      "summary": "Conduisez des camions de fret sur des autoroutes de style européen.",
+      "about": [
+        "Conduisez des camions de fret sur des autoroutes de style européen.",
+        "Suivez l’itinéraire et gardez assez de distance pour freiner."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Suivez l’itinéraire et gardez assez de distance pour freiner."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Suivez l’itinéraire et gardez assez de distance pour freiner."
+        ]
+      ]
+    },
+    "my-waterpark": {
+      "category": "Jeu de clic",
+      "summary": "Ouvrez un parc aquatique et ajoutez des toboggans grâce aux recettes des visiteurs.",
+      "about": [
+        "Ouvrez un parc aquatique et ajoutez des toboggans grâce aux recettes des visiteurs.",
+        "Investissez ces recettes dans de nouvelles attractions et améliorations."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Investissez ces recettes dans de nouvelles attractions et améliorations."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Investissez ces recettes dans de nouvelles attractions et améliorations."
+        ]
+      ]
+    },
+    "basket-master": {
+      "category": "Sport",
+      "summary": "Marquez avant la fin du chrono pendant que le panier se déplace.",
+      "about": [
+        "Marquez avant la fin du chrono pendant que le panier se déplace.",
+        "Anticipez son déplacement et enchaînez les tirs réussis."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Anticipez son déplacement et enchaînez les tirs réussis."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Anticipez son déplacement et enchaînez les tirs réussis."
+        ]
+      ]
+    },
+    "the-way-of-the-cat": {
+      "category": "Jeu de plateforme",
+      "summary": "Guidez un chat sur des plateformes pleines de pièges.",
+      "about": [
+        "Guidez un chat sur des plateformes pleines de pièges.",
+        "Faites une pause dans les zones sûres et choisissez quand franchir l’obstacle suivant."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Faites une pause dans les zones sûres et choisissez quand franchir l’obstacle suivant."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Faites une pause dans les zones sûres et choisissez quand franchir l’obstacle suivant."
+        ]
+      ]
     }
   }
 }

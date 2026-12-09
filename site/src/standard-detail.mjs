@@ -16,6 +16,7 @@ const labels = {
     "player": "Game player",
     "preview": "Gameplay preview",
     "play": "Play now",
+    "playExternal": "Play on 1Games",
     "showControls": "Show game controls",
     "menu": "Game menu",
     "back": "Back to details",
@@ -48,6 +49,7 @@ const labels = {
     "player": "गेम प्लेयर",
     "preview": "खेल का वीडियो",
     "play": "खेलें",
+    "playExternal": "1Games पर खेलें",
     "showControls": "खेल के नियंत्रण दिखाएँ",
     "menu": "खेल मेन्यू",
     "back": "विवरण पर वापस जाएँ",
@@ -133,6 +135,10 @@ export function renderStandardDetail(lang, game, {
   const showArtwork = game.provider !== '1games' && (!game.preview || !game.media?.artworkAsPosterOnly);
   const screenshots = game.provider === '1games' ? game.media?.screenshots ?? [] : [];
   const recommendations = recommendGames(lang, game, sharedOnly).slice(0, 18).map(({ item }) => item);
+  const playIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7Z" fill="currentColor"/></svg>';
+  const launchControl = game.externalPlay
+    ? `<a class="detail-play" href="${escape(game.url)}" target="_blank" rel="noopener">${playIcon}${label.playExternal}</a>`
+    : `<button class="detail-play" type="button">${playIcon}${label.play}</button>`;
 
   return `<main id="main" class="detail-layout" tabindex="-1">
     <div class="detail-main">
@@ -143,10 +149,10 @@ export function renderStandardDetail(lang, game, {
             <div class="detail-launch-content">
               <img src="${escape(game.cover)}" width="${game.width}" height="${game.height}" alt="">
               <h1${runtime ? '' : ` translate="no" lang="${game.titleLang ?? 'en'}"`}>${escape(title[0])}${title[1] ? ` <span>${escape(title[1])}</span>` : ''}</h1>
-              <button class="detail-play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7Z" fill="currentColor"/></svg>${label.play}</button>
+              ${launchControl}
             </div>
           </div>
-          ${runtime ? `<div class="detail-native-runtime" data-layout="${runtime.layout}" data-error="${escape(label.loadError)}" hidden>${runtime.html}</div>` : `
+          ${game.externalPlay ? '' : runtime ? `<div class="detail-native-runtime" data-layout="${runtime.layout}" data-error="${escape(label.loadError)}" hidden>${runtime.html}</div>` : `
             <template><iframe title="${escape(game.title)}" src="${escape(game.url)}" allow="autoplay; fullscreen"></iframe></template>
             <div class="detail-partner-status" data-loading="${label.loading}" data-error="${label.loadError}" data-timeout="${label.loadTimeout}" hidden>
               <p role="status" tabindex="-1"></p>
@@ -171,7 +177,7 @@ export function renderStandardDetail(lang, game, {
           <div class="detail-bar-controls">
             ${runtime ? '' : `<button class="detail-bar-reload" type="button" aria-label="${label.reload}" title="${label.reload}" hidden>${retryIcon}</button>`}
             <button class="detail-bar-help" type="button" aria-label="${label.help}" title="${label.help}" aria-haspopup="dialog" aria-controls="detail-help" hidden>${helpIcon}</button>
-            <button class="detail-fullscreen" type="button" aria-label="${label.fullscreen}" aria-pressed="false">${expand}</button>
+            <button class="detail-fullscreen" type="button" aria-label="${label.fullscreen}" aria-pressed="false"${game.externalPlay ? ' hidden' : ''}>${expand}</button>
           </div>
         </div>
         <dialog class="detail-help-drawer" id="detail-help" aria-labelledby="detail-help-title">
