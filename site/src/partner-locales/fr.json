@@ -24536,6 +24536,966 @@
           "Parlez aux personnages et examinez les objets collectés."
         ]
       ]
+    },
+    "alone-ii": {
+      "category": "Réflexion",
+      "summary": "Explorez un décor sombre et résolvez les énigmes d’évasion.",
+      "about": [
+        "Explorez un décor sombre et résolvez les énigmes d’évasion.",
+        "Examinez les objets interactifs si vous êtes bloqué."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Examinez les objets interactifs si vous êtes bloqué."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Examinez les objets interactifs si vous êtes bloqué."
+        ]
+      ]
+    },
+    "barry-s-schoolhouse-escape": {
+      "category": "Réflexion",
+      "summary": "Cherchez une sortie dans l’école hantée fictive de Barry.",
+      "about": [
+        "Cherchez une sortie dans l’école hantée fictive de Barry.",
+        "Suivez les indices dans les salles de classe."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Suivez les indices dans les salles de classe."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Suivez les indices dans les salles de classe."
+        ]
+      ]
+    },
+    "beggar-clicker": {
+      "category": "Jeu de clic",
+      "summary": "Aidez Bobby à progresser dans une économie fictive de clics.",
+      "about": [
+        "Aidez Bobby à progresser dans une économie fictive de clics.",
+        "Dépensez vos gains du jeu dans des améliorations."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Dépensez vos gains du jeu dans des améliorations."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Dépensez vos gains du jeu dans des améliorations."
+        ]
+      ]
+    },
+    "bitcoin-millionaire": {
+      "category": "Jeu de clic",
+      "summary": "Accumulez une cryptomonnaie fictive dans un jeu de clics.",
+      "about": [
+        "Accumulez une cryptomonnaie fictive dans un jeu de clics.",
+        "Utilisez ce solde du jeu pour les améliorations."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez ce solde du jeu pour les améliorations."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Utilisez ce solde du jeu pour les améliorations."
+        ]
+      ]
+    },
+    "bombardino-crocodilo-clicker": {
+      "category": "Jeu de clic",
+      "summary": "Touchez un crocodile de mème pour augmenter le total de clics.",
+      "about": [
+        "Touchez un crocodile de mème pour augmenter le total de clics.",
+        "Écoutez les effets sonores du personnage."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Écoutez les effets sonores du personnage."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Écoutez les effets sonores du personnage."
+        ]
+      ]
+    },
+    "brainrot-clicker": {
+      "category": "Jeu de clic",
+      "summary": "Cliquez sur une suite de créatures de mèmes animées.",
+      "about": [
+        "Cliquez sur une suite de créatures de mèmes animées.",
+        "Utilisez les pièces pour acheter des améliorations."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez les pièces pour acheter des améliorations."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Utilisez les pièces pour acheter des améliorations."
+        ]
+      ]
+    },
+    "brainrot-evolution": {
+      "category": "Simulation",
+      "summary": "Collectez nourriture et expérience pour évoluer.",
+      "about": [
+        "Collectez nourriture et expérience pour évoluer.",
+        "Observez comment chaque forme change vos actions."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez comment chaque forme change vos actions."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Observez comment chaque forme change vos actions."
+        ]
+      ]
+    },
+    "brainrot-mega-parkour": {
+      "category": "Jeu de plateforme",
+      "summary": "Courez et sautez sur des parcours construits à la main.",
+      "about": [
+        "Courez et sautez sur des parcours construits à la main.",
+        "Repérez la réception avant de sauter avec de l’élan."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez la réception avant de sauter avec de l’élan."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Repérez la réception avant de sauter avec de l’élan."
+        ]
+      ]
+    },
+    "break-a-lucky-block": {
+      "category": "Simulation",
+      "summary": "Cassez des blocs colorés pour trouver des objets aléatoires.",
+      "about": [
+        "Cassez des blocs colorés pour trouver des objets aléatoires.",
+        "Essayez un autre bloc pour une nouvelle récompense."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Essayez un autre bloc pour une nouvelle récompense."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Essayez un autre bloc pour une nouvelle récompense."
+        ]
+      ]
+    },
+    "escape-road-city": {
+      "category": "Course",
+      "summary": "Traversez une ville dessinée dans des courses-poursuites arcade.",
+      "about": [
+        "Traversez une ville dessinée dans des courses-poursuites arcade.",
+        "Observez le croisement suivant avant de tourner."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez le croisement suivant avant de tourner."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Observez le croisement suivant avant de tourner."
+        ]
+      ]
+    },
+    "five-nights-at-christmas": {
+      "category": "Réflexion",
+      "summary": "Accomplissez des tâches durant cinq nuits de Noël inquiétantes.",
+      "about": [
+        "Accomplissez des tâches durant cinq nuits de Noël inquiétantes.",
+        "Vérifiez les objectifs de la nuit avant d’explorer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez les objectifs de la nuit avant d’explorer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Vérifiez les objectifs de la nuit avant d’explorer."
+        ]
+      ]
+    },
+    "fnf-music-3d": {
+      "category": "Arcade",
+      "summary": "Suivez les flèches dans des niveaux musicaux en 3D.",
+      "about": [
+        "Suivez les flèches dans des niveaux musicaux en 3D.",
+        "Appuyez sur la bonne touche quand la flèche atteint le repère."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Appuyez sur la bonne touche quand la flèche atteint le repère."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Appuyez sur la bonne touche quand la flèche atteint le repère."
+        ]
+      ]
+    },
+    "friday-night-sprunki": {
+      "category": "Arcade",
+      "summary": "Associez les touches fléchées aux morceaux rapides de Sprunki.",
+      "about": [
+        "Associez les touches fléchées aux morceaux rapides de Sprunki.",
+        "Gardez le rythme quand les notes se rapprochent."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Gardez le rythme quand les notes se rapprochent."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Gardez le rythme quand les notes se rapprochent."
+        ]
+      ]
+    },
+    "fun-obby-extreme": {
+      "category": "Jeu de plateforme",
+      "summary": "Guidez un petit coureur dans des niveaux colorés.",
+      "about": [
+        "Guidez un petit coureur dans des niveaux colorés.",
+        "Arrêtez-vous sur une plateforme stable pour estimer le prochain saut."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Arrêtez-vous sur une plateforme stable pour estimer le prochain saut."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Arrêtez-vous sur une plateforme stable pour estimer le prochain saut."
+        ]
+      ]
+    },
+    "grow-a-garden-for-brainrots": {
+      "category": "Simulation",
+      "summary": "Plantez et récoltez des cultures inspirées des mèmes.",
+      "about": [
+        "Plantez et récoltez des cultures inspirées des mèmes.",
+        "Utilisez les recettes pour agrandir le jardin."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez les recettes pour agrandir le jardin."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Utilisez les recettes pour agrandir le jardin."
+        ]
+      ]
+    },
+    "hide-and-luig": {
+      "category": "Réflexion",
+      "summary": "Cherchez Luig dans des scènes dessinées à la main.",
+      "about": [
+        "Cherchez Luig dans des scènes dessinées à la main.",
+        "Vous ne portez qu’un objet à la fois. Cherchez où l’utiliser."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vous ne portez qu’un objet à la fois. Cherchez où l’utiliser."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Vous ne portez qu’un objet à la fois. Cherchez où l’utiliser."
+        ]
+      ]
+    },
+    "hide-n-seek": {
+      "category": "Simulation",
+      "summary": "Fouillez les pièces d’une maison en 3D pour jouer à cache-cache.",
+      "about": [
+        "Fouillez les pièces d’une maison en 3D pour jouer à cache-cache.",
+        "Vérifiez les recoins et objets ignorés au premier passage."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez les recoins et objets ignorés au premier passage."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Vérifiez les recoins et objets ignorés au premier passage."
+        ]
+      ]
+    },
+    "italian-brainrot-neuro-beasts": {
+      "category": "Jeu de clic",
+      "summary": "Collectez des neuro-puces et débloquez des créatures pixelisées.",
+      "about": [
+        "Collectez des neuro-puces et débloquez des créatures pixelisées.",
+        "Dépensez vos puces dans la prochaine amélioration."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Dépensez vos puces dans la prochaine amélioration."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Dépensez vos puces dans la prochaine amélioration."
+        ]
+      ]
+    },
+    "italian-brainrot-obby-parkour": {
+      "category": "Jeu de plateforme",
+      "summary": "Traversez des plateformes colorées et atteignez des étapes inspirées de mèmes.",
+      "about": [
+        "Traversez des plateformes colorées et atteignez des étapes inspirées de mèmes.",
+        "Alignez le saut suivant depuis un bloc stable."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Alignez le saut suivant depuis un bloc stable."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Alignez le saut suivant depuis un bloc stable."
+        ]
+      ]
+    },
+    "labubu-and-treasures-fun-adventure": {
+      "category": "Réflexion",
+      "summary": "Alignez des pièces pour ramasser des trésors dans un monde coloré.",
+      "about": [
+        "Alignez des pièces pour ramasser des trésors dans un monde coloré.",
+        "Privilégiez les groupes qui répondent à l’objectif en cours."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Privilégiez les groupes qui répondent à l’objectif en cours."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Privilégiez les groupes qui répondent à l’objectif en cours."
+        ]
+      ]
+    },
+    "labubu-doll-mukbang-asmr-unblocked": {
+      "category": "Simulation",
+      "summary": "Préparez des friandises et écoutez les sons ludiques avec une poupée Labubu.",
+      "about": [
+        "Préparez des friandises et écoutez les sons ludiques avec une poupée Labubu.",
+        "Essayez une autre gourmandise pour entendre son effet sonore."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Essayez une autre gourmandise pour entendre son effet sonore."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Essayez une autre gourmandise pour entendre son effet sonore."
+        ]
+      ]
+    },
+    "nsr-street-car-racing": {
+      "category": "Course",
+      "summary": "Courez en ville avec dérapages et nitro.",
+      "about": [
+        "Courez en ville avec dérapages et nitro.",
+        "Choisissez la météo avant d’entrer sur la piste."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez la météo avant d’entrer sur la piste."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Choisissez la météo avant d’entrer sur la piste."
+        ]
+      ]
+    },
+    "obby-highest-jump-ever": {
+      "category": "Jeu de plateforme",
+      "summary": "Entraînez vos sauts pour atteindre des toits plus hauts.",
+      "about": [
+        "Entraînez vos sauts pour atteindre des toits plus hauts.",
+        "Visez le toit suivant après avoir amélioré la puissance de saut."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Visez le toit suivant après avoir amélioré la puissance de saut."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Visez le toit suivant après avoir amélioré la puissance de saut."
+        ]
+      ]
+    },
+    "obby-parkour-ultimate": {
+      "category": "Jeu de plateforme",
+      "summary": "Sautez dans des niveaux 3D aux virages serrés et plateformes étroites.",
+      "about": [
+        "Sautez dans des niveaux 3D aux virages serrés et plateformes étroites.",
+        "Tournez-vous vers la prochaine réception avant de sauter."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Tournez-vous vers la prochaine réception avant de sauter."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Tournez-vous vers la prochaine réception avant de sauter."
+        ]
+      ]
+    },
+    "obby-pinata-party": {
+      "category": "Arcade",
+      "summary": "Cassez des piñatas colorées dans des niveaux arcade.",
+      "about": [
+        "Cassez des piñatas colorées dans des niveaux arcade.",
+        "Visez avant de dépenser une tentative limitée."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Visez avant de dépenser une tentative limitée."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Visez avant de dépenser une tentative limitée."
+        ]
+      ]
+    },
+    "obby-rainbow-tower": {
+      "category": "Jeu de plateforme",
+      "summary": "Grimpez une tour arc-en-ciel au-dessus d’un paysage enneigé.",
+      "about": [
+        "Grimpez une tour arc-en-ciel au-dessus d’un paysage enneigé.",
+        "Vérifiez l’écart entre les plateformes avant de monter."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez l’écart entre les plateformes avant de monter."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Vérifiez l’écart entre les plateformes avant de monter."
+        ]
+      ]
+    },
+    "obby-toilet-line": {
+      "category": "Simulation",
+      "summary": "Gagnez un revenu de jeu dans une file de toilettes dessinée.",
+      "about": [
+        "Gagnez un revenu de jeu dans une file de toilettes dessinée.",
+        "Dépensez votre solde pour avancer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Dépensez votre solde pour avancer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Dépensez votre solde pour avancer."
+        ]
+      ]
+    },
+    "obby-tower": {
+      "category": "Jeu de plateforme",
+      "summary": "Grimpez une tour à sauts et points de passage mathématiques.",
+      "about": [
+        "Grimpez une tour à sauts et points de passage mathématiques.",
+        "Résolvez le calcul avant de continuer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Résolvez le calcul avant de continuer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Résolvez le calcul avant de continuer."
+        ]
+      ]
+    },
+    "parkour-obby": {
+      "category": "Jeu de plateforme",
+      "summary": "Traversez des escaliers et passages colorés suspendus.",
+      "about": [
+        "Traversez des escaliers et passages colorés suspendus.",
+        "Profitez des larges plateformes pour préparer les sauts étroits."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Profitez des larges plateformes pour préparer les sauts étroits."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Profitez des larges plateformes pour préparer les sauts étroits."
+        ]
+      ]
+    },
+    "pet-simulator": {
+      "category": "Simulation",
+      "summary": "Faites éclore des animaux et ramassez des pièces dans des zones colorées.",
+      "about": [
+        "Faites éclore des animaux et ramassez des pièces dans des zones colorées.",
+        "Utilisez les pièces pour obtenir d’autres compagnons."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez les pièces pour obtenir d’autres compagnons."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Utilisez les pièces pour obtenir d’autres compagnons."
+        ]
+      ]
+    },
+    "collect-brainrot-arena": {
+      "category": "Simulation",
+      "summary": "Collectionnez des créatures de mèmes dans une arène animée.",
+      "about": [
+        "Collectionnez des créatures de mèmes dans une arène animée.",
+        "Agrandissez le territoire pour ouvrir d’autres zones de collecte."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Agrandissez le territoire pour ouvrir d’autres zones de collecte."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Agrandissez le territoire pour ouvrir d’autres zones de collecte."
+        ]
+      ]
+    },
+    "snow-ball-racing-mutliplayer": {
+      "category": "Course",
+      "summary": "Faites rouler une boule de neige dans des courses hivernales.",
+      "about": [
+        "Faites rouler une boule de neige dans des courses hivernales.",
+        "Ramassez de la neige avant de choisir un pont."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Ramassez de la neige avant de choisir un pont."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Ramassez de la neige avant de choisir un pont."
+        ]
+      ]
+    },
+    "snow-rider-obby-parkour": {
+      "category": "Course",
+      "summary": "Descendez des pentes à obstacles en snowboard.",
+      "about": [
+        "Descendez des pentes à obstacles en snowboard.",
+        "Alignez-vous avant les grands vides pour garder l’élan."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Alignez-vous avant les grands vides pour garder l’élan."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Alignez-vous avant les grands vides pour garder l’élan."
+        ]
+      ]
+    },
+    "sprunki-challenge": {
+      "category": "Simulation",
+      "summary": "Composez avec les sons des personnages ou défiez un ami.",
+      "about": [
+        "Composez avec les sons des personnages ou défiez un ami.",
+        "Alternez entre les ambiances claire et sombre."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Alternez entre les ambiances claire et sombre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Alternez entre les ambiances claire et sombre."
+        ]
+      ]
+    },
+    "squid-hook-game": {
+      "category": "Arcade",
+      "summary": "Jouez de courtes manches avec un crochet de dessin animé.",
+      "about": [
+        "Jouez de courtes manches avec un crochet de dessin animé.",
+        "Surveillez le temps de la manche avant de jouer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Surveillez le temps de la manche avant de jouer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Surveillez le temps de la manche avant de jouer."
+        ]
+      ]
+    },
+    "stand-on-the-right-color-robby": {
+      "category": "Arcade",
+      "summary": "Rejoignez une case de la couleur affichée avant que le sol disparaisse.",
+      "about": [
+        "Rejoignez une case de la couleur affichée avant que le sol disparaisse.",
+        "Repérez la couleur cible dès le début de la manche."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez la couleur cible dès le début de la manche."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Repérez la couleur cible dès le début de la manche."
+        ]
+      ]
+    },
+    "super-hero-tycoon": {
+      "category": "Simulation",
+      "summary": "Choisissez un thème de super-héros et développez votre base dessinée.",
+      "about": [
+        "Choisissez un thème de super-héros et développez votre base dessinée.",
+        "Investissez les gains du jeu dans la production."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Investissez les gains du jeu dans la production."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Investissez les gains du jeu dans la production."
+        ]
+      ]
+    },
+    "super-sprunki-clicker": {
+      "category": "Jeu de clic",
+      "summary": "Cliquez pour agrandir votre groupe de personnages musiciens.",
+      "about": [
+        "Cliquez pour agrandir votre groupe de personnages musiciens.",
+        "Dépensez les points en améliorations et nouveaux artistes."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Dépensez les points en améliorations et nouveaux artistes."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Dépensez les points en améliorations et nouveaux artistes."
+        ]
+      ]
+    },
+    "survive-lava-for-brainrots": {
+      "category": "Jeu de plateforme",
+      "summary": "Traversez des plateformes pour collecter des créatures avant la montée de lave.",
+      "about": [
+        "Traversez des plateformes pour collecter des créatures avant la montée de lave.",
+        "Revenez en lieu sûr après avoir ramassé un objet."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Revenez en lieu sûr après avoir ramassé un objet."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Revenez en lieu sûr après avoir ramassé un objet."
+        ]
+      ]
+    },
+    "tralalero-tralala-clicker": {
+      "category": "Jeu de clic",
+      "summary": "Touchez Tralalero pour gagner des points et déclencher des sons musicaux.",
+      "about": [
+        "Touchez Tralalero pour gagner des points et déclencher des sons musicaux.",
+        "Essayez une amélioration après les premiers gains."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Essayez une amélioration après les premiers gains."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Essayez une amélioration après les premiers gains."
+        ]
+      ]
     }
   }
 }

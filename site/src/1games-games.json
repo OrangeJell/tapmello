@@ -52811,5 +52811,2638 @@
         ]
       }
     }
+  },
+  {
+    "id": "alone-ii",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Alone II",
+    "category": {
+      "en": "Atmospheric horror escape puzzles"
+    },
+    "source": "https://1games.io/alone-ii",
+    "url": "https://html5.gamedistribution.com/2365f49840814236be59d8d905484f92/?gd_sdk_referrer_url=https://1games.io/alone-ii",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/alone-ii-icon.jpg",
+      "artwork": "/assets/1games/alone-ii-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/alone-ii/alone-ii-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/alone-ii/alone-ii.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore a dark setting and solve the sequel’s escape puzzles.",
+        "about": [
+          "Explore a dark setting and solve the sequel’s escape puzzles.",
+          "Check interactive objects when your route reaches a dead end."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check interactive objects when your route reaches a dead end."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check interactive objects when your route reaches a dead end."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "barry-s-schoolhouse-escape",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Barry's Schoolhouse Escape",
+    "category": {
+      "en": "Haunted schoolhouse escape routes"
+    },
+    "source": "https://1games.io/barry-s-schoolhouse-escape",
+    "url": "https://1games.io/game/barry-schoolhouse-escape/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/barry-s-schoolhouse-escape-icon.png",
+      "artwork": "/assets/1games/barry-s-schoolhouse-escape-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 675,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/barry-s-schoolhouse-escape/1280x720-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/barry-s-schoolhouse-escape/1280x720.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Look for a way out of Barry’s fictional haunted school.",
+        "about": [
+          "Look for a way out of Barry’s fictional haunted school.",
+          "Follow puzzle clues around the classrooms."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Follow puzzle clues around the classrooms."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Follow puzzle clues around the classrooms."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "beggar-clicker",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Beggar Clicker",
+    "category": {
+      "en": "Bobby’s idle income upgrades"
+    },
+    "source": "https://1games.io/beggar-clicker",
+    "url": "https://html5.gamedistribution.com/3e3bcab3e8a44bfda28560c038ff5976/?gd_sdk_referrer_url=https://gamedistribution.com/games/beggar-clicker/?gd_sdk_referrer_url=https://1games.io/beggar-clicker",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/beggar-clicker-icon.png",
+      "artwork": "/assets/1games/beggar-clicker-cover.webp",
+      "artworkWidth": 744,
+      "artworkHeight": 558,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/beggar-clicker/beggar-clicker-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/beggar-clicker/beggar-clicker.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Help Bobby progress through a fictional clicker economy.",
+        "about": [
+          "Help Bobby progress through a fictional clicker economy.",
+          "Spend in-game earnings on upgrades to keep progressing."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Spend in-game earnings on upgrades to keep progressing."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Spend in-game earnings on upgrades to keep progressing."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bitcoin-millionaire",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Bitcoin Millionaire",
+    "category": {
+      "en": "Virtual cryptocurrency clicker"
+    },
+    "source": "https://1games.io/bitcoin-millionaire",
+    "url": "https://html5.gamemonetize.co/has0kqw18z3lb5zu4jd1v0wvvuwzzbwn/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/bitcoin-millionaire-icon.jpg",
+      "artwork": "/assets/1games/bitcoin-millionaire-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 384,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/bitcoin-millionaire/bitcoin-millionaire-1-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/bitcoin-millionaire/bitcoin-millionaire-1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Build up a fictional cryptocurrency balance in a clicker simulation.",
+        "about": [
+          "Build up a fictional cryptocurrency balance in a clicker simulation.",
+          "Use your in-game balance for upgrades."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use your in-game balance for upgrades."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use your in-game balance for upgrades."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bombardino-crocodilo-clicker",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Bombardino Crocodilo Clicker",
+    "category": {
+      "en": "Crocodile meme sound clicker"
+    },
+    "source": "https://1games.io/bombardino-crocodilo-clicker",
+    "url": "https://1games.io/game/bombardino-crocodilo-clicker/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/bombardino-crocodilo-clicker-icon.png",
+      "artwork": "/assets/1games/bombardino-crocodilo-clicker-cover.webp",
+      "artworkWidth": 403,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/bombardino-crocodilo-clicker/bombardino-crocodilo-clicker-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/bombardino-crocodilo-clicker/bombardino-crocodilo-clicker.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Tap a meme crocodile and build up the click total.",
+        "about": [
+          "Tap a meme crocodile and build up the click total.",
+          "Listen for the character’s sound effects as you play."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Listen for the character’s sound effects as you play."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Listen for the character’s sound effects as you play."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "brainrot-clicker",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Brainrot Clicker",
+    "category": {
+      "en": "Meme creature clicker upgrades"
+    },
+    "source": "https://1games.io/brainrot-clicker",
+    "url": "https://html5.gamedistribution.com/eb45cb884a3140bea17b3070ff6b4d70/?gd_sdk_referrer_url=https://1games.io/brainrot-clicker",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/brainrot-clicker-icon.jpg",
+      "artwork": "/assets/1games/brainrot-clicker-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/brainrot-clicker/brainrot-clicker-51-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/brainrot-clicker/brainrot-clicker-51-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Tap through a succession of animated meme creatures.",
+        "about": [
+          "Tap through a succession of animated meme creatures.",
+          "Use the coins you collect to buy clicker upgrades."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use the coins you collect to buy clicker upgrades."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use the coins you collect to buy clicker upgrades."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "brainrot-evolution",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Brainrot Evolution",
+    "category": {
+      "en": "Food and experience evolution"
+    },
+    "source": "https://1games.io/brainrot-evolution",
+    "url": "https://html5.gamedistribution.com/b0b55fe04fd0469e9f54685f51d4fe35/?gd_sdk_referrer_url=https://1games.io/brainrot-evolution",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/brainrot-evolution-icon.jpg",
+      "artwork": "/assets/1games/brainrot-evolution-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/brainrot-evolution/brainrot-evolution-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/brainrot-evolution/brainrot-evolution-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Gather food and experience to evolve into new forms.",
+        "about": [
+          "Gather food and experience to evolve into new forms.",
+          "Check how each new form changes your actions."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check how each new form changes your actions."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check how each new form changes your actions."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "brainrot-mega-parkour",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Brainrot Mega Parkour",
+    "category": {
+      "en": "Momentum-based meme parkour"
+    },
+    "source": "https://1games.io/brainrot-mega-parkour",
+    "url": "https://html5.gamedistribution.com/52c85b3037d84d5f9fbd7108bc832ccc/?gd_sdk_referrer_url=https://1games.io/brainrot-mega-parkour",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/brainrot-mega-parkour-icon.jpg",
+      "artwork": "/assets/1games/brainrot-mega-parkour-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/brainrot-mega-parkour/brainrot-mega-parkour1-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/brainrot-mega-parkour/brainrot-mega-parkour1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Sprint and jump across handmade obstacle courses.",
+        "about": [
+          "Sprint and jump across handmade obstacle courses.",
+          "Read the next landing before committing to a running jump."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Read the next landing before committing to a running jump."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Read the next landing before committing to a running jump."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "break-a-lucky-block",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Break a Lucky Block!",
+    "category": {
+      "en": "Lucky-block reward collecting"
+    },
+    "source": "https://1games.io/break-a-lucky-block",
+    "url": "https://html5.gamedistribution.com/888a2117ad844ae98181a85d1b8764df/?gd_sdk_referrer_url=https://1games.io/break-a-lucky-block",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/break-a-lucky-block-icon.png",
+      "artwork": "/assets/1games/break-a-lucky-block-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/break-a-lucky-block/break-a-lucky-block-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/break-a-lucky-block/break-a-lucky-block-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Break colorful blocks to uncover random collectibles.",
+        "about": [
+          "Break colorful blocks to uncover random collectibles.",
+          "Move to a different block to try for another drop."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Move to a different block to try for another drop."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Move to a different block to try for another drop."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "escape-road-city",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Escape Road City",
+    "category": {
+      "en": "Cartoon city chase driving"
+    },
+    "source": "https://1games.io/escape-road-city",
+    "url": "https://1games.io/game/escape-road-city/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/escape-road-city-icon.png",
+      "artwork": "/assets/1games/escape-road-city-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/escape-road-city/escape-road-city-1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/escape-road-city/escape-road-city-1-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "obstacles-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive through a cartoon city in pursuit-themed arcade runs.",
+        "about": [
+          "Drive through a cartoon city in pursuit-themed arcade runs.",
+          "Watch the next intersection before turning."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Watch the next intersection before turning."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Watch the next intersection before turning."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "five-nights-at-christmas",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Five Nights at Christmas",
+    "category": {
+      "en": "Five winter horror objectives"
+    },
+    "source": "https://1games.io/five-nights-at-christmas",
+    "url": "https://html5.gamedistribution.com/d0a67df25f7e451aad27f02464594583/?gd_sdk_referrer_url=https://1games.io/five-nights-at-christmas",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/five-nights-at-christmas-icon.png",
+      "artwork": "/assets/1games/five-nights-at-christmas-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/five-nights-at-christmas/five-nights-at-christmas-5-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/five-nights-at-christmas/five-nights-at-christmas-5-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Complete tasks over five spooky Christmas nights.",
+        "about": [
+          "Complete tasks over five spooky Christmas nights.",
+          "Review the current night’s objectives before exploring."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Review the current night’s objectives before exploring."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Review the current night’s objectives before exploring."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fnf-music-3d",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "FNF Music 3D",
+    "category": {
+      "en": "Three-dimensional arrow rhythm play"
+    },
+    "source": "https://1games.io/fnf-music-3d",
+    "url": "https://html5.gamedistribution.com/a36efa74f33a4166a8ad641ac8ef7337/?gd_sdk_referrer_url=https://1games.io/fnf-music-3d",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fnf-music-3d-icon.jpg",
+      "artwork": "/assets/1games/fnf-music-3d-cover.webp",
+      "artworkWidth": 512,
+      "artworkHeight": 512,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fnf-music-3d/fnf-music-3d-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/fnf-music-3d/fnf-music-3d.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Follow the arrow cues through 3D music stages.",
+        "about": [
+          "Follow the arrow cues through 3D music stages.",
+          "Press the matching key when each cue reaches its marker."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Press the matching key when each cue reaches its marker."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Press the matching key when each cue reaches its marker."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "friday-night-sprunki",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Friday Night Sprunki",
+    "category": {
+      "en": "Sprunki rhythm arrow challenges"
+    },
+    "source": "https://1games.io/friday-night-sprunki",
+    "url": "https://html5.gamedistribution.com/ea32a1b7222c4d25a207564983ec6cdb/?gd_sdk_referrer_url=https://1games.io/friday-night-sprunki",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/friday-night-sprunki-icon.jpg",
+      "artwork": "/assets/1games/friday-night-sprunki-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/friday-night-sprunki/friday-night-sprunki-3-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/friday-night-sprunki/friday-night-sprunki-3-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Match arrow inputs to fast Sprunki tracks.",
+        "about": [
+          "Match arrow inputs to fast Sprunki tracks.",
+          "Follow the beat as the note patterns become denser."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Follow the beat as the note patterns become denser."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Follow the beat as the note patterns become denser."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fun-obby-extreme",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Fun Obby Extreme",
+    "category": {
+      "en": "Colorful advanced platform jumps"
+    },
+    "source": "https://1games.io/fun-obby-extreme",
+    "url": "https://html5.gamedistribution.com/0dbdd15e5a884c1faefc4eda167a4182/?gd_sdk_referrer_url=https://gamedistribution.com/games/obby-parkour-extreme/?gd_sdk_referrer_url=https://1games.io/fun-obby-extreme",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fun-obby-extreme-icon.PNG",
+      "artwork": "/assets/1games/fun-obby-extreme-cover.webp",
+      "artworkWidth": 607,
+      "artworkHeight": 368,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fun-obby-extreme/fun-obby-extreme.png1-m200x130.PNG",
+        "artwork": "https://1games.io/data/image/game/fun-obby-extreme/fun-obby-extreme.png1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a small runner through colorful obstacle stages.",
+        "about": [
+          "Guide a small runner through colorful obstacle stages.",
+          "Pause on a stable platform to judge the next gap."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Pause on a stable platform to judge the next gap."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Pause on a stable platform to judge the next gap."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "grow-a-garden-for-brainrots",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Grow a Garden for Brainrots",
+    "category": {
+      "en": "Meme crop gardening and harvesting"
+    },
+    "source": "https://1games.io/grow-a-garden-for-brainrots",
+    "url": "https://html5.gamedistribution.com/d998b444bf69461fa03e2c053d1c38e8/?gd_sdk_referrer_url=https://1games.io/grow-a-garden-for-brainrots",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/grow-a-garden-for-brainrots-icon.png",
+      "artwork": "/assets/1games/grow-a-garden-for-brainrots-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/grow-a-garden-for-brainrots/grow-a-garden-for-brainrots-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/grow-a-garden-for-brainrots/grow-a-garden-for-brainrots.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Plant and harvest unusual meme-themed crops.",
+        "about": [
+          "Plant and harvest unusual meme-themed crops.",
+          "Use harvest earnings to expand the garden."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use harvest earnings to expand the garden."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use harvest earnings to expand the garden."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "hide-and-luig",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Hide and Luig",
+    "category": {
+      "en": "One-item point-and-click searches"
+    },
+    "source": "https://1games.io/hide-and-luig",
+    "url": "https://html5.gamedistribution.com/da50a8ab728c4b31bfed0d28f204466e/?gd_sdk_referrer_url=https://1games.io/hide-and-luig",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/hide-and-luig-icon.jpg",
+      "artwork": "/assets/1games/hide-and-luig-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/hide-and-luig/hide-and-luig-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/hide-and-luig/hide-and-luig.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Search hand-drawn scenes for Luig.",
+        "about": [
+          "Search hand-drawn scenes for Luig.",
+          "You can carry one item at a time, so look for where to use it."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "You can carry one item at a time, so look for where to use it."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "You can carry one item at a time, so look for where to use it."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "hide-n-seek",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Hide N Seek",
+    "category": {
+      "en": "Room-by-room 3D hide-and-seek"
+    },
+    "source": "https://1games.io/hide-n-seek",
+    "url": "https://html5.gamedistribution.com/7eda2be289604aa89f3b97df59661bfe/?gd_sdk_referrer_url=https://1games.io/hide-n-seek",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/hide-n-seek-icon.png",
+      "artwork": "/assets/1games/hide-n-seek-cover.webp",
+      "artworkWidth": 1076,
+      "artworkHeight": 628,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/hide-n-seek/hide-n-seek-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/hide-n-seek/hide-n-seek.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Search the rooms of a 3D house in a hide-and-seek game.",
+        "about": [
+          "Search the rooms of a 3D house in a hide-and-seek game.",
+          "Check corners and objects you skipped on the first pass."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check corners and objects you skipped on the first pass."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check corners and objects you skipped on the first pass."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "italian-brainrot-neuro-beasts",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Italian Brainrot: Neuro Beasts",
+    "category": {
+      "en": "Neuro-chip meme creature collecting"
+    },
+    "source": "https://1games.io/italian-brainrot-neuro-beasts",
+    "url": "https://html5.gamedistribution.com/08f0d86ec4c04f3a97923c73cd98b753/?gd_sdk_referrer_url=https://1games.io/italian-brainrot-neuro-beasts",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/italian-brainrot-neuro-beasts-icon.png",
+      "artwork": "/assets/1games/italian-brainrot-neuro-beasts-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/italian-brainrot-neuro-beasts/italian-brainrot-neuro-beasts-5-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/italian-brainrot-neuro-beasts/italian-brainrot-neuro-beasts-5-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Collect neuro-chips and unlock pixel meme creatures.",
+        "about": [
+          "Collect neuro-chips and unlock pixel meme creatures.",
+          "Spend in-game chips on the next upgrade."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Spend in-game chips on the next upgrade."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Spend in-game chips on the next upgrade."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "italian-brainrot-obby-parkour",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Italian Brainrot Obby Parkour",
+    "category": {
+      "en": "Italian meme milestone parkour"
+    },
+    "source": "https://1games.io/italian-brainrot-obby-parkour",
+    "url": "https://html5.gamedistribution.com/ad14e488375b4e41af52a4617f6837d0/?gd_sdk_referrer_url=https://1games.io/italian-brainrot-obby-parkour",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/italian-brainrot-obby-parkour-icon.png",
+      "artwork": "/assets/1games/italian-brainrot-obby-parkour-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/italian-brainrot-obby-parkour/italian-brainrot-obby-parkour-3-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/italian-brainrot-obby-parkour/italian-brainrot-obby-parkour-3-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Cross colorful platforms and reach meme-themed milestones.",
+        "about": [
+          "Cross colorful platforms and reach meme-themed milestones.",
+          "Use stable blocks to line up your next jump."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use stable blocks to line up your next jump."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use stable blocks to line up your next jump."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "labubu-and-treasures-fun-adventure",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Labubu and Treasures: Fun Adventure",
+    "category": {
+      "en": "Labubu treasure match-three"
+    },
+    "source": "https://1games.io/labubu-and-treasures-fun-adventure",
+    "url": "https://html5.gamedistribution.com/c44d8e4a1bff47078b37e07867553f8c/?gd_sdk_referrer_url=https://1games.io/labubu-and-treasures-fun-adventure",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/labubu-and-treasures-fun-adventure-icon.png",
+      "artwork": "/assets/1games/labubu-and-treasures-fun-adventure-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/labubu-and-treasures-fun-adventure/labubu-and-treasures-fun-adventure-5-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/labubu-and-treasures-fun-adventure/labubu-and-treasures-fun-adventure-5-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Match pieces to collect treasures in a colorful puzzle world.",
+        "about": [
+          "Match pieces to collect treasures in a colorful puzzle world.",
+          "Focus on matches that advance the current level goal."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Focus on matches that advance the current level goal."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Focus on matches that advance the current level goal."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "labubu-doll-mukbang-asmr-unblocked",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Labubu Doll Mukbang Asmr Unblocked",
+    "category": {
+      "en": "Labubu snack and sound play"
+    },
+    "source": "https://1games.io/labubu-doll-mukbang-asmr-unblocked",
+    "url": "https://html5.gamedistribution.com/6c1cac629ed44d0f86db0afc7d822077/?gd_sdk_referrer_url=https://1games.io/labubu-doll-mukbang-asmr-unblocked",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/labubu-doll-mukbang-asmr-unblocked-icon.jpg",
+      "artwork": "/assets/1games/labubu-doll-mukbang-asmr-unblocked-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/labubu-doll-mukbang-asmr-unblocked/labubu-doll-mukbang-asmr-unblocked-5-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/labubu-doll-mukbang-asmr-unblocked/labubu-doll-mukbang-asmr-unblocked-5.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Set up snacks and listen to playful sounds with a Labubu doll.",
+        "about": [
+          "Set up snacks and listen to playful sounds with a Labubu doll.",
+          "Try a different treat to hear its sound effect."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Try a different treat to hear its sound effect."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Try a different treat to hear its sound effect."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "nsr-street-car-racing",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "NSR Street Car Racing",
+    "category": {
+      "en": "Weather-selectable street circuits"
+    },
+    "source": "https://1games.io/nsr-street-car-racing",
+    "url": "https://html5.gamedistribution.com/d632553ef7264d99aa438310073a6dc3/?gd_sdk_referrer_url=https://1games.io/nsr-street-car-racing",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/nsr-street-car-racing-icon.png",
+      "artwork": "/assets/1games/nsr-street-car-racing-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/nsr-street-car-racing/nsr-street-car-racing-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/nsr-street-car-racing/nsr-street-car-racing.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "obstacles-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Race along city circuits with drifting and nitro.",
+        "about": [
+          "Race along city circuits with drifting and nitro.",
+          "Pick the weather before entering a course."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Pick the weather before entering a course."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Pick the weather before entering a course."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "obby-highest-jump-ever",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Obby Highest Jump Ever",
+    "category": {
+      "en": "Training-based rooftop climbs"
+    },
+    "source": "https://1games.io/obby-highest-jump-ever",
+    "url": "https://html5.gamedistribution.com/eece738ce7be411cba9b6e333f1ec96f/?gd_sdk_referrer_url=https://1games.io/obby-highest-jump-ever",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/obby-highest-jump-ever-icon.png",
+      "artwork": "/assets/1games/obby-highest-jump-ever-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/obby-highest-jump-ever/obby-highest-jump-ever-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/obby-highest-jump-ever/obby-highest-jump-ever.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Train your jumps to reach higher rooftops.",
+        "about": [
+          "Train your jumps to reach higher rooftops.",
+          "Attempt the next roof after increasing your in-game jump strength."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Attempt the next roof after increasing your in-game jump strength."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Attempt the next roof after increasing your in-game jump strength."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "obby-parkour-ultimate",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Obby Parkour Ultimate",
+    "category": {
+      "en": "Precision 3D obstacle stages"
+    },
+    "source": "https://1games.io/obby-parkour-ultimate",
+    "url": "https://html5.gamedistribution.com/a166eaf96ab74f85816462d8cc02184b/?gd_sdk_referrer_url=https://1games.io/obby-parkour-ultimate",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/obby-parkour-ultimate-icon.png",
+      "artwork": "/assets/1games/obby-parkour-ultimate-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/obby-parkour-ultimate/obby-parkour-ultimate-3-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/obby-parkour-ultimate/obby-parkour-ultimate-3.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Leap through 3D stages with tight corners and narrow platforms.",
+        "about": [
+          "Leap through 3D stages with tight corners and narrow platforms.",
+          "Face the next landing before jumping."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Face the next landing before jumping."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Face the next landing before jumping."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "obby-pinata-party",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Obby Pinata Party",
+    "category": {
+      "en": "Colorful piñata target rounds"
+    },
+    "source": "https://1games.io/obby-pinata-party",
+    "url": "https://html5.gamedistribution.com/294f2eb8d15e4bfa81d876150ed75b8a/?gd_sdk_referrer_url=https://1games.io/obby-pinata-party",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/obby-pinata-party-icon.png",
+      "artwork": "/assets/1games/obby-pinata-party-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/obby-pinata-party/obby-pinata-party-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/obby-pinata-party/obby-pinata-party.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Break bright piñatas along a series of arcade stages.",
+        "about": [
+          "Break bright piñatas along a series of arcade stages.",
+          "Line up each game shot before spending a limited attempt."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Line up each game shot before spending a limited attempt."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Line up each game shot before spending a limited attempt."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "obby-rainbow-tower",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Obby Rainbow Tower",
+    "category": {
+      "en": "Rainbow tower snow climbing"
+    },
+    "source": "https://1games.io/obby-rainbow-tower",
+    "url": "https://html5.gamedistribution.com/57de0fa8b9fb4df783e7eb8248ac5e5a/?gd_sdk_referrer_url=https://1games.io/obby-rainbow-tower",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/obby-rainbow-tower-icon.jpg",
+      "artwork": "/assets/1games/obby-rainbow-tower-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/obby-rainbow-tower/obby-rainbow-tower1-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/obby-rainbow-tower/obby-rainbow-tower1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Climb a rainbow tower rising above a snowy landscape.",
+        "about": [
+          "Climb a rainbow tower rising above a snowy landscape.",
+          "Check the spacing between platforms before jumping higher."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check the spacing between platforms before jumping higher."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check the spacing between platforms before jumping higher."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "obby-toilet-line",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Obby Toilet Line",
+    "category": {
+      "en": "Idle restroom queue competition"
+    },
+    "source": "https://1games.io/obby-toilet-line",
+    "url": "https://html5.gamedistribution.com/27214a866f174c7ebdf0089d6b383d9f/?gd_sdk_referrer_url=https://1games.io/obby-toilet-line",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/obby-toilet-line-icon.jpg",
+      "artwork": "/assets/1games/obby-toilet-line-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/obby-toilet-line/obby-toilet-line1-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/obby-toilet-line/obby-toilet-line1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Earn in-game income while waiting in a cartoon restroom queue.",
+        "about": [
+          "Earn in-game income while waiting in a cartoon restroom queue.",
+          "Spend your balance to move forward in line."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Spend your balance to move forward in line."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Spend your balance to move forward in line."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "obby-tower",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Obby Tower",
+    "category": {
+      "en": "Climbing tower math checkpoints"
+    },
+    "source": "https://1games.io/obby-tower",
+    "url": "https://html5.gamedistribution.com/62e8b351034b46129fedb50065e06680/?gd_sdk_referrer_url=https://1games.io/obby-tower",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/obby-tower-icon.png",
+      "artwork": "/assets/1games/obby-tower-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/obby-tower/obby-tower-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/obby-tower/obby-tower.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Climb a tower with platform jumps and arithmetic checkpoints.",
+        "about": [
+          "Climb a tower with platform jumps and arithmetic checkpoints.",
+          "Solve each checkpoint’s calculation before progressing."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Solve each checkpoint’s calculation before progressing."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Solve each checkpoint’s calculation before progressing."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "parkour-obby",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Parkour Obby",
+    "category": {
+      "en": "Blocky sky staircase parkour"
+    },
+    "source": "https://1games.io/parkour-obby",
+    "url": "https://html5.gamedistribution.com/978ba88cfb404787841b39eddb56c06f/?gd_sdk_referrer_url=https://1games.io/parkour-obby",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/parkour-obby-icon.jpg",
+      "artwork": "/assets/1games/parkour-obby-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/parkour-obby/parkour-obby-5-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/parkour-obby/parkour-obby-5-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Cross colorful block paths and stairways high above the ground.",
+        "about": [
+          "Cross colorful block paths and stairways high above the ground.",
+          "Use wide platforms to plan the narrower jumps ahead."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use wide platforms to plan the narrower jumps ahead."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use wide platforms to plan the narrower jumps ahead."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "pet-simulator",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Pet Simulator",
+    "category": {
+      "en": "Pet eggs and coin collecting"
+    },
+    "source": "https://1games.io/pet-simulator",
+    "url": "https://html5.gamedistribution.com/8f0546ea20404e99b926e27d745cea57/?gd_sdk_referrer_url=https://1games.io/pet-simulator",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/pet-simulator-icon.png",
+      "artwork": "/assets/1games/pet-simulator-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/pet-simulator/pet-simulator-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/pet-simulator/pet-simulator-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Hatch pets and collect coins across colorful zones.",
+        "about": [
+          "Hatch pets and collect coins across colorful zones.",
+          "Use collected coins to add more companions."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use collected coins to add more companions."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use collected coins to add more companions."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "collect-brainrot-arena",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Collect Brainrot Arena",
+    "category": {
+      "en": "Arena creature collections and expansion"
+    },
+    "source": "https://1games.io/collect-brainrot-arena",
+    "url": "https://html5.gamedistribution.com/d411ed1fbeef4cacafd86cd18973db72/?gd_sdk_referrer_url=https://1games.io/collect-brainrot-arena",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/collect-brainrot-arena-icon.png",
+      "artwork": "/assets/1games/collect-brainrot-arena-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/collect-brainrot-arena/collect-brainrot-arena-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/collect-brainrot-arena/collect-brainrot-arena.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Collect meme creatures across a lively arena.",
+        "about": [
+          "Collect meme creatures across a lively arena.",
+          "Expand your territory to open more collecting space."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Expand your territory to open more collecting space."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Expand your territory to open more collecting space."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "snow-ball-racing-mutliplayer",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Snow Ball Racing Mutliplayer",
+    "category": {
+      "en": "Snowball collection and bridge racing"
+    },
+    "source": "https://1games.io/snow-ball-racing-mutliplayer",
+    "url": "https://html5.gamedistribution.com/061faa6d2cd34e89a507fd435d040946/?gd_sdk_referrer_url=https://1games.io/snow-ball-racing-mutliplayer",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/snow-ball-racing-mutliplayer-icon.png",
+      "artwork": "/assets/1games/snow-ball-racing-mutliplayer-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/snow-ball-racing-mutliplayer/snow-ball-racing-multiplayer-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/snow-ball-racing-mutliplayer/snow-ball-racing-multiplayer.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "obstacles-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Roll a snowball through winter races against other players.",
+        "about": [
+          "Roll a snowball through winter races against other players.",
+          "Gather snow before choosing a bridge route."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Gather snow before choosing a bridge route."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Gather snow before choosing a bridge route."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "snow-rider-obby-parkour",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Snow Rider Obby Parkour",
+    "category": {
+      "en": "Snowboard gaps and downhill jumps"
+    },
+    "source": "https://1games.io/snow-rider-obby-parkour",
+    "url": "https://html5.gamedistribution.com/1d74e75b8da74767938d3310255b4bd3/?gd_sdk_referrer_url=https://1games.io/snow-rider-obby-parkour",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/snow-rider-obby-parkour-icon.jpg",
+      "artwork": "/assets/1games/snow-rider-obby-parkour-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/snow-rider-obby-parkour/snow-rider-obby-parkour1-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/snow-rider-obby-parkour/snow-rider-obby-parkour1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "obstacles-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Snowboard down obstacle-filled slopes.",
+        "about": [
+          "Snowboard down obstacle-filled slopes.",
+          "Line up before wide gaps to preserve momentum."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Line up before wide gaps to preserve momentum."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Line up before wide gaps to preserve momentum."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "sprunki-challenge",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Sprunki Challenge",
+    "category": {
+      "en": "Sprunki sound mixes and duels"
+    },
+    "source": "https://1games.io/sprunki-challenge",
+    "url": "https://html5.gamedistribution.com/b21ecd2488a5406ab3eee6843fcc1690/?gd_sdk_referrer_url=https://1games.io/sprunki-challenge",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/sprunki-challenge-icon.png",
+      "artwork": "/assets/1games/sprunki-challenge-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/sprunki-challenge/srpunki-challenge-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/sprunki-challenge/srpunki-challenge-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Build character sound mixes or try a music challenge with a friend.",
+        "about": [
+          "Build character sound mixes or try a music challenge with a friend.",
+          "Switch between light and dark settings to explore different styles."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Switch between light and dark settings to explore different styles."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Switch between light and dark settings to explore different styles."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "squid-hook-game",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Squid Hook Game",
+    "category": {
+      "en": "One-minute hook arena rounds"
+    },
+    "source": "https://1games.io/squid-hook-game",
+    "url": "https://html5.gamedistribution.com/98689f34973441d6be22a417d26ee591/?gd_sdk_referrer_url=https://1games.io/squid-hook-game",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/squid-hook-game-icon.png",
+      "artwork": "/assets/1games/squid-hook-game-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/squid-hook-game/squid-hook-game-3-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/squid-hook-game/squid-hook-game-3-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play short arcade rounds with a cartoon hook.",
+        "about": [
+          "Play short arcade rounds with a cartoon hook.",
+          "Watch the round timer when choosing your next move."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Watch the round timer when choosing your next move."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Watch the round timer when choosing your next move."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "stand-on-the-right-color-robby",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Stand on the Right Color, Robby!",
+    "category": {
+      "en": "Disappearing-floor color matching"
+    },
+    "source": "https://1games.io/stand-on-the-right-color-robby",
+    "url": "https://html5.gamedistribution.com/af6c85172b47439689a66aed12d3a8c2/?gd_sdk_referrer_url=https://1games.io/stand-on-the-right-color-robby",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/stand-on-the-right-color-robby-icon.png",
+      "artwork": "/assets/1games/stand-on-the-right-color-robby-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/stand-on-the-right-color-robby/stand-on-the-right-color-robby-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/stand-on-the-right-color-robby/stand-on-the-right-color-robby.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Reach a tile of the displayed color before the floor disappears.",
+        "about": [
+          "Reach a tile of the displayed color before the floor disappears.",
+          "Read the target color as soon as a round starts."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Read the target color as soon as a round starts."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Read the target color as soon as a round starts."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "super-hero-tycoon",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Super Hero Tycoon",
+    "category": {
+      "en": "Superhero-themed base income"
+    },
+    "source": "https://1games.io/super-hero-tycoon",
+    "url": "https://html5.gamedistribution.com/d5234914629a4ec997cfda65b2ae24ea/?gd_sdk_referrer_url=https://1games.io/super-hero-tycoon",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/super-hero-tycoon-icon.jpg",
+      "artwork": "/assets/1games/super-hero-tycoon-cover.webp",
+      "artworkWidth": 996,
+      "artworkHeight": 560,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/super-hero-tycoon/super-hero-tycoon-m200x130.jpeg",
+        "artwork": "https://1games.io/data/image/game/super-hero-tycoon/super-hero-tycoon.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Choose a superhero theme and develop a cartoon base.",
+        "about": [
+          "Choose a superhero theme and develop a cartoon base.",
+          "Spend in-game income on production upgrades."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Spend in-game income on production upgrades."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Spend in-game income on production upgrades."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "super-sprunki-clicker",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Super Sprunki Clicker",
+    "category": {
+      "en": "Musical artist unlock clicker"
+    },
+    "source": "https://1games.io/super-sprunki-clicker",
+    "url": "https://html5.gamedistribution.com/8917279504de4de3b2153bcf70ee4f8a/?gd_sdk_referrer_url=https://1games.io/super-sprunki-clicker",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/super-sprunki-clicker-icon.jpg",
+      "artwork": "/assets/1games/super-sprunki-clicker-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/super-sprunki-clicker/super-sprunki-clicker-31-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/super-sprunki-clicker/super-sprunki-clicker-31-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Tap to grow a roster of musical characters.",
+        "about": [
+          "Tap to grow a roster of musical characters.",
+          "Spend earned points to unlock upgrades and new performers."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Spend earned points to unlock upgrades and new performers."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Spend earned points to unlock upgrades and new performers."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "survive-lava-for-brainrots",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Survive Lava for Brainrots!",
+    "category": {
+      "en": "Rising-lava collectible runs"
+    },
+    "source": "https://1games.io/survive-lava-for-brainrots",
+    "url": "https://html5.gamedistribution.com/26cf0c03ebf14e6ebf584e5811727669/?gd_sdk_referrer_url=https://1games.io/survive-lava-for-brainrots",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/survive-lava-for-brainrots-icon.png",
+      "artwork": "/assets/1games/survive-lava-for-brainrots-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/survive-lava-for-brainrots/survive-lava-for-brainrot-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/survive-lava-for-brainrots/survive-lava-for-brainrot.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Cross floating platforms and collect creatures before lava rises.",
+        "about": [
+          "Cross floating platforms and collect creatures before lava rises.",
+          "Head back to safe ground once you have a collectible."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Head back to safe ground once you have a collectible."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Head back to safe ground once you have a collectible."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "tralalero-tralala-clicker",
+    "addedOn": "2026-12-09",
+    "localizedOn": "2026-12-09",
+    "title": "Tralalero Tralala Clicker",
+    "category": {
+      "en": "Tralalero rhythm tap progression"
+    },
+    "source": "https://1games.io/tralalero-tralala-clicker",
+    "url": "https://1games.io/game/tralalero-tralala-clicker/",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/tralalero-tralala-clicker-icon.png",
+      "artwork": "/assets/1games/tralalero-tralala-clicker-cover.webp",
+      "artworkWidth": 400,
+      "artworkHeight": 260,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/tralalero-tralala-clicker/tralalero-tralala-clicker-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/tralalero-tralala-clicker/tralalero-tralala-clicker.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Tap Tralalero to build up points and trigger musical sounds.",
+        "about": [
+          "Tap Tralalero to build up points and trigger musical sounds.",
+          "Try an upgrade after building your starting total."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Try an upgrade after building your starting total."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Try an upgrade after building your starting total."
+          ]
+        ]
+      }
+    }
   }
 ]
