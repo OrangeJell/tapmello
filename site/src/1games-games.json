@@ -76716,5 +76716,2673 @@
         ]
       }
     }
+  },
+  {
+    "id": "wildlife-africa-hunting-3d",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Wildlife: Africa Hunting 3D",
+    "category": {
+      "en": "Virtual savanna wildlife missions"
+    },
+    "source": "https://1games.io/wildlife-africa-hunting-3d",
+    "url": "https://1games.io/wildlife-africa-hunting-3d",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/wildlife-africa-hunting-3d-icon.png",
+      "artwork": "/assets/1games/wildlife-africa-hunting-3d-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/wildlife-africa-hunting-3d/wild-life-africa-hunting-3d-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/wildlife-africa-hunting-3d/wild-life-africa-hunting-3d-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore a virtual savanna and find animals listed in each mission.",
+        "about": [
+          "Explore a virtual savanna and find animals listed in each mission.",
+          "Use the game’s map to visit different areas and review your progress."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use the game’s map to visit different areas and review your progress."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use the game’s map to visit different areas and review your progress."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "phasmophobia",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Phasmophobia",
+    "category": {
+      "en": "Cooperative haunted location clues"
+    },
+    "source": "https://1games.io/phasmophobia",
+    "url": "https://1games.io/phasmophobia",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/phasmophobia-icon.png",
+      "artwork": "/assets/1games/phasmophobia-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/phasmophobia/phasmophobia-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/phasmophobia/phasmophobia-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore haunted locations and piece together evidence of a ghost.",
+        "about": [
+          "Explore haunted locations and piece together evidence of a ghost.",
+          "Check rooms for signs and share the clues with your group."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check rooms for signs and share the clues with your group."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check rooms for signs and share the clues with your group."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "whos-your-daddy",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Who's Your Daddy?",
+    "category": {
+      "en": "Chaotic household role rounds"
+    },
+    "source": "https://1games.io/whos-your-daddy",
+    "url": "https://1games.io/whos-your-daddy",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/whos-your-daddy-icon.png",
+      "artwork": "/assets/1games/whos-your-daddy-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/whos-your-daddy/whos-your-daddy-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/whos-your-daddy/whos-your-daddy-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play through humorous household situations with different character roles.",
+        "about": [
+          "Play through humorous household situations with different character roles.",
+          "Check what your assigned character is meant to accomplish each round."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check what your assigned character is meant to accomplish each round."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check what your assigned character is meant to accomplish each round."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "ks-z",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "KS Z",
+    "category": {
+      "en": "Multiplayer team match loadouts"
+    },
+    "source": "https://1games.io/ks-z",
+    "url": "https://1games.io/ks-z",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/ks-z-icon.png",
+      "artwork": "/assets/1games/ks-z-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/ks-z/ks-z-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/ks-z/ks-z-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Take part in fictional multiplayer team matches across 3D arenas.",
+        "about": [
+          "Take part in fictional multiplayer team matches across 3D arenas.",
+          "Check the current objective and change your game loadout between rounds."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check the current objective and change your game loadout between rounds."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check the current objective and change your game loadout between rounds."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "camo-sniper",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Camo Sniper",
+    "category": {
+      "en": "Camouflaged character searches"
+    },
+    "source": "https://1games.io/camo-sniper",
+    "url": "https://1games.io/camo-sniper",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/camo-sniper-icon.png",
+      "artwork": "/assets/1games/camo-sniper-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/camo-sniper/camo-sniper-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/camo-sniper/camo-sniper.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Look for disguised characters hidden within each game scene.",
+        "about": [
+          "Look for disguised characters hidden within each game scene.",
+          "Scan the background for shapes that do not match the rest of the image."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Scan the background for shapes that do not match the rest of the image."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Scan the background for shapes that do not match the rest of the image."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "warfare-1942",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Warfare 1942",
+    "category": {
+      "en": "Historical backdrop team matches"
+    },
+    "source": "https://1games.io/warfare-1942",
+    "url": "https://1games.io/warfare-1942",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/warfare-1942-icon.png",
+      "artwork": "/assets/1games/warfare-1942-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/warfare-1942/warfare-1942-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/warfare-1942/warfare-1942-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play team matches in a game set against a fictionalized 1942 backdrop.",
+        "about": [
+          "Play team matches in a game set against a fictionalized 1942 backdrop.",
+          "Use the scoreboard and objective markers to follow how the round develops."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use the scoreboard and objective markers to follow how the round develops."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use the scoreboard and objective markers to follow how the round develops."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-1",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "CS 1",
+    "category": {
+      "en": "Round based team scoring"
+    },
+    "source": "https://1games.io/cs-1",
+    "url": "https://1games.io/cs-1",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/cs-1-icon.png",
+      "artwork": "/assets/1games/cs-1-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/cs-1/cs-1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/cs-1/cs-1-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Join short rounds in a first-person team arena.",
+        "about": [
+          "Join short rounds in a first-person team arena.",
+          "Review the score and restart with the next round's objective in mind."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Review the score and restart with the next round's objective in mind."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Review the score and restart with the next round's objective in mind."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "1-weapon-evolution-online",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "+1 Weapon Evolution Online",
+    "category": {
+      "en": "Incremental action upgrade cycles"
+    },
+    "source": "https://1games.io/1-weapon-evolution-online",
+    "url": "https://1games.io/1-weapon-evolution-online",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/1-weapon-evolution-online-icon.png",
+      "artwork": "/assets/1games/1-weapon-evolution-online-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 733,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/1-weapon-evolution-online/1-weapon-evolution-online-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/1-weapon-evolution-online/1-weapon-evolution-online-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "clicker"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Progress through an online action game with upgrades and rebirths.",
+        "about": [
+          "Progress through an online action game with upgrades and rebirths.",
+          "Use earned points to speed up the next progression cycle."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use earned points to speed up the next progression cycle."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use earned points to speed up the next progression cycle."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "pure-sniper",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Pure Sniper",
+    "category": {
+      "en": "Star rated arcade missions"
+    },
+    "source": "https://1games.io/pure-sniper",
+    "url": "https://1games.io/pure-sniper",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/pure-sniper-icon.jpg",
+      "artwork": "/assets/1games/pure-sniper-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/pure-sniper/pure-sniper-m200x130.jpg",
+        "artwork": "https://1games.io/data/image/game/pure-sniper/pure-sniper-jpg.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Complete short fictional missions with separate goals and star ratings.",
+        "about": [
+          "Complete short fictional missions with separate goals and star ratings.",
+          "Check the round requirements and compare your score afterwards."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check the round requirements and compare your score afterwards."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check the round requirements and compare your score afterwards."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "snipers-arena",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Snipers Arena",
+    "category": {
+      "en": "Single chance arena duels"
+    },
+    "source": "https://1games.io/snipers-arena",
+    "url": "https://1games.io/snipers-arena",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/snipers-arena-icon.png",
+      "artwork": "/assets/1games/snipers-arena-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/snipers-arena/snipers-arena-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/snipers-arena/snipers-arena-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play quick fictional multiplayer duels with a single chance each round.",
+        "about": [
+          "Play quick fictional multiplayer duels with a single chance each round.",
+          "Watch the round timer and see how your results change over several matches."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Watch the round timer and see how your results change over several matches."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Watch the round timer and see how your results change over several matches."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "garry-s-mod",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Garry’s Mod",
+    "category": {
+      "en": "Open object physics sandbox"
+    },
+    "source": "https://1games.io/garry-s-mod",
+    "url": "https://1games.io/garry-s-mod",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/garry-s-mod-icon.png",
+      "artwork": "/assets/1games/garry-s-mod-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/garry-s-mod/garry-s-mod-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/garry-s-mod/garry-s-mod.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore a sandbox filled with objects and physics tools.",
+        "about": [
+          "Explore a sandbox filled with objects and physics tools.",
+          "Arrange a small scene and test how the pieces react."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Arrange a small scene and test how the pieces react."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Arrange a small scene and test how the pieces react."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "halloween-chainsaw-massacre",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Halloween: Chainsaw Massacre",
+    "category": {
+      "en": "Halloween horror pursuit escape"
+    },
+    "source": "https://1games.io/halloween-chainsaw-massacre",
+    "url": "https://1games.io/halloween-chainsaw-massacre",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/halloween-chainsaw-massacre-icon.png",
+      "artwork": "/assets/1games/halloween-chainsaw-massacre-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/halloween-chainsaw-massacre/halloween-chainsaw-massacre-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/halloween-chainsaw-massacre/halloween-chainsaw-massacre-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Find a way through a Halloween horror scenario with a pursuer nearby.",
+        "about": [
+          "Find a way through a Halloween horror scenario with a pursuer nearby.",
+          "Explore each area for clues that reveal the next exit."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Explore each area for clues that reveal the next exit."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Explore each area for clues that reveal the next exit."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "ks-2-snipers",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "KS 2 Snipers",
+    "category": {
+      "en": "Fast multiplayer score duels"
+    },
+    "source": "https://1games.io/ks-2-snipers",
+    "url": "https://1games.io/ks-2-snipers",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/ks-2-snipers-icon.png",
+      "artwork": "/assets/1games/ks-2-snipers-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/ks-2-snipers/ks-2-snipers-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/ks-2-snipers/ks-2-snipers-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play quick online duels in a first-person arena.",
+        "about": [
+          "Play quick online duels in a first-person arena.",
+          "Follow the scoreboard from one round to the next."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Follow the scoreboard from one round to the next."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Follow the scoreboard from one round to the next."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "western-sniper",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Western Sniper",
+    "category": {
+      "en": "Western arcade level objectives"
+    },
+    "source": "https://1games.io/western-sniper",
+    "url": "https://1games.io/western-sniper",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/western-sniper-icon.png",
+      "artwork": "/assets/1games/western-sniper-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/western-sniper/western-sniper-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/western-sniper/western-sniper.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play fictional arcade stages set in a Western frontier.",
+        "about": [
+          "Play fictional arcade stages set in a Western frontier.",
+          "Read each level's objective before starting the next encounter."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Read each level's objective before starting the next encounter."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Read each level's objective before starting the next encounter."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "military-strike",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Military Strike",
+    "category": {
+      "en": "Eight mode competitive arena"
+    },
+    "source": "https://1games.io/military-strike",
+    "url": "https://1games.io/military-strike",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/military-strike-icon.png",
+      "artwork": "/assets/1games/military-strike-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/military-strike/military-strike-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/military-strike/military-strike-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Choose from competitive modes in a fictional team arena.",
+        "about": [
+          "Choose from competitive modes in a fictional team arena.",
+          "Check the mode rules and use the score to track progress."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check the mode rules and use the score to track progress."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check the mode rules and use the score to track progress."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "granny-sponge-bob",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Granny Sponge Bob",
+    "category": {
+      "en": "Undersea themed haunted escape"
+    },
+    "source": "https://1games.io/granny-sponge-bob",
+    "url": "https://1games.io/granny-sponge-bob",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/granny-sponge-bob-icon.png",
+      "artwork": "/assets/1games/granny-sponge-bob-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 743,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/granny-sponge-bob/granny-sponge-bob1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/granny-sponge-bob/granny-sponge-bob1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Look for a way out of a strange house in a cartoon-styled horror escape.",
+        "about": [
+          "Look for a way out of a strange house in a cartoon-styled horror escape.",
+          "Search the rooms for objects that reveal new routes."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Search the rooms for objects that reveal new routes."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Search the rooms for objects that reveal new routes."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "aura-edit-arena-obby",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Aura Edit Arena Obby",
+    "category": {
+      "en": "Modular block arena matches"
+    },
+    "source": "https://1games.io/aura-edit-arena-obby",
+    "url": "https://1games.io/aura-edit-arena-obby",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/aura-edit-arena-obby-icon.png",
+      "artwork": "/assets/1games/aura-edit-arena-obby-cover.webp",
+      "artworkWidth": 800,
+      "artworkHeight": 470,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/aura-edit-arena-obby/aura-edit-arena-obby-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/aura-edit-arena-obby/aura-edit-arena-obby.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Enter a block-style arena with modular first-person stages.",
+        "about": [
+          "Enter a block-style arena with modular first-person stages.",
+          "Check the selected layout and learn its routes between rounds."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check the selected layout and learn its routes between rounds."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check the selected layout and learn its routes between rounds."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "sniper-for-brainrot",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Sniper for Brainrot",
+    "category": {
+      "en": "Brainrot capture wave escape"
+    },
+    "source": "https://1games.io/sniper-for-brainrot",
+    "url": "https://1games.io/sniper-for-brainrot",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/sniper-for-brainrot-icon.png",
+      "artwork": "/assets/1games/sniper-for-brainrot-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 744,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/sniper-for-brainrot/sniper-for-brainrot-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/sniper-for-brainrot/sniper-for-brainrot-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Complete a Brainrot capture and escape the wave that follows.",
+        "about": [
+          "Complete a Brainrot capture and escape the wave that follows.",
+          "Check where safe ground is before starting a new round."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check where safe ground is before starting a new round."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check where safe ground is before starting a new round."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "obby-steal-an-egg",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Obby Steal An Egg",
+    "category": {
+      "en": "Stealth egg pet collection"
+    },
+    "source": "https://1games.io/obby-steal-an-egg",
+    "url": "https://1games.io/obby-steal-an-egg",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/obby-steal-an-egg-icon.png",
+      "artwork": "/assets/1games/obby-steal-an-egg-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 742,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/obby-steal-an-egg/obby-steal-an-egg-game-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/obby-steal-an-egg/obby-steal-an-egg-game.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Collect eggs in a 3D obstacle world and hatch a pet collection.",
+        "about": [
+          "Collect eggs in a 3D obstacle world and hatch a pet collection.",
+          "Return to your base with new eggs before trying the next area."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Return to your base with new eggs before trying the next area."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Return to your base with new eggs before trying the next area."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "archer-ragdoll-masters",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Archer Ragdoll Masters",
+    "category": {
+      "en": "Ragdoll archery physics rounds"
+    },
+    "source": "https://1games.io/archer-ragdoll-masters",
+    "url": "https://1games.io/archer-ragdoll-masters",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/archer-ragdoll-masters-icon.png",
+      "artwork": "/assets/1games/archer-ragdoll-masters-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/archer-ragdoll-masters/archer-ragdoll-masters-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/archer-ragdoll-masters/archer-ragdoll-masters-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play archery rounds with stick figures and exaggerated game physics.",
+        "about": [
+          "Play archery rounds with stick figures and exaggerated game physics.",
+          "Watch how each in-game shot affects the ragdoll characters."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Watch how each in-game shot affects the ragdoll characters."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Watch how each in-game shot affects the ragdoll characters."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "rivals-arena",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Rivals: Arene",
+    "category": {
+      "en": "First-to-five online bouts"
+    },
+    "source": "https://1games.io/rivals-arena",
+    "url": "https://1games.io/rivals-arena",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/rivals-arena-icon.png",
+      "artwork": "/assets/1games/rivals-arena-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 743,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/rivals-arena/rivals-arena1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/rivals-arena/rivals-arena1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play a first-to-five match in a fictional first-person arena.",
+        "about": [
+          "Play a first-to-five match in a fictional first-person arena.",
+          "Check the score between rounds and choose your next game loadout."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check the score between rounds and choose your next game loadout."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check the score between rounds and choose your next game loadout."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "ragdoll-duel-sword-fight",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Ragdoll Duel: Sword Fight",
+    "category": {
+      "en": "Floppy blade fighting contest"
+    },
+    "source": "https://1games.io/ragdoll-duel-sword-fight",
+    "url": "https://1games.io/ragdoll-duel-sword-fight",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/ragdoll-duel-sword-fight-icon.png",
+      "artwork": "/assets/1games/ragdoll-duel-sword-fight-cover.webp",
+      "artworkWidth": 800,
+      "artworkHeight": 470,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/ragdoll-duel-sword-fight/ragdoll-duel-sword-fight-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/ragdoll-duel-sword-fight/ragdoll-duel-sword-fight.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play short game duels with floppy characters and exaggerated physics.",
+        "about": [
+          "Play short game duels with floppy characters and exaggerated physics.",
+          "Watch how your character moves when the controls change its balance."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Watch how your character moves when the controls change its balance."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Watch how your character moves when the controls change its balance."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "arras-io",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Arras IO",
+    "category": {
+      "en": "Evolving tank class arena"
+    },
+    "source": "https://1games.io/arras-io",
+    "url": "https://1games.io/arras-io",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/arras-io-icon.png",
+      "artwork": "/assets/1games/arras-io-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/arras-io/arras-io-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/arras-io/arras-io-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Collect points in an online tank arena and unlock new classes.",
+        "about": [
+          "Collect points in an online tank arena and unlock new classes.",
+          "Compare the game upgrades and pick a class that suits your play style."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Compare the game upgrades and pick a class that suits your play style."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Compare the game upgrades and pick a class that suits your play style."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "stick-guy-archer",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Stick Guy Archer",
+    "category": {
+      "en": "Stick figure archery modes"
+    },
+    "source": "https://1games.io/stick-guy-archer",
+    "url": "https://1games.io/stick-guy-archer",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/stick-guy-archer-icon.png",
+      "artwork": "/assets/1games/stick-guy-archer-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/stick-guy-archer/stick-guy-archer-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/stick-guy-archer/stick-guy-archer-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Try the different archery modes in a stick figure arcade game.",
+        "about": [
+          "Try the different archery modes in a stick figure arcade game.",
+          "Follow the on-screen rules for the mode you choose."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Follow the on-screen rules for the mode you choose."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Follow the on-screen rules for the mode you choose."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "sword-simulator",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Sword Simulator",
+    "category": {
+      "en": "Floating blade horde progression"
+    },
+    "source": "https://1games.io/sword-simulator",
+    "url": "https://1games.io/sword-simulator",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/sword-simulator-icon.png",
+      "artwork": "/assets/1games/sword-simulator-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 742,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/sword-simulator/sword-simulator-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/sword-simulator/sword-simulator-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Advance through a fantasy action RPG with waves of enemies and floating blades.",
+        "about": [
+          "Advance through a fantasy action RPG with waves of enemies and floating blades.",
+          "Choose upgrades as the game's waves become more difficult."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Choose upgrades as the game's waves become more difficult."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Choose upgrades as the game's waves become more difficult."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "obby-skate-for-brainrots",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Obby: Skate For Brainrots",
+    "category": {
+      "en": "Skate collection sky base"
+    },
+    "source": "https://1games.io/obby-skate-for-brainrots",
+    "url": "https://1games.io/obby-skate-for-brainrots",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/obby-skate-for-brainrots-icon.png",
+      "artwork": "/assets/1games/obby-skate-for-brainrots-cover.webp",
+      "artworkWidth": 800,
+      "artworkHeight": 470,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/obby-skate-for-brainrots/obby-skate-for-brainrots-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/obby-skate-for-brainrots/obby-skate-for-brainrots.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Ride a skateboard to collect Brainrot characters for a base in the sky.",
+        "about": [
+          "Ride a skateboard to collect Brainrot characters for a base in the sky.",
+          "Bring new finds back before heading for the next course."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Bring new finds back before heading for the next course."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Bring new finds back before heading for the next course."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "obby-duelists-online",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Obby: Duelists Online",
+    "category": {
+      "en": "Block arena team and duel modes"
+    },
+    "source": "https://1games.io/obby-duelists-online",
+    "url": "https://1games.io/obby-duelists-online",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/obby-duelists-online-icon.png",
+      "artwork": "/assets/1games/obby-duelists-online-cover.webp",
+      "artworkWidth": 800,
+      "artworkHeight": 470,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/obby-duelists-online/obby-duelists-online-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/obby-duelists-online/obby-duelists-online.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Choose a duel or team game in a block-style multiplayer arena.",
+        "about": [
+          "Choose a duel or team game in a block-style multiplayer arena.",
+          "Use the match rules to track the objective and your progression."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use the match rules to track the objective and your progression."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use the match rules to track the objective and your progression."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "epic-battle-super-fighters",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Epic Battle: Super Fighters",
+    "category": {
+      "en": "Super fighter power matchups"
+    },
+    "source": "https://1games.io/epic-battle-super-fighters",
+    "url": "https://1games.io/epic-battle-super-fighters",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/epic-battle-super-fighters-icon.png",
+      "artwork": "/assets/1games/epic-battle-super-fighters-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 760,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/epic-battle-super-fighters/epic-battle-super-fighters-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/epic-battle-super-fighters/epic-battle-super-fighters-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Pick a super fighter and face rivals with different game abilities.",
+        "about": [
+          "Pick a super fighter and face rivals with different game abilities.",
+          "Try multiple characters to find a style that feels comfortable."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Try multiple characters to find a style that feels comfortable."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Try multiple characters to find a style that feels comfortable."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "snake-attack-shooter",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Snake Attack Shooter",
+    "category": {
+      "en": "Giant serpent wave arena"
+    },
+    "source": "https://1games.io/snake-attack-shooter",
+    "url": "https://1games.io/snake-attack-shooter",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/snake-attack-shooter-icon.png",
+      "artwork": "/assets/1games/snake-attack-shooter-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/snake-attack-shooter/snake-attack-shooter-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/snake-attack-shooter/snake-attack-shooter-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play an arcade arena game with waves of giant serpents.",
+        "about": [
+          "Play an arcade arena game with waves of giant serpents.",
+          "Keep moving around the game arena as new waves arrive."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Keep moving around the game arena as new waves arrive."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Keep moving around the game arena as new waves arrive."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "battle-ground-battle-royale",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Battle Ground: Battle Royale",
+    "category": {
+      "en": "Snowy map survival matches"
+    },
+    "source": "https://1games.io/battle-ground-battle-royale",
+    "url": "https://1games.io/battle-ground-battle-royale",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/battle-ground-battle-royale-icon.png",
+      "artwork": "/assets/1games/battle-ground-battle-royale-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 743,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/battle-ground-battle-royale/battle-ground-battle-royale1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/battle-ground-battle-royale/battle-ground-battle-royale1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Enter a snowy 3D map in a fictional battle royale match.",
+        "about": [
+          "Enter a snowy 3D map in a fictional battle royale match.",
+          "Watch the in-game boundaries and keep track of the remaining players."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Watch the in-game boundaries and keep track of the remaining players."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Watch the in-game boundaries and keep track of the remaining players."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "funny-city-gopniks",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Funny City: Gopniks",
+    "category": {
+      "en": "Comical city sandbox encounters"
+    },
+    "source": "https://1games.io/funny-city-gopniks",
+    "url": "https://1games.io/funny-city-gopniks",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/funny-city-gopniks-icon.png",
+      "artwork": "/assets/1games/funny-city-gopniks-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/funny-city-gopniks/funny-city-gopniks-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/funny-city-gopniks/funny-city-gopniks-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore a fictional city in a sandbox full of comic encounters.",
+        "about": [
+          "Explore a fictional city in a sandbox full of comic encounters.",
+          "Visit side streets to find different activities across the map."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Visit side streets to find different activities across the map."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Visit side streets to find different activities across the map."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "thugs-hold-the-block",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Thugs: Hold the Block",
+    "category": {
+      "en": "Block defense arcade bouts"
+    },
+    "source": "https://1games.io/thugs-hold-the-block",
+    "url": "https://1games.io/thugs-hold-the-block",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/thugs-hold-the-block-icon.png",
+      "artwork": "/assets/1games/thugs-hold-the-block-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/thugs-hold-the-block/thugs-hold-the-block-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/thugs-hold-the-block/thugs-hold-the-block-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Take part in short arcade bouts and improve your game character.",
+        "about": [
+          "Take part in short arcade bouts and improve your game character.",
+          "Use rewards between rounds and check how each upgrade changes play."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use rewards between rounds and check how each upgrade changes play."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use rewards between rounds and check how each upgrade changes play."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "quadrober-forward",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Quadrober Forward!",
+    "category": {
+      "en": "Freeform four-legged physics sandbox"
+    },
+    "source": "https://1games.io/quadrober-forward",
+    "url": "https://1games.io/quadrober-forward",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/quadrober-forward-icon.png",
+      "artwork": "/assets/1games/quadrober-forward-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/quadrober-forward/quadrober-forward-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/quadrober-forward/quadrober-forward-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Move on all fours in a sandbox with objects that react to contact.",
+        "about": [
+          "Move on all fours in a sandbox with objects that react to contact.",
+          "Explore the map and try different interactions with the scenery."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Explore the map and try different interactions with the scenery."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Explore the map and try different interactions with the scenery."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "obby-grow-a-chicken-fighter-3d",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Obby: Grow a Chicken Fighter 3D",
+    "category": {
+      "en": "Hatch and train chicken teams"
+    },
+    "source": "https://1games.io/obby-grow-a-chicken-fighter-3d",
+    "url": "https://1games.io/obby-grow-a-chicken-fighter-3d",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/obby-grow-a-chicken-fighter-3d-icon.png",
+      "artwork": "/assets/1games/obby-grow-a-chicken-fighter-3d-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/obby-grow-a-chicken-fighter-3d/obby-grow-a-chicken-fighter-3d-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/obby-grow-a-chicken-fighter-3d/obby-grow-a-chicken-fighter-3d-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Hatch chickens, grow your base and enter arcade arena rounds.",
+        "about": [
+          "Hatch chickens, grow your base and enter arcade arena rounds.",
+          "Build up the flock between rounds to unlock more options."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Build up the flock between rounds to unlock more options."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Build up the flock between rounds to unlock more options."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "1-backflip-phonk-escape",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "+1 Backflip Phonk Escape",
+    "category": {
+      "en": "Backflip momentum escapes"
+    },
+    "source": "https://1games.io/1-backflip-phonk-escape",
+    "url": "https://1games.io/1-backflip-phonk-escape",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/1-backflip-phonk-escape-icon.png",
+      "artwork": "/assets/1games/1-backflip-phonk-escape-cover.webp",
+      "artworkWidth": 800,
+      "artworkHeight": 470,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/1-backflip-phonk-escape/1-backflip-phonk-escape-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/1-backflip-phonk-escape/1-backflip-phonk-escape.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Use backflips to build speed along an obstacle escape course.",
+        "about": [
+          "Use backflips to build speed along an obstacle escape course.",
+          "Watch the next landing as your momentum increases."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Watch the next landing as your momentum increases."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Watch the next landing as your momentum increases."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "steal-en-dino-egg",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Steal En Dino Egg!",
+    "category": {
+      "en": "Dinosaur egg park hatch runs"
+    },
+    "source": "https://1games.io/steal-en-dino-egg",
+    "url": "https://1games.io/steal-en-dino-egg",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/steal-en-dino-egg-icon.png",
+      "artwork": "/assets/1games/steal-en-dino-egg-cover.webp",
+      "artworkWidth": 800,
+      "artworkHeight": 470,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/steal-en-dino-egg-online/steal-en-dino-egg-online-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/steal-en-dino-egg-online/steal-en-dino-egg-online.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Collect dinosaur eggs in a multiplayer obstacle world and hatch them at your park.",
+        "about": [
+          "Collect dinosaur eggs in a multiplayer obstacle world and hatch them at your park.",
+          "Carry each find back before exploring a new zone."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Carry each find back before exploring a new zone."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Carry each find back before exploring a new zone."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "battle-of-pirates",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Battle of Pirates",
+    "category": {
+      "en": "Archipelago fleet and treasure"
+    },
+    "source": "https://1games.io/battle-of-pirates",
+    "url": "https://1games.io/battle-of-pirates",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/battle-of-pirates-icon.png",
+      "artwork": "/assets/1games/battle-of-pirates-cover.webp",
+      "artworkWidth": 800,
+      "artworkHeight": 470,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/battle-of-pirates/battle-of-pirates-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/battle-of-pirates/battle-of-pirates.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Sail between islands in a 3D pirate adventure and look for treasure.",
+        "about": [
+          "Sail between islands in a 3D pirate adventure and look for treasure.",
+          "Explore new shores and use your gains to grow the fleet."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Explore new shores and use your gains to grow the fleet."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Explore new shores and use your gains to grow the fleet."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "recoil-rider",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Recoil Rider",
+    "category": {
+      "en": "Recoil propelled aerial movement"
+    },
+    "source": "https://1games.io/recoil-rider",
+    "url": "https://1games.io/recoil-rider",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/recoil-rider-icon.png",
+      "artwork": "/assets/1games/recoil-rider-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/recoil-rider/recoil-rider-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/recoil-rider/recoil-rider-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Use the game's recoil to move a spinning character through aerial stages.",
+        "about": [
+          "Use the game's recoil to move a spinning character through aerial stages.",
+          "Observe how each input moves the character before the next action."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Observe how each input moves the character before the next action."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Observe how each input moves the character before the next action."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "street-mayhem-beat-em-up",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Street Mayhem - Beat 'Em Up",
+    "category": {
+      "en": "Mutant brawler campaign levels"
+    },
+    "source": "https://1games.io/street-mayhem-beat-em-up",
+    "url": "https://1games.io/street-mayhem-beat-em-up",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/street-mayhem-beat-em-up-icon.png",
+      "artwork": "/assets/1games/street-mayhem-beat-em-up-cover.webp",
+      "artworkWidth": 800,
+      "artworkHeight": 470,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/street-mayhem-beat-em-up/street-mayhem-beat-em-up-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/street-mayhem-beat-em-up/street-mayhem-beat-em-up.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play a 3D arcade campaign through stages filled with mutant rivals.",
+        "about": [
+          "Play a 3D arcade campaign through stages filled with mutant rivals.",
+          "Try a new fighter after unlocking one and compare how each handles."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Try a new fighter after unlocking one and compare how each handles."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Try a new fighter after unlocking one and compare how each handles."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "obby-1-jump-with-brainrot",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Obby: +1 Jump with Brainrot",
+    "category": {
+      "en": "Jump growth tower walls"
+    },
+    "source": "https://1games.io/obby-1-jump-with-brainrot",
+    "url": "https://1games.io/obby-1-jump-with-brainrot",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/obby-1-jump-with-brainrot-icon.png",
+      "artwork": "/assets/1games/obby-1-jump-with-brainrot-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 742,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/obby-1-jump-with-brainrot/obby-1-jump-with-brainrot1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/obby-1-jump-with-brainrot/obby-1-jump-with-brainrot1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Build agility with repeated jumps and climb a series of tower walls.",
+        "about": [
+          "Build agility with repeated jumps and climb a series of tower walls.",
+          "Test the next ledge when you gain enough jump height to reach it."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Test the next ledge when you gain enough jump height to reach it."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Test the next ledge when you gain enough jump height to reach it."
+          ]
+        ]
+      }
+    }
   }
 ]
