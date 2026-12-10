@@ -31256,6 +31256,966 @@
           "Lancez-les quand un espace leur permet de s’insérer sans danger."
         ]
       ]
+    },
+    "sprunki-kissing-mod": {
+      "category": "Arcade",
+      "summary": "Composez un rythme avec des personnages Sprunki enjoués.",
+      "about": [
+        "Composez un rythme avec des personnages Sprunki enjoués.",
+        "Changez les voix et les rythmes pour entendre l’effet sur le mix."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Changez les voix et les rythmes pour entendre l’effet sur le mix."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Changez les voix et les rythmes pour entendre l’effet sur le mix."
+        ]
+      ]
+    },
+    "miside": {
+      "category": "Réflexion",
+      "summary": "Explorez un monde virtuel où les pièces familières deviennent inquiétantes.",
+      "about": [
+        "Explorez un monde virtuel où les pièces familières deviennent inquiétantes.",
+        "Examinez les objets et repérez ce qui change entre les scènes."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Examinez les objets et repérez ce qui change entre les scènes."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Examinez les objets et repérez ce qui change entre les scènes."
+        ]
+      ]
+    },
+    "gamers-mod": {
+      "category": "Simulation",
+      "summary": "Montez des scènes et faites des expériences physiques dans un bac à sable.",
+      "about": [
+        "Montez des scènes et faites des expériences physiques dans un bac à sable.",
+        "Changez un objet à la fois pour observer son effet."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Changez un objet à la fois pour observer son effet."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Changez un objet à la fois pour observer son effet."
+        ]
+      ]
+    },
+    "super-stick-warriors": {
+      "category": "Arcade",
+      "summary": "Choisissez un combattant bâton pour des duels d’arcade aux pouvoirs animés.",
+      "about": [
+        "Choisissez un combattant bâton pour des duels d’arcade aux pouvoirs animés.",
+        "Apprenez le rythme des mouvements et surveillez l’objectif de la manche."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Apprenez le rythme des mouvements et surveillez l’objectif de la manche."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Apprenez le rythme des mouvements et surveillez l’objectif de la manche."
+        ]
+      ]
+    },
+    "jolly": {
+      "category": "Réflexion",
+      "summary": "Surveillez des animatroniques pendant un service de nuit horrifique.",
+      "about": [
+        "Surveillez des animatroniques pendant un service de nuit horrifique.",
+        "Consultez les écrans tout en gardant assez d’énergie pour finir la nuit."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Consultez les écrans tout en gardant assez d’énergie pour finir la nuit."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Consultez les écrans tout en gardant assez d’énergie pour finir la nuit."
+        ]
+      ]
+    },
+    "onepunch-battleground": {
+      "category": "Arène",
+      "summary": "Jouez dans une arène physique où un coup peut changer la manche.",
+      "about": [
+        "Jouez dans une arène physique où un coup peut changer la manche.",
+        "Évaluez la distance entre les personnages avant d’agir."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Évaluez la distance entre les personnages avant d’agir."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Évaluez la distance entre les personnages avant d’agir."
+        ]
+      ]
+    },
+    "verity": {
+      "category": "Réflexion",
+      "summary": "Suivez des conversations de plus en plus étranges dans une histoire d’horreur psychologique.",
+      "about": [
+        "Suivez des conversations de plus en plus étranges dans une histoire d’horreur psychologique.",
+        "Explorez les lieux et rapprochez les dialogues des indices trouvés."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Explorez les lieux et rapprochez les dialogues des indices trouvés."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Explorez les lieux et rapprochez les dialogues des indices trouvés."
+        ]
+      ]
+    },
+    "1-keyboard-escape-candy-and-chocolate": {
+      "category": "Jeu de plateforme",
+      "summary": "Traversez des touches sur le thème des bonbons en accélérant à chaque pas.",
+      "about": [
+        "Traversez des touches sur le thème des bonbons en accélérant à chaque pas.",
+        "Ajustez vos sauts quand la vitesse réduit le temps avant le prochain vide."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Ajustez vos sauts quand la vitesse réduit le temps avant le prochain vide."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Ajustez vos sauts quand la vitesse réduit le temps avant le prochain vide."
+        ]
+      ]
+    },
+    "spidermaster-hero-in-the-city": {
+      "category": "Jeu de plateforme",
+      "summary": "Balancez-vous entre les immeubles dans un jeu de déplacements de super-héros.",
+      "about": [
+        "Balancez-vous entre les immeubles dans un jeu de déplacements de super-héros.",
+        "Lâchez au sommet de l’arc pour rejoindre un autre toit."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lâchez au sommet de l’arc pour rejoindre un autre toit."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Lâchez au sommet de l’arc pour rejoindre un autre toit."
+        ]
+      ]
+    },
+    "jolly-3-chapter-2": {
+      "category": "Réflexion",
+      "summary": "Tenez une nuit près d’animatroniques endommagés et d’équipements instables.",
+      "about": [
+        "Tenez une nuit près d’animatroniques endommagés et d’équipements instables.",
+        "Surveillez les systèmes et réagissez à chaque nouvelle anomalie."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Surveillez les systèmes et réagissez à chaque nouvelle anomalie."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Surveillez les systèmes et réagissez à chaque nouvelle anomalie."
+        ]
+      ]
+    },
+    "ramp-car-police-chase": {
+      "category": "Course",
+      "summary": "Conduisez une voiture en forme de rampe dans une poursuite d’arcade fictive.",
+      "about": [
+        "Conduisez une voiture en forme de rampe dans une poursuite d’arcade fictive.",
+        "Observez la route et empruntez les voies dégagées."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez la route et empruntez les voies dégagées."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Observez la route et empruntez les voies dégagées."
+        ]
+      ]
+    },
+    "madness-melee": {
+      "category": "Arcade",
+      "summary": "Survivez aux vagues d’adversaires dans un jeu de combat en 2D.",
+      "about": [
+        "Survivez aux vagues d’adversaires dans un jeu de combat en 2D.",
+        "Surveillez les nouveaux adversaires de chaque côté de l’écran."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Surveillez les nouveaux adversaires de chaque côté de l’écran."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Surveillez les nouveaux adversaires de chaque côté de l’écran."
+        ]
+      ]
+    },
+    "sprunki-world-online-rp": {
+      "category": "Simulation",
+      "summary": "Explorez un monde Sprunki partagé et jouez un rôle avec d’autres personnes.",
+      "about": [
+        "Explorez un monde Sprunki partagé et jouez un rôle avec d’autres personnes.",
+        "Choisissez un personnage et visitez des lieux pour retrouver des joueurs."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez un personnage et visitez des lieux pour retrouver des joueurs."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Choisissez un personnage et visitez des lieux pour retrouver des joueurs."
+        ]
+      ]
+    },
+    "dont-go-through-that-door": {
+      "category": "Réflexion",
+      "summary": "Explorez un bâtiment inquiétant où chaque porte cache une scène différente.",
+      "about": [
+        "Explorez un bâtiment inquiétant où chaque porte cache une scène différente.",
+        "Vérifiez les indices de la pièce avant de choisir la prochaine porte."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez les indices de la pièce avant de choisir la prochaine porte."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Vérifiez les indices de la pièce avant de choisir la prochaine porte."
+        ]
+      ]
+    },
+    "rob-the-brainrot": {
+      "category": "Simulation",
+      "summary": "Constituez une collection de Brainrots dans un monde multijoueur aux bases rivales.",
+      "about": [
+        "Constituez une collection de Brainrots dans un monde multijoueur aux bases rivales.",
+        "Surveillez votre collection et profitez des absences des autres joueurs."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Surveillez votre collection et profitez des absences des autres joueurs."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Surveillez votre collection et profitez des absences des autres joueurs."
+        ]
+      ]
+    },
+    "be-a-lucky-block": {
+      "category": "Simulation",
+      "summary": "Transformez-vous en bloc chanceux et amassez des récompenses entre les manches.",
+      "about": [
+        "Transformez-vous en bloc chanceux et amassez des récompenses entre les manches.",
+        "Rapportez des Brainrots pour développer votre base."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Rapportez des Brainrots pour développer votre base."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Rapportez des Brainrots pour développer votre base."
+        ]
+      ]
+    },
+    "speed-escape-for-brainrots": {
+      "category": "Jeu de plateforme",
+      "summary": "Courez au-dessus de la lave et collectez des Brainrots en grimpant.",
+      "about": [
+        "Courez au-dessus de la lave et collectez des Brainrots en grimpant.",
+        "Visez d’abord des appuis plus hauts quand la lave approche."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Visez d’abord des appuis plus hauts quand la lave approche."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Visez d’abord des appuis plus hauts quand la lave approche."
+        ]
+      ]
+    },
+    "jump-to-steal-lucky-blocks": {
+      "category": "Jeu de plateforme",
+      "summary": "Grimpez sur des plateformes et ramassez des blocs chanceux en chemin.",
+      "about": [
+        "Grimpez sur des plateformes et ramassez des blocs chanceux en chemin.",
+        "Cherchez des rebords plus hauts pour trouver de nouvelles récompenses."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Cherchez des rebords plus hauts pour trouver de nouvelles récompenses."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Cherchez des rebords plus hauts pour trouver de nouvelles récompenses."
+        ]
+      ]
+    },
+    "chase-train-for-brainrots": {
+      "category": "Arcade",
+      "summary": "Poursuivez un train en ramassant des Brainrots le long des rails.",
+      "about": [
+        "Poursuivez un train en ramassant des Brainrots le long des rails.",
+        "Gardez le train en vue et évitez les obstacles au fur et à mesure."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Gardez le train en vue et évitez les obstacles au fur et à mesure."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Gardez le train en vue et évitez les obstacles au fur et à mesure."
+        ]
+      ]
+    },
+    "brainrot-arena-online": {
+      "category": "Arène",
+      "summary": "Affrontez des joueurs dans une arène aux blocs chanceux imprévisibles.",
+      "about": [
+        "Affrontez des joueurs dans une arène aux blocs chanceux imprévisibles.",
+        "Ramassez des améliorations et adaptez-vous à ce que vous débloquez."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Ramassez des améliorations et adaptez-vous à ce que vous débloquez."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Ramassez des améliorations et adaptez-vous à ce que vous débloquez."
+        ]
+      ]
+    },
+    "build-an-army": {
+      "category": "Stratégie",
+      "summary": "Recrutez des unités et formez des escouades avant les combats automatiques.",
+      "about": [
+        "Recrutez des unités et formez des escouades avant les combats automatiques.",
+        "Comparez les coûts et ajustez la composition entre les manches."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez les coûts et ajustez la composition entre les manches."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Comparez les coûts et ajustez la composition entre les manches."
+        ]
+      ]
+    },
+    "clone-or-neighbor-3": {
+      "category": "Réflexion",
+      "summary": "Contrôlez les résidents à l’entrée d’un immeuble dans une enquête horrifique.",
+      "about": [
+        "Contrôlez les résidents à l’entrée d’un immeuble dans une enquête horrifique.",
+        "Comparez les identités et les détails avant de laisser entrer quelqu’un."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez les identités et les détails avant de laisser entrer quelqu’un."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Comparez les identités et les détails avant de laisser entrer quelqu’un."
+        ]
+      ]
+    },
+    "bonetale": {
+      "category": "Arcade",
+      "summary": "Jouez des duels d’arcade rapides avec des personnages fantastiques.",
+      "about": [
+        "Jouez des duels d’arcade rapides avec des personnages fantastiques.",
+        "Observez ce qui change entre les phases et adaptez-vous au prochain enchaînement adverse."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez ce qui change entre les phases et adaptez-vous au prochain enchaînement adverse."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Observez ce qui change entre les phases et adaptez-vous au prochain enchaînement adverse."
+        ]
+      ]
+    },
+    "friday-night-funkin-doki-doki-takeover": {
+      "category": "Arcade",
+      "summary": "Jouez des duels rythmiques où les notes accompagnent une histoire inquiétante.",
+      "about": [
+        "Jouez des duels rythmiques où les notes accompagnent une histoire inquiétante.",
+        "Suivez les notes et adaptez-vous aux changements de tempo."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Suivez les notes et adaptez-vous aux changements de tempo."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Suivez les notes et adaptez-vous aux changements de tempo."
+        ]
+      ]
+    },
+    "amazing-digital-circus-ragdoll-show": {
+      "category": "Réflexion",
+      "summary": "Déplacez et lancez des personnages de cirque dans des énigmes physiques.",
+      "about": [
+        "Déplacez et lancez des personnages de cirque dans des énigmes physiques.",
+        "Changez la direction pour voir comment la scène réagit."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Changez la direction pour voir comment la scène réagit."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Changez la direction pour voir comment la scène réagit."
+        ]
+      ]
+    },
+    "parkour-for-brainrots": {
+      "category": "Jeu de plateforme",
+      "summary": "Sautez d’une plateforme à l’autre pour ramasser des Brainrots cachés.",
+      "about": [
+        "Sautez d’une plateforme à l’autre pour ramasser des Brainrots cachés.",
+        "Inspectez les plateformes de côté avant de poursuivre."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Inspectez les plateformes de côté avant de poursuivre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Inspectez les plateformes de côté avant de poursuivre."
+        ]
+      ]
+    },
+    "extreme-drift-highway-clash": {
+      "category": "Course",
+      "summary": "Franchissez rampes et sauts dans un jeu de cascades automobiles.",
+      "about": [
+        "Franchissez rampes et sauts dans un jeu de cascades automobiles.",
+        "Alignez la voiture avec la réception avant de franchir un vide."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Alignez la voiture avec la réception avant de franchir un vide."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Alignez la voiture avec la réception avant de franchir un vide."
+        ]
+      ]
+    },
+    "sprunki-slap-battle-3d-arena": {
+      "category": "Arène",
+      "summary": "Affrontez d’autres Sprunki sur des plateformes flottantes en 3D.",
+      "about": [
+        "Affrontez d’autres Sprunki sur des plateformes flottantes en 3D.",
+        "Gardez de la place derrière vous pour éviter d’être repoussé dans le vide."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Gardez de la place derrière vous pour éviter d’être repoussé dans le vide."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Gardez de la place derrière vous pour éviter d’être repoussé dans le vide."
+        ]
+      ]
+    },
+    "break-a-brainrot-egg": {
+      "category": "Simulation",
+      "summary": "Ouvrez des œufs pour collectionner des Brainrots et les fusionner.",
+      "about": [
+        "Ouvrez des œufs pour collectionner des Brainrots et les fusionner.",
+        "Consultez votre collection avant de choisir les créatures à associer."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Consultez votre collection avant de choisir les créatures à associer."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Consultez votre collection avant de choisir les créatures à associer."
+        ]
+      ]
+    },
+    "paint-blasters": {
+      "category": "Arène",
+      "summary": "Étendez la couleur de votre équipe et disputez les tours dans une arène en ligne.",
+      "about": [
+        "Étendez la couleur de votre équipe et disputez les tours dans une arène en ligne.",
+        "Repérez les tours disputées et choisissez votre route selon les objectifs."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez les tours disputées et choisissez votre route selon les objectifs."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Repérez les tours disputées et choisissez votre route selon les objectifs."
+        ]
+      ]
+    },
+    "brawl-football-speed-1-online": {
+      "category": "Sport",
+      "summary": "Formez une équipe de football avec des collections et des améliorations progressives.",
+      "about": [
+        "Formez une équipe de football avec des collections et des améliorations progressives.",
+        "Utilisez vos gains pour améliorer la vitesse entre les matchs."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez vos gains pour améliorer la vitesse entre les matchs."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Utilisez vos gains pour améliorer la vitesse entre les matchs."
+        ]
+      ]
+    },
+    "survive-disasters-for-brainrots": {
+      "category": "Jeu de plateforme",
+      "summary": "Échappez à des catastrophes soudaines en collectant des Brainrots.",
+      "about": [
+        "Échappez à des catastrophes soudaines en collectant des Brainrots.",
+        "Cherchez un passage sûr chaque fois que le danger change."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Cherchez un passage sûr chaque fois que le danger change."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Cherchez un passage sûr chaque fois que le danger change."
+        ]
+      ]
+    },
+    "1-web-swing-escape": {
+      "category": "Jeu de plateforme",
+      "summary": "Balancez-vous vers le haut dans un parcours vertical à l’aide de toiles.",
+      "about": [
+        "Balancez-vous vers le haut dans un parcours vertical à l’aide de toiles.",
+        "Lâchez en remontant et repérez le prochain point d’accroche."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lâchez en remontant et repérez le prochain point d’accroche."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Lâchez en remontant et repérez le prochain point d’accroche."
+        ]
+      ]
+    },
+    "bmv-racing": {
+      "category": "Course",
+      "summary": "Pilotez une voiture qui accélère seule au milieu d’un trafic continu.",
+      "about": [
+        "Pilotez une voiture qui accélère seule au milieu d’un trafic continu.",
+        "Regardez loin devant et choisissez une voie libre avant qu’elle se ferme."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Regardez loin devant et choisissez une voie libre avant qu’elle se ferme."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Regardez loin devant et choisissez une voie libre avant qu’elle se ferme."
+        ]
+      ]
+    },
+    "fun-ragdoll-challenge": {
+      "category": "Arcade",
+      "summary": "Guidez des personnages désarticulés entre les pièges et les mini-jeux de cascade.",
+      "about": [
+        "Guidez des personnages désarticulés entre les pièges et les mini-jeux de cascade.",
+        "Testez plusieurs mouvements pour franchir chaque obstacle."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Testez plusieurs mouvements pour franchir chaque obstacle."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Testez plusieurs mouvements pour franchir chaque obstacle."
+        ]
+      ]
+    },
+    "stick-kombat-2d": {
+      "category": "Arcade",
+      "summary": "Affrontez les adversaires d’une tour avec des bonshommes bâtons en 2D.",
+      "about": [
+        "Affrontez les adversaires d’une tour avec des bonshommes bâtons en 2D.",
+        "Observez le prochain rival et variez le rythme de vos mouvements."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez le prochain rival et variez le rythme de vos mouvements."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Observez le prochain rival et variez le rythme de vos mouvements."
+        ]
+      ]
+    },
+    "motorcycle-keyboard-1-speed": {
+      "category": "Course",
+      "summary": "Roulez à moto sur de grandes touches de clavier en gagnant de la vitesse.",
+      "about": [
+        "Roulez à moto sur de grandes touches de clavier en gagnant de la vitesse.",
+        "Restez aligné sur la touche suivante quand la moto accélère."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Restez aligné sur la touche suivante quand la moto accélère."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Restez aligné sur la touche suivante quand la moto accélère."
+        ]
+      ]
+    },
+    "gacha-club": {
+      "category": "Simulation",
+      "summary": "Créez des personnages d’anime et composez des scènes avec tenues et poses.",
+      "about": [
+        "Créez des personnages d’anime et composez des scènes avec tenues et poses.",
+        "Associez vêtements et expressions pour donner à chacun son style."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Associez vêtements et expressions pour donner à chacun son style."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Associez vêtements et expressions pour donner à chacun son style."
+        ]
+      ]
+    },
+    "farming-tycoon-3d": {
+      "category": "Simulation",
+      "summary": "Développez une ferme en 3D en cultivant les champs et en investissant.",
+      "about": [
+        "Développez une ferme en 3D en cultivant les champs et en investissant.",
+        "Utilisez les revenus des récoltes pour augmenter la capacité de production."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez les revenus des récoltes pour augmenter la capacité de production."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Utilisez les revenus des récoltes pour augmenter la capacité de production."
+        ]
+      ]
+    },
+    "my-gas-station": {
+      "category": "Simulation",
+      "summary": "Gérez une station-service en fournissant du carburant aux conducteurs.",
+      "about": [
+        "Gérez une station-service en fournissant du carburant aux conducteurs.",
+        "Réinvestissez les recettes des pompes dans des services supplémentaires."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Réinvestissez les recettes des pompes dans des services supplémentaires."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Réinvestissez les recettes des pompes dans des services supplémentaires."
+        ]
+      ]
     }
   }
 }
