@@ -29336,6 +29336,966 @@
           "Utilisez les premières récoltes pour accélérer la production suivante."
         ]
       ]
+    },
+    "five-nights-with-sprunki": {
+      "category": "Réflexion",
+      "summary": "Surveillez les personnages Sprunki pendant plusieurs nuits inquiétantes.",
+      "about": [
+        "Surveillez les personnages Sprunki pendant plusieurs nuits inquiétantes.",
+        "Consultez les outils de surveillance et réagissez à chaque approche."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Consultez les outils de surveillance et réagissez à chaque approche."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Consultez les outils de surveillance et réagissez à chaque approche."
+        ]
+      ]
+    },
+    "sprunki-baby-retake": {
+      "category": "Arcade",
+      "summary": "Composez une boucle rythmique avec les versions miniatures des Sprunki.",
+      "about": [
+        "Composez une boucle rythmique avec les versions miniatures des Sprunki.",
+        "Écoutez le son de chaque personnage avant de l’ajouter au rythme."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Écoutez le son de chaque personnage avant de l’ajouter au rythme."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Écoutez le son de chaque personnage avant de l’ajouter au rythme."
+        ]
+      ]
+    },
+    "sprunki-phase-3": {
+      "category": "Arcade",
+      "summary": "Disposez des personnages inquiétants pour composer un chœur sombre.",
+      "about": [
+        "Disposez des personnages inquiétants pour composer un chœur sombre.",
+        "Changez les voix et les rythmes pour modifier l’ambiance du morceau."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Changez les voix et les rythmes pour modifier l’ambiance du morceau."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Changez les voix et les rythmes pour modifier l’ambiance du morceau."
+        ]
+      ]
+    },
+    "one-night-at-flumptys-2": {
+      "category": "Réflexion",
+      "summary": "Survivez à une seconde nuit d’horreur animée avec de nouvelles menaces.",
+      "about": [
+        "Survivez à une seconde nuit d’horreur animée avec de nouvelles menaces.",
+        "Surveillez la pièce et utilisez les commandes lorsque le danger approche."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Surveillez la pièce et utilisez les commandes lorsque le danger approche."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Surveillez la pièce et utilisez les commandes lorsque le danger approche."
+        ]
+      ]
+    },
+    "sprunki-playground-mod": {
+      "category": "Simulation",
+      "summary": "Expérimentez avec les Sprunki dans un bac à sable aux personnages désarticulés.",
+      "about": [
+        "Expérimentez avec les Sprunki dans un bac à sable aux personnages désarticulés.",
+        "Changez la disposition et comparez leurs réactions."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Changez la disposition et comparez leurs réactions."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Changez la disposition et comparez leurs réactions."
+        ]
+      ]
+    },
+    "chilly-guy-sprunky": {
+      "category": "Arcade",
+      "summary": "Créez des morceaux tranquilles en disposant des personnages musicaux.",
+      "about": [
+        "Créez des morceaux tranquilles en disposant des personnages musicaux.",
+        "Mélangez de courts motifs jusqu’à trouver un rythme qui vous plaît."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Mélangez de courts motifs jusqu’à trouver un rythme qui vous plaît."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Mélangez de courts motifs jusqu’à trouver un rythme qui vous plaît."
+        ]
+      ]
+    },
+    "granny-4": {
+      "category": "Réflexion",
+      "summary": "Trouvez une sortie dans une maison maudite en évitant ceux qui y patrouillent.",
+      "about": [
+        "Trouvez une sortie dans une maison maudite en évitant ceux qui y patrouillent.",
+        "Cherchez des objets utiles et écoutez avant d’entrer dans un couloir."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Cherchez des objets utiles et écoutez avant d’entrer dans un couloir."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Cherchez des objets utiles et écoutez avant d’entrer dans un couloir."
+        ]
+      ]
+    },
+    "kick-a-lucky-block-tsunami-football": {
+      "category": "Sport",
+      "summary": "Frappez des blocs chanceux dans une arène d’obstacles sur le thème du football.",
+      "about": [
+        "Frappez des blocs chanceux dans une arène d’obstacles sur le thème du football.",
+        "Améliorez votre frappe et mettez-vous à l’abri quand une vague traverse le terrain."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Améliorez votre frappe et mettez-vous à l’abri quand une vague traverse le terrain."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Améliorez votre frappe et mettez-vous à l’abri quand une vague traverse le terrain."
+        ]
+      ]
+    },
+    "steal-an-egg-and-run": {
+      "category": "Jeu de plateforme",
+      "summary": "Ramassez des œufs et repartez à travers les obstacles pour commencer une collection de familiers.",
+      "about": [
+        "Ramassez des œufs et repartez à travers les obstacles pour commencer une collection de familiers.",
+        "Surveillez les dangers après avoir pris un œuf et rapportez-le entier."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Surveillez les dangers après avoir pris un œuf et rapportez-le entier."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Surveillez les dangers après avoir pris un œuf et rapportez-le entier."
+        ]
+      ]
+    },
+    "liars-bar": {
+      "category": "Jeu de plateau",
+      "summary": "Observez les autres joueurs et faites vos annonces dans un jeu de bluff.",
+      "about": [
+        "Observez les autres joueurs et faites vos annonces dans un jeu de bluff.",
+        "Décidez quand accepter une annonce et quand la contester."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Décidez quand accepter une annonce et quand la contester."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Décidez quand accepter une annonce et quand la contester."
+        ]
+      ]
+    },
+    "anomaly-hotel": {
+      "category": "Réflexion",
+      "summary": "Parcourez un couloir d’hôtel en boucle et cherchez ce qui change à chaque passage.",
+      "about": [
+        "Parcourez un couloir d’hôtel en boucle et cherchez ce qui change à chaque passage.",
+        "Mémorisez le décor normal et examinez ce qui paraît différent."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Mémorisez le décor normal et examinez ce qui paraît différent."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Mémorisez le décor normal et examinez ce qui paraît différent."
+        ]
+      ]
+    },
+    "turbo-descent-extreme": {
+      "category": "Course",
+      "summary": "Dévalez des pistes de cascade raides avec des sauts et des collisions simulées.",
+      "about": [
+        "Dévalez des pistes de cascade raides avec des sauts et des collisions simulées.",
+        "Redressez la voiture avant chaque réception et ajustez votre vitesse pour la rampe suivante."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Redressez la voiture avant chaque réception et ajustez votre vitesse pour la rampe suivante."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Redressez la voiture avant chaque réception et ajustez votre vitesse pour la rampe suivante."
+        ]
+      ]
+    },
+    "picnic-with-granny": {
+      "category": "Réflexion",
+      "summary": "Explorez les pièces de la maison de Granny et rencontrez les personnages de cette aventure à énigmes.",
+      "about": [
+        "Explorez les pièces de la maison de Granny et rencontrez les personnages de cette aventure à énigmes.",
+        "Examinez les objets et suivez les indices pour découvrir la suite."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Examinez les objets et suivez les indices pour découvrir la suite."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Examinez les objets et suivez les indices pour découvrir la suite."
+        ]
+      ]
+    },
+    "obby-chameleon-paint-hide": {
+      "category": "Arcade",
+      "summary": "Changez de couleur pour vous fondre dans un décor de cache-cache.",
+      "about": [
+        "Changez de couleur pour vous fondre dans un décor de cache-cache.",
+        "Choisissez un fond proche de votre couleur et attendez que les chercheurs passent."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez un fond proche de votre couleur et attendez que les chercheurs passent."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Choisissez un fond proche de votre couleur et attendez que les chercheurs passent."
+        ]
+      ]
+    },
+    "obby-tower-to-space-1": {
+      "category": "Jeu de plateforme",
+      "summary": "Grimpez vers l’espace dans une tour d’obstacles avec des améliorations sur le thème des fusées.",
+      "about": [
+        "Grimpez vers l’espace dans une tour d’obstacles avec des améliorations sur le thème des fusées.",
+        "Utilisez les améliorations pour monter et vérifiez l’atterrissage avant de sauter."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez les améliorations pour monter et vérifiez l’atterrissage avant de sauter."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Utilisez les améliorations pour monter et vérifiez l’atterrissage avant de sauter."
+        ]
+      ]
+    },
+    "i-am-quadrober": {
+      "category": "Simulation",
+      "summary": "Essayez des déplacements à quatre pattes dans une simulation animalière amusante.",
+      "about": [
+        "Essayez des déplacements à quatre pattes dans une simulation animalière amusante.",
+        "Parcourez la carte et utilisez les commandes pour accomplir les tâches."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Parcourez la carte et utilisez les commandes pour accomplir les tâches."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Parcourez la carte et utilisez les commandes pour accomplir les tâches."
+        ]
+      ]
+    },
+    "obby-1-speed-car-escape": {
+      "category": "Course",
+      "summary": "Franchissez des parcours d’obstacles avec une voiture de plus en plus rapide.",
+      "about": [
+        "Franchissez des parcours d’obstacles avec une voiture de plus en plus rapide.",
+        "À mesure que la vitesse augmente, gardez plus de place pour contourner les obstacles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "À mesure que la vitesse augmente, gardez plus de place pour contourner les obstacles."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "À mesure que la vitesse augmente, gardez plus de place pour contourner les obstacles."
+        ]
+      ]
+    },
+    "dont-leave-circle-obby": {
+      "category": "Arène",
+      "summary": "Restez dans une zone qui rétrécit pendant que les autres joueurs se disputent la place.",
+      "about": [
+        "Restez dans une zone qui rétrécit pendant que les autres joueurs se disputent la place.",
+        "Surveillez la limite et bougez tôt si un endroit sûr se remplit."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Surveillez la limite et bougez tôt si un endroit sûr se remplit."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Surveillez la limite et bougez tôt si un endroit sûr se remplit."
+        ]
+      ]
+    },
+    "barrys-prison-run": {
+      "category": "Jeu de plateforme",
+      "summary": "Sautez à travers un parcours d’obstacles dans une prison pour atteindre la sortie.",
+      "about": [
+        "Sautez à travers un parcours d’obstacles dans une prison pour atteindre la sortie.",
+        "Observez les pièges mobiles avant de franchir chaque passage."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez les pièges mobiles avant de franchir chaque passage."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Observez les pièges mobiles avant de franchir chaque passage."
+        ]
+      ]
+    },
+    "motor-sport-derby": {
+      "category": "Course",
+      "summary": "Prenez le volant dans une arène où la dernière voiture en état de rouler l’emporte.",
+      "about": [
+        "Prenez le volant dans une arène où la dernière voiture en état de rouler l’emporte.",
+        "Utilisez le boost quand la voie est libre et évitez de rester coincé contre le bord."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez le boost quand la voie est libre et évitez de rester coincé contre le bord."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Utilisez le boost quand la voie est libre et évitez de rester coincé contre le bord."
+        ]
+      ]
+    },
+    "hardcore-motorun": {
+      "category": "Course",
+      "summary": "Parcourez une piste d’obstacles en voxels à moto tout-terrain et allez le plus loin possible.",
+      "about": [
+        "Parcourez une piste d’obstacles en voxels à moto tout-terrain et allez le plus loin possible.",
+        "Repérez les sauts et changez de position avant d’atteindre un obstacle."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez les sauts et changez de position avant d’atteindre un obstacle."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Repérez les sauts et changez de position avant d’atteindre un obstacle."
+        ]
+      ]
+    },
+    "you-cant-beat-this-parkour-noob": {
+      "category": "Jeu de plateforme",
+      "summary": "Essayez des parcours qui mêlent obstacles et construction.",
+      "about": [
+        "Essayez des parcours qui mêlent obstacles et construction.",
+        "Observez le terrain et testez plusieurs itinéraires dans le niveau."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez le terrain et testez plusieurs itinéraires dans le niveau."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Observez le terrain et testez plusieurs itinéraires dans le niveau."
+        ]
+      ]
+    },
+    "noobik-swing": {
+      "category": "Jeu de plateforme",
+      "summary": "Balancez-vous de plateforme en plateforme dans des parcours basés sur l’élan.",
+      "about": [
+        "Balancez-vous de plateforme en plateforme dans des parcours basés sur l’élan.",
+        "Lâchez lors de la remontée pour gagner de la hauteur et viser l’arrivée."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lâchez lors de la remontée pour gagner de la hauteur et viser l’arrivée."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Lâchez lors de la remontée pour gagner de la hauteur et viser l’arrivée."
+        ]
+      ]
+    },
+    "pump-your-flick": {
+      "category": "Jeu de clic",
+      "summary": "Entraînez la puissance de vos pichenettes et testez-la dans des arènes physiques.",
+      "about": [
+        "Entraînez la puissance de vos pichenettes et testez-la dans des arènes physiques.",
+        "Renforcez-vous entre les manches pour déplacer les adversaires avec des pichenettes plus fortes."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Renforcez-vous entre les manches pour déplacer les adversaires avec des pichenettes plus fortes."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Renforcez-vous entre les manches pour déplacer les adversaires avec des pichenettes plus fortes."
+        ]
+      ]
+    },
+    "cut-grass-for-brainrots": {
+      "category": "Simulation",
+      "summary": "Tondez des champs pour obtenir des Brainrots et améliorer votre base.",
+      "about": [
+        "Tondez des champs pour obtenir des Brainrots et améliorer votre base.",
+        "Améliorez vos outils pour dégager plus facilement de grandes surfaces."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Améliorez vos outils pour dégager plus facilement de grandes surfaces."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Améliorez vos outils pour dégager plus facilement de grandes surfaces."
+        ]
+      ]
+    },
+    "motorcycle-racer-road-mayhem": {
+      "category": "Course",
+      "summary": "Roulez à moto sur une autoroute en 3D très fréquentée.",
+      "about": [
+        "Roulez à moto sur une autoroute en 3D très fréquentée.",
+        "Vérifiez les voies voisines avant de dépasser et utilisez les récompenses pour améliorer la moto."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez les voies voisines avant de dépasser et utilisez les récompenses pour améliorer la moto."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Vérifiez les voies voisines avant de dépasser et utilisez les récompenses pour améliorer la moto."
+        ]
+      ]
+    },
+    "cube-dash": {
+      "category": "Jeu de plateforme",
+      "summary": "Faites rouler un cube sur un parcours néon rempli d’obstacles.",
+      "about": [
+        "Faites rouler un cube sur un parcours néon rempli d’obstacles.",
+        "Réagissez au prochain trou ou obstacle avant que le cube ne l’atteigne."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Réagissez au prochain trou ou obstacle avant que le cube ne l’atteigne."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Réagissez au prochain trou ou obstacle avant que le cube ne l’atteigne."
+        ]
+      ]
+    },
+    "paint-and-seek-online": {
+      "category": "Arène",
+      "summary": "Cachez-vous à la vue de tous dans un jeu multijoueur de déguisements.",
+      "about": [
+        "Cachez-vous à la vue de tous dans un jeu multijoueur de déguisements.",
+        "Peignez votre déguisement aux couleurs du décor et restez immobile quand un chercheur passe."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Peignez votre déguisement aux couleurs du décor et restez immobile quand un chercheur passe."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Peignez votre déguisement aux couleurs du décor et restez immobile quand un chercheur passe."
+        ]
+      ]
+    },
+    "grow-beanstalk-for-brainrots": {
+      "category": "Simulation",
+      "summary": "Faites pousser un haricot géant pour atteindre des plateformes où se cachent des Brainrots.",
+      "about": [
+        "Faites pousser un haricot géant pour atteindre des plateformes où se cachent des Brainrots.",
+        "Arrosez la tige puis grimpez pour trouver les récompenses plus haut."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Arrosez la tige puis grimpez pour trouver les récompenses plus haut."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Arrosez la tige puis grimpez pour trouver les récompenses plus haut."
+        ]
+      ]
+    },
+    "pixel-it-was-difficult": {
+      "category": "Jeu de plateforme",
+      "summary": "Tentez de courts niveaux rétro où les sauts demandent de la précision.",
+      "about": [
+        "Tentez de courts niveaux rétro où les sauts demandent de la précision.",
+        "Retenez les pièges cachés d’une tentative à l’autre et préparez chaque saut."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Retenez les pièges cachés d’une tentative à l’autre et préparez chaque saut."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Retenez les pièges cachés d’une tentative à l’autre et préparez chaque saut."
+        ]
+      ]
+    },
+    "void-tunnel": {
+      "category": "Arcade",
+      "summary": "Filez dans un tunnel néon où les obstacles arrivent vite.",
+      "about": [
+        "Filez dans un tunnel néon où les obstacles arrivent vite.",
+        "Repérez la prochaine ouverture et prenez-la tôt pour aller plus loin."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez la prochaine ouverture et prenez-la tôt pour aller plus loin."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Repérez la prochaine ouverture et prenez-la tôt pour aller plus loin."
+        ]
+      ]
+    },
+    "guess-the-number": {
+      "category": "Arcade",
+      "summary": "Choisissez des nombres lors de manches courtes et tentez de grimper au classement.",
+      "about": [
+        "Choisissez des nombres lors de manches courtes et tentez de grimper au classement.",
+        "Validez avant la fin de la manche et consultez le résultat avant le choix suivant."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Validez avant la fin de la manche et consultez le résultat avant le choix suivant."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Validez avant la fin de la manche et consultez le résultat avant le choix suivant."
+        ]
+      ]
+    },
+    "climb-up": {
+      "category": "Jeu de plateforme",
+      "summary": "Gravissez une montagne escarpée en vous propulsant d’une corniche à l’autre.",
+      "about": [
+        "Gravissez une montagne escarpée en vous propulsant d’une corniche à l’autre.",
+        "Ajustez l’angle et la force pour atteindre le prochain rebord."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Ajustez l’angle et la force pour atteindre le prochain rebord."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Ajustez l’angle et la force pour atteindre le prochain rebord."
+        ]
+      ]
+    },
+    "build-a-boat-for-treasure": {
+      "category": "Simulation",
+      "summary": "Assemblez un bateau en blocs et traversez des dangers pour atteindre un trésor.",
+      "about": [
+        "Assemblez un bateau en blocs et traversez des dangers pour atteindre un trésor.",
+        "Testez votre modèle et renforcez les parties qui cèdent pendant le trajet."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Testez votre modèle et renforcez les parties qui cèdent pendant le trajet."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Testez votre modèle et renforcez les parties qui cèdent pendant le trajet."
+        ]
+      ]
+    },
+    "football-draft-squad-builder": {
+      "category": "Sport",
+      "summary": "Composez une équipe de football parmi les joueurs proposés à chaque poste.",
+      "about": [
+        "Composez une équipe de football parmi les joueurs proposés à chaque poste.",
+        "Comparez les liens entre joueurs pour améliorer l’entente du onze."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez les liens entre joueurs pour améliorer l’entente du onze."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Comparez les liens entre joueurs pour améliorer l’entente du onze."
+        ]
+      ]
+    },
+    "crazy-super-bunnies": {
+      "category": "Jeu de plateforme",
+      "summary": "Guidez des lapins maladroits sur des parcours physiques à la recherche de carottes.",
+      "about": [
+        "Guidez des lapins maladroits sur des parcours physiques à la recherche de carottes.",
+        "Sautez au bon moment et gardez le lapin en équilibre à la réception."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Sautez au bon moment et gardez le lapin en équilibre à la réception."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Sautez au bon moment et gardez le lapin en équilibre à la réception."
+        ]
+      ]
+    },
+    "light-and-dark": {
+      "category": "Réflexion",
+      "summary": "Traversez un labyrinthe où la lumière et l’ombre déterminent les passages.",
+      "about": [
+        "Traversez un labyrinthe où la lumière et l’ombre déterminent les passages.",
+        "Observez les changements d’ombre avant de faire votre prochain mouvement."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez les changements d’ombre avant de faire votre prochain mouvement."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Observez les changements d’ombre avant de faire votre prochain mouvement."
+        ]
+      ]
+    },
+    "build-a-karting-track": {
+      "category": "Simulation",
+      "summary": "Créez un circuit de kart personnalisé puis prenez le volant une fois la piste prête.",
+      "about": [
+        "Créez un circuit de kart personnalisé puis prenez le volant une fois la piste prête.",
+        "Testez chaque virage et retravaillez les portions difficiles à franchir."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Testez chaque virage et retravaillez les portions difficiles à franchir."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Testez chaque virage et retravaillez les portions difficiles à franchir."
+        ]
+      ]
+    },
+    "walk-master-stilt-walker": {
+      "category": "Arcade",
+      "summary": "Traversez un terrain irrégulier sur des échasses en gardant l’équilibre.",
+      "about": [
+        "Traversez un terrain irrégulier sur des échasses en gardant l’équilibre.",
+        "Posez chaque échasse sur un appui solide avant de transférer le poids."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Posez chaque échasse sur un appui solide avant de transférer le poids."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Posez chaque échasse sur un appui solide avant de transférer le poids."
+        ]
+      ]
+    },
+    "super-hot-pot-food-sort": {
+      "category": "Réflexion",
+      "summary": "Triez des ingrédients colorés par groupes dans une énigme de fondue asiatique.",
+      "about": [
+        "Triez des ingrédients colorés par groupes dans une énigme de fondue asiatique.",
+        "Déplacez-les dans un ordre qui réserve de la place aux groupes suivants."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Déplacez-les dans un ordre qui réserve de la place aux groupes suivants."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Déplacez-les dans un ordre qui réserve de la place aux groupes suivants."
+        ]
+      ]
     }
   }
 }
