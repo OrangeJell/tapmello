@@ -30296,6 +30296,966 @@
           "Déplacez-les dans un ordre qui réserve de la place aux groupes suivants."
         ]
       ]
+    },
+    "sprunki-secret-ragdoll": {
+      "category": "Simulation",
+      "summary": "Mélangez des sons de Sprunki dans un terrain de jeu aux personnages désarticulés.",
+      "about": [
+        "Mélangez des sons de Sprunki dans un terrain de jeu aux personnages désarticulés.",
+        "Changez les personnages et observez les réactions de la scène."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Changez les personnages et observez les réactions de la scène."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Changez les personnages et observez les réactions de la scène."
+        ]
+      ]
+    },
+    "starr-drops": {
+      "category": "Arcade",
+      "summary": "Survivez à des combats d’arcade et ouvrez des récompenses aléatoires.",
+      "about": [
+        "Survivez à des combats d’arcade et ouvrez des récompenses aléatoires.",
+        "Utilisez vos gains pour préparer la prochaine manche."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez vos gains pour préparer la prochaine manche."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Utilisez vos gains pour préparer la prochaine manche."
+        ]
+      ]
+    },
+    "brookhaven-rp": {
+      "category": "Simulation",
+      "summary": "Explorez une ville où vous pouvez jouer des métiers et des scènes du quotidien.",
+      "about": [
+        "Explorez une ville où vous pouvez jouer des métiers et des scènes du quotidien.",
+        "Choisissez une maison et un rôle, puis parcourez les quartiers."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez une maison et un rôle, puis parcourez les quartiers."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Choisissez une maison et un rôle, puis parcourez les quartiers."
+        ]
+      ]
+    },
+    "slap-aura": {
+      "category": "Arcade",
+      "summary": "Restez sur les plateformes flottantes pendant que les joueurs se repoussent.",
+      "about": [
+        "Restez sur les plateformes flottantes pendant que les joueurs se repoussent.",
+        "Gardez vos distances avec le bord et gagnez de l’Aura pour débloquer des gants."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Gardez vos distances avec le bord et gagnez de l’Aura pour débloquer des gants."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Gardez vos distances avec le bord et gagnez de l’Aura pour débloquer des gants."
+        ]
+      ]
+    },
+    "stick-flatout-epic": {
+      "category": "Simulation",
+      "summary": "Lancez un bonhomme bâton dans des cascades basées sur la physique.",
+      "about": [
+        "Lancez un bonhomme bâton dans des cascades basées sur la physique.",
+        "Changez sa position de départ pour comparer les réactions du corps."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Changez sa position de départ pour comparer les réactions du corps."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Changez sa position de départ pour comparer les réactions du corps."
+        ]
+      ]
+    },
+    "my-monster-pet-train-fight": {
+      "category": "Stratégie",
+      "summary": "Entraînez et faites évoluer des monstres familiers pour les combats du jeu.",
+      "about": [
+        "Entraînez et faites évoluer des monstres familiers pour les combats du jeu.",
+        "Comparez leurs capacités avant de composer votre équipe."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez leurs capacités avant de composer votre équipe."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Comparez leurs capacités avant de composer votre équipe."
+        ]
+      ]
+    },
+    "little-big-snake": {
+      "category": "Arène",
+      "summary": "Faites grandir votre serpent en ramassant des bonus dans une arène animée.",
+      "about": [
+        "Faites grandir votre serpent en ramassant des bonus dans une arène animée.",
+        "Gardez de la place pour tourner et évitez le corps des autres serpents."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Gardez de la place pour tourner et évitez le corps des autres serpents."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Gardez de la place pour tourner et évitez le corps des autres serpents."
+        ]
+      ]
+    },
+    "escape-waves-for-lucky-blocks": {
+      "category": "Jeu de plateforme",
+      "summary": "Ramassez des blocs chanceux pendant que des vagues balaient le parcours.",
+      "about": [
+        "Ramassez des blocs chanceux pendant que des vagues balaient le parcours.",
+        "Surveillez l’eau et gagnez un appui sûr avant la prochaine vague."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Surveillez l’eau et gagnez un appui sûr avant la prochaine vague."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Surveillez l’eau et gagnez un appui sûr avant la prochaine vague."
+        ]
+      ]
+    },
+    "rope-bridge-for-brainrots": {
+      "category": "Jeu de plateforme",
+      "summary": "Traversez des ponts suspendus au-dessus de l’eau pour récupérer des Brainrots.",
+      "about": [
+        "Traversez des ponts suspendus au-dessus de l’eau pour récupérer des Brainrots.",
+        "Restez sur le pont et utilisez les gains pour améliorer les prochaines tentatives."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Restez sur le pont et utilisez les gains pour améliorer les prochaines tentatives."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Restez sur le pont et utilisez les gains pour améliorer les prochaines tentatives."
+        ]
+      ]
+    },
+    "obby-car-keyboard-parkour": {
+      "category": "Course",
+      "summary": "Conduisez sur de grandes touches reliées par des passages étroits.",
+      "about": [
+        "Conduisez sur de grandes touches reliées par des passages étroits.",
+        "Alignez la voiture avant les sauts et ralentissez dans les virages serrés."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Alignez la voiture avant les sauts et ralentissez dans les virages serrés."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Alignez la voiture avant les sauts et ralentissez dans les virages serrés."
+        ]
+      ]
+    },
+    "brainrots-3d-skateboard-obby": {
+      "category": "Jeu de plateforme",
+      "summary": "Franchissez des obstacles en 3D en skate et ramassez des Brainrots.",
+      "about": [
+        "Franchissez des obstacles en 3D en skate et ramassez des Brainrots.",
+        "Alignez la planche avant de sauter et atterrissez sur un passage dégagé."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Alignez la planche avant de sauter et atterrissez sur un passage dégagé."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Alignez la planche avant de sauter et atterrissez sur un passage dégagé."
+        ]
+      ]
+    },
+    "obby-swim-for-brainrots": {
+      "category": "Arcade",
+      "summary": "Nagez dans différentes zones de l’océan pour trouver des Brainrots.",
+      "about": [
+        "Nagez dans différentes zones de l’océan pour trouver des Brainrots.",
+        "Améliorez votre nage pour atteindre des endroits plus éloignés."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Améliorez votre nage pour atteindre des endroits plus éloignés."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Améliorez votre nage pour atteindre des endroits plus éloignés."
+        ]
+      ]
+    },
+    "obby-troll-lava-online": {
+      "category": "Jeu de plateforme",
+      "summary": "Grimpez parmi les obstacles multijoueurs pendant que la lave monte.",
+      "about": [
+        "Grimpez parmi les obstacles multijoueurs pendant que la lave monte.",
+        "Visez les plateformes hautes et laissez de la place aux autres à chaque saut."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Visez les plateformes hautes et laissez de la place aux autres à chaque saut."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Visez les plateformes hautes et laissez de la place aux autres à chaque saut."
+        ]
+      ]
+    },
+    "deadly-rally": {
+      "category": "Course",
+      "summary": "Pilotez une voiture de rallye sur terrain accidenté et dans les virages serrés.",
+      "about": [
+        "Pilotez une voiture de rallye sur terrain accidenté et dans les virages serrés.",
+        "Ralentissez avant de tourner et corrigez la glisse en sortie."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Ralentissez avant de tourner et corrigez la glisse en sortie."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Ralentissez avant de tourner et corrigez la glisse en sortie."
+        ]
+      ]
+    },
+    "pumpkin-panic": {
+      "category": "Simulation",
+      "summary": "Cultivez vos plantes dans un décor inquiétant où des créatures perturbent la routine.",
+      "about": [
+        "Cultivez vos plantes dans un décor inquiétant où des créatures perturbent la routine.",
+        "Gardez vos tâches en tête et interrompez-les quand le danger apparaît."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Gardez vos tâches en tête et interrompez-les quand le danger apparaît."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Gardez vos tâches en tête et interrompez-les quand le danger apparaît."
+        ]
+      ]
+    },
+    "mtb-downhill-extreme": {
+      "category": "Course",
+      "summary": "Descendez des pistes raides en VTT, entre sauts et virages rapides.",
+      "about": [
+        "Descendez des pistes raides en VTT, entre sauts et virages rapides.",
+        "Choisissez votre trajectoire et stabilisez le vélo avant de retomber."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez votre trajectoire et stabilisez le vélo avant de retomber."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Choisissez votre trajectoire et stabilisez le vélo avant de retomber."
+        ]
+      ]
+    },
+    "asphalt-rush": {
+      "category": "Course",
+      "summary": "Foncez sur une autoroute chargée sans perdre votre élan.",
+      "about": [
+        "Foncez sur une autoroute chargée sans perdre votre élan.",
+        "Repérez les ouvertures avant de changer de file."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Repérez les ouvertures avant de changer de file."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Repérez les ouvertures avant de changer de file."
+        ]
+      ]
+    },
+    "sliding-wave": {
+      "category": "Arcade",
+      "summary": "Guidez une onde dans des parcours géométriques étroits.",
+      "about": [
+        "Guidez une onde dans des parcours géométriques étroits.",
+        "Modifiez légèrement la direction quand le passage se resserre."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Modifiez légèrement la direction quand le passage se resserre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Modifiez légèrement la direction quand le passage se resserre."
+        ]
+      ]
+    },
+    "airborne-racers": {
+      "category": "Course",
+      "summary": "Affrontez le chrono sur une autoroute avec trafic et sections aériennes.",
+      "about": [
+        "Affrontez le chrono sur une autoroute avec trafic et sections aériennes.",
+        "Anticipez les dépassements pour garder de la place au prochain obstacle."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Anticipez les dépassements pour garder de la place au prochain obstacle."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Anticipez les dépassements pour garder de la place au prochain obstacle."
+        ]
+      ]
+    },
+    "chicken-universe": {
+      "category": "Simulation",
+      "summary": "Gérez une production d’œufs et augmentez sa capacité.",
+      "about": [
+        "Gérez une production d’œufs et augmentez sa capacité.",
+        "Réinvestissez les premiers gains là où ils augmenteront le plus la production."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Réinvestissez les premiers gains là où ils augmenteront le plus la production."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Réinvestissez les premiers gains là où ils augmenteront le plus la production."
+        ]
+      ]
+    },
+    "drift-shift": {
+      "category": "Course",
+      "summary": "Dérapez sur des routes synthwave avec une seule commande.",
+      "about": [
+        "Dérapez sur des routes synthwave avec une seule commande.",
+        "Amorcez la glisse avant le virage et relâchez quand la voiture vise la sortie."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Amorcez la glisse avant le virage et relâchez quand la voiture vise la sortie."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Amorcez la glisse avant le virage et relâchez quand la voiture vise la sortie."
+        ]
+      ]
+    },
+    "pet-the-cat-watch-out-it-bites": {
+      "category": "Simulation",
+      "summary": "Essayez de caresser un chat dont les réactions peuvent changer d’un coup.",
+      "about": [
+        "Essayez de caresser un chat dont les réactions peuvent changer d’un coup.",
+        "Observez ses mouvements et arrêtez-vous s’il semble prêt à mordre."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez ses mouvements et arrêtez-vous s’il semble prêt à mordre."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Observez ses mouvements et arrêtez-vous s’il semble prêt à mordre."
+        ]
+      ]
+    },
+    "obby-battle-on-the-keyboard": {
+      "category": "Arène",
+      "summary": "Revendiquez des touches sur un clavier géant face aux autres joueurs.",
+      "about": [
+        "Revendiquez des touches sur un clavier géant face aux autres joueurs.",
+        "Surveillez votre trace exposée en avançant vers un nouveau territoire."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Surveillez votre trace exposée en avançant vers un nouveau territoire."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Surveillez votre trace exposée en avançant vers un nouveau territoire."
+        ]
+      ]
+    },
+    "sky-race-3d": {
+      "category": "Course",
+      "summary": "Faites la course en voiture volante sur des pistes futuristes avec des sauts.",
+      "about": [
+        "Faites la course en voiture volante sur des pistes futuristes avec des sauts.",
+        "Alignez-vous sur la prochaine section avant de quitter la rampe."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Alignez-vous sur la prochaine section avant de quitter la rampe."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Alignez-vous sur la prochaine section avant de quitter la rampe."
+        ]
+      ]
+    },
+    "pokiball": {
+      "category": "Réflexion",
+      "summary": "Résolvez des énigmes de football en envoyant le ballon vers le but.",
+      "about": [
+        "Résolvez des énigmes de football en envoyant le ballon vers le but.",
+        "Servez-vous des murs pour contourner les obstacles par ricochet."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Servez-vous des murs pour contourner les obstacles par ricochet."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Servez-vous des murs pour contourner les obstacles par ricochet."
+        ]
+      ]
+    },
+    "mini-tap-challenge-games": {
+      "category": "Arcade",
+      "summary": "Enchaînez de courts jeux de fête qui testent vos réflexes.",
+      "about": [
+        "Enchaînez de courts jeux de fête qui testent vos réflexes.",
+        "Lisez vite le nouvel objectif et touchez l’écran au bon signal."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lisez vite le nouvel objectif et touchez l’écran au bon signal."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Lisez vite le nouvel objectif et touchez l’écran au bon signal."
+        ]
+      ]
+    },
+    "dig-and-descend-obby-mine": {
+      "category": "Simulation",
+      "summary": "Creusez dans une mine et réutilisez vos trouvailles pour progresser.",
+      "about": [
+        "Creusez dans une mine et réutilisez vos trouvailles pour progresser.",
+        "Améliorez vos outils avant de viser des couches plus profondes."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Améliorez vos outils avant de viser des couches plus profondes."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Améliorez vos outils avant de viser des couches plus profondes."
+        ]
+      ]
+    },
+    "voice-zoo": {
+      "category": "Simulation",
+      "summary": "Explorez et rassemblez des animaux pour créer un zoo de sons.",
+      "about": [
+        "Explorez et rassemblez des animaux pour créer un zoo de sons.",
+        "Essayez un enregistrement et associez-le à l’animal choisi."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Essayez un enregistrement et associez-le à l’animal choisi."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Essayez un enregistrement et associez-le à l’animal choisi."
+        ]
+      ]
+    },
+    "crazy-tractor": {
+      "category": "Course",
+      "summary": "Conduisez un tracteur dans des champs animés par des machines rivales.",
+      "about": [
+        "Conduisez un tracteur dans des champs animés par des machines rivales.",
+        "Récupérez des améliorations et observez la tenue du véhicule sur le terrain."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Récupérez des améliorations et observez la tenue du véhicule sur le terrain."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Récupérez des améliorations et observez la tenue du véhicule sur le terrain."
+        ]
+      ]
+    },
+    "cowboy-joe": {
+      "category": "Jeu de plateforme",
+      "summary": "Menez un cow-boy dans une aventure de plateformes à la recherche de trésors.",
+      "about": [
+        "Menez un cow-boy dans une aventure de plateformes à la recherche de trésors.",
+        "Explorez les passages secondaires et sautez au bon moment."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Explorez les passages secondaires et sautez au bon moment."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Explorez les passages secondaires et sautez au bon moment."
+        ]
+      ]
+    },
+    "golden-kid-football-career": {
+      "category": "Sport",
+      "summary": "Accompagnez un jeune footballeur du centre de formation au monde professionnel.",
+      "about": [
+        "Accompagnez un jeune footballeur du centre de formation au monde professionnel.",
+        "Profitez de chaque étape pour progresser et obtenir votre prochaine chance."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Profitez de chaque étape pour progresser et obtenir votre prochaine chance."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Profitez de chaque étape pour progresser et obtenir votre prochaine chance."
+        ]
+      ]
+    },
+    "lumberjack-simulator-3d": {
+      "category": "Simulation",
+      "summary": "Transformez les arbres en bois utilisable et développez votre exploitation.",
+      "about": [
+        "Transformez les arbres en bois utilisable et développez votre exploitation.",
+        "Traitez votre récolte et réinvestissez dans le matériel des prochaines missions."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Traitez votre récolte et réinvestissez dans le matériel des prochaines missions."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Traitez votre récolte et réinvestissez dans le matériel des prochaines missions."
+        ]
+      ]
+    },
+    "fish-to-feed": {
+      "category": "Simulation",
+      "summary": "Pêchez autour des îles et nourrissez les créatures marines avec vos prises.",
+      "about": [
+        "Pêchez autour des îles et nourrissez les créatures marines avec vos prises.",
+        "Essayez plusieurs coins pour trouver les poissons dont vous avez besoin."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Essayez plusieurs coins pour trouver les poissons dont vous avez besoin."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Essayez plusieurs coins pour trouver les poissons dont vous avez besoin."
+        ]
+      ]
+    },
+    "obby-1-stone-skipping": {
+      "category": "Arcade",
+      "summary": "Faites ricocher des galets sur l’eau et gagnez en maîtrise à chaque rebond.",
+      "about": [
+        "Faites ricocher des galets sur l’eau et gagnez en maîtrise à chaque rebond.",
+        "Essayez un nouvel angle de lancer pour battre votre record de distance."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Essayez un nouvel angle de lancer pour battre votre record de distance."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Essayez un nouvel angle de lancer pour battre votre record de distance."
+        ]
+      ]
+    },
+    "black-hole-absorption-collection-master": {
+      "category": "Réflexion",
+      "summary": "Déplacez un trou noir sur des cartes colorées et absorbez des objets pour grandir.",
+      "about": [
+        "Déplacez un trou noir sur des cartes colorées et absorbez des objets pour grandir.",
+        "Commencez par ceux qui passent, puis revenez chercher les plus gros."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Commencez par ceux qui passent, puis revenez chercher les plus gros."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Commencez par ceux qui passent, puis revenez chercher les plus gros."
+        ]
+      ]
+    },
+    "the-box-of-secrets": {
+      "category": "Réflexion",
+      "summary": "Inspectez une boîte mystérieuse pour ouvrir ses compartiments cachés.",
+      "about": [
+        "Inspectez une boîte mystérieuse pour ouvrir ses compartiments cachés.",
+        "Examinez chaque face et reliez les indices trouvés."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Examinez chaque face et reliez les indices trouvés."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Examinez chaque face et reliez les indices trouvés."
+        ]
+      ]
+    },
+    "royal-cooking-cooking-game": {
+      "category": "Simulation",
+      "summary": "Préparez et servez des plats dans un jeu de gestion du temps au restaurant.",
+      "about": [
+        "Préparez et servez des plats dans un jeu de gestion du temps au restaurant.",
+        "Lancez les plats dans un ordre qui évite de faire trop attendre les clients."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lancez les plats dans un ordre qui évite de faire trop attendre les clients."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Lancez les plats dans un ordre qui évite de faire trop attendre les clients."
+        ]
+      ]
+    },
+    "pilot-obby": {
+      "category": "Arcade",
+      "summary": "Volez dans un ciel stylisé rempli d’orbes bleus et de dangers rouges.",
+      "about": [
+        "Volez dans un ciel stylisé rempli d’orbes bleus et de dangers rouges.",
+        "Visez les bonus bleus en gardant un passage dégagé autour des obstacles."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Visez les bonus bleus en gardant un passage dégagé autour des obstacles."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Visez les bonus bleus en gardant un passage dégagé autour des obstacles."
+        ]
+      ]
+    },
+    "dunk-riser": {
+      "category": "Sport",
+      "summary": "Faites monter un ballon de basket par rebonds jusqu’au dunk final.",
+      "about": [
+        "Faites monter un ballon de basket par rebonds jusqu’au dunk final.",
+        "Visez la prochaine surface qui fera rebondir le ballon plus haut."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Visez la prochaine surface qui fera rebondir le ballon plus haut."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Visez la prochaine surface qui fera rebondir le ballon plus haut."
+        ]
+      ]
+    },
+    "auto-puzzle-stream": {
+      "category": "Réflexion",
+      "summary": "Faites circuler les voitures dans un rond-point fréquenté en choisissant le bon moment.",
+      "about": [
+        "Faites circuler les voitures dans un rond-point fréquenté en choisissant le bon moment.",
+        "Lancez-les quand un espace leur permet de s’insérer sans danger."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Lancez-les quand un espace leur permet de s’insérer sans danger."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Lancez-les quand un espace leur permet de s’insérer sans danger."
+        ]
+      ]
     }
   }
 }
