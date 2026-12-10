@@ -74042,5 +74042,2679 @@
         ]
       }
     }
+  },
+  {
+    "id": "backrooms-butcher",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Backrooms Butcher",
+    "category": {
+      "en": "Backrooms corridor pursuit"
+    },
+    "source": "https://1games.io/backrooms-butcher",
+    "url": "https://1games.io/backrooms-butcher",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/backrooms-butcher-icon.png",
+      "artwork": "/assets/1games/backrooms-butcher-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/backrooms-butcher/backrooms-butcher-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/backrooms-butcher/backrooms-butcher-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Find an exit in a maze of empty rooms while a hunter roams the halls.",
+        "about": [
+          "Find an exit in a maze of empty rooms while a hunter roams the halls.",
+          "Remember landmarks to avoid circling back into the same corridor."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Remember landmarks to avoid circling back into the same corridor."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Remember landmarks to avoid circling back into the same corridor."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "mma-fighting-3d",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "MMA fighting 3D",
+    "category": {
+      "en": "Three-dimensional cage bouts"
+    },
+    "source": "https://1games.io/mma-fighting-3d",
+    "url": "https://1games.io/mma-fighting-3d",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/mma-fighting-3d-icon.png",
+      "artwork": "/assets/1games/mma-fighting-3d-cover.webp",
+      "artworkWidth": 800,
+      "artworkHeight": 470,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/mma-fighting-3d/mma-fighting-3d-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/mma-fighting-3d/mma-fighting-3d.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Progress through 3D bouts in an octagon.",
+        "about": [
+          "Progress through 3D bouts in an octagon.",
+          "Read each rival’s animation before choosing an in-game move."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Read each rival’s animation before choosing an in-game move."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Read each rival’s animation before choosing an in-game move."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "police-chase-cops-vs-criminals",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Police Chase: Cops vs Criminals",
+    "category": {
+      "en": "SpaceCity role chase driving"
+    },
+    "source": "https://1games.io/police-chase-cops-vs-criminals",
+    "url": "https://1games.io/police-chase-cops-vs-criminals",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/police-chase-cops-vs-criminals-icon.png",
+      "artwork": "/assets/1games/police-chase-cops-vs-criminals-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/police-chase-cops-vs-criminals/police-chase-cops-vs-criminals-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/police-chase-cops-vs-criminals/police-chase-cops-vs-criminals-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "obstacles-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive through a fictional city chase as one of two opposing roles.",
+        "about": [
+          "Drive through a fictional city chase as one of two opposing roles.",
+          "Read the game objective for your side before each round."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Read the game objective for your side before each round."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Read the game objective for your side before each round."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "chicken",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Chicken",
+    "category": {
+      "en": "Pixel chicken arena bouts"
+    },
+    "source": "https://1games.io/chicken",
+    "url": "https://1games.io/chicken",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/chicken-icon.png",
+      "artwork": "/assets/1games/chicken-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/chicken/chicken-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/chicken/chicken-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play as a pixel chicken in fast multiplayer arena rounds.",
+        "about": [
+          "Play as a pixel chicken in fast multiplayer arena rounds.",
+          "Check the current mode and keep track of the score as you move."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check the current mode and keep track of the score as you move."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check the current mode and keep track of the score as you move."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "monkey-bomb-tag-obby-online",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Monkey Bomb Tag - Obby Online",
+    "category": {
+      "en": "Monkey timed tag rounds"
+    },
+    "source": "https://1games.io/monkey-bomb-tag-obby-online",
+    "url": "https://1games.io/monkey-bomb-tag-obby-online",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/monkey-bomb-tag-obby-online-icon.png",
+      "artwork": "/assets/1games/monkey-bomb-tag-obby-online-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/monkey-bomb-tag-obby-online/monkey-bomb-tag-obby-online1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/monkey-bomb-tag-obby-online/monkey-bomb-tag-obby-online1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play timed monkey tag across an obstacle arena.",
+        "about": [
+          "Play timed monkey tag across an obstacle arena.",
+          "Pass the ticking game item to another player before the timer expires."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Pass the ticking game item to another player before the timer expires."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Pass the ticking game item to another player before the timer expires."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "criminal-russia-3d",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Criminal Russia 3D",
+    "category": {
+      "en": "Open city driving exploration"
+    },
+    "source": "https://1games.io/criminal-russia-3d",
+    "url": "https://1games.io/criminal-russia-3d",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/criminal-russia-3d-icon.png",
+      "artwork": "/assets/1games/criminal-russia-3d-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 742,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/criminal-russia-3d/criminal-russia-3d1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/criminal-russia-3d/criminal-russia-3d1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore a fictional open city on foot or by vehicle.",
+        "about": [
+          "Explore a fictional open city on foot or by vehicle.",
+          "Follow the in-game map to discover streets and activities."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Follow the in-game map to discover streets and activities."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Follow the in-game map to discover streets and activities."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "prison-pump",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Prison Pump",
+    "category": {
+      "en": "Prison gym incremental training"
+    },
+    "source": "https://1games.io/prison-pump",
+    "url": "https://1games.io/prison-pump",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/prison-pump-icon.png",
+      "artwork": "/assets/1games/prison-pump-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/prison-pump/prison-pump-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/prison-pump/prison-pump-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Train a character in an incremental prison gym game.",
+        "about": [
+          "Train a character in an incremental prison gym game.",
+          "Use the results of each session to build strength for the next challenge."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use the results of each session to build strength for the next challenge."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use the results of each session to build strength for the next challenge."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "dream-draft-27",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Dream Draft 27",
+    "category": {
+      "en": "Dream football lineup drafting"
+    },
+    "source": "https://1games.io/dream-draft-27",
+    "url": "https://1games.io/dream-draft-27",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/dream-draft-27-icon.png",
+      "artwork": "/assets/1games/dream-draft-27-cover.webp",
+      "artworkWidth": 800,
+      "artworkHeight": 470,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/dream-draft-27/dream-draft-27-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/dream-draft-27/dream-draft-27.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Choose football stars to draft a competition lineup.",
+        "about": [
+          "Choose football stars to draft a competition lineup.",
+          "Fill positions as new options appear and check how the squad fits together."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Fill positions as new options appear and check how the squad fits together."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Fill positions as new options appear and check how the squad fits together."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "ragdoll-arena-fun-spear-battle",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Ragdoll Arena! Fun Spear Battle!",
+    "category": {
+      "en": "Floppy spear arena duels"
+    },
+    "source": "https://1games.io/ragdoll-arena-fun-spear-battle",
+    "url": "https://1games.io/ragdoll-arena-fun-spear-battle",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/ragdoll-arena-fun-spear-battle-icon.png",
+      "artwork": "/assets/1games/ragdoll-arena-fun-spear-battle-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/ragdoll-arena-fun-spear-battle/ragdoll-arena-fun-spear-battle-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/ragdoll-arena-fun-spear-battle/ragdoll-arena-fun-spear-battle-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play physics-driven duels with floppy characters in small arenas.",
+        "about": [
+          "Play physics-driven duels with floppy characters in small arenas.",
+          "Watch how your character moves on each platform before taking a turn."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Watch how your character moves on each platform before taking a turn."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Watch how your character moves on each platform before taking a turn."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "stick-vs-zombies-stick-epic-fight",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Stick vs Zombies: Stick Epic Fight",
+    "category": {
+      "en": "Side-scrolling stick zombie stages"
+    },
+    "source": "https://1games.io/stick-vs-zombies-stick-epic-fight",
+    "url": "https://1games.io/stick-vs-zombies-stick-epic-fight",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/stick-vs-zombies-stick-epic-fight-icon.png",
+      "artwork": "/assets/1games/stick-vs-zombies-stick-epic-fight-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 743,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/stick-vs-zombies-stick-epic-fight/stick-vs-zombies-stick-epic-fight-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/stick-vs-zombies-stick-epic-fight/stick-vs-zombies-stick-epic-fight-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a stick figure through side-scrolling stages full of zombies.",
+        "about": [
+          "Guide a stick figure through side-scrolling stages full of zombies.",
+          "Keep track of approaching enemies and the route across each level."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Keep track of approaching enemies and the route across each level."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Keep track of approaching enemies and the route across each level."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "swordsman-simulator",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Swordsman Simulator",
+    "category": {
+      "en": "Sword training and rebirth levels"
+    },
+    "source": "https://1games.io/swordsman-simulator",
+    "url": "https://1games.io/swordsman-simulator",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/swordsman-simulator-icon.png",
+      "artwork": "/assets/1games/swordsman-simulator-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/swordsman-simulator/swordman-simulator-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/swordsman-simulator/swordman-simulator.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Train a character and unlock new equipment in a progression simulator.",
+        "about": [
+          "Train a character and unlock new equipment in a progression simulator.",
+          "Use rebirth upgrades to make the next training cycle more productive."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use rebirth upgrades to make the next training cycle more productive."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use rebirth upgrades to make the next training cycle more productive."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "a-hole-without-a-bottom-battle-royale",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "A Hole without a Bottom: Battle Royale",
+    "category": {
+      "en": "Shrinking arena object swallowing"
+    },
+    "source": "https://1games.io/a-hole-without-a-bottom-battle-royale",
+    "url": "https://1games.io/a-hole-without-a-bottom-battle-royale",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/a-hole-without-a-bottom-battle-royale-icon.png",
+      "artwork": "/assets/1games/a-hole-without-a-bottom-battle-royale-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 744,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/a-hole-without-a-bottom-battle-royale/a-hole-without-a-bottom-battle-royale-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/a-hole-without-a-bottom-battle-royale/a-hole-without-a-bottom-battle-royale-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Grow by swallowing objects in an arena that shrinks over time.",
+        "about": [
+          "Grow by swallowing objects in an arena that shrinks over time.",
+          "Gather small items first and watch where the safe area moves."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Gather small items first and watch where the safe area moves."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Gather small items first and watch where the safe area moves."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "escape-from-school-evil-teacher",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Escape from School: Evil Teacher!",
+    "category": {
+      "en": "Classroom obstacle breakout"
+    },
+    "source": "https://1games.io/escape-from-school-evil-teacher",
+    "url": "https://1games.io/escape-from-school-evil-teacher",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/escape-from-school-evil-teacher-icon.png",
+      "artwork": "/assets/1games/escape-from-school-evil-teacher-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/escape-from-school-evil-teacher/escape-from-school-evil-teacher-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/escape-from-school-evil-teacher/escape-from-school-evil-teacher-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Escape a fictional school through 3D parkour stages.",
+        "about": [
+          "Escape a fictional school through 3D parkour stages.",
+          "Check the next ledge before crossing each trap-filled section."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check the next ledge before crossing each trap-filled section."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check the next ledge before crossing each trap-filled section."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "throw-a-lucky-block-the-brainrots",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Throw a Lucky Block! The Brainrots",
+    "category": {
+      "en": "Lucky block throwing income"
+    },
+    "source": "https://1games.io/throw-a-lucky-block-the-brainrots",
+    "url": "https://1games.io/throw-a-lucky-block-the-brainrots",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/throw-a-lucky-block-the-brainrots-icon.png",
+      "artwork": "/assets/1games/throw-a-lucky-block-the-brainrots-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/throw-a-lucky-block-the-brainrots/throw-a-lucky-block-the-brainrots-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/throw-a-lucky-block-the-brainrots/throw-a-lucky-block-the-brainrots-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Throw lucky blocks to collect rewards and build passive income.",
+        "about": [
+          "Throw lucky blocks to collect rewards and build passive income.",
+          "Spend earnings on upgrades for the next set of throws."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Spend earnings on upgrades for the next set of throws."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Spend earnings on upgrades for the next set of throws."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-from-bosses-hide-like-lucky-block",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Run From Bosses: Hide Like Lucky Block",
+    "category": {
+      "en": "Boss chase disguise collecting"
+    },
+    "source": "https://1games.io/run-from-bosses-hide-like-lucky-block",
+    "url": "https://1games.io/run-from-bosses-hide-like-lucky-block",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/run-from-bosses-hide-like-lucky-block-icon.png",
+      "artwork": "/assets/1games/run-from-bosses-hide-like-lucky-block-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 801,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/run-from-bosses-hide-like-lucky-block/run-from-bosses-hide-like-lucky-block1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/run-from-bosses-hide-like-lucky-block/run-from-bosses-hide-like-lucky-block1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Collect rewards while escaping bosses by hiding in a block disguise.",
+        "about": [
+          "Collect rewards while escaping bosses by hiding in a block disguise.",
+          "Look for a hiding place before a boss gets too close."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Look for a hiding place before a boss gets too close."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Look for a hiding place before a boss gets too close."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-for-brainrots",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Run for Brainrots!",
+    "category": {
+      "en": "Collapsing path collectible runs"
+    },
+    "source": "https://1games.io/run-for-brainrots",
+    "url": "https://1games.io/run-for-brainrots",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/run-for-brainrots-icon.png",
+      "artwork": "/assets/1games/run-for-brainrots-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/run-for-brainrots/run-for-brainrots-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/run-for-brainrots/run-for-brainrots-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Collect Brainrots while running along paths that fall away behind you.",
+        "about": [
+          "Collect Brainrots while running along paths that fall away behind you.",
+          "Keep moving and pick up rewards that lie on a clear route."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Keep moving and pick up rewards that lie on a clear route."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Keep moving and pick up rewards that lie on a clear route."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "brainrot-hospital",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Brainrot Hospital",
+    "category": {
+      "en": "Patient anomaly inspection"
+    },
+    "source": "https://1games.io/brainrot-hospital",
+    "url": "https://1games.io/brainrot-hospital",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/brainrot-hospital-icon.png",
+      "artwork": "/assets/1games/brainrot-hospital-cover.webp",
+      "artworkWidth": 800,
+      "artworkHeight": 470,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/brainrot-hospital/brainrot-hospital-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/brainrot-hospital/brainrot-hospital.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Inspect hospital patients for strange changes in a first-person puzzle.",
+        "about": [
+          "Inspect hospital patients for strange changes in a first-person puzzle.",
+          "Compare each patient with the expected details before deciding what is unusual."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Compare each patient with the expected details before deciding what is unusual."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Compare each patient with the expected details before deciding what is unusual."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "skate-1-speed",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "SKATE +1 Speed",
+    "category": {
+      "en": "Incremental skateboard parkour speed"
+    },
+    "source": "https://1games.io/skate-1-speed",
+    "url": "https://1games.io/skate-1-speed",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/skate-1-speed-icon.png",
+      "artwork": "/assets/1games/skate-1-speed-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 743,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/skate-1-speed/skate-1-speed-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/skate-1-speed/skate-1-speed-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Gain speed on a skateboard across long 3D obstacle courses.",
+        "about": [
+          "Gain speed on a skateboard across long 3D obstacle courses.",
+          "Adjust jump timing as the board carries you farther."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Adjust jump timing as the board carries you farther."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Adjust jump timing as the board carries you farther."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "baldi-on-the-ruler",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Baldi on the Ruler",
+    "category": {
+      "en": "Ruler sliding endless course"
+    },
+    "source": "https://1games.io/baldi-on-the-ruler",
+    "url": "https://1games.io/baldi-on-the-ruler",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/baldi-on-the-ruler-icon.png",
+      "artwork": "/assets/1games/baldi-on-the-ruler-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/baldi-on-the-ruler/baldi-on-the-ruler-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/baldi-on-the-ruler/baldi-on-the-ruler-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Slide along a fast arcade course with jumps and obstacles.",
+        "about": [
+          "Slide along a fast arcade course with jumps and obstacles.",
+          "Watch the next barrier and time the jump to keep the run going."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Watch the next barrier and time the jump to keep the run going."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Watch the next barrier and time the jump to keep the run going."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "escape-from-tsunami-save-dumpling",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Escape from Tsunami Save Dumpling",
+    "category": {
+      "en": "Dumpling rescue wave platforms"
+    },
+    "source": "https://1games.io/escape-from-tsunami-save-dumpling",
+    "url": "https://1games.io/escape-from-tsunami-save-dumpling",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/escape-from-tsunami-save-dumpling-icon.png",
+      "artwork": "/assets/1games/escape-from-tsunami-save-dumpling-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/escape-from-tsunami-save-dumpling/escape-from-tsunami-save-dumpling-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/escape-from-tsunami-save-dumpling/escape-from-tsunami-save-dumpling-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Collect dumplings on obstacle platforms before a giant wave sweeps through.",
+        "about": [
+          "Collect dumplings on obstacle platforms before a giant wave sweeps through.",
+          "Move to a high platform when the next wave approaches."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Move to a high platform when the next wave approaches."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Move to a high platform when the next wave approaches."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "stick-warriors-new-battle",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Stick Warriors: New Battle",
+    "category": {
+      "en": "Day and night territory strategy"
+    },
+    "source": "https://1games.io/stick-warriors-new-battle",
+    "url": "https://1games.io/stick-warriors-new-battle",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/stick-warriors-new-battle-icon.png",
+      "artwork": "/assets/1games/stick-warriors-new-battle-cover.webp",
+      "artworkWidth": 800,
+      "artworkHeight": 470,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/stick-warriors-new-battle/stick-warriors-new-battle-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/stick-warriors-new-battle/stick-warriors-new-battle.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "strategy"
+      ],
+      "tags": [
+        "defense-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Train stick figure units and compete over territory as stages progress.",
+        "about": [
+          "Train stick figure units and compete over territory as stages progress.",
+          "Save resources for the next wave when a battle ends."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Save resources for the next wave when a battle ends."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Save resources for the next wave when a battle ends."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "1-wings-obby-escape",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "+1 Wings Obby Escape",
+    "category": {
+      "en": "Growing wings floating courses"
+    },
+    "source": "https://1games.io/1-wings-obby-escape",
+    "url": "https://1games.io/1-wings-obby-escape",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/1-wings-obby-escape-icon.png",
+      "artwork": "/assets/1games/1-wings-obby-escape-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 742,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/1-wings-obby-escape/1-wings-obby-escape-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/1-wings-obby-escape/1-wings-obby-escape-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Grow wings to travel across increasingly difficult floating courses.",
+        "about": [
+          "Grow wings to travel across increasingly difficult floating courses.",
+          "Choose the next landing based on how far you can currently fly."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Choose the next landing based on how far you can currently fly."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Choose the next landing based on how far you can currently fly."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "digging-simulator-hole-craft",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Digging Simulator: Hole Craft",
+    "category": {
+      "en": "Drill excavation treasure search"
+    },
+    "source": "https://1games.io/digging-simulator-hole-craft",
+    "url": "https://1games.io/digging-simulator-hole-craft",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/digging-simulator-hole-craft-icon.png",
+      "artwork": "/assets/1games/digging-simulator-hole-craft-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/digging-simulator-hole-craft/digging-simulator-hole-craft-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/digging-simulator-hole-craft/digging-simulator-hole-craft-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drill into the ground to find buried resources and treasure.",
+        "about": [
+          "Drill into the ground to find buried resources and treasure.",
+          "Spend your finds on equipment that can reach deeper layers."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Spend your finds on equipment that can reach deeper layers."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Spend your finds on equipment that can reach deeper layers."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "ride-your-pet",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Ride Your Pet!",
+    "category": {
+      "en": "Hatch and ride pet exploration"
+    },
+    "source": "https://1games.io/ride-your-pet",
+    "url": "https://1games.io/ride-your-pet",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/ride-your-pet-icon.png",
+      "artwork": "/assets/1games/ride-your-pet-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 744,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/ride-your-pet/ride-your-pet-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/ride-your-pet/ride-your-pet.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore an open map and hatch the eggs you find into rideable pets.",
+        "about": [
+          "Explore an open map and hatch the eggs you find into rideable pets.",
+          "Try different pets as you look for eggs in new areas."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Try different pets as you look for eggs in new areas."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Try different pets as you look for eggs in new areas."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "footballer-from-first-contract-to-legend",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Footballer: From First Contract to Legend",
+    "category": {
+      "en": "First contract football career"
+    },
+    "source": "https://1games.io/footballer-from-first-contract-to-legend",
+    "url": "https://1games.io/footballer-from-first-contract-to-legend",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/footballer-from-first-contract-to-legend-icon.png",
+      "artwork": "/assets/1games/footballer-from-first-contract-to-legend-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 744,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/footballer-from-first-contract-to-legend/footballer-from-first-contract-to-legend1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/footballer-from-first-contract-to-legend/footballer-from-first-contract-to-legend1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "sports"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Manage a footballer's career from an early contract to later seasons.",
+        "about": [
+          "Manage a footballer's career from an early contract to later seasons.",
+          "Decide where to develop your skills as new opportunities arise."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Decide where to develop your skills as new opportunities arise."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Decide where to develop your skills as new opportunities arise."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "desert-drift-endless-zigzag-drive",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Desert Drift: Endless ZigZag Drive",
+    "category": {
+      "en": "Endless desert zigzag drifting"
+    },
+    "source": "https://1games.io/desert-drift-endless-zigzag-drive",
+    "url": "https://1games.io/desert-drift-endless-zigzag-drive",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/desert-drift-endless-zigzag-drive-icon.png",
+      "artwork": "/assets/1games/desert-drift-endless-zigzag-drive-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/desert-drift-endless-zigzag-drive/desert-drift-endless-zigzag-drive-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/desert-drift-endless-zigzag-drive/desert-drift-endless-zigzag-drive-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "obstacles-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drift through a desert road that keeps changing direction.",
+        "about": [
+          "Drift through a desert road that keeps changing direction.",
+          "Switch steering at the next turn to stay on the track."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Switch steering at the next turn to stay on the track."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Switch steering at the next turn to stay on the track."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "catch-lucky-block-for-sprunki-3d",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Catch Lucky Block for Sprunki 3D",
+    "category": {
+      "en": "Runaway block Sprunki rewards"
+    },
+    "source": "https://1games.io/catch-lucky-block-for-sprunki-3d",
+    "url": "https://1games.io/catch-lucky-block-for-sprunki-3d",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/catch-lucky-block-for-sprunki-3d-icon.png",
+      "artwork": "/assets/1games/catch-lucky-block-for-sprunki-3d-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/catch-lucky-block-for-sprunki-3d/catch-lucky-block-for-sprunki-3d-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/catch-lucky-block-for-sprunki-3d/catch-lucky-block-for-sprunki-3d-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Chase moving lucky blocks to collect Sprunki rewards in a 3D arena.",
+        "about": [
+          "Chase moving lucky blocks to collect Sprunki rewards in a 3D arena.",
+          "Follow the block's path and move to intercept it before it gets away."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Follow the block's path and move to intercept it before it gets away."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Follow the block's path and move to intercept it before it gets away."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "crowd-evolution-arena-io",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Crowd Evolution: Arena io",
+    "category": {
+      "en": "Creature crowd evolution matches"
+    },
+    "source": "https://1games.io/crowd-evolution-arena-io",
+    "url": "https://1games.io/crowd-evolution-arena-io",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/crowd-evolution-arena-io-icon.png",
+      "artwork": "/assets/1games/crowd-evolution-arena-io-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/crowd-evolution-arena-io/crowd-evolution-arena-io-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/crowd-evolution-arena-io/crowd-evolution-arena-io-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Grow a small crowd into a new creature form in a multiplayer arena.",
+        "about": [
+          "Grow a small crowd into a new creature form in a multiplayer arena.",
+          "Gather opportunities to evolve while watching nearby groups."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Gather opportunities to evolve while watching nearby groups."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Gather opportunities to evolve while watching nearby groups."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "sorcery-fight-anime-arena",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Sorcery Fight: Anime Arena",
+    "category": {
+      "en": "Pixel sorcery ability duels"
+    },
+    "source": "https://1games.io/sorcery-fight-anime-arena",
+    "url": "https://1games.io/sorcery-fight-anime-arena",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/sorcery-fight-anime-arena-icon.png",
+      "artwork": "/assets/1games/sorcery-fight-anime-arena-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 743,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/sorcery-fight-anime-arena/sorcery-fight-anime-arena1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/sorcery-fight-anime-arena/sorcery-fight-anime-arena1-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Pick a pixel-art sorcerer and face rivals in quick arena rounds.",
+        "about": [
+          "Pick a pixel-art sorcerer and face rivals in quick arena rounds.",
+          "Try each character's in-game abilities and find a rhythm that suits you."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Try each character's in-game abilities and find a rhythm that suits you."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Try each character's in-game abilities and find a rhythm that suits you."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "madness-on-the-roads",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Madness on the Roads",
+    "category": {
+      "en": "Road hazard survival driving"
+    },
+    "source": "https://1games.io/madness-on-the-roads",
+    "url": "https://1games.io/madness-on-the-roads",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/madness-on-the-roads-icon.png",
+      "artwork": "/assets/1games/madness-on-the-roads-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/madness-on-the-roads/madness-on-the-roads-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/madness-on-the-roads/madness-on-the-roads-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "obstacles-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive through a busy road challenge with hazards appearing ahead.",
+        "about": [
+          "Drive through a busy road challenge with hazards appearing ahead.",
+          "Use open lanes to keep moving as traffic closes in."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use open lanes to keep moving as traffic closes in."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use open lanes to keep moving as traffic closes in."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "claw-master-roguelike-hero",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Claw Master - Roguelike Hero",
+    "category": {
+      "en": "Roguelike dungeon hero upgrades"
+    },
+    "source": "https://1games.io/claw-master-roguelike-hero",
+    "url": "https://1games.io/claw-master-roguelike-hero",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/claw-master-roguelike-hero-icon.png",
+      "artwork": "/assets/1games/claw-master-roguelike-hero-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/claw-master-roguelike-hero/claw-master-roguelike-hero-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/claw-master-roguelike-hero/claw-master-roguelike-hero-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "strategy"
+      ],
+      "tags": [
+        "defense-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Guide a hero through short dungeon runs with progression between encounters.",
+        "about": [
+          "Guide a hero through short dungeon runs with progression between encounters.",
+          "Choose upgrades that complement the abilities you already have."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Choose upgrades that complement the abilities you already have."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Choose upgrades that complement the abilities you already have."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "fluxline",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Fluxline",
+    "category": {
+      "en": "Machine dodge momentum runner"
+    },
+    "source": "https://1games.io/fluxline",
+    "url": "https://1games.io/fluxline",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/fluxline-icon.png",
+      "artwork": "/assets/1games/fluxline-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/fluxline/fluxline-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/fluxline/fluxline-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Run past futuristic machines in an endless course that uses momentum.",
+        "about": [
+          "Run past futuristic machines in an endless course that uses momentum.",
+          "Track the next opening and adjust early when the route tightens."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Track the next opening and adjust early when the route tightens."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Track the next opening and adjust early when the route tightens."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "store-simulator-my-business",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Store Simulator: My Business",
+    "category": {
+      "en": "From empty shelves to busy shop"
+    },
+    "source": "https://1games.io/store-simulator-my-business",
+    "url": "https://1games.io/store-simulator-my-business",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/store-simulator-my-business-icon.png",
+      "artwork": "/assets/1games/store-simulator-my-business-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/store-simulator-my-business/store-simulator-my-business-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/store-simulator-my-business/store-simulator-my-business-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Develop an empty shop into a busy retail business.",
+        "about": [
+          "Develop an empty shop into a busy retail business.",
+          "Stock shelves regularly and reinvest sales in more capacity."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Stock shelves regularly and reinvest sales in more capacity."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Stock shelves regularly and reinvest sales in more capacity."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "bite-bite-crazy-feast",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Bite-Bite: Crazy Feast",
+    "category": {
+      "en": "Cookie fork dodging"
+    },
+    "source": "https://1games.io/bite-bite-crazy-feast",
+    "url": "https://1games.io/bite-bite-crazy-feast",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/bite-bite-crazy-feast-icon.png",
+      "artwork": "/assets/1games/bite-bite-crazy-feast-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/bite-bite-crazy-feast/bite-bite-crazy-feast-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/bite-bite-crazy-feast/bite-bite-crazy-feast-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Keep a tiny cookie moving while forks close in around it.",
+        "about": [
+          "Keep a tiny cookie moving while forks close in around it.",
+          "Watch the next fork and move into open space before it lands."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Watch the next fork and move into open space before it lands."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Watch the next fork and move into open space before it lands."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "hide-and-seek-online",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Hide And Seek Online",
+    "category": {
+      "en": "Multiplayer obstacle hideouts"
+    },
+    "source": "https://1games.io/hide-and-seek-online",
+    "url": "https://1games.io/hide-and-seek-online",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/hide-and-seek-online-icon.png",
+      "artwork": "/assets/1games/hide-and-seek-online-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 780,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/hide-and-seek-online/hide-and-seek-online-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/hide-and-seek-online/hide-and-seek-online.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Play as a seeker or a hider in obstacle-filled maps.",
+        "about": [
+          "Play as a seeker or a hider in obstacle-filled maps.",
+          "Read the current role and use the map's cover to plan your route."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Read the current role and use the map's cover to plan your route."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Read the current role and use the map's cover to plan your route."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "that-weirdo-stas",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "That Weirdo Stas",
+    "category": {
+      "en": "Absurd story choices and minigames"
+    },
+    "source": "https://1games.io/that-weirdo-stas",
+    "url": "https://1games.io/that-weirdo-stas",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/that-weirdo-stas-icon.png",
+      "artwork": "/assets/1games/that-weirdo-stas-cover.webp",
+      "artworkWidth": 800,
+      "artworkHeight": 470,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/that-weirdo-stas/that-weirdo-stas-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/that-weirdo-stas/that-weirdo-stas.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "puzzle"
+      ],
+      "tags": [
+        "logic"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Make choices in a comic story with little puzzles and outfit unlocks.",
+        "about": [
+          "Make choices in a comic story with little puzzles and outfit unlocks.",
+          "Try a different answer to see where the next scene leads."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Try a different answer to see where the next scene leads."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Try a different answer to see where the next scene leads."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "supercar-battle-2-player-racing-game",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Supercar Battle: 2 Player Racing Game",
+    "category": {
+      "en": "Split-screen supercar stunt races"
+    },
+    "source": "https://1games.io/supercar-battle-2-player-racing-game",
+    "url": "https://1games.io/supercar-battle-2-player-racing-game",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/supercar-battle-2-player-racing-game-icon.png",
+      "artwork": "/assets/1games/supercar-battle-2-player-racing-game-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 743,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/supercar-battle-2-player-racing-game/supercar-battle-2-player-racing-game1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/supercar-battle-2-player-racing-game/supercar-battle-2-player-racing-game1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "racing"
+      ],
+      "tags": [
+        "obstacles-games",
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Drive supercars in open arenas and split-screen races.",
+        "about": [
+          "Drive supercars in open arenas and split-screen races.",
+          "Choose a route and slow early before tight bends or jumps."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Choose a route and slow early before tight bends or jumps."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Choose a route and slow early before tight bends or jumps."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "dragon-sky-ruler",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Dragon: Sky Ruler",
+    "category": {
+      "en": "Dragon city flight adventure"
+    },
+    "source": "https://1games.io/dragon-sky-ruler",
+    "url": "https://1games.io/dragon-sky-ruler",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/dragon-sky-ruler-icon.png",
+      "artwork": "/assets/1games/dragon-sky-ruler-cover.webp",
+      "artworkWidth": 800,
+      "artworkHeight": 470,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/dragon-sky-ruler/dragon-sky-ruler-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/dragon-sky-ruler/dragon-sky-ruler.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Fly a dragon over a sprawling 3D city in an aerial adventure.",
+        "about": [
+          "Fly a dragon over a sprawling 3D city in an aerial adventure.",
+          "Learn how it turns and follow the mission markers across the map."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Learn how it turns and follow the mission markers across the map."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Learn how it turns and follow the mission markers across the map."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "throw-it",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Throw It!",
+    "category": {
+      "en": "Physics target throwing challenge"
+    },
+    "source": "https://1games.io/throw-it",
+    "url": "https://1games.io/throw-it",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/throw-it-icon.png",
+      "artwork": "/assets/1games/throw-it-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/throw-it/throw-it-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/throw-it/throw-it-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "arcade"
+      ],
+      "tags": [
+        "reaction-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Aim objects at targets in short physics throwing stages.",
+        "about": [
+          "Aim objects at targets in short physics throwing stages.",
+          "Change the angle and strength to find a trajectory that reaches the target."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Change the angle and strength to find a trajectory that reaches the target."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Change the angle and strength to find a trajectory that reaches the target."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "car-fishing-mechanics-reborn",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Car Fishing: Mechanics Reborn",
+    "category": {
+      "en": "Lake vehicle salvage simulation"
+    },
+    "source": "https://1games.io/car-fishing-mechanics-reborn",
+    "url": "https://1games.io/car-fishing-mechanics-reborn",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/car-fishing-mechanics-reborn-icon.png",
+      "artwork": "/assets/1games/car-fishing-mechanics-reborn-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/car-fishing-mechanics-reborn/car-fishing-mechanics-reborn1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/car-fishing-mechanics-reborn/car-fishing-mechanics-reborn1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Pull cars and spare parts out of a lake with fishing equipment.",
+        "about": [
+          "Pull cars and spare parts out of a lake with fishing equipment.",
+          "Upgrade your gear to retrieve more valuable finds and fill orders."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Upgrade your gear to retrieve more valuable finds and fill orders."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Upgrade your gear to retrieve more valuable finds and fill orders."
+          ]
+        ]
+      }
+    }
   }
 ]
