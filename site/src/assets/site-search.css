@@ -105,3 +105,10 @@
   .site-game-search input, .site-search-icon, .site-search-popup a { transition: none; }
   .site-search-popup:not([hidden]) { animation: none; }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .site-search-popup a::after { transition: translate 140ms ease-out; }
+  .site-search-popup a[aria-selected="true"]::after { translate: 3px 0; }
+  .site-search-popup a img { transition: scale 150ms ease-out; }
+  .site-search-popup a[aria-selected="true"] img { scale: 1.08; }
+}

@@ -16,7 +16,7 @@ const labels = {
     "player": "Game player",
     "preview": "Gameplay preview",
     "play": "Play now",
-    "playExternal": "Play on 1Games",
+    "playExternal": "Play in a new tab",
     "showControls": "Show game controls",
     "menu": "Game menu",
     "back": "Back to details",
@@ -49,7 +49,7 @@ const labels = {
     "player": "गेम प्लेयर",
     "preview": "खेल का वीडियो",
     "play": "खेलें",
-    "playExternal": "1Games पर खेलें",
+    "playExternal": "नए टैब में खेलें",
     "showControls": "खेल के नियंत्रण दिखाएँ",
     "menu": "खेल मेन्यू",
     "back": "विवरण पर वापस जाएँ",
@@ -145,7 +145,7 @@ export function renderStandardDetail(lang, game, {
       <section id="play" class="detail-player" aria-label="${escape(game.title)} · ${label.player}" data-game="${escape(game.id)}" data-fullscreen-label="${label.fullscreen}" data-exit-fullscreen-label="${label.exitFullscreen}">
         <div class="detail-screen">
           <div class="detail-launch">
-            ${game.preview ? `<video class="detail-preview" src="${escape(game.preview)}" poster="${escape(cover)}" autoplay muted playsinline loop aria-hidden="true"></video>` : `<img class="detail-preview" src="${escape(cover)}"${coverDimensions} alt="" fetchpriority="high">`}
+            ${game.preview ? `<video class="detail-preview" src="${escape(game.preview)}" poster="${escape(cover)}" muted playsinline loop aria-hidden="true"></video>` : `<img class="detail-preview" src="${escape(cover)}"${coverDimensions} alt="" fetchpriority="high">`}
             <div class="detail-launch-content">
               <img src="${escape(game.cover)}" width="${game.width}" height="${game.height}" alt="">
               <h1${runtime ? '' : ` translate="no" lang="${game.titleLang ?? 'en'}"`}>${escape(title[0])}${title[1] ? ` <span>${escape(title[1])}</span>` : ''}</h1>

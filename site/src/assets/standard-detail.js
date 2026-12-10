@@ -46,6 +46,24 @@ function syncMediaPreviewAutoplay() {
   });
 }
 
+let coverVisible = false;
+function syncCoverPreview() {
+  if (!preview) return;
+  if (coverVisible && !started && !document.hidden && !reduceMotion.matches) {
+    preview.play().catch(() => {});
+  } else {
+    preview.pause();
+  }
+}
+if (preview) {
+  new IntersectionObserver(([entry]) => {
+    coverVisible = entry.isIntersecting;
+    syncCoverPreview();
+  }).observe(preview);
+  reduceMotion.addEventListener('change', syncCoverPreview);
+  document.addEventListener('visibilitychange', syncCoverPreview);
+}
+
 if (mediaPreview) {
   new IntersectionObserver(([entry]) => {
     mediaPreviewVisible = entry.intersectionRatio >= 0.4;
@@ -257,7 +275,7 @@ startGame.addEventListener('click', () => {
     cover.hidden = false;
     started = false;
     returnToDetails = undefined;
-    preview?.play().catch(() => {});
+    syncCoverPreview();
     syncMediaPreviewAutoplay();
     startGame.focus({ preventScroll: true });
   }

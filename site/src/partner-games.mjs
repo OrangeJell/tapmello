@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { addGameplayNote } from './gameplay-notes.mjs';
 import { languageCodes, localPath } from './languages.mjs';
 
 const providers = ['1games', 'playgama'];
@@ -64,7 +65,8 @@ export const partnerGames = catalogue.map(game => {
     const copy = locale.games[id];
     return copy ? [[code, { ...copy, searchTitle: copy.searchTitle ?? locale.title.replace('{title}', () => game.title) }]] : [];
   }));
-  const details = { ...game.details, ...localized };
+  const details = Object.fromEntries(Object.entries({ ...game.details, ...localized })
+    .map(([lang, copy]) => [lang, addGameplayNote(game, lang, copy)]));
   const category = { ...game.category, ...Object.fromEntries(Object.entries(localized).map(([code, copy]) => [code, copy.category])) };
   for (const [lang, copy] of Object.entries(details)) {
     assert.ok(isText(category[lang]) && isText(copy.summary), 'Localized title and summary: ' + id + '/' + lang);

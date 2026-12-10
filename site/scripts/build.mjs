@@ -7,6 +7,7 @@ import { appendFile, copyFile, cp, mkdir, readFile, rm, writeFile } from 'node:f
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { gameDetailTitle } from '../src/game-catalog.mjs';
+import { gameplayTranslations } from '../src/gameplay-notes.mjs';
 import { origin, updated } from '../src/game.mjs';
 import { catalogueFor, discoveryUpdated, gamesPath, genrePath, genres, retiredGenres, tagLabel, tagName, taxonomyFor } from '../src/discovery.mjs';
 import { locales } from '../src/locales.mjs';
@@ -168,6 +169,7 @@ for (const code of extracting ? ['hi'] : ['hi', ...translatedLanguages]) {
   const dictionary = source ? null : JSON.parse(await readFile(path.join(root, 'src', 'translations', code + '.json'), 'utf8'));
   const gameNames = new Map();
   if (dictionary) {
+    Object.assign(dictionary, gameplayTranslations(code));
     for (const game of partnerGamesFor('en', true)) {
       const locale = partnerLocales[code];
       if (!locale.games[game.id]) continue;

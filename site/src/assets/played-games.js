@@ -29,6 +29,13 @@
   }
 
   const mobile = window.matchMedia('(max-width: 700px)');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const movingCards = new Set();
+  function stopCardMotion() {
+    for (const animation of movingCards) animation.cancel();
+    movingCards.clear();
+  }
+  motion.addEventListener('change', stopCardMotion);
   let history = [];
 
   function render() {
@@ -45,13 +52,51 @@
     if (visible.length === grid.childElementCount &&
         visible.every((id, index) => grid.children[index].dataset.game === id)) return;
 
-    const cards = visible.map(id => {
-      const tile = tiles.get(id).cloneNode(true);
-      if (section) tile.removeAttribute('id');
-      return tile;
+    const existing = new Map([...grid.children].map(tile => [tile.dataset.game, tile]));
+    const focused = grid.contains(document.activeElement) ? document.activeElement : null;
+    const animate = !motion.matches && !document.hidden && existing.size > 0;
+    const previous = new Map();
+    if (animate) {
+      for (const id of visible.slice(0, 12)) {
+        const tile = existing.get(id);
+        if (tile) previous.set(id, tile.getBoundingClientRect());
+      }
+    }
+    stopCardMotion();
+    const added = [];
+    visible.forEach((id, index) => {
+      let tile = existing.get(id);
+      if (tile) existing.delete(id);
+      else {
+        tile = tiles.get(id).cloneNode(true);
+        if (section) tile.removeAttribute('id');
+        added.push(tile);
+      }
+      if (tile !== grid.children[index]) grid.insertBefore(tile, grid.children[index] ?? null);
     });
-    grid.replaceChildren(...cards);
-    document.dispatchEvent(new CustomEvent('game-tiles-added', { detail: cards }));
+    for (const tile of existing.values()) tile.remove();
+    if (focused?.isConnected && focused !== document.activeElement) focused.focus({ preventScroll: true });
+    if (added.length) document.dispatchEvent(new CustomEvent('game-tiles-added', { detail: added }));
+
+    if (animate) {
+      for (const tile of [...grid.children].slice(0, 12)) {
+        const now = tile.getBoundingClientRect();
+        if (now.bottom <= 0 || now.top >= innerHeight) continue;
+        const old = previous.get(tile.dataset.game);
+        const dx = old ? old.left - now.left : 0;
+        const dy = old ? old.top - now.top : 0;
+        if (old && !dx && !dy) continue;
+        // Only travel between nearby slots. Cards coming from another row settle in place.
+        const from = old && Math.abs(dx) <= now.width * 2 && Math.abs(dy) <= now.height
+          ? { transform: `translate(${dx}px, ${dy}px)` }
+          : { transform: 'scale(.94) rotate(-2deg)', opacity: .7 };
+        const animation = tile.animate([from, { transform: 'none', opacity: 1 }], {
+          duration: 240, easing: 'cubic-bezier(.2,.8,.25,1)',
+        });
+        movingCards.add(animation);
+        animation.onfinish = animation.oncancel = () => movingCards.delete(animation);
+      }
+    }
   }
 
   function refresh() {

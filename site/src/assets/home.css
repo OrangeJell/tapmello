@@ -165,3 +165,41 @@
 
 .game-collection > a > img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 12px; }
 
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  :root:active-view-transition { view-transition-name: none; }
+  ::view-transition { pointer-events: none; }
+  ::view-transition-group(selected-game-art) {
+    animation-duration: 320ms;
+    animation-timing-function: cubic-bezier(.22,.78,.22,1);
+  }
+  ::view-transition-image-pair(selected-game-art) { overflow: clip; border-radius: 14%; }
+  .game-tile-label {
+    translate: 0 5px;
+    transition: opacity 140ms ease, translate 180ms ease-out;
+  }
+  [data-game-tile]:focus-visible .game-tile-label { translate: 0; }
+  [data-game-tile]:active .game-tile-art { scale: .96; transition-duration: 80ms; }
+  .game-tile-art { transition-property: transform, box-shadow, scale; }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  [data-game-tile]:hover .game-tile-label { translate: 0; }
+}
+
+/* A short deal for the leading covers, independent of the hover preview on their artwork. */
+@media (prefers-reduced-motion: no-preference) {
+  :is(.home-page, .browse-page) #games > [data-game-tile]:nth-child(-n+6) .game-cover {
+    animation: deal-cover 260ms var(--deal-delay, 0ms) cubic-bezier(.22,.8,.28,1) backwards;
+    transform-origin: 50% 85%;
+  }
+  #games > :nth-child(2) { --deal-delay: 18ms; }
+  #games > :nth-child(3) { --deal-delay: 36ms; }
+  #games > :nth-child(4) { --deal-delay: 54ms; }
+  #games > :nth-child(5) { --deal-delay: 72ms; }
+  #games > :nth-child(6) { --deal-delay: 90ms; }
+}
+@keyframes deal-cover {
+  from { transform: translateY(5px) rotate(-2deg) scale(1.06); }
+  to { transform: none; }
+}

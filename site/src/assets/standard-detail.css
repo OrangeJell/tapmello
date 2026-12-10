@@ -515,3 +515,20 @@ html.detail-expanded { overflow: hidden; }
   .detail-metadata { gap: 12px; }
   .detail-title-block, .detail-media { padding-inline: 16px; }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .detail-play { transition: scale 140ms ease-out, background-color 140ms ease; }
+  .detail-play:active { scale: .96; }
+  .detail-play:focus-visible svg { animation: play-arrow-cue 320ms ease-out; }
+  .detail-faq details[open] > p { animation: answer-unfold 180ms ease-out; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .detail-play:hover svg { animation: play-arrow-cue 320ms ease-out; }
+}
+@keyframes play-arrow-cue {
+  30% { transform: translateX(-3px) scaleX(.9); }
+  68% { transform: translateX(3px) scaleX(1.08); }
+}
+@keyframes answer-unfold {
+  from { opacity: .45; transform: translateY(-4px); }
+}

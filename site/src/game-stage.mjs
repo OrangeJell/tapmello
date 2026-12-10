@@ -1,4 +1,5 @@
 import { locales } from './locales.mjs';
+import { gameplayNoteFor } from './gameplay-notes.mjs';
 import { gamesFor } from './game-catalog.mjs';
 import { renderStandardDetail } from './standard-detail.mjs';
 
@@ -25,7 +26,7 @@ export function renderGameDetail(lang, {
   const playable = { ...entry, preview: '/assets/previews/' + entry.id + '.mp4' };
   return renderStandardDetail(lang, playable, {
     category: genres.join(' · '),
-    aboutTitle, about,
+    aboutTitle, about: [...about, gameplayNoteFor(game, lang)],
     steps, faq, faqId, guides, introLinks, guideExtras, sharedOnly,
     runtime: { html: renderEmbed(lang, entry, embed), layout: playerLayout },
   });

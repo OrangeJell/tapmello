@@ -1,0 +1,2758 @@
+{
+  "slope": {
+    "games": [
+      "crashy-rush",
+      "dangerous-road",
+      "flying-ball",
+      "slide-down",
+      "slippery-slope",
+      "slope-3",
+      "slope-cyber",
+      "slope-emoji",
+      "slope-emoji-2",
+      "slope-gear",
+      "slope-legacy",
+      "slope-spooky",
+      "slope-xtreme",
+      "speed-slope",
+      "winding-road"
+    ],
+    "text": {
+      "en": "Pick a landing line before the track narrows. Make the big sideways adjustment on the wide section so a small tap is enough near the edge.",
+      "hi": "रास्ता सँकरा होने से पहले तय करें कि कहाँ उतरना है। चौड़े हिस्से पर दिशा बदल लें ताकि किनारे के पास हल्का मोड़ ही काफी हो।",
+      "zh-CN": "趁路面宽时就对准下一段的落点。到了窄处只需轻轻修正方向，免得一下滚过边缘。",
+      "ja": "道幅が広いうちに次の着地点に合わせておこう。細い足場では軽く向きを直すだけで済む。",
+      "fr": "Visez la zone de réception tant que la piste est large. Près du bord, une petite correction suffit alors à garder la trajectoire.",
+      "ko": "길이 넓을 때 다음 착지 지점에 맞춰 두세요. 좁은 구간에서는 방향을 살짝만 고쳐도 됩니다."
+    }
+  },
+  "flip": {
+    "games": [
+      "1-backflip-phonk-escape",
+      "chicken-flip",
+      "flip-duel",
+      "flip-or-fail",
+      "flip-physics",
+      "flip-rush",
+      "flip-spot",
+      "jetski-race",
+      "knife-master",
+      "mr-flip",
+      "ragdoll-flip",
+      "rooftop-flip",
+      "snowcross-stunts-x3m",
+      "turbo-flip",
+      "wacky-flip"
+    ],
+    "text": {
+      "en": "Watch the ground on the way down. On a low jump, finish the rotation early enough to see whether your landing will be level.",
+      "hi": "नीचे आते समय ज़मीन पर नज़र रखें। कम ऊँची छलाँग में चक्कर जल्दी पूरा करें ताकि उतरने से पहले संतुलन देख सकें।",
+      "zh-CN": "下落时看地面。跳得低就早点结束翻转，留一点时间把姿势摆正再落地。",
+      "ja": "下降中は地面を見よう。低いジャンプでは回転を早めに終え、着地の姿勢を確かめる時間を残す。",
+      "fr": "Gardez le sol en vue pendant la descente. Sur un petit saut, terminez la rotation assez tôt pour vérifier votre position avant de toucher terre.",
+      "ko": "내려올 때 바닥을 보세요. 낮은 점프에서는 회전을 일찍 마쳐 착지 자세를 확인할 시간을 남기세요."
+    }
+  },
+  "draw": {
+    "games": [
+      "bike-obby-draw-pencil",
+      "brain-lines",
+      "dop2-draw-love-8ee9-1",
+      "draw-joust",
+      "draw-path-to-home",
+      "draw-two-save-the-man",
+      "puzzle-parents-babys-path-home",
+      "save-the-pets-draw-to-save",
+      "wake-up-the-box"
+    ],
+    "text": {
+      "en": "Follow the part of your drawing that touches another object first. If the result goes wrong there, change that short stretch before redrawing the rest.",
+      "hi": "देखें कि बनाई रेखा का कौन सा हिस्सा पहले किसी चीज़ को छूता है। गड़बड़ी वहीं शुरू हो तो बाकी चित्र दोबारा बनाने से पहले उतना हिस्सा बदलें।",
+      "zh-CN": "先看画出的线从哪里开始碰到别的物体。如果偏差就出在那里，下次先改这一小段。",
+      "ja": "描いた線が最初にほかの物に触れる場所を見よう。そこでずれるなら、次は線全体を描き直す前にその部分を変えてみよう。",
+      "fr": "Repérez le premier point de contact de votre tracé. Si le mouvement dévie à cet endroit, retouchez d’abord cette petite portion.",
+      "ko": "그린 선이 다른 물체에 처음 닿는 곳을 보세요. 거기서 어긋나면 다음에는 그 부분부터 바꿔 보세요."
+    }
+  },
+  "traffic": {
+    "games": [
+      "american-truck-driving",
+      "asphalt-rush",
+      "blocky-overtake-x",
+      "blocky-rider",
+      "bmv-racing",
+      "bus-simulator-evo",
+      "highway-heat",
+      "highway-racer",
+      "highway-traffic",
+      "hotgear",
+      "madness-on-the-roads",
+      "moto-cabbie-simulator",
+      "motor-tour",
+      "motorcycle-racer-road-mayhem",
+      "overtake-x",
+      "racing-in-city",
+      "skateboard-my-life-3d",
+      "street-rider",
+      "subway-moto",
+      "suv-traffic-racer",
+      "traffic-jam-3d",
+      "traffic-rally",
+      "traffic-road",
+      "traffic-rush-online",
+      "traffic-tour",
+      "truck-rush",
+      "truck-simulator-european-roads",
+      "turbo-street"
+    ],
+    "text": {
+      "en": "Before moving across traffic, look one vehicle beyond the gap. Space beside you can disappear by the time you reach the next car.",
+      "hi": "लेन बदलने से पहले खाली जगह के आगे वाली गाड़ी को देखें। आपके वहाँ पहुँचने तक वह जगह भर सकती है।",
+      "zh-CN": "变道前，多看一眼空位前方的那辆车。现在侧面还有余地，等你追上去时，空位可能已经合上了。",
+      "ja": "車列を横切る前に、隙間の先の車まで見よう。今は空いていても、追いつく頃には間隔が詰まることがある。",
+      "fr": "Avant de changer de file, regardez aussi le véhicule devant l’ouverture. L’espace peut se refermer le temps de le rejoindre.",
+      "ko": "차선을 옮기기 전에 빈자리 앞쪽 차량까지 보세요. 지금 옆에 있는 틈이 따라잡을 때쯤에는 좁아질 수 있어요."
+    }
+  },
+  "snow": {
+    "games": [
+      "downhill-chill",
+      "icy-dash",
+      "ski-frenzy",
+      "sledge-rider",
+      "slope-rider",
+      "slope-rider-3d",
+      "slope-rider-city",
+      "snow-rider-obby-parkour",
+      "snow-road",
+      "snow-road-3d",
+      "snow-rush-3d",
+      "snowtrail-legends"
+    ],
+    "text": {
+      "en": "On a descent, look past the nearest obstacle for a second one on the same line. Choose a gap that leaves room to turn again downhill.",
+      "hi": "ढलान पर सबसे पास वाली बाधा के पीछे भी देखें। ऐसा रास्ता चुनें जहाँ नीचे पहुँचकर फिर मुड़ने की जगह मिले।",
+      "zh-CN": "下坡时别只盯着眼前那棵树或障碍物，看看它后面还有什么。选一个穿过去之后还能接着转弯的缺口。",
+      "ja": "下りでは目の前の障害物の奥まで見よう。通過したあとも次のターンに余裕がある隙間を選ぶ。",
+      "fr": "Dans la descente, regardez derrière le premier obstacle. Prenez une ouverture qui vous laisse encore la place de tourner en aval.",
+      "ko": "내리막에서는 바로 앞 장애물 뒤까지 보세요. 통과한 뒤 다음 방향으로 꺾을 공간이 남는 틈을 고르세요."
+    }
+  },
+  "launch": {
+    "games": [
+      "1-speed-keyboard-lucky-escape",
+      "ball-orbit",
+      "basketball-hit",
+      "bat-smash",
+      "bat-smash-2",
+      "bounce-blast",
+      "bouncemasters",
+      "climb-up",
+      "crash-tower-3d",
+      "farting-flight",
+      "fish-out-of-water",
+      "golf-hit",
+      "golf-orbit",
+      "kickback-dash",
+      "obby-1-stone-skipping",
+      "obby-throw-food-for-pets",
+      "orbit-kick",
+      "ragdoll-launcher",
+      "ragdoll-mega-dunk",
+      "soccer-orbit",
+      "tennis-orbit",
+      "throw-a-lucky-block-the-brainrots",
+      "throw-food-for-animals",
+      "vex-try-to-fly"
+    ],
+    "text": {
+      "en": "Make two launches from the same setup and vary only the release timing. Compare the first landing as well as the final distance to see which launch carried farther on its own.",
+      "hi": "एक ही तैयारी से दो बार लॉन्च करें और बस छोड़ने का समय बदलें। कुल दूरी के साथ पहली बार ज़मीन छूने की जगह भी देखें।",
+      "zh-CN": "用相同的配置试两次，只改出手时机。除了总距离，也比较第一次落地的位置，看哪一次起飞本身飞得更远。",
+      "ja": "同じ条件で二度飛ばし、放すタイミングだけ変えてみよう。最終距離と最初の着地点を見比べると、初速の違いが分かりやすい。",
+      "fr": "Faites deux essais dans les mêmes conditions en changeant seulement le moment du départ. Comparez le premier point de chute en plus de la distance totale.",
+      "ko": "같은 조건으로 두 번 날리되 놓는 시점만 바꿔 보세요. 최종 거리와 처음 떨어진 위치를 함께 보면 어느 쪽이 더 멀리 날았는지 알기 쉬워요."
+    }
+  },
+  "dune": {
+    "games": [
+      "curve-rush",
+      "curve-rush-2",
+      "curve-rush-io",
+      "track-dash",
+      "wyrmdash"
+    ],
+    "text": {
+      "en": "Watch the slope where you expect to come down. Aim to meet a downhill face while moving in the same direction so the next climb starts with some speed.",
+      "hi": "जहाँ उतरेंगे वहाँ की ढलान देखें। नीचे जाती सतह की दिशा में उतरने की कोशिश करें ताकि अगली चढ़ाई के लिए रफ़्तार बचे।",
+      "zh-CN": "起飞后看前方哪一面坡正往下走。顺着下坡方向落地，接下一段上坡时还能留住速度。",
+      "ja": "着地しそうな斜面の向きに注目。下り斜面に沿って降りると、勢いを次の上りに持ち込みやすい。",
+      "fr": "Repérez la pente où vous allez retomber. En rejoignant une face descendante dans le sens de la marche, vous gardez de l’élan pour la montée suivante.",
+      "ko": "착지할 비탈의 방향을 보세요. 내려가는 면을 따라 착지하면 다음 오르막에 쓸 속력을 남길 수 있어요."
+    }
+  },
+  "hoop": {
+    "games": [
+      "basket-battle",
+      "basket-cats",
+      "basket-random",
+      "basketball-legends",
+      "basketball-stars",
+      "basketball-stars-2026",
+      "drunk-basket",
+      "dunk-clash",
+      "dunk-dash",
+      "head-basketball",
+      "hoop-legends"
+    ],
+    "text": {
+      "en": "Follow the ball after a miss. A shot that falls short of the rim calls for a different adjustment from one that clears the basket entirely. Try the next attempt from a similar distance.",
+      "hi": "चूकने के बाद भी गेंद देखें। रिम तक न पहुँचना और टोकरी के पार निकल जाना अलग चूकें हैं। अगला प्रयास लगभग उसी दूरी से करें।",
+      "zh-CN": "投丢后也看一眼球落在哪。没够到篮圈和越过整个篮筐需要不同的调整，下一球尽量从相近的距离再试。",
+      "ja": "外した球の行方も見よう。リングに届かない場合と通り越した場合では調整が違う。次は近い距離から試してみよう。",
+      "fr": "Suivez le ballon après un tir manqué. S’il tombe devant le cercle ou passe derrière le panier, la correction sera différente. Reprenez à une distance comparable.",
+      "ko": "슛을 놓쳐도 공이 어디로 가는지 보세요. 림 앞에 떨어진 공과 바구니를 넘어간 공은 다르게 조절해야 해요. 비슷한 거리에서 다시 시도하세요."
+    }
+  },
+  "bike": {
+    "games": [
+      "airborne-bmx",
+      "atv-ultimate-offroad",
+      "bike-xtreme",
+      "blocky-xtreme",
+      "bmx-stunts-3d",
+      "car-eats-car-underwater-adventure",
+      "crazy-tractor",
+      "cycle-racing-game",
+      "happy-wheels",
+      "hardcore-motorun",
+      "hill-sprint",
+      "mad-trails",
+      "mega-ramp-bike-racing-tracks",
+      "mega-ramp-car-stunts",
+      "mega-ramp-car-stunts-gt-racing",
+      "monster-trail",
+      "moto-extreme-halloween-land",
+      "moto-x3m",
+      "moto-x3m-pool-party",
+      "moto-x3m-spooky-land",
+      "moto-x3m-winter",
+      "motocross-race",
+      "mtb-downhill-extreme",
+      "mx-offroad-mountain-bike",
+      "obby-bicycle",
+      "obby-but-youre-on-a-bike",
+      "offroad-crash-climber-4x4",
+      "ramp-xtreme",
+      "riders-downhill-racing",
+      "santa-stunt-racer-christmas-delivery",
+      "scary-wheels",
+      "sky-ramp-fury-mega-ramp-car-stunts",
+      "steel-legion",
+      "sticky-road",
+      "stunt-rider-3d",
+      "topbike-racing",
+      "turbo-descent-extreme",
+      "vex-x3m",
+      "vex-x3m-2",
+      "vex-x3m-3",
+      "wacky-wheels",
+      "zombie-derby-pixel-survival"
+    ],
+    "text": {
+      "en": "Look at the angle of the next stretch of ground before you reach it. A fast approach to a crest can leave the vehicle airborne where you meant to start turning.",
+      "hi": "आगे की ज़मीन का झुकाव पहले देख लें। टीले की चोटी पर बहुत रफ़्तार हो तो जहाँ मुड़ना था वहाँ गाड़ी अभी हवा में हो सकती है।",
+      "zh-CN": "先看坡顶后面的路面朝哪边斜。冲得太快，本来该转向时车可能还悬在半空。",
+      "ja": "坂の先の地面の傾きを見ておこう。頂上へ勢いよく入ると、曲がりたい地点でも車体が浮いたままになる。",
+      "fr": "Regardez l’inclinaison du terrain après la bosse. Si vous arrivez trop vite au sommet, vous risquez d’être encore en l’air au moment de tourner.",
+      "ko": "언덕 너머 지면의 기울기를 살피세요. 너무 빠르게 넘어가면 방향을 틀 지점에서 아직 공중에 떠 있을 수 있어요."
+    }
+  },
+  "grid": {
+    "games": [
+      "big-block-blast",
+      "block-blast-3d",
+      "block-blast-master",
+      "blocks-adventure-jungle-saga",
+      "blocks-take-your-time",
+      "blocky-rush",
+      "bricky-blast",
+      "qblock-puzzle",
+      "sand-blast-block-game"
+    ],
+    "text": {
+      "en": "Before filling a neat little gap, check the shape of the empty area it leaves. Two separate pockets are less useful than one open patch for a wide piece.",
+      "hi": "छोटी खाली जगह भरने से पहले बची जगह का आकार देखें। चौड़े टुकड़े के लिए दो अलग खानों से बेहतर एक खुला हिस्सा है।",
+      "zh-CN": "填小缺口前，先看剩下的空位会连成什么形状。对下一块宽拼块而言，一整片空地比两个分开的洞好用。",
+      "ja": "小さな隙間を埋める前に、残る空間の形を見よう。幅のあるピースには、分かれた二つの穴より連続した空きが役立つ。",
+      "fr": "Avant de combler un trou, regardez la forme du vide qui restera. Une pièce large tiendra mieux dans une zone dégagée que dans deux poches séparées.",
+      "ko": "작은 틈을 메우기 전에 남을 공간의 모양을 보세요. 넓은 조각에는 떨어진 두 칸보다 한 덩어리의 빈자리가 유리해요."
+    }
+  },
+  "jump": {
+    "games": [
+      "1-wings-obby-escape",
+      "asmr-squishy-keyboard-tower",
+      "barrys-prison-run",
+      "bottle-hop",
+      "bottle-jump",
+      "bounce-up",
+      "brainrot-mega-parkour",
+      "chroma-trek",
+      "color-rush",
+      "cowboy-joe",
+      "dan-the-man",
+      "dark-lands",
+      "devil-duck-not-a-troll-game",
+      "dont-splash",
+      "dunk-riser",
+      "endless-jump",
+      "escape-from-school-evil-teacher",
+      "escape-school-duel",
+      "escape-school-mr-meaniehead",
+      "fun-obby-extreme",
+      "go-escape",
+      "going-up-rooftop-online",
+      "hornet-adventure",
+      "italian-brainrot-obby-parkour",
+      "jelly-hop",
+      "jelly-runner",
+      "jump-to-steal-lucky-blocks",
+      "loot-and-scoot",
+      "mad-dash",
+      "mars-jump",
+      "neon-leap",
+      "no-splash-zone",
+      "obby-1-double-jump",
+      "obby-1-jump-with-brainrot",
+      "obby-1-keyboard-speed-escape",
+      "obby-highest-jump-ever",
+      "obby-parkour-ultimate",
+      "obby-rainbow-tower",
+      "obby-spooky-tower",
+      "obby-tower-of-hell",
+      "obby-tower-to-space-1",
+      "obby-troll-lava-online",
+      "obby-troll-slap-tower-online",
+      "omnom-jump",
+      "only-way-is-down",
+      "ovo",
+      "parkour",
+      "parkour-block",
+      "parkour-block-2",
+      "parkour-block-3d",
+      "parkour-block-4",
+      "parkour-block-5",
+      "parkour-block-7",
+      "parkour-block-xmas-special",
+      "parkour-for-brainrots",
+      "parkour-obby",
+      "pixel-it-was-difficult",
+      "pixel-path",
+      "prince-of-persia",
+      "roblox-parkour-adventure",
+      "rooftop-rush",
+      "run-away-3",
+      "school-escape-obby",
+      "shady-cats",
+      "skate-1-speed",
+      "skate-dash",
+      "skyhop-3d-parkour-adventure",
+      "sprunki-phase-10",
+      "staircase-to-heaven",
+      "stickman-adventure",
+      "stickman-rebirth",
+      "the-aesthetic-world-of-obby",
+      "the-way-of-the-cat",
+      "tower-of-hell-obby-blox",
+      "trees-hate-you",
+      "veggie-battle",
+      "vex-3",
+      "vex-4",
+      "vex-6",
+      "vex-9",
+      "vex-challenges",
+      "you-cant-beat-this-parkour-noob",
+      "your-obby-size"
+    ],
+    "text": {
+      "en": "Pick a spot on the next platform before taking off. Aim a little inside its near edge so landing leaves room to set up the following jump.",
+      "hi": "कूदने से पहले अगले प्लेटफ़ॉर्म पर उतरने की जगह चुनें। पास वाले किनारे से थोड़ा अंदर उतरें ताकि अगली छलाँग की जगह बचे।",
+      "zh-CN": "起跳前在下一块平台上选定落点。瞄准靠近自己的一侧，稍微往里一点，落稳后还有空间准备下一跳。",
+      "ja": "跳ぶ前に次の足場の着地点を決めよう。手前の縁より少し内側に降りれば、次のジャンプを準備する余裕が残る。",
+      "fr": "Choisissez votre point de chute avant de sauter. Visez un peu au-delà du bord le plus proche pour garder de la place pour le saut suivant.",
+      "ko": "뛰기 전에 다음 발판의 착지 지점을 정하세요. 가까운 모서리보다 살짝 안쪽을 노리면 다음 점프를 준비할 공간이 남아요."
+    }
+  },
+  "click": {
+    "games": [
+      "67-clicker",
+      "archery-king",
+      "astro-robot-clicker",
+      "banana",
+      "beggar-clicker",
+      "bitcoin-millionaire",
+      "brainrot-clicker",
+      "capybara-evolution-clicker",
+      "chicken-jockey-clicker",
+      "chill-clicker",
+      "chill-girl-clicker",
+      "chill-guy-clicker",
+      "chill-guy-clicker-3d",
+      "click-click-clicker",
+      "cookie-clicker",
+      "donut-clicker",
+      "duck-clicker",
+      "dumpling-clicker",
+      "goo-goo-gaga-clicker",
+      "italian-brainrot-clicker-2",
+      "labubu-clicker",
+      "lizard-lizard-clicker",
+      "pizza-clicker",
+      "planet-buster",
+      "planet-clicker-idle",
+      "spacebar-clicker",
+      "spacebar-clicker-2",
+      "spacebar-clicker-3",
+      "sprunki-clicker",
+      "stickman-coin-flip",
+      "super-sprunki-clicker",
+      "tap-rich-idle",
+      "titans-clicker",
+      "tralalero-tralala-clicker",
+      "tung-sahur-clicker",
+      "unchill-guy-clicker"
+    ],
+    "text": {
+      "en": "Watch how much the counter rises over ten taps. After the next upgrade, repeat the count and see whether it changed the value of a tap or the income between taps.",
+      "hi": "दस टैप में काउंटर कितना बढ़ा, देखें। अगला अपग्रेड लेने के बाद दोहराएँ। पता चलेगा कि हर टैप का मूल्य बदला या टैप के बीच की कमाई।",
+      "zh-CN": "先看看点十下能涨多少。升级后再点十下，并留意停手时的数字，就能看出这次提升的是单次收益还是自动收入。",
+      "ja": "10回タップしたときの増え方を見よう。強化後に同じことを試し、1回分の効果と手を止めた間の収入を見比べよう。",
+      "fr": "Observez le gain sur dix clics, puis recommencez après une amélioration. Regardez aussi le compteur entre deux clics pour distinguer gain manuel et revenu automatique.",
+      "ko": "열 번 눌렀을 때 수치가 얼마나 오르는지 보세요. 강화한 뒤 다시 해 보고, 누를 때의 증가량과 손을 뗀 동안의 변화를 비교하세요."
+    }
+  },
+  "runner": {
+    "games": [
+      "1-keyboard-escape-candy-and-chocolate",
+      "animal-trail-3d",
+      "baldi-on-the-ruler",
+      "ball-run",
+      "blue-mushroom-cat-run",
+      "brainrots-3d-skateboard-obby",
+      "chase-train-for-brainrots",
+      "color-tunnel",
+      "cube-dash",
+      "cuby-road",
+      "cuby-road-halloween",
+      "dino-dash-3d",
+      "dino-game-tides",
+      "endless-tunnel",
+      "escape-the-giant-cat",
+      "extreme-run-3d",
+      "fall-bean-2",
+      "fall-beans",
+      "flipping-master",
+      "fluxline",
+      "hyper-tunnel",
+      "kong-adventure",
+      "motorcycle-keyboard-1-speed",
+      "obby-1-speed-car-escape",
+      "obby-car-keyboard-parkour",
+      "power-surfer",
+      "race-survival-arena-king",
+      "red-rush",
+      "relic-runway",
+      "rider-rush",
+      "river-drift",
+      "rolly-vortex",
+      "rotate-rush",
+      "ruby-raid",
+      "run-3d",
+      "run-boys",
+      "run-for-brainrots",
+      "rush-line",
+      "santa-gift-delivery-christmas-game",
+      "santa-run",
+      "sausage-run",
+      "squid-runner",
+      "stick-run",
+      "subway-santa",
+      "summer-rider-3d",
+      "town-run",
+      "tube-fall",
+      "tunnel-ball",
+      "tunnel-run",
+      "vex-hyper-dash",
+      "void-tunnel",
+      "wave-rider",
+      "wurst-dash"
+    ],
+    "text": {
+      "en": "Look at the obstacle just beyond the one you are passing. A dodge that carries you all the way to the edge can leave too little room to get back for the next gap.",
+      "hi": "जिस बाधा से गुज़र रहे हैं, उसके पीछे वाली को भी देखें। बचते हुए बिल्कुल किनारे पहुँच गए तो अगले रास्ते के लिए लौटने की जगह कम रह सकती है।",
+      "zh-CN": "躲眼前的障碍时，顺带看它后面那个缺口。一次闪得太靠边，下一次可能来不及回到能通过的位置。",
+      "ja": "今かわす障害物の一つ先も見よう。端まで大きく避けると、次の隙間へ戻る余裕がなくなることがある。",
+      "fr": "Regardez l’obstacle qui suit celui que vous passez. Un écart jusqu’au bord peut vous laisser trop loin de la prochaine ouverture.",
+      "ko": "지금 피하는 장애물 바로 다음 것도 살피세요. 가장자리까지 크게 피하면 다음 틈으로 돌아갈 여유가 줄어요."
+    }
+  },
+  "balance": {
+    "games": [
+      "crazy-super-bunnies",
+      "funny-wheels",
+      "getting-over-snow",
+      "i-am-quadrober",
+      "long-leg-master",
+      "pogo-masters",
+      "ragdoll-bounce",
+      "speed-legends",
+      "wacky-steps",
+      "wacky-walk",
+      "walk-master-stilt-walker",
+      "wheel-quest",
+      "wobbly-pets"
+    ],
+    "text": {
+      "en": "Try a small movement and let the body settle before making another. Watch which part keeps swinging after the input ends to judge how much correction the next step needs.",
+      "hi": "एक छोटी चाल के बाद शरीर को सँभलने दें। बटन छोड़ने के बाद भी कौन सा हिस्सा झूलता है, उससे अगली चाल का अंदाज़ लगाएँ।",
+      "zh-CN": "先小幅动一下，等身体稳住再继续。松手后还在往哪边摆，能帮你判断下一步该补多少。",
+      "ja": "小さく動かしたら姿勢が落ち着くまで待とう。入力をやめた後も揺れている部分を見て、次の動きの大きさを決める。",
+      "fr": "Essayez un petit mouvement et laissez le corps se stabiliser. Regardez ce qui continue à osciller après le relâchement pour doser le geste suivant.",
+      "ko": "작게 움직인 뒤 몸이 안정될 때까지 기다리세요. 손을 떼고도 어느 쪽으로 흔들리는지 보면 다음 움직임의 크기를 잡기 쉬워요."
+    }
+  },
+  "duel": {
+    "games": [
+      "battle-karts",
+      "beast-clash",
+      "blobade",
+      "bomb-head-hot-potato",
+      "bonetale",
+      "boxing-gang-stars",
+      "boxing-random",
+      "brawl-hero",
+      "brawl-stars-mega-simulator",
+      "car-chaos",
+      "chicken-strike",
+      "chunkstorm",
+      "city-brawl",
+      "crazy-mouse-battle",
+      "drunken-boxing",
+      "drunken-duel",
+      "drunken-duel-2",
+      "drunken-fighters",
+      "epic-battle-super-fighters",
+      "epic-sword-battle-fight-in-the-ragdoll-arena",
+      "fall-flat-battle",
+      "gang-fall-party",
+      "knifeio",
+      "knockout",
+      "mma-fighting-3d",
+      "monkey-bomb-tag-obby-online",
+      "motor-sport-derby",
+      "onepunch-battleground",
+      "pixel-smash-duel",
+      "pump-your-flick",
+      "pushio",
+      "ragdoll-arena",
+      "ragdoll-arena-fun-spear-battle",
+      "ragdoll-duel-sword-fight",
+      "ragdoll-hit-stickman",
+      "ragdoll-rumble-online",
+      "rooftop-snipers",
+      "sausage-battle",
+      "slap-aura",
+      "sorcery-fight-anime-arena",
+      "sprunki-slap-battle-3d-arena",
+      "squid-hook-game",
+      "stick-kombat-2d",
+      "stick-war-infinity-duel",
+      "stickman-brawler",
+      "stickman-warriors-superhero-fight",
+      "street-mayhem-beat-em-up",
+      "super-stick-warriors",
+      "superfighters",
+      "tag-run",
+      "tapko",
+      "tiny-arena",
+      "tube-fight"
+    ],
+    "text": {
+      "en": "Watch where your character finishes a move, especially near the edge of the arena. Leave enough space to recover when the other player moves out of reach.",
+      "hi": "चाल के बाद आपका पात्र कहाँ रुकता है, खासकर मैदान के किनारे पर, यह देखें। सामने वाला हट जाए तो सँभलने की जगह बचाएँ।",
+      "zh-CN": "留意角色出完一招后停在哪，尤其是在场地边缘。对手如果躲开，你还得给自己留出收住动作的空间。",
+      "ja": "技の後に自分がどこで止まるか見よう。特にステージの端では、相手にかわされても姿勢を戻せる場所を残そう。",
+      "fr": "Observez où votre personnage termine son geste, surtout au bord de l’arène. Gardez de l’espace pour reprendre votre position si l’adversaire s’écarte.",
+      "ko": "특히 경기장 가장자리에서는 동작이 끝난 뒤 캐릭터가 설 곳을 보세요. 상대가 비켜도 자세를 되찾을 자리를 남겨 두세요."
+    }
+  },
+  "smash": {
+    "games": [
+      "angry-pets-3d-boom",
+      "bucket-smash",
+      "kaiju-rampage-ultimate",
+      "knock-balls",
+      "mall-fury",
+      "office-brawl-room-smash",
+      "office-fury",
+      "school-fury"
+    ],
+    "text": {
+      "en": "Start with one object and watch which nearby pieces move when it breaks. Use that first impact to choose the next spot instead of scattering hits across the whole scene.",
+      "hi": "एक वस्तु से शुरू करें और टूटने पर आसपास के हिस्सों की हरकत देखें। उसी असर से अगली जगह तय करें।",
+      "zh-CN": "先选一件物体，看它碎开时带动了周围哪些东西。根据第一次碰撞的结果选下一个位置，比满场乱碰更容易看清效果。",
+      "ja": "まず一つの物を壊し、周りのどの部分が動くか見よう。その反応を手がかりに次の場所を選ぶ。",
+      "fr": "Commencez par un objet et regardez ce qui bouge autour quand il se casse. Appuyez-vous sur ce premier impact pour choisir le suivant.",
+      "ko": "물체 하나를 먼저 부수고 주변에서 어떤 부분이 움직이는지 보세요. 첫 충돌의 결과를 보고 다음 위치를 정하세요."
+    }
+  },
+  "timing": {
+    "games": [
+      "ball-drop",
+      "birdie-bop",
+      "bombardino-crocodilo-clicker",
+      "cannon-shooter",
+      "color-jump",
+      "coreball-game",
+      "crystal-circuit",
+      "cut-it-3d",
+      "doodle-halloween-momo-cat-academy",
+      "drag-battle-street-racing",
+      "gold-miner-classic",
+      "greenlight-redlight",
+      "gunblood",
+      "ink-blade",
+      "just-fight",
+      "math-obby",
+      "obby-pinata-party",
+      "obby-tower",
+      "pet-the-cat-watch-out-it-bites",
+      "ragdoll-gun-shooter-cannon-spinner-playground",
+      "retro-baseball",
+      "retro-sports-champion",
+      "ship-smasher",
+      "shot-trigger",
+      "slap-champions",
+      "slap-league",
+      "slice-it-all",
+      "slice-master-3d",
+      "spin-blast",
+      "squidly-game-tug-of-war",
+      "stumble-race",
+      "super-baseball",
+      "suzy-says",
+      "tap-brawl",
+      "the-bodyguard"
+    ],
+    "text": {
+      "en": "Pick a visible cue for your input. If the action lands late twice, keep watching that same cue and press a little earlier on the next attempt.",
+      "hi": "बटन दबाने के लिए स्क्रीन पर एक संकेत चुनें। लगातार दो बार देर हो तो नज़र उसी पर रखें और अगली बार थोड़ा पहले दबाएँ।",
+      "zh-CN": "选一个看得见的信号当作出手参照。连续两次都慢了，就继续盯同一个信号，下次提前一点按。",
+      "ja": "入力の目印を一つ決めよう。二度続けて遅れたら、同じ目印を見たまま次は少し早めに押してみよう。",
+      "fr": "Choisissez un repère visuel pour agir. Si vous intervenez deux fois trop tard, gardez le même repère et appuyez un peu plus tôt au prochain essai.",
+      "ko": "입력할 때 볼 신호를 하나 정하세요. 두 번 연속 늦었다면 같은 신호를 보면서 다음에는 조금 일찍 눌러 보세요."
+    }
+  },
+  "chase": {
+    "games": [
+      "breakout-racing",
+      "chase-rush",
+      "escape-chase",
+      "escape-drive",
+      "escape-raid",
+      "escape-road",
+      "escape-road-2",
+      "escape-road-3",
+      "escape-road-city",
+      "escape-road-city-2",
+      "escape-road-halloween",
+      "escape-road-winter",
+      "fury-chase",
+      "fury-chase-2",
+      "grandfather-road-chase-realistic-shooter-guns",
+      "mad-pursuit",
+      "pato-vs-cops",
+      "police-chase-cops-vs-criminals",
+      "police-chase-simulator-online",
+      "police-drive",
+      "police-gangster-chase",
+      "ramp-car-police-chase",
+      "street-escape"
+    ],
+    "text": {
+      "en": "Look at the exit of a turn before committing to it. An open street with another turn available gives you more options than a tempting gap that ends against a wall.",
+      "hi": "मोड़ लेने से पहले उसका निकास देखें। आगे एक और मोड़ वाली खुली सड़क, दीवार पर खत्म होती खाली गली से ज़्यादा रास्ते देती है।",
+      "zh-CN": "拐进去之前先看出口。看似宽敞的缝隙可能在墙边结束，后面还有岔路的街道更容易继续开。",
+      "ja": "曲がる前にその先の出口を見よう。壁で行き止まりになる隙間より、もう一度曲がれる通りの方が次の経路を選べる。",
+      "fr": "Regardez la sortie du virage avant de vous engager. Une rue qui débouche sur une autre bifurcation laisse plus de choix qu’une ouverture qui finit contre un mur.",
+      "ko": "꺾기 전에 길의 끝을 보세요. 벽으로 막힌 넓은 틈보다는 다시 방향을 바꿀 수 있는 길에 선택지가 더 많아요."
+    }
+  },
+  "stealth": {
+    "games": [
+      "bob-the-robber",
+      "bob-the-robber-2",
+      "bob-the-robber-3",
+      "bob-the-robber-4-season-1-france",
+      "bob-the-robber-4-season-2-russia",
+      "bob-the-robber-4-season-3-japan",
+      "bob-the-robber-5-temple-adventure",
+      "cheat-and-dont-get-caught",
+      "cheat-or-repeat",
+      "granny-horror",
+      "granny-horror-2",
+      "granny-horror-3",
+      "horror-nun",
+      "robber-run",
+      "tung-sahur-horror"
+    ],
+    "text": {
+      "en": "At the next watched area, pause where you are still safe. Observe one complete change in the on-screen watcher’s attention before deciding how much you can do in that interval.",
+      "hi": "अगले निगरानी वाले हिस्से से पहले सुरक्षित जगह पर रुकें। स्क्रीन पर नज़र हटने और लौटने तक देखें, फिर उस अंतराल में अपनी चाल तय करें।",
+      "zh-CN": "到受监视的区域前，先在安全位置停一下。看清游戏里的角色从移开视线到重新看过来要多久，再决定这段空当够做什么。",
+      "ja": "見張りのいる場面では安全な場所で一度待とう。相手が目を離してから戻すまでを観察し、その間にできる操作を考える。",
+      "fr": "Arrêtez-vous en lieu sûr avant la zone surveillée. Observez à l’écran le temps que met le guetteur à détourner puis à ramener son attention avant d’agir.",
+      "ko": "감시 구역에 들어가기 전에 안전한 곳에서 잠깐 멈추세요. 게임 속 감시자가 시선을 돌렸다가 되돌리는 시간을 보고 그사이에 할 일을 정하세요."
+    }
+  },
+  "grow": {
+    "games": [
+      "a-hole-without-a-bottom-battle-royale",
+      "aqua-bits",
+      "ball-eating-simulator",
+      "black-hole-absorption-collection-master",
+      "brainrot-evolution",
+      "crazy-shark",
+      "crowd-evolution-arena-io",
+      "hole-arena",
+      "hole-feast",
+      "hole-io",
+      "jelly-gobble",
+      "pothole-party-io",
+      "sinkhole-rush",
+      "slime-planet-eater",
+      "stickhole-io",
+      "super-slime-black-hole",
+      "tall-io"
+    ],
+    "text": {
+      "en": "Circle back past something that was too large earlier. When your character grows, yesterday’s obstacle can become the next easy pickup on a familiar route.",
+      "hi": "जो चीज़ पहले बहुत बड़ी थी उसके पास फिर से जाएँ। पात्र बढ़ने पर उसी पुराने रास्ते की बाधा अब आसानी से उठ सकती है।",
+      "zh-CN": "长大一点后，回头看看刚才太大、吃不下的东西。沿熟悉的路线走一遍，就能试出现在够得着哪一档目标。",
+      "ja": "少し大きくなったら、先ほどは大きすぎた物のそばへ戻ろう。同じ道をたどると、今取り込める大きさがつかみやすい。",
+      "fr": "Après avoir grandi, repassez près de ce qui était trop gros. Sur un trajet connu, vous verrez vite quelle taille est désormais à votre portée.",
+      "ko": "조금 자라면 아까 너무 커서 지나친 대상에게 돌아가 보세요. 익숙한 길에서 지금 어느 크기까지 모을 수 있는지 가늠하기 쉬워요."
+    }
+  },
+  "cross": {
+    "games": [
+      "auto-puzzle-stream",
+      "city-driver-traffic-drive-out",
+      "crazy-taxi",
+      "crossroad",
+      "crossy-chicken",
+      "escape-jump",
+      "loop-crash",
+      "loop-crash-2",
+      "rooster-road",
+      "sprunki-jump",
+      "tiny-cars"
+    ],
+    "text": {
+      "en": "Watch a vehicle pass the crossing point, then look for the one behind it. Judge the gap by the distance you still have to cross, including the far side.",
+      "hi": "एक गाड़ी को पार होते देखें और उसके पीछे वाली को खोजें। खाली समय का अंदाज़ सड़क की पूरी बची चौड़ाई देखकर लगाएँ।",
+      "zh-CN": "先看一辆车通过交点，再看跟在它后面的是哪辆。估算空当时把路的后半段也算进去，能踏进车道未必来得及穿出去。",
+      "ja": "一台が交点を通過したら、その後ろの車も確認しよう。向こう側まで渡り切る距離を考えて隙間を選ぶ。",
+      "fr": "Regardez passer un véhicule, puis repérez celui qui le suit. Évaluez l’ouverture en tenant compte de toute la distance à traverser.",
+      "ko": "차 한 대가 교차점을 지나면 바로 뒤의 차를 확인하세요. 건너편까지 가야 할 전체 거리를 기준으로 틈을 판단하세요."
+    }
+  },
+  "drift": {
+    "games": [
+      "deadly-rally",
+      "desert-drift-endless-zigzag-drive",
+      "doom-rider",
+      "drift-donut",
+      "drift-frenzy",
+      "drift-hunters",
+      "drift-masters",
+      "drift-rally",
+      "drift-road",
+      "drift-rush",
+      "drift-shift",
+      "drifty-road-rush",
+      "extreme-drift-highway-clash",
+      "hustle-drift-in-zil",
+      "nitro-speed-2-underground",
+      "slippery-drift-racing",
+      "sunset-apex",
+      "tap-drift",
+      "two-rx7-drifters"
+    ],
+    "text": {
+      "en": "Watch the direction of the road after the bend. Begin straightening while there is still room on the outside, or the slide can carry you past the exit.",
+      "hi": "मोड़ के बाद सड़क की दिशा देखें। बाहर की तरफ़ जगह बची हो तभी गाड़ी सीधी करना शुरू करें, वरना फिसलते हुए निकास पार हो सकता है।",
+      "zh-CN": "看弯后的路指向哪边。外侧还有余量时就开始收漂，否则车头已经对准出口，车身却还在往外滑。",
+      "ja": "カーブの出口の向きを見よう。外側に余裕があるうちに姿勢を戻し始めれば、滑ったまま出口を通り過ぎにくい。",
+      "fr": "Regardez la direction de la route après le virage. Commencez à redresser tant qu’il reste de la marge à l’extérieur, car la glissade continue un instant.",
+      "ko": "커브 뒤 도로가 향한 방향을 보세요. 차가 잠시 더 미끄러지니 바깥쪽에 여유가 있을 때 자세를 바로잡기 시작하세요."
+    }
+  },
+  "swing": {
+    "games": [
+      "1-web-swing-escape",
+      "arcade-glide",
+      "flamy-dash",
+      "noobik-swing",
+      "orbit-dash",
+      "spidermaster-hero-in-the-city",
+      "stickman-swing",
+      "swing-obby-for-brainrots"
+    ],
+    "text": {
+      "en": "At the instant you let go, look along the direction you are already travelling. Try releasing slightly earlier on the same arc and compare where the two paths first diverge.",
+      "hi": "छोड़ने के पल अपनी चाल की दिशा देखें। उसी झूले पर थोड़ा पहले छोड़कर देखें कि दोनों रास्ते कहाँ अलग होते हैं।",
+      "zh-CN": "松手那一刻，看角色正朝哪边移动。同一段摆弧提前一点松手，对比两次轨迹从哪里开始分开。",
+      "ja": "手を離す瞬間、自分がどちらへ動いているか見よう。同じ弧で少し早く放し、軌道がどこから変わるか試してみよう。",
+      "fr": "Au moment de lâcher, regardez dans quel sens vous vous déplacez déjà. Sur le même arc, lâchez un peu plus tôt et comparez les deux trajectoires.",
+      "ko": "손을 놓는 순간 캐릭터가 향하는 방향을 보세요. 같은 궤적에서 조금 일찍 놓고 두 경로가 어디서 갈라지는지 비교하세요."
+    }
+  },
+  "defense": {
+    "games": [
+      "age-of-heroes",
+      "age-of-tanks-warriors-td-war",
+      "army-strike",
+      "call-of-tanks",
+      "chicken-merge-2",
+      "clash-of-vikings",
+      "cursed-treasure",
+      "cursed-treasure-15",
+      "cursed-treasure-2",
+      "cursed-treasure-level-pack",
+      "dino-age",
+      "duo-defense",
+      "epic-empire-tower-defense",
+      "fortress-clash",
+      "garfield-war",
+      "kitten-defense",
+      "plants-vs-brainrots",
+      "plants-vs-zombies-hybrids",
+      "rocket-fortress",
+      "stickman-empires",
+      "thugs-hold-the-block",
+      "tiny-garden-war",
+      "trench-tycoon-toy-army-defense",
+      "undead-invasion"
+    ],
+    "text": {
+      "en": "Watch where the first wave gets through your defense. Spend the next round’s resources on the part that failed while leaving the section that already held alone.",
+      "hi": "पहली लहर में देखें कि रक्षा कहाँ टूटी। अगले दौर के संसाधन उसी हिस्से पर लगाएँ जहाँ से विरोधी निकले।",
+      "zh-CN": "看第一波敌人是从哪里突破的。下一轮先把资源补到那个位置，已经守住的一段暂时可以少花一点。",
+      "ja": "最初の波がどこで守りを抜けるか見よう。次の資源はそこへ回し、すでに持ちこたえた場所はそのまま様子を見る。",
+      "fr": "Repérez où la première vague franchit votre défense. Consacrez les ressources suivantes à cette faille et laissez de côté la partie qui a déjà tenu.",
+      "ko": "첫 무리가 방어를 뚫는 지점을 보세요. 이미 버틴 구간은 두고 다음 자원을 뚫린 곳에 먼저 쓰세요."
+    }
+  },
+  "aim": {
+    "games": [
+      "arcade-tennis",
+      "archer-ragdoll-masters",
+      "archery-ragdoll",
+      "arrow-arena",
+      "basket-champs",
+      "basket-master",
+      "basketball-challenge",
+      "basketball-fever",
+      "bow-battle",
+      "bowling-master",
+      "dummy-archers",
+      "flick-shot-soccer",
+      "football-3d",
+      "football-duel",
+      "football-free-kick",
+      "glide-in",
+      "golf-masters",
+      "golf-mini",
+      "office-golf",
+      "penalty-kick-wiz",
+      "penalty-shooters-3",
+      "penalty-shootout-cup",
+      "perfect-orbit",
+      "slingshot-chicken",
+      "slow-mo-blade-rush",
+      "soccer-aiming-simulator-in-3d",
+      "soccer-dash",
+      "spear-warzone",
+      "speed-shooter",
+      "stick-guy-archer",
+      "swipe-ball",
+      "tank-stars",
+      "throw-it",
+      "tiny-golf-king"
+    ],
+    "text": {
+      "en": "On a miss, notice which side of the mark you passed. Keep the next attempt at the same distance and make a small change in that direction before adjusting anything else.",
+      "hi": "चूकने पर देखें कि निशाने की किस तरफ़ से निकले। अगली कोशिश उसी दूरी से करें और पहले दिशा में छोटा सुधार करें।",
+      "zh-CN": "看清落点偏在目标的哪一侧。下一次先保持相近的距离，只朝目标修正一点，再看还要不要改别的。",
+      "ja": "外れたら目標のどちら側を通ったか見よう。次も同じ距離から、まず狙いだけ少し中心へ戻してみる。",
+      "fr": "En cas d’échec, notez de quel côté vous êtes passé. Reprenez à la même distance et corrigez légèrement vers la cible avant de changer un autre réglage.",
+      "ko": "빗나간 지점이 목표의 어느 쪽인지 보세요. 같은 거리에서 다른 조건은 그대로 두고 목표 쪽으로 방향만 살짝 고쳐 보세요."
+    }
+  },
+  "sandbox": {
+    "games": [
+      "amazing-digital-circus-ragdoll-show",
+      "animal-hospital-3d-sandbox",
+      "annoying-boss-punch-game",
+      "battle-sandbox-playground",
+      "blombo-io",
+      "break-stick-completely",
+      "car-crash-simulator",
+      "cat-chaos-simulator",
+      "cat-vs-granny-cat-simulator",
+      "crash-x",
+      "crazy-animal-city",
+      "crazy-aunty-slap-punch",
+      "draw-a-monster",
+      "duck-playground-3d",
+      "gamers-mod",
+      "garry-s-mod",
+      "goat-rampage",
+      "humans-playground",
+      "lab-havoc",
+      "mayhem-drive",
+      "no-pain-no-gain",
+      "people-playground-3d",
+      "quadrober-forward",
+      "ragdoll-crashtest-throw-and-break",
+      "ragdoll-playground",
+      "ragdoll-robots-sandbox",
+      "ragdoll-sandbox",
+      "realistic-car-destruction-sandbox",
+      "sorry-bob",
+      "sprunki-playground-mod",
+      "sprunki-sandbox-ragdoll-playground-mode-d3fe-1",
+      "squid-battle-simulator",
+      "stick-flatout-epic",
+      "stickman-dismount-simulator",
+      "stunt-simulator",
+      "tnt-blaster"
+    ],
+    "text": {
+      "en": "Keep a simple setup as a reference. Move one object, run the same interaction again and watch for the first moment the outcome changes.",
+      "hi": "एक सरल सेटअप याद रखें। एक वस्तु खिसकाकर वही क्रिया फिर करें और देखें कि नतीजा पहली बार कहाँ बदलता है।",
+      "zh-CN": "先摆一个简单场景当参照。只挪动一件东西，再做一遍相同的操作，看这一次从哪一刻开始不一样。",
+      "ja": "簡単な配置を基準にしよう。一つだけ位置を変えて同じ動きを試し、結果が最初に変わる瞬間を見つける。",
+      "fr": "Gardez une configuration simple comme point de repère. Déplacez un seul objet, répétez le même geste et observez à quel moment le résultat change.",
+      "ko": "간단한 배치로 시작하세요. 물체 하나만 옮겨 같은 동작을 반복하고 결과가 처음 달라지는 순간을 찾아보세요."
+    }
+  },
+  "flight": {
+    "games": [
+      "blocky-aces",
+      "cosmic-aviator",
+      "dragon-sky-ruler",
+      "emberwing-skies-of-the-undead",
+      "fire-flush",
+      "flying-kong",
+      "pilot-obby",
+      "recoil-rider",
+      "retro-blaster",
+      "santa-holiday-adventure-game",
+      "shooter-sky",
+      "skip-it",
+      "sky-dart",
+      "space-road",
+      "spaceio",
+      "starship-gem-rush",
+      "stellar-burner",
+      "wing-smash",
+      "wingstorm",
+      "x-trench-run"
+    ],
+    "text": {
+      "en": "Steer toward an opening while it is still some distance away. Once lined up, ease off the sideways correction so you do not cross the opening and clip its far edge.",
+      "hi": "खाली रास्ता दूर हो तभी उसकी ओर मुड़ें। सीध में आते ही बगल की चाल कम करें ताकि दूसरी तरफ़ का किनारा न छुएँ।",
+      "zh-CN": "空当还在远处时就向它靠拢。对准后收住横向修正，免得穿过中线又蹭到另一侧。",
+      "ja": "開口部が遠いうちに進路を合わせよう。正面に来たら横方向の調整を弱め、反対の縁まで行きすぎないようにする。",
+      "fr": "Alignez-vous sur une ouverture pendant qu’elle est encore loin. Une fois en face, réduisez la correction latérale pour éviter d’accrocher le bord opposé.",
+      "ko": "통로가 멀리 있을 때 방향을 맞추세요. 정면에 들어오면 옆으로 움직이는 폭을 줄여 반대쪽 가장자리에 닿지 않게 하세요."
+    }
+  },
+  "waves": {
+    "games": [
+      "bank-robbery",
+      "battalion-commander-1917",
+      "blockader",
+      "blocky-hunter",
+      "chicken-jockey-combat",
+      "claw-master-roguelike-hero",
+      "dead-strike",
+      "fnaf-shooter",
+      "funny-shooter",
+      "madness-melee",
+      "mine-fight-cut-mob-army",
+      "night-shift",
+      "pew-pew-dose",
+      "poppy-4-cut-monsters-with-sword-in-arena",
+      "popslime",
+      "sea-survivor",
+      "shell-survivor",
+      "snake-attack-shooter",
+      "soyjak-siege",
+      "stick-hero-rpg",
+      "stick-vs-zombies-stick-epic-fight",
+      "stickman-slash",
+      "stickman-war",
+      "supermarket-brawl",
+      "sword-simulator",
+      "they-are-coming",
+      "undead-corridor",
+      "zombie-rising",
+      "zombie-rush",
+      "zombie-strike"
+    ],
+    "text": {
+      "en": "Notice when the screen begins to fill up. Compare your position at the start of that wave with where you finish it, and leave a clear patch to move into on the next one.",
+      "hi": "ध्यान दें कि स्क्रीन पर भीड़ कब बढ़ती है। लहर की शुरुआत और अंत में अपनी जगह देखें और अगली लहर के लिए खुला हिस्सा बचाएँ।",
+      "zh-CN": "留意屏幕是从什么时候开始挤满敌人的。比较这一波开始和结束时自己站的位置，下一波给自己预留一块能移动的空地。",
+      "ja": "画面が混み始める時点に注目しよう。波の始めと終わりの位置を見比べ、次の波では移動できる空間を残す。",
+      "fr": "Repérez quand l’écran commence à se remplir. Comparez votre position au début et à la fin de la vague, puis gardez une zone libre pour la suivante.",
+      "ko": "화면이 붐비기 시작하는 순간을 살피세요. 한 차례가 시작될 때와 끝날 때의 위치를 비교해 다음에는 움직일 빈 곳을 남겨 두세요."
+    }
+  },
+  "economy": {
+    "games": [
+      "astro-tycoon",
+      "backyard-dig-hole-3d-simulator",
+      "capybara-mart",
+      "chicken-universe",
+      "collect-all-the-leaves",
+      "crop-runner",
+      "cut-grass-for-brainrots",
+      "dig-and-descend-obby-mine",
+      "dig-out-of-prison",
+      "digging-simulator-hole-craft",
+      "drill-to-earths-core--zombie",
+      "every-last-grain",
+      "farm-village",
+      "grand-trade-miami-open-world-simulator",
+      "hooked-idle",
+      "horror-room-scary-hotel-tycoon",
+      "idle-airport-tycoon",
+      "idle-gold-miner",
+      "idle-hotel-empire",
+      "idle-mining-empire",
+      "idle-town-billionaire",
+      "lumberjack-simulator-3d",
+      "market-hero",
+      "money-cutter-idle",
+      "money-factory",
+      "my-arcade-center",
+      "my-gas-station",
+      "my-purrfect-cat-hotel",
+      "my-waterpark",
+      "park-empire",
+      "perfect-hotel",
+      "prison-break",
+      "rob-a-car",
+      "store-simulator",
+      "store-simulator-my-business",
+      "super-hero-tycoon",
+      "supermarket-empire",
+      "supermarket-simulator",
+      "supermarket-simulator-desert",
+      "swim-fitness-club",
+      "the-machinegg",
+      "tiny-cinema",
+      "would-you-like-to-see-my-ants"
+    ],
+    "text": {
+      "en": "Follow one batch of work from start to payout. Where does it spend the most time waiting? Improving that stage can pay off sooner than speeding up a stage that already sits idle.",
+      "hi": "काम की एक खेप को कमाई मिलने तक देखें। जहाँ सबसे देर इंतज़ार है, उसे सुधारना अक्सर खाली पड़े अगले चरण को तेज़ करने से ज़्यादा फ़ायदेमंद है।",
+      "zh-CN": "跟着一批货或一笔生意，看看从开始到收入到账，哪一步等得最久。先改善那里，才不容易把钱花在原本就闲着的环节上。",
+      "ja": "一回の作業を収入が入るまで追ってみよう。一番待ち時間が長い工程を改善すると、手が空いている工程を速くするより効果が見えやすい。",
+      "fr": "Suivez un cycle de travail jusqu’au paiement. Repérez l’étape où l’attente est la plus longue avant d’investir dans un poste qui reste déjà inoccupé.",
+      "ko": "작업 한 건이 수입으로 이어질 때까지 따라가 보세요. 이미 쉬고 있는 단계보다 가장 오래 기다리는 단계를 먼저 개선하는 편이 효과적이에요."
+    }
+  },
+  "return": {
+    "games": [
+      "catch-a-fish-obby",
+      "dino-rodeo-3d",
+      "egg-thief",
+      "escape-animals",
+      "escape-from-tsunami-save-dumpling",
+      "escape-tsunami-brainrots-online",
+      "escape-waves-for-lucky-blocks",
+      "hook-a-brainrot",
+      "kick-a-lucky-block-tsunami-football",
+      "obby-skate-for-brainrots",
+      "obby-steal-an-egg",
+      "rob-brainrot-2",
+      "rope-bridge-for-brainrots",
+      "run-from-bosses-hide-like-lucky-block",
+      "sniper-for-brainrot",
+      "speed-escape-for-brainrots",
+      "steal-an-egg-and-run",
+      "steal-en-dino-egg",
+      "survive-disasters-for-brainrots",
+      "survive-lava-for-brainrots"
+    ],
+    "text": {
+      "en": "Before going farther for a pickup, turn and look at the way back. Use a nearby item to learn the return route before trying the same trip from farther out.",
+      "hi": "दूर की चीज़ लेने से पहले पीछे मुड़कर वापसी का रास्ता देखें। पहले पास वाली चीज़ के साथ लौटकर रास्ता समझें।",
+      "zh-CN": "为了收集物再往远处走之前，先回头认一眼归路。先带近处的目标跑通一趟，再试更远的。",
+      "ja": "遠くのアイテムへ向かう前に振り返り、帰り道を確かめよう。まず近い物で往復してから距離を延ばす。",
+      "fr": "Avant de vous éloigner pour un objet, retournez-vous pour repérer le chemin du retour. Essayez d’abord le trajet avec un objet proche.",
+      "ko": "멀리 있는 수집물을 노리기 전에 돌아갈 길부터 확인하세요. 가까운 물건으로 왕복 경로를 익히고 거리를 늘려 보세요."
+    }
+  },
+  "merge": {
+    "games": [
+      "2048",
+      "2048-drop",
+      "2048-italian-brainrot",
+      "2048-rogue",
+      "block-blast-2048",
+      "brainrot-park",
+      "break-a-brainrot-egg",
+      "colossatron",
+      "dice-puzzle",
+      "fruit-merge-playgama",
+      "halloween-monsters-merge",
+      "hero-merge",
+      "hexamatch",
+      "merge-balls",
+      "merge-brainrot",
+      "merge-harvest",
+      "merge-infinity",
+      "mergest-kingdom",
+      "obby-merge-a-nuke",
+      "piece-of-cake-merge--bake",
+      "planet-merge",
+      "squish-jar",
+      "toy-legion",
+      "trimerge",
+      "watermelon-drop",
+      "winter-tale-secrets-and-mergings"
+    ],
+    "text": {
+      "en": "Picture where the combined piece will end up. Try to leave a matching partner, or room to make one, near that spot so the first merge can feed the next.",
+      "hi": "सोचें कि मिला हुआ टुकड़ा कहाँ रहेगा। उसके पास वैसा ही साथी या उसे बनाने की जगह रखें ताकि अगला मेल भी बन सके।",
+      "zh-CN": "先想合成后的那一块会停在哪里。在它附近留一个同级目标，或留出能凑出同级目标的位置，下一次合成会更顺。",
+      "ja": "合成後のピースがどこに残るか考えよう。その近くに次の相手か、相手を作る空間を残すと合成をつなげやすい。",
+      "fr": "Imaginez où finira la pièce issue de la fusion. Gardez à proximité un partenaire compatible ou de la place pour en créer un.",
+      "ko": "합쳐진 조각이 어디에 남을지 생각하세요. 그 근처에 다음 짝이나 짝을 만들 자리를 남겨 두면 연속으로 합치기 쉬워요."
+    }
+  },
+  "lane": {
+    "games": [
+      "blocky-runner",
+      "tap-road",
+      "tap-road-2",
+      "train-drift",
+      "ziggy-road",
+      "zombie-dash"
+    ],
+    "text": {
+      "en": "Check both lanes past the first obstacle. If the next two openings line up, stay there until there is a reason to switch again.",
+      "hi": "पहली बाधा के आगे दोनों लेन देखें। अगले दो रास्ते एक ही लेन में खुले हों तो फिर बदलने की जल्दी न करें।",
+      "zh-CN": "看第一道障碍后面两条道各有什么。如果连续两个缺口都在同一边，先留在这条道上。",
+      "ja": "最初の障害物の先まで両方のレーンを見よう。二つ続けて同じ側が空いていれば、そこにとどまれる。",
+      "fr": "Regardez les deux voies au-delà du premier obstacle. Si les deux prochaines ouvertures sont alignées, gardez votre file.",
+      "ko": "첫 장애물 너머의 두 차선을 함께 보세요. 다음 두 틈이 같은 쪽이면 한동안 그 차선을 유지하세요."
+    }
+  },
+  "slot": {
+    "games": [
+      "all-aboard-bus-puzzle",
+      "ant-flow",
+      "ant-moving-simulator",
+      "ants-color-puzzle",
+      "bead-match",
+      "bus-escape-clear-jam",
+      "bus-parking-game-car-sort",
+      "get-a-screw-puzzle",
+      "hexa-master-3d-sort-puzzle",
+      "jewel-gem-puzzle",
+      "nuts-puzzle-sort-by-color",
+      "park-fever",
+      "park-me",
+      "pencil-jam",
+      "sand-loop",
+      "screw--pin-puzzle-levels",
+      "slime-loop",
+      "snake-flow-loop",
+      "super-hot-pot-food-sort",
+      "truck-jam-puzzle",
+      "yarn-fever-unravel-puzzle"
+    ],
+    "text": {
+      "en": "Check what becomes available after you clear one space. If two moves both fit, favor the one that opens access to the color or piece you need next.",
+      "hi": "एक जगह खाली करने पर क्या खुलेगा, पहले देखें। दो चालें संभव हों तो वह चुनें जो अगले ज़रूरी रंग या टुकड़े तक पहुँच दे।",
+      "zh-CN": "先看腾出一个位置后，后面会露出什么。两种走法都放得下时，优先选能露出下一种所需颜色或部件的那步。",
+      "ja": "一つ空けると次に何が使えるか見よう。二通り動かせるなら、欲しい色やピースに手が届く方を選ぶ。",
+      "fr": "Regardez ce qui devient accessible quand vous libérez une place. Entre deux coups possibles, privilégiez celui qui donne accès à la prochaine pièce utile.",
+      "ko": "한 자리를 비우면 무엇이 새로 나오는지 보세요. 두 수가 모두 가능하다면 다음에 필요한 색이나 조각이 드러나는 쪽을 고르세요."
+    }
+  },
+  "inspect": {
+    "games": [
+      "airport-security",
+      "clone-or-neighbor-2",
+      "clone-or-neighbor-3",
+      "labubu-match-up",
+      "meme-puzzle",
+      "no-im-not-a-plankton",
+      "that-s-not-my-neighbor"
+    ],
+    "text": {
+      "en": "Compare one feature at a time against the reference. Start with the outline, then check a smaller detail in the same place on both images before you decide.",
+      "hi": "संदर्भ से एक बार में एक विशेषता मिलाएँ। पहले आकार, फिर दोनों चित्रों में एक ही जगह की बारीकी देखें।",
+      "zh-CN": "每次只对照一个特征。先比整体轮廓，再盯着两边同一个位置核对细节，最后下判断。",
+      "ja": "見本と一か所ずつ見比べよう。まず輪郭、次に両方の同じ位置にある細部を確かめてから判断する。",
+      "fr": "Comparez un trait à la fois avec le modèle. Commencez par la silhouette, puis examinez le même petit détail des deux côtés avant de décider.",
+      "ko": "기준과 한 가지 특징씩 비교하세요. 전체 윤곽을 본 뒤 양쪽의 같은 위치에 있는 작은 특징을 확인하고 결정하세요."
+    }
+  },
+  "tower": {
+    "games": [
+      "helix-jump",
+      "helix-stack-ball",
+      "neon-tower",
+      "stack-ball"
+    ],
+    "text": {
+      "en": "Follow the next platform below the one you are on. Before dropping through a gap, check what will be underneath when the ball reaches the following layer.",
+      "hi": "नीचे की अगली परत को देखें। खाली जगह से गिराने से पहले सोचें कि गेंद पहुँचने तक उसके नीचे क्या होगा।",
+      "zh-CN": "先看当前这一层下面的平台。让球穿过缺口前，估一下它到下一层时，正下方会转来什么。",
+      "ja": "今の段の下にある足場も見よう。隙間を抜ける前に、球が次の段へ届く頃に何が真下に来るか確かめる。",
+      "fr": "Suivez la plateforme située un étage plus bas. Avant de laisser tomber la balle, regardez quelle surface se trouvera dessous à son arrivée.",
+      "ko": "지금 있는 층 아래의 발판도 보세요. 틈으로 떨어지기 전에 공이 다음 층에 닿을 때 바로 밑에 무엇이 올지 확인하세요."
+    }
+  },
+  "bubble": {
+    "games": [
+      "bubble-blast",
+      "bubble-game-3",
+      "bubble-plopper",
+      "bubble-pop-legend",
+      "bubble-shooter",
+      "bubble-shooter-tap--pop",
+      "marble-shooter",
+      "pool-shoot-tournament-ac06-1",
+      "shoot-the-bubble"
+    ],
+    "text": {
+      "en": "Look behind the nearest color match. Removing a cluster that blocks the middle can expose several new targets for the next shot.",
+      "hi": "सबसे पास वाले रंग के समूह के पीछे देखें। बीच का रास्ता रोकता समूह हटाने से अगले शॉट के लिए कई निशाने खुल सकते हैं।",
+      "zh-CN": "看看最近的同色泡泡后面挡着什么。消掉封在中间的一团，有时能给下一发露出好几个目标。",
+      "ja": "手前の同色の塊の奥を見よう。中央をふさいでいる塊を消すと、次の一発で狙える場所がいくつも現れることがある。",
+      "fr": "Regardez derrière le groupe de même couleur le plus proche. En dégageant le centre, vous pouvez ouvrir plusieurs cibles pour le tir suivant.",
+      "ko": "가까운 같은 색 무리 뒤를 보세요. 가운데를 가린 무리를 없애면 다음 발에 노릴 곳이 여러 개 열릴 수 있어요."
+    }
+  },
+  "wheel": {
+    "games": [
+      "street-wheelie",
+      "wheelie-life-2",
+      "wheelie-master",
+      "wheelie-party",
+      "wheelie-popper"
+    ],
+    "text": {
+      "en": "Watch the front wheel’s height over a short stretch. Make a small correction as it starts to rise or fall, before the whole bike tips far from its balance point.",
+      "hi": "थोड़ी दूरी तक आगे के पहिए की ऊँचाई देखें। उठना या गिरना शुरू होते ही हल्का सुधार करें, पूरी बाइक झुकने तक इंतज़ार न करें।",
+      "zh-CN": "在一小段直路上只观察前轮高度。刚开始抬高或下落时就轻微修正，等整辆车大幅倾斜再救会更难。",
+      "ja": "短い区間で前輪の高さを見よう。車体が大きく傾く前に、前輪が上下し始めたところで小さく調整する。",
+      "fr": "Suivez la hauteur de la roue avant sur quelques mètres. Corrigez dès qu’elle monte ou descend, avant que toute la moto bascule.",
+      "ko": "짧은 구간에서 앞바퀴 높이만 살펴보세요. 차체가 크게 기울기 전에 바퀴가 올라가거나 내려가기 시작할 때 살짝 조절하세요."
+    }
+  },
+  "farm": {
+    "games": [
+      "farming-simulator-25",
+      "farming-tycoon-3d",
+      "grow-a-garden-for-brainrots",
+      "grow-beanstalk-for-brainrots",
+      "grow-slime",
+      "idle-farming-business",
+      "joy-garden",
+      "my-farm-life",
+      "my-perfect-farm",
+      "pumpkin-panic",
+      "sell-lemons-idle"
+    ],
+    "text": {
+      "en": "Before starting another round of planting, walk through what is already growing. Checking the oldest patch first helps you spot what is ready and what still needs attention.",
+      "hi": "फिर से बोने से पहले पुरानी क्यारियाँ देखें। सबसे पहले लगाई जगह से शुरू करें ताकि तैयार फसल और देखभाल माँगती फसल दिख जाए।",
+      "zh-CN": "开始种下一批前，先绕已有的种植区走一圈。从最早种下的那片看起，更容易分清哪些能收，哪些还要照料。",
+      "ja": "次を植える前に、育てている場所を一巡しよう。最初に植えた区画から見ると、収穫できる物や手入れが必要な物を見つけやすい。",
+      "fr": "Avant de lancer de nouvelles plantations, faites le tour de celles qui poussent déjà. Commencez par la plus ancienne pour repérer ce qui est prêt ou réclame des soins.",
+      "ko": "새로 심기 전에 이미 키우는 곳을 둘러보세요. 가장 먼저 심은 구역부터 보면 수확할 것과 손볼 것을 구분하기 쉬워요."
+    }
+  },
+  "workshop": {
+    "games": [
+      "blocky-cars",
+      "build-a-boat-for-treasure",
+      "build-a-car",
+      "build-a-karting-track",
+      "build-a-rollercoaster-simulator",
+      "cats-crash-arena-turbo-stars",
+      "crafty-car",
+      "fix-it-garage",
+      "gun-maker"
+    ],
+    "text": {
+      "en": "Fit one part at a time and inspect its position before adding the next. If the finished assembly behaves unexpectedly, start by checking the last part you changed.",
+      "hi": "एक बार में एक पुर्जा लगाएँ और अगला लगाने से पहले उसकी जगह देखें। नतीजा अजीब हो तो आखिरी बदला पुर्जा पहले जाँचें।",
+      "zh-CN": "一次装一个部件，先看位置再接下一个。成品表现和预想不同时，先检查最后改动的那件。",
+      "ja": "部品を一つ付けるたびに位置を確認しよう。組み上がりが予想と違ったら、最後に変えた部品から調べる。",
+      "fr": "Posez une pièce à la fois et vérifiez sa position avant la suivante. Si l’assemblage se comporte bizarrement, vérifiez d’abord la dernière modification.",
+      "ko": "부품을 하나씩 붙이고 다음 부품을 달기 전에 위치를 확인하세요. 완성한 뒤 예상과 다르게 움직이면 마지막에 바꾼 부품부터 살펴보세요."
+    }
+  },
+  "fish": {
+    "games": [
+      "car-fishing-mechanics-reborn",
+      "fish-it",
+      "fish-it-online",
+      "fish-quest",
+      "fish-to-feed",
+      "how-to-fish",
+      "lovim-fishing-simulator",
+      "pond-to-abyss"
+    ],
+    "text": {
+      "en": "Repeat a cast in the same spot and watch for the first sign of a bite. Learn the interval between that cue and the catch before trying a different fishing spot.",
+      "hi": "उसी जगह फिर काँटा डालें और मछली लगने का पहला संकेत देखें। नई जगह जाने से पहले संकेत और पकड़ के बीच का समय समझें।",
+      "zh-CN": "在同一个钓点再抛一次，留意最早出现的咬钩信号。先熟悉从信号出现到收获的节奏，再换地方试。",
+      "ja": "同じ場所でもう一度投げ、最初の当たりの合図を見よう。合図から釣り上がるまでの間合いを覚えてから別の場所を試す。",
+      "fr": "Relancez au même endroit et guettez le premier signe de touche. Repérez le délai entre ce signal et la prise avant de changer de coin.",
+      "ko": "같은 지점에 다시 던져 첫 입질 신호를 보세요. 신호가 뜨고 잡히기까지의 간격을 익힌 다음 다른 자리를 시험해 보세요."
+    }
+  },
+  "rebound": {
+    "games": [
+      "ball-breaker",
+      "block-breaker",
+      "bricks-breaker",
+      "bricky-break",
+      "pinball-master",
+      "pokiball",
+      "rebound-shooter"
+    ],
+    "text": {
+      "en": "Trace the path from the first bounce to the second. Moving the first contact point a little can send the ball to a different part of the board after the rebound.",
+      "hi": "पहली टक्कर से दूसरी तक का रास्ता देखें। पहले टकराने की जगह ज़रा बदलने पर गेंद उछलकर बोर्ड के दूसरे हिस्से में जा सकती है।",
+      "zh-CN": "顺着球看第一次和第二次碰撞的位置。第一次接触点只挪一点，反弹后就可能进入棋盘的另一片区域。",
+      "ja": "最初の反射から二度目まで球を目で追おう。最初に当たる点が少し変わるだけで、跳ね返った先は大きく変わる。",
+      "fr": "Suivez la trajectoire entre le premier et le deuxième rebond. Un petit décalage du premier contact peut envoyer la balle dans une autre zone.",
+      "ko": "첫 번째 반사부터 두 번째까지 공의 경로를 따라가세요. 처음 맞는 곳을 조금만 바꿔도 튕긴 뒤 다른 구역으로 갈 수 있어요."
+    }
+  },
+  "dodge": {
+    "games": [
+      "bite-bite-crazy-feast",
+      "dino-game-meteor-strike",
+      "dont-leave-circle-obby",
+      "fish-dive",
+      "orbit-rush",
+      "survival-in-natural-disasters"
+    ],
+    "text": {
+      "en": "After escaping the first hazard, check how much open space surrounds your new position. A narrow pocket may get you through this moment but give you nowhere to go when the next hazard appears.",
+      "hi": "पहली बाधा से बचने के बाद नई जगह के आसपास खुला हिस्सा देखें। तंग कोने में अभी जगह मिल सकती है, पर अगली बाधा पर निकलना मुश्किल होगा।",
+      "zh-CN": "躲开第一道危险后，留意新位置周围还有多少空地。狭窄的角落眼下能躲，下一次危险出现时却可能没路走。",
+      "ja": "最初の危険を避けたら、移動先の周囲にどれだけ空間があるか見よう。狭い隙間では次に逃げる方向が限られる。",
+      "fr": "Après avoir évité le premier danger, regardez l’espace autour de vous. Un recoin peut vous abriter un instant mais vous laisser sans issue au danger suivant.",
+      "ko": "첫 위험을 피한 뒤 새 위치 주변의 빈 곳을 보세요. 좁은 구석은 당장은 안전해도 다음에 빠져나갈 길이 없을 수 있어요."
+    }
+  },
+  "logic": {
+    "games": [
+      "bloxorz",
+      "crunch-lock",
+      "dark-loop",
+      "egg-adventure",
+      "escape-from-the-portal",
+      "golf-puzzle",
+      "good-to-drive",
+      "loop-ghost",
+      "paws-bowls-logic-puzzle",
+      "save-the-sheep",
+      "simon-super-rabbit",
+      "squid-escape-game",
+      "starving-lion",
+      "trap-the-cat"
+    ],
+    "text": {
+      "en": "Start with the part that has the fewest possible choices. Before committing to one, follow it forward a step and see which choices it would remove elsewhere.",
+      "hi": "सबसे कम विकल्प वाले हिस्से से शुरू करें। चाल चलने से पहले देखें कि उससे दूसरी जगह कौन से विकल्प खत्म होंगे।",
+      "zh-CN": "从选择最少的地方入手。先在脑中往后推一步，看这个选择会排除其他位置的哪些走法，再决定要不要动。",
+      "ja": "選択肢が一番少ない箇所から考えよう。一手先を想像し、ほかの場所でどの選択ができなくなるか確認してから動かす。",
+      "fr": "Commencez là où les choix sont les plus limités. Imaginez le coup suivant et vérifiez quelles possibilités disparaîtraient ailleurs.",
+      "ko": "선택지가 가장 적은 곳부터 보세요. 한 수 앞을 생각하고 다른 위치에서 어떤 선택이 사라질지 확인한 뒤 움직이세요."
+    }
+  },
+  "craft": {
+    "games": [
+      "99-nights-in-the-forest-horror-multiplayer",
+      "animal-craft",
+      "craftmine",
+      "hedgies",
+      "infinite-craft",
+      "island-expander",
+      "raftcraft"
+    ],
+    "text": {
+      "en": "Choose the result you want to make next and work backward to its ingredients. Gather or try just those components first so you can tell which combination produced the result.",
+      "hi": "अगले बनने वाले सामान से शुरू करके उसकी सामग्री तक पीछे जाएँ। पहले वही चीज़ें जुटाएँ या मिलाएँ ताकि सफल संयोजन याद रहे।",
+      "zh-CN": "先想好下一件想做什么，再倒推需要哪些材料。先只收集或尝试这组材料，做成后也容易记住是哪种组合起了作用。",
+      "ja": "次に作りたい物から逆算して素材を選ぼう。必要そうな物を先に集めて試すと、どの組み合わせで完成したか覚えやすい。",
+      "fr": "Partez de ce que vous voulez fabriquer et remontez aux composants nécessaires. Essayez-les d’abord pour repérer la combinaison qui a fonctionné.",
+      "ko": "다음에 만들 물건부터 정하고 필요한 재료를 거꾸로 짚어 보세요. 그 재료를 먼저 모아 시험하면 어떤 조합이 성공했는지 알기 쉬워요."
+    }
+  },
+  "race": {
+    "games": [
+      "airborne-racers",
+      "aquapark-io",
+      "battle-racing-stars",
+      "bike-hill-3d",
+      "blockcraft-racing-championship",
+      "car-eats-car-2",
+      "crazy-roadster",
+      "duckpark-io",
+      "gun-racing",
+      "king-kong-kart-racing",
+      "mad-racers",
+      "moto-space-racing-2-player",
+      "nsr-street-car-racing",
+      "obby-supercar-race-on-keyboard",
+      "pet-riders",
+      "racing-online",
+      "racing-pop",
+      "rapid-rally",
+      "rocket-racing",
+      "roller-coaster-obby-race",
+      "sky-race-3d",
+      "street-race-master",
+      "supercar-battle-2-player-racing-game",
+      "toy-ramps",
+      "turbo-horizon-racing",
+      "turbo-race-3d",
+      "turbo-stunt-racing",
+      "uphill-rush-10",
+      "uphill-rush-11",
+      "uphill-rush-12",
+      "uphill-rush-7-waterpark",
+      "uphill-rush-8",
+      "uphill-rush-9"
+    ],
+    "text": {
+      "en": "Pick one stretch of the course to practice on successive runs. Compare where you enter it and where you come out. A quick entry is less useful if you have to recover for the whole next stretch.",
+      "hi": "लगातार दो रेस में एक ही हिस्से पर ध्यान दें। प्रवेश और निकास की जगह मिलाएँ। तेज़ी से घुसने का लाभ कम है अगर अगला पूरा हिस्सा सँभलने में जाए।",
+      "zh-CN": "连续两次选同一段赛道练习，比较从哪里进、从哪里出来。冲进去再快，如果下一整段都在修正路线，也未必划算。",
+      "ja": "繰り返し走る区間を一つ決め、入口と出口の位置を見比べよう。速く入っても次の区間を立て直しに使うと差が縮まる。",
+      "fr": "Travaillez un tronçon sur deux passages. Comparez votre position à l’entrée et à la sortie. Entrer très vite rapporte peu si toute la section suivante sert à redresser.",
+      "ko": "두 번 달릴 때 같은 구간에 집중하세요. 진입 위치와 빠져나온 위치를 비교해 보세요. 다음 구간 내내 자세를 고쳐야 한다면 빠른 진입의 이점이 작아요."
+    }
+  },
+  "pass": {
+    "games": [
+      "football-bros",
+      "quarterback",
+      "retro-football"
+    ],
+    "text": {
+      "en": "Follow the receiver for a moment before sending the pass. Aim for the patch they are running into and check whether the ball arrives before or after they do.",
+      "hi": "पास देने से पहले रिसीवर की दौड़ देखें। जहाँ वह पहुँचने वाला है वहाँ गेंद भेजें और देखें कि पहले कौन पहुँचा।",
+      "zh-CN": "传球前先看接球队员跑一小段。对着他即将跑到的空地传，再看是球先到，还是人先到。",
+      "ja": "パスの前にレシーバーの動きを見よう。走り込む場所へ投げ、球と選手のどちらが先に着くか確かめる。",
+      "fr": "Suivez un instant la course du receveur. Visez l’espace dans lequel il entre et observez qui du ballon ou du joueur arrive en premier.",
+      "ko": "패스하기 전 받을 선수의 움직임을 잠깐 보세요. 선수가 달려갈 빈 곳을 겨냥하고 공과 선수 중 누가 먼저 도착하는지 확인하세요."
+    }
+  },
+  "arrow": {
+    "games": [
+      "arrow-cube-3d",
+      "arrow-exit-puzzle",
+      "arrow-slide-puzzle",
+      "arrow-tap-puzzle",
+      "arrows-cube",
+      "arrows-escape--tap-puzzle",
+      "arrows-out",
+      "color-arrows-maze",
+      "tap-3d-wood-block-away",
+      "tap-hexa-out--tap-it-away"
+    ],
+    "text": {
+      "en": "Trace each arrow straight ahead to the outside edge. When one is blocked, follow the blocking piece's own direction. That turns a crowded area into a short sequence you can clear in reverse order.",
+      "hi": "हर तीर से किनारे तक सीधी रेखा सोचें। रास्ता बंद हो तो रोकने वाले टुकड़े के तीर का पीछा करें। बनी कड़ी को उलटे क्रम में हटाएँ।",
+      "zh-CN": "顺着箭头一直看到边缘。如果被挡住，就改看挡路那块的箭头。这样能理出一条短链，从最后那块倒着清回来。",
+      "ja": "矢印から外側まで一直線にたどろう。途中でふさがれたら、そのピースの矢印を追う。連なりの最後から逆に外していける。",
+      "fr": "Suivez chaque flèche jusqu’au bord. Si une pièce bloque le passage, suivez sa propre direction. Vous obtenez une courte chaîne à dégager en sens inverse.",
+      "ko": "화살표부터 가장자리까지 직선으로 따라가세요. 막히면 가로막은 조각의 화살표를 보세요. 이어진 순서의 끝에서부터 거꾸로 빼면 돼요."
+    }
+  },
+  "orders": {
+    "games": [
+      "bar-simulator-serve-fight",
+      "cake-shop-simulator-bake-sell",
+      "cat-pancake-diner",
+      "fast-food-simulator",
+      "golden-kitchen",
+      "mama-s-cookeria",
+      "my-cake-shop",
+      "restaurant-day",
+      "royal-cooking-cooking-game",
+      "thriller-cafe"
+    ],
+    "text": {
+      "en": "Read the whole order before starting preparation. Separate the steps that take time from the finishing touches so the item is ready to hand over when the last step is done.",
+      "hi": "तैयारी से पहले पूरा ऑर्डर पढ़ें। समय लेने वाले काम और आखिरी सजावट अलग सोचें ताकि आखिरी चरण पूरा होते ही परोस सकें।",
+      "zh-CN": "先看完整份订单，再开始做。分清哪道工序耗时、哪些只是最后点缀，收尾时就能直接交付。",
+      "ja": "作り始める前に注文全体を見よう。時間がかかる工程と仕上げを分けて考えると、最後のひと手間の直後に渡せる。",
+      "fr": "Lisez toute la commande avant de commencer. Distinguez les étapes longues des finitions pour pouvoir servir dès que le dernier geste est fait.",
+      "ko": "시작 전에 주문 전체를 보세요. 시간이 걸리는 과정과 마무리 작업을 나눠 두면 마지막 단계가 끝나자마자 건넬 수 있어요."
+    }
+  },
+  "snake": {
+    "games": [
+      "little-big-snake",
+      "slither-io",
+      "snake-2048-64be-1",
+      "snake-2077-glitch-war",
+      "snake-arena",
+      "snake-brawl-merge-arena",
+      "snake-game",
+      "snakelands-io",
+      "wormsarenaio"
+    ],
+    "text": {
+      "en": "Leave a wide turn beside a trail of pickups. As your snake gets longer, a tight turn that was easy at the start can leave the head facing a body with no gap to pass.",
+      "hi": "चीज़ों की कतार के पास चौड़ा मोड़ छोड़ें। साँप लंबा होने पर वही छोटा मोड़ सिर को शरीर के सामने फँसा सकता है।",
+      "zh-CN": "沿路收集时，给转弯多留些宽度。蛇身变长以后，开局能轻松绕过的小圈，可能会让蛇头正对着一段过不去的身体。",
+      "ja": "アイテムの列の脇には広く曲がれる余地を残そう。長くなると、序盤は平気だった小回りで頭の前が体にふさがることがある。",
+      "fr": "Gardez de la largeur pour tourner le long des objets à ramasser. Une fois le serpent allongé, un virage serré peut placer sa tête face à un corps sans passage.",
+      "ko": "수집물 옆에 넓게 돌 자리를 남기세요. 뱀이 길어지면 초반에 쉬웠던 좁은 회전도 머리 앞이 몸통에 막힐 수 있어요."
+    }
+  },
+  "decor": {
+    "games": [
+      "minni-family-home-play-house",
+      "obby-paint-my-keyboard",
+      "perfect-tidy",
+      "tb-world",
+      "unbox-the-room"
+    ],
+    "text": {
+      "en": "Work on one small area first. Pick a prominent item or color as a reference, then see how the neighboring pieces look together before filling the remaining space.",
+      "hi": "पहले छोटा हिस्सा सजाएँ। किसी मुख्य वस्तु या रंग को आधार बनाकर उसके पड़ोसी हिस्से मिलाएँ, फिर बाकी जगह भरें।",
+      "zh-CN": "先完成一个小区域。选一件显眼的物品或一种主色当参照，看看相邻部分放在一起的效果，再铺开处理其他地方。",
+      "ja": "小さな範囲から整えよう。目立つ物か色を基準にして隣り合う部分の見え方を確かめてから、残りを埋める。",
+      "fr": "Commencez par une petite zone. Prenez un objet ou une couleur comme repère et regardez l’effet des éléments voisins avant de remplir le reste.",
+      "ko": "작은 구역부터 꾸며 보세요. 눈에 띄는 물건이나 색 하나를 기준으로 주변 조합을 살핀 다음 나머지 공간을 채우세요."
+    }
+  },
+  "quiz": {
+    "games": [
+      "crowdict",
+      "curryillion",
+      "farflung",
+      "google-feud",
+      "noillirk",
+      "squillion"
+    ],
+    "text": {
+      "en": "Read the wording through to the end before entering a guess. A clue about the kind of answer expected can narrow a long list of plausible answers to just a few.",
+      "hi": "अनुमान भरने से पहले सवाल अंत तक पढ़ें। किस तरह का जवाब माँगा गया है, यह संकेत कई संभावनाएँ घटा सकता है।",
+      "zh-CN": "先把题目读到最后再作答。题目对答案类型的限定，往往能帮你从一长串猜测里留下几个真正合适的。",
+      "ja": "答えを入れる前に問題文を最後まで読もう。求められる答えの種類が分かると、思いついた候補を絞り込める。",
+      "fr": "Lisez l’énoncé jusqu’au bout avant de répondre. Un indice sur le type de réponse attendu suffit parfois à écarter plusieurs possibilités.",
+      "ko": "추측을 입력하기 전에 문장을 끝까지 읽으세요. 요구하는 답의 종류만 알아도 여러 후보를 줄일 수 있어요."
+    }
+  },
+  "rhythm": {
+    "games": [
+      "beat-brigade",
+      "bounce-path",
+      "challenge-rush",
+      "dancing-beat",
+      "fnf-music-3d",
+      "friday-night-funkin-doki-doki-takeover",
+      "friday-night-sprunki",
+      "geometry-vibes-3d",
+      "jump-to-the-rhythm-of-songs-musical-ball",
+      "orbit-beats",
+      "shape-rush",
+      "sphere-rush",
+      "tap-road-beat",
+      "tiles-hop-edm-rush"
+    ],
+    "text": {
+      "en": "Tap along with a simple section to find the pulse. When the pattern gets busy, keep that pulse in mind and watch for the first input that falls between beats.",
+      "hi": "सरल हिस्से में ताल के साथ टैप करें। पैटर्न घना हो जाए तो उसी लय को मन में रखें और दो बीट के बीच आने वाला पहला इनपुट देखें।",
+      "zh-CN": "先在简单的一段跟拍，找到稳定的节奏。图案变密后仍然在心里数拍，特别留意第一个落在两拍之间的动作。",
+      "ja": "簡単な区間で拍をつかもう。入力が増えたら同じ拍を意識しながら、拍の間に入る最初の操作に注目する。",
+      "fr": "Battez la mesure sur un passage simple. Quand le motif se densifie, gardez cette pulsation et repérez la première action qui tombe entre deux temps.",
+      "ko": "쉬운 구간에서 박자를 짚어 보세요. 패턴이 촘촘해지면 그 박자를 유지하면서 박과 박 사이에 들어가는 첫 입력을 찾으세요."
+    }
+  },
+  "volley": {
+    "games": [
+      "arcade-volley",
+      "beach-volleyball-clash-summer-smash",
+      "tennis-masters",
+      "tennis-masters-2026",
+      "volley-io",
+      "volley-random"
+    ],
+    "text": {
+      "en": "After returning the ball, watch the space you left open on your side. Recover toward the middle of that space while the ball is travelling to the other side.",
+      "hi": "गेंद लौटाने के बाद अपनी तरफ़ खाली जगह देखें। गेंद दूसरी तरफ़ जा रही हो तभी उस जगह के बीच की ओर लौटें।",
+      "zh-CN": "回球后看一眼自己这边露出的空当。趁球还在飞向对面的途中，往空当中间回一点。",
+      "ja": "返球したら自分側の空いた場所を見よう。球が相手へ向かう間に、その空間の中央へ少し戻っておく。",
+      "fr": "Après le renvoi, regardez l’espace laissé libre de votre côté. Replacez-vous vers le milieu de cette zone pendant que le ballon traverse le terrain.",
+      "ko": "공을 넘긴 뒤 내 쪽에 비어 있는 곳을 보세요. 공이 상대편으로 가는 동안 빈 공간 가운데로 조금 돌아오세요."
+    }
+  },
+  "wave": {
+    "games": [
+      "geometry-arrow-2",
+      "geometry-black-wave",
+      "geometry-vibes-2-online",
+      "sliding-wave",
+      "wave-race",
+      "wave-road"
+    ],
+    "text": {
+      "en": "Practice short changes of direction in a wide opening. Notice how far the wave rises or falls with a brief input before trying to thread it through a narrow corridor.",
+      "hi": "चौड़े रास्ते में छोटे दिशा-बदलाव आज़माएँ। सँकरी सुरंग से पहले देखें कि छोटे इनपुट से लहर कितनी ऊपर या नीचे जाती है।",
+      "zh-CN": "先在宽处练习短促地变向，观察短按一次会让波形上升或下降多少，再用这个手感穿窄道。",
+      "ja": "広い所で短く方向を切り替えてみよう。一瞬の入力でどれだけ上下するかつかんでから細い通路に入る。",
+      "fr": "Essayez de brefs changements de direction dans une zone large. Observez l’amplitude de la montée ou de la descente avant de tenter un couloir étroit.",
+      "ko": "넓은 곳에서 짧게 방향을 바꿔 보세요. 짧은 입력으로 얼마나 오르내리는지 확인한 다음 좁은 통로에 들어가세요."
+    }
+  },
+  "type": {
+    "games": [
+      "fun-typing-io",
+      "turbo-type-3d"
+    ],
+    "text": {
+      "en": "Look a few letters ahead while finishing the current word. If your accuracy slips, shorten that look-ahead to one letter until the keystrokes feel steady again.",
+      "hi": "मौजूदा शब्द पूरा करते समय कुछ अक्षर आगे देखें। गलतियाँ बढ़ें तो सिर्फ़ एक अक्षर आगे देखकर लय फिर पकड़ें।",
+      "zh-CN": "打完当前词之前，视线可以先往后扫几个字母。如果开始频繁出错，就只预看一个字母，等节奏稳了再加快。",
+      "ja": "今の単語を打ちながら数文字先を見よう。ミスが増えたら一文字先までに戻し、打鍵のリズムを整える。",
+      "fr": "Regardez quelques lettres en avance pendant la saisie. Si les erreurs s’accumulent, revenez à une seule lettre d’avance le temps de retrouver un rythme régulier.",
+      "ko": "단어를 마저 치면서 몇 글자 앞을 보세요. 오타가 늘면 한 글자만 미리 보며 타건 리듬을 되찾으세요."
+    }
+  },
+  "hide": {
+    "games": [
+      "chameleon-hideout",
+      "hide-and-seek-online",
+      "hide-n-seek",
+      "obby-chameleon-paint-hide",
+      "paint-and-seek-online",
+      "paint-hide-seek",
+      "sneaky-friends"
+    ],
+    "text": {
+      "en": "Look at a hiding place from the direction the seeker will approach. A spot that looks covered from inside can leave part of the character visible from the doorway.",
+      "hi": "छिपने की जगह को खोजने वाले की दिशा से देखें। अंदर से ढकी लगी जगह में भी दरवाज़े से पात्र का हिस्सा दिख सकता है।",
+      "zh-CN": "从寻找者可能走来的方向看藏身处。自己躲进去觉得挡得很严，门口看过来却可能露出半个角色。",
+      "ja": "探す側が来る方向から隠れ場所を見よう。内側からは隠れたつもりでも、入口からは体の一部が見えることがある。",
+      "fr": "Examinez la cachette depuis l’endroit où arrivera le chercheur. Un coin qui semble couvert de l’intérieur peut laisser voir le personnage depuis l’entrée.",
+      "ko": "술래가 올 방향에서 숨을 곳을 보세요. 안쪽에서는 가려진 것처럼 보여도 입구에서는 캐릭터 일부가 보일 수 있어요."
+    }
+  },
+  "team": {
+    "games": [
+      "blockfootball-3d-football-manager",
+      "brawl-football-speed-1-online",
+      "build-an-army",
+      "dream-draft-27",
+      "dynamons-10",
+      "dynamons-6",
+      "dynamons-world",
+      "football-draft-squad-builder",
+      "my-monster-pet-train-fight",
+      "obby-grow-a-chicken-fighter-3d",
+      "stickman-team-detroit"
+    ],
+    "text": {
+      "en": "Look at what your current lineup struggles to do before developing another character. Pick one weakness to improve and compare the next performance with the previous one.",
+      "hi": "नया पात्र विकसित करने से पहले मौजूदा दल की कमी देखें। एक कमज़ोरी चुनें और अगले प्रदर्शन को पिछले से मिलाएँ।",
+      "zh-CN": "培养下一名角色前，先看现有阵容在哪件事上吃力。只挑其中一项来补，再比较前后两次的表现。",
+      "ja": "次の育成を始める前に、今の構成の苦手な部分を見よう。一つに絞って補い、前回と次回の結果を見比べる。",
+      "fr": "Avant de développer un autre personnage, repérez une limite de votre formation actuelle. Travaillez ce point et comparez les deux performances.",
+      "ko": "다른 캐릭터를 키우기 전에 지금 구성에서 약한 부분을 보세요. 한 가지를 보완하고 다음 결과를 이전과 비교하세요."
+    }
+  },
+  "explore": {
+    "games": [
+      "alone-ii",
+      "backrooms-butcher",
+      "baldi-s-school",
+      "barry-s-schoolhouse-escape",
+      "battle-of-pirates",
+      "bayday-io",
+      "brookhaven-rp",
+      "car-theft-city",
+      "cat-freddy",
+      "check-wednesday-phone",
+      "city-hero",
+      "closed-city",
+      "criminal-russia-3d",
+      "deer-adventure",
+      "dont-go-through-that-door",
+      "dude-theft-auto",
+      "dumb-ways-jr-zany-s-hospital",
+      "escape-bear",
+      "escape-the-alien-prison",
+      "five-nights-at-christmas",
+      "fly-simulator-2d",
+      "forest-mouse",
+      "funny-city-gopniks",
+      "grand-city-auto-vi",
+      "grandpa",
+      "granny-2",
+      "granny-2-asylum-horror-house",
+      "granny-3-return-the-school",
+      "granny-4",
+      "granny-sponge-bob",
+      "halloween-chainsaw-massacre",
+      "hexbound",
+      "horror-nun-2",
+      "ice-baby-quest",
+      "ice-baby-quest-2",
+      "lion-king-simulator-wildlife-animal-hunting",
+      "miami-outlaw-x",
+      "mr-meat-house-of-flesh",
+      "ok-i-pull-up-capybay",
+      "palkovil-the-way-home",
+      "phasmophobia",
+      "pirate-world",
+      "playdough-school",
+      "poptropica",
+      "red-face-horror",
+      "sprunki-world-online-rp"
+    ],
+    "text": {
+      "en": "Use an easy-to-recognize landmark as the start of a short loop. Check one branch and return to that landmark before taking another, so similar-looking areas stay distinct.",
+      "hi": "पहचानी जा सकने वाली निशानी से छोटा चक्कर शुरू करें। एक रास्ता देखकर उसी निशानी पर लौटें, फिर दूसरा लें ताकि मिलती-जुलती जगहें न उलझें।",
+      "zh-CN": "选一个好认的地标当起点，每次只探索一条岔路。回到地标再换方向，就不容易把看起来很像的区域混在一起。",
+      "ja": "分かりやすい目印を起点にしよう。一つの分岐を調べて目印に戻ってから次へ向かうと、似た場所を取り違えにくい。",
+      "fr": "Prenez un repère facile à reconnaître comme point de départ. Explorez une branche et revenez à ce repère avant la suivante pour distinguer les lieux qui se ressemblent.",
+      "ko": "눈에 잘 띄는 지형물을 출발점으로 삼으세요. 갈림길 하나를 확인하고 돌아온 뒤 다음 길로 가면 비슷한 구역이 덜 헷갈려요."
+    }
+  },
+  "ball": {
+    "games": [
+      "1v1soccer-io",
+      "fiva-26-soccer",
+      "football-brawl",
+      "football-legends-2026",
+      "football-masters",
+      "football-stars",
+      "head-soccer-2024",
+      "hockey-random",
+      "ragdoll-football",
+      "ragdoll-football-2-players",
+      "ragdoll-soccer",
+      "retro-hockey",
+      "rocketgoal",
+      "soccer-euro-cup-2025",
+      "soccer-kick",
+      "soccer-random",
+      "soccer-tournament",
+      "turball-io"
+    ],
+    "text": {
+      "en": "Look where the ball will go after the next touch. Getting behind it with the goal ahead gives you a clearer angle than chasing it straight toward the side of the field.",
+      "hi": "अगले स्पर्श के बाद गेंद की दिशा सोचें। गोल सामने रखकर गेंद के पीछे आएँ ताकि किनारे की तरफ़ पीछा करने से बेहतर कोण मिले।",
+      "zh-CN": "先想下一次触球后，球会往哪走。绕到球后面，让球门落在前方，比一路跟着球冲向边线更容易打出角度。",
+      "ja": "次に触れた後の球の向きを考えよう。ゴールが正面になるよう球の後ろへ回ると、横へ追い続けるより狙いやすい。",
+      "fr": "Imaginez où ira le ballon au prochain contact. Passez derrière lui avec le but devant vous pour obtenir un meilleur angle qu’en le poursuivant vers le bord.",
+      "ko": "다음에 건드린 뒤 공이 갈 방향을 생각하세요. 옆줄로 계속 따라가기보다 골대가 앞에 오도록 공 뒤로 돌아가면 각도가 좋아져요."
+    }
+  },
+  "gate": {
+    "games": [
+      "arrow-count-master",
+      "count-master",
+      "crowd-gate-stickman-rush",
+      "upgrade-the-cars",
+      "zombie-army-rush"
+    ],
+    "text": {
+      "en": "Read the next gate while you still have room to change your line. Work out the result for the number you have now before heading toward the larger-looking sign.",
+      "hi": "दिशा बदलने की जगह रहते अगला गेट पढ़ें। बड़ा दिखता अंक चुनने से पहले अपनी मौजूदा संख्या पर उसका नतीजा निकालें।",
+      "zh-CN": "还有空间变线时就看下一道门。用手头的数字先算实际结果，牌子上写的数大未必代表过去后更多。",
+      "ja": "進路を変えられるうちに次のゲートを読もう。表示の数字の大きさで決めず、今の数で通った場合の結果を計算する。",
+      "fr": "Lisez la prochaine porte tant que vous pouvez changer de trajectoire. Calculez le résultat avec votre nombre actuel avant de choisir le plus gros chiffre affiché.",
+      "ko": "경로를 바꿀 수 있을 때 다음 게이트를 읽으세요. 표시된 숫자의 크기만 보지 말고 현재 수치로 통과한 결과를 먼저 계산하세요."
+    }
+  },
+  "story": {
+    "games": [
+      "bad-parenting",
+      "bloodmoney-remake",
+      "diner-in-the-storm",
+      "e-life-simulation",
+      "miside",
+      "picnic-with-granny",
+      "that-weirdo-stas",
+      "verity",
+      "wacky-nursery",
+      "wacky-nursery-2"
+    ],
+    "text": {
+      "en": "After a conversation or choice, look again at the people and objects nearby. A line that seemed incidental earlier can take on a different meaning once you know what someone wants.",
+      "hi": "बातचीत या चुनाव के बाद पास के लोगों और चीज़ों को फिर देखें। किसी की चाह समझ आने पर पहले मामूली लगी बात भी नया संकेत दे सकती है।",
+      "zh-CN": "对话或选择结束后，回头看看身边的人和物。知道角色想要什么之后，之前一句不起眼的话也可能有了新意思。",
+      "ja": "会話や選択の後は、周りの人物や物を見直そう。相手の目的が分かると、先ほどは気に留めなかった言葉の意味が変わることがある。",
+      "fr": "Après un échange ou un choix, revenez aux personnes et aux objets proches. Une remarque anodine peut prendre un autre sens une fois le souhait d’un personnage compris.",
+      "ko": "대화나 선택을 마치면 주변 인물과 물건을 다시 보세요. 상대가 원하는 것을 안 뒤에는 아까 흘려들은 말이 다르게 들릴 수 있어요."
+    }
+  },
+  "path": {
+    "games": [
+      "blendrix",
+      "block-slide",
+      "cat-blocks",
+      "chomp-chase",
+      "dig-flow-save-water",
+      "exitblocks-color-match-puzzle",
+      "hard-puzzle-color-lines",
+      "light-and-dark",
+      "mahjong-puzzle-tile-match",
+      "portal-hop",
+      "slidee",
+      "snowprints",
+      "tomb-of-the-mask",
+      "tomb-of-the-mask-color",
+      "track-puzzle"
+    ],
+    "text": {
+      "en": "Trace the route backward from the destination to its last turn. That short final stretch often shows which space must stay clear while you work out the rest of the path.",
+      "hi": "मंज़िल से आखिरी मोड़ तक रास्ता उलटा सोचें। इससे पता चलेगा कि बाकी रास्ता बनाते समय कौन सी जगह खुली रखनी है।",
+      "zh-CN": "从终点倒着找到最后一个转弯。先想清楚这最后一小段怎么接，往往就知道规划前半段时该把哪处空出来。",
+      "ja": "ゴールから最後の曲がり角まで逆にたどろう。最後の短い区間を見ると、途中を考える間に空けておくべき場所が分かる。",
+      "fr": "Remontez le chemin depuis l’arrivée jusqu’au dernier virage. Ce court tronçon indique souvent quelle case garder libre pour construire le reste du trajet.",
+      "ko": "목적지에서 마지막 모퉁이까지 거꾸로 짚어 보세요. 이 짧은 구간을 먼저 보면 나머지 경로를 짤 때 어디를 비워 둘지 알기 쉬워요."
+    }
+  },
+  "stack": {
+    "games": [
+      "stack-rush",
+      "tower-rise"
+    ],
+    "text": {
+      "en": "Use one edge of the base as a reference while the next piece moves. Watch when its edge lines up, then compare the overhang on the left and right after it lands.",
+      "hi": "अगला हिस्सा चलते समय आधार का एक किनारा देखें। किनारे मिलने का पल पहचानें और उतरने के बाद दोनों तरफ़ निकला भाग मिलाएँ।",
+      "zh-CN": "用底座的一条边当参照，看移动中的那块什么时候与它对齐。落下后比较左右两侧多出来的部分，下次就知道该早按还是晚按。",
+      "ja": "土台の片側の縁を基準にしよう。動くピースの縁が重なる瞬間を見て、着地後に左右のはみ出し方を比べる。",
+      "fr": "Prenez un bord de la base comme repère. Observez quand la pièce mobile s’aligne, puis comparez ce qui dépasse à gauche et à droite une fois posée.",
+      "ko": "받침 한쪽 끝을 기준으로 삼으세요. 움직이는 조각의 끝이 맞는 순간을 보고 착지한 뒤 양옆으로 튀어나온 정도를 비교하세요."
+    }
+  },
+  "mini": {
+    "games": [
+      "boxity-io",
+      "dumb-ways-to-die",
+      "dumb-ways-to-die-2-the-games",
+      "dumb-ways-to-die-3-world-tour",
+      "fun-ragdoll-challenge",
+      "madness-lab",
+      "mini-tap-challenge-games",
+      "snowy-adventures-with-noob-and-pro",
+      "squid-challenge",
+      "tinglora-asmr"
+    ],
+    "text": {
+      "en": "At the start of each new activity, look for the object that just appeared and what the prompt asks you to do with it. The gesture that finished the previous scene may have a different effect here.",
+      "hi": "नई गतिविधि में पहले नई वस्तु और उससे जुड़ा निर्देश देखें। पिछला दृश्य खत्म करने वाला इशारा यहाँ कुछ और कर सकता है।",
+      "zh-CN": "每换一个小项目，先看新出现了什么、提示让你怎么操作。同一个手势到了下一幕，作用可能已经变了。",
+      "ja": "新しい課題では、現れた物と指示の動詞を先に見よう。前の場面を終えた操作が、ここでは別の働きをすることがある。",
+      "fr": "À chaque activité, repérez le nouvel objet et le geste demandé. Le mouvement qui terminait la scène précédente peut avoir un autre effet ici.",
+      "ko": "새 활동이 시작되면 새로 뜬 물건과 지시하는 동작부터 보세요. 직전 장면을 끝낸 동작이 이번에는 다르게 작용할 수 있어요."
+    }
+  },
+  "line": {
+    "games": [
+      "four-in-a-row",
+      "tic-tac-toe-io"
+    ],
+    "text": {
+      "en": "Before extending your own line, count the opponent’s longest one. Check both ends: closing one end still leaves a winning move if the other end is open and reachable.",
+      "hi": "अपनी कतार बढ़ाने से पहले विरोधी की सबसे लंबी कतार गिनें। दोनों छोर देखें, दूसरा खुला हो तो एक छोर रोकना काफी नहीं होगा।",
+      "zh-CN": "接自己的连线前，先数对手最长的一排。两头都要看，只堵一端时，另一端如果能落子，对方仍可能直接连成。",
+      "ja": "自分の列を伸ばす前に、相手の一番長い列を数えよう。両端を調べ、片側をふさいでも反対側で完成しないか確認する。",
+      "fr": "Avant d’allonger votre ligne, comptez la plus longue de l’adversaire. Vérifiez ses deux extrémités pour éviter de lui laisser une case gagnante à l’autre bout.",
+      "ko": "내 줄을 늘리기 전에 상대의 가장 긴 줄을 세어 보세요. 한쪽을 막아도 반대편에 놓아 완성할 수 있으니 양끝을 확인하세요."
+    }
+  },
+  "pool": {
+    "games": [
+      "8-ball-pool-challenge",
+      "9-ball-pool",
+      "billiards-master",
+      "cue-duel"
+    ],
+    "text": {
+      "en": "Work backward from the pocket to the object ball. The point where that line meets the ball helps you choose where the cue ball needs to make contact.",
+      "hi": "पॉकेट से लक्ष्य गेंद तक उलटी रेखा सोचें। रेखा जहाँ गेंद से मिलती है, उससे सफेद गेंद के संपर्क की दिशा तय करें।",
+      "zh-CN": "从袋口向目标球倒着看一条直线。沿这条线判断白球需要从哪一侧接触目标球，再摆好击球方向。",
+      "ja": "ポケットから的球へ線を逆にたどろう。その線から、手球を的球のどちら側に当てればよいか考える。",
+      "fr": "Tracez mentalement une ligne de la poche à la bille visée. Prolongez-la pour déterminer de quel côté la bille blanche doit toucher la bille objet.",
+      "ko": "포켓에서 목적구까지 선을 거꾸로 그어 보세요. 그 선을 연장하면 수구가 목적구의 어느 쪽을 맞혀야 할지 잡기 쉬워요."
+    }
+  },
+  "coop": {
+    "games": [
+      "fireboy-and-watergirl",
+      "fireboy-and-watergirl-2",
+      "fireboy-and-watergirl-3",
+      "fireboy-and-watergirl-4",
+      "fireboy-and-watergirl-5",
+      "fireboy-and-watergirl-6",
+      "fireboy-watergirl-7-and-friends"
+    ],
+    "text": {
+      "en": "Decide which character needs to move first before sending both forward. Leave the other in a stable spot until you can see the result of that first move.",
+      "hi": "दोनों को बढ़ाने से पहले तय करें कि किसे पहले चलना है। पहली चाल का असर दिखने तक दूसरे को स्थिर जगह पर रखें।",
+      "zh-CN": "先商量好哪名角色先动。另一名先停在稳妥的位置，等看清第一步的结果再跟，比较容易找出两个人该怎么配合。",
+      "ja": "二人を同時に動かす前に、どちらが先か決めよう。最初の動きの結果が見えるまで、もう一人は安定した場所で待つ。",
+      "fr": "Décidez qui doit partir en premier. Laissez l’autre personnage en position stable jusqu’à voir l’effet du premier déplacement.",
+      "ko": "둘을 동시에 움직이기 전에 먼저 갈 캐릭터를 정하세요. 첫 움직임의 결과가 보일 때까지 다른 캐릭터는 안정된 곳에서 기다리세요."
+    }
+  },
+  "fashion": {
+    "games": [
+      "3d-acrylic-nail-nail-art-game",
+      "animal-hair-salon",
+      "anime-couple-avatar-maker",
+      "brainrots-dress-up-interior-design",
+      "christmas-girls-dress-up",
+      "cozy-art-studio",
+      "diy-cake-making",
+      "diy-ugly-christmas-sweater",
+      "dress-to-impress",
+      "ellie-summer-spa-beauty-salon",
+      "fashionista-christmas-eve-party",
+      "gacha-club",
+      "hair-salon",
+      "iconic-halloween-costumes",
+      "idol-livestream-doll-dress-up",
+      "makeup-fruits",
+      "paper-doll-diary--chibi-dolls",
+      "paper-doll-dress-up",
+      "toca-boca"
+    ],
+    "text": {
+      "en": "Choose one feature you want people to notice first. Try two colors or finishes beside that feature and compare them at the scale of the whole design.",
+      "hi": "पहले एक हिस्सा तय करें जिस पर नज़र जाए। उसके पास दो रंग या फ़िनिश आज़माकर पूरे डिज़ाइन में उनका असर देखें।",
+      "zh-CN": "先选好最想让人第一眼看到的部分。在它旁边试两种配色或质感，再退回来看整体，比较哪种更突出重点。",
+      "ja": "最初に目を引かせたい部分を一つ決めよう。その隣で二つの色や質感を試し、全体で見たときの印象を比べる。",
+      "fr": "Choisissez le détail qui doit attirer le regard. Essayez deux couleurs ou finitions à côté, puis comparez leur effet sur l’ensemble de la création.",
+      "ko": "가장 먼저 눈에 띄었으면 하는 부분을 정하세요. 그 옆에 두 가지 색이나 질감을 시험하고 전체 디자인에서 어떻게 보이는지 비교하세요."
+    }
+  },
+  "cards": {
+    "games": [
+      "daily-solitaire",
+      "four-colors",
+      "freecell",
+      "rummikub",
+      "solitaire-",
+      "solitaire-klondike-treasure-island",
+      "solitaire-the-collection",
+      "solitaire-tripeaks",
+      "spades",
+      "zap"
+    ],
+    "text": {
+      "en": "When two plays are available, look at what each would leave in your hand or on the table. Favor the move that leaves a second legal option if the next turn goes differently than expected.",
+      "hi": "दो चालें मिलें तो दोनों के बाद हाथ या मेज़ पर बची चीज़ें देखें। ऐसी चाल चुनें जो अगली बारी बदलने पर दूसरा वैध विकल्प छोड़े।",
+      "zh-CN": "有两种可行走法时，分别想一下打完后手里或桌上会剩什么。优先保留后续还能换一种走法的选择。",
+      "ja": "二通り出せるときは、それぞれ手元や場に何が残るか見よう。次の展開が予想と違っても別の手を選べる方が動きやすい。",
+      "fr": "Entre deux coups, regardez ce que chacun laisserait dans votre main ou sur la table. Gardez une deuxième option jouable si le tour suivant vous surprend.",
+      "ko": "두 수가 가능하면 각각 손이나 판에 무엇을 남기는지 보세요. 다음 차례가 예상과 달라도 다른 수를 둘 수 있는 쪽을 고르세요."
+    }
+  },
+  "names": {
+    "games": [
+      "love-tester",
+      "love-tester-3"
+    ],
+    "text": {
+      "en": "Try a nickname and then the full spelling while leaving the second entry alone. Compare the two results as a word game with friends.",
+      "hi": "दूसरी एंट्री वही रखकर पहले उपनाम और फिर पूरा नाम आज़माएँ। दोस्तों के साथ दोनों नतीजे शब्दों के खेल की तरह मिलाएँ।",
+      "zh-CN": "第二个名字保持不动，第一个先填昵称、再填全名。和朋友一起看看只换个写法，两次结果会有什么变化。",
+      "ja": "二つ目の名前をそのままにして、一つ目を愛称とフルネームで試そう。友達と言葉遊びの感覚で結果を比べてみよう。",
+      "fr": "Gardez le deuxième nom et essayez d’abord un surnom, puis le prénom complet dans la première case. Comparez les résultats entre amis comme un jeu de mots.",
+      "ko": "두 번째 이름은 그대로 두고 첫 칸에 별명과 전체 이름을 차례로 넣어 보세요. 친구와 말놀이처럼 결과를 비교해 보세요."
+    }
+  },
+  "hidden": {
+    "games": [
+      "camo-sniper",
+      "find-the-brainrot",
+      "find-the-frog--hidden-objects",
+      "find-the-pets",
+      "funny-finds-hidden-object-game",
+      "hidden-object-clues-and-mysteries",
+      "hidden-object-my-hotel",
+      "hidden-object-street-of-secrets",
+      "hidden-paint-3d",
+      "hide-and-luig"
+    ],
+    "text": {
+      "en": "Look for the target’s outline before its color. Scan one strip of the scene at a time and check where objects overlap, since a partly covered shape can look unfamiliar.",
+      "hi": "रंग से पहले लक्ष्य की रूपरेखा ढूँढें। दृश्य को पट्टियों में देखें और जहाँ चीज़ें एक-दूसरे को ढकती हैं वहाँ ध्यान दें।",
+      "zh-CN": "先记轮廓，再找颜色。把场景分成几条逐一查看，物品互相遮住的交界处尤其值得看，露出半边的形状往往不好认。",
+      "ja": "色より先に探す物の輪郭を覚えよう。画面を帯状に区切って見て、形が分かりにくい物の重なりを確認する。",
+      "fr": "Cherchez d’abord la silhouette. Balayez la scène bande par bande et inspectez les chevauchements, car une forme à moitié masquée peut sembler inconnue.",
+      "ko": "색보다 찾을 대상의 윤곽을 먼저 떠올리세요. 장면을 구역별로 훑고 물건이 겹친 곳도 보세요. 반쯤 가려진 모양은 낯설게 보일 수 있어요."
+    }
+  },
+  "match": {
+    "games": [
+      "diamant-match-3-sky-story",
+      "garden-tales",
+      "garden-tales-2",
+      "jewel-shuffle",
+      "labubu-and-treasures-fun-adventure",
+      "mansion-design--match-3",
+      "papa-cherry-saga",
+      "popping-candies",
+      "royal-jewels-match",
+      "tidewell"
+    ],
+    "text": {
+      "en": "If two matches are available, compare the spaces that will open around them. Choose the one that brings new pieces into the area where you still need progress.",
+      "hi": "दो मेल संभव हों तो दोनों से खाली होने वाली जगह मिलाएँ। उस मेल को चुनें जो काम बाकी वाले हिस्से में नए टुकड़े लाए।",
+      "zh-CN": "同时看到两组能消的时，比较它们消掉后会腾出哪些位置。优先选能让新棋子进入未完成区域的那组。",
+      "ja": "二つ消せるときは、それぞれの周りに空く場所を比べよう。まだ進めたい区画へ新しいピースが入る方を選ぶ。",
+      "fr": "Entre deux alignements, comparez les cases qui se libéreront. Choisissez celui qui amènera de nouvelles pièces dans la zone où il reste du travail.",
+      "ko": "두 조합이 보이면 사라지고 남을 빈칸을 비교하세요. 아직 해결할 곳으로 새 조각이 들어오는 조합을 고르세요."
+    }
+  },
+  "word": {
+    "games": [
+      "connect-associations",
+      "outspell",
+      "word-finder",
+      "words-of-wonders",
+      "wordscapes"
+    ],
+    "text": {
+      "en": "Read the letters or words aloud in a different order. Starting with a different piece can reveal a combination you kept overlooking when reading from left to right.",
+      "hi": "अक्षर या शब्द अलग क्रम में पढ़ें। दूसरी जगह से शुरू करने पर बाएँ से दाएँ पढ़ते समय छूटा संयोजन दिख सकता है।",
+      "zh-CN": "换个顺序把字母或词念一遍。改从另一项开头，往往能看出一直从左往右读时漏掉的组合。",
+      "ja": "文字や単語を違う順番で読んでみよう。別のものから始めると、左から順に見たときに見逃した組み合わせに気づきやすい。",
+      "fr": "Lisez les lettres ou les mots dans un autre ordre. Un nouveau point de départ peut faire apparaître une combinaison passée inaperçue à la lecture de gauche à droite.",
+      "ko": "글자나 단어를 다른 순서로 읽어 보세요. 다른 곳에서 시작하면 왼쪽부터 읽을 때 놓친 조합이 보일 수 있어요."
+    }
+  },
+  "connect": {
+    "games": [
+      "dream-pet-link",
+      "mahjong-connect"
+    ],
+    "text": {
+      "en": "For matching symbols near opposite edges, trace a route along the outside first. Count the corners and check each straight segment for a tile that still blocks the connection.",
+      "hi": "दोनों किनारों के पास समान निशान हों तो पहले बाहर की ओर रास्ता सोचें। मोड़ गिनें और हर सीधी रेखा में रुकावट देखें।",
+      "zh-CN": "相同图案靠近不同边缘时，先沿外围试着连一条线。数一下转角，再逐段检查直线上是否还挡着牌。",
+      "ja": "同じ絵柄が別々の端にあるときは、まず外周を通る道をたどろう。曲がり角を数え、各直線に牌が残っていないか見る。",
+      "fr": "Pour deux symboles près de bords différents, essayez d’abord un trajet par l’extérieur. Comptez les angles et vérifiez que chaque segment est libre.",
+      "ko": "같은 무늬가 서로 다른 가장자리 근처에 있으면 바깥쪽 길부터 그려 보세요. 꺾이는 횟수를 세고 각 직선에 막는 패가 없는지 확인하세요."
+    }
+  },
+  "dice": {
+    "games": [
+      "backgammon-multiplayer",
+      "backgammon-narde",
+      "classic-backgammon"
+    ],
+    "text": {
+      "en": "Try the two dice in both orders before moving a checker. The total distance is the same, but the intermediate point can make one order legal when the other is blocked.",
+      "hi": "गोटी चलाने से पहले दोनों पासों को दोनों क्रम में सोचें। कुल दूरी बराबर है, पर बीच वाला खाना एक क्रम को रोक सकता है।",
+      "zh-CN": "动棋子前，把两颗骰子的顺序各推演一次。总步数虽然一样，中途落脚点却不同，一种走法被堵时，倒过来可能走得通。",
+      "ja": "駒を動かす前に二つの出目の順番を入れ替えて考えよう。合計は同じでも途中で止まる場所が違い、片方だけ通れることがある。",
+      "fr": "Essayez mentalement les dés dans les deux ordres. La distance totale reste la même, mais la case intermédiaire peut bloquer un ordre et laisser passer l’autre.",
+      "ko": "말을 옮기기 전에 두 주사위 순서를 바꿔 생각하세요. 총거리는 같아도 중간에 서는 곳이 달라 한쪽 순서로만 갈 수 있어요."
+    }
+  },
+  "pet": {
+    "games": [
+      "hatch-a-capybara",
+      "kitty-kitty",
+      "pou"
+    ],
+    "text": {
+      "en": "Try one care action and watch your pet’s reaction before choosing another. That pause makes it easier to connect a change in its expression or activity to what you just did.",
+      "hi": "देखभाल की एक क्रिया करके अगली चुनने से पहले पालतू का व्यवहार देखें। तब हावभाव का बदलाव सही क्रिया से जोड़ पाएँगे।",
+      "zh-CN": "一次只做一项照料，留点时间看宠物的反应。它的表情或动作变了，你也更容易知道是刚才哪件事起的作用。",
+      "ja": "お世話を一つしたら、次を選ぶ前に反応を見よう。表情や動きの変化と、今したことの関係が分かりやすくなる。",
+      "fr": "Essayez un soin et observez la réaction de votre compagnon avant le suivant. Vous verrez plus facilement quel geste a changé son expression ou son activité.",
+      "ko": "한 가지 돌봄 행동을 한 뒤 반응을 보고 다음 행동을 고르세요. 표정이나 움직임의 변화가 어떤 행동 때문인지 알기 쉬워요."
+    }
+  },
+  "park": {
+    "games": [
+      "parking-adventure",
+      "parking-fury-3d-night-city"
+    ],
+    "text": {
+      "en": "Look at the approach to the parking space as well as the space itself. Line up before you reach the entrance so the last part of the move needs less steering.",
+      "hi": "पार्किंग की जगह के साथ वहाँ पहुँचने का रास्ता भी देखें। प्रवेश से पहले सीध बना लें ताकि अंत में कम मोड़ना पड़े।",
+      "zh-CN": "看车位时，也看一下开进去前的那段路。到入口前先把车身摆正，最后一小段就不必大幅打方向。",
+      "ja": "駐車枠だけでなく手前の進入路も見よう。入口までに向きを合わせると、最後は小さな調整で収まる。",
+      "fr": "Examinez l’approche autant que la place elle-même. Alignez-vous avant l’entrée pour réduire les corrections dans les derniers mètres.",
+      "ko": "주차 자리뿐 아니라 진입 경로도 보세요. 입구 전에 차체를 맞춰 두면 마지막에는 방향을 조금만 고쳐도 돼요."
+    }
+  },
+  "clean": {
+    "games": [
+      "ballpit-clean-master",
+      "cash-cleaner-simulator",
+      "clean-house-clearing-trash-and-dirt",
+      "cleaning-simulator"
+    ],
+    "text": {
+      "en": "Finish one small patch before moving across the room. The boundary between the cleared patch and the untouched area makes overlooked pieces easier to spot.",
+      "hi": "कमरे में आगे बढ़ने से पहले एक छोटा हिस्सा पूरा साफ़ करें। साफ़ और बाकी हिस्से की सीमा पर छूटी चीज़ें आसानी से दिखती हैं।",
+      "zh-CN": "先完整清好一小块，再往房间另一侧移动。顺着干净区域与未处理区域的分界线看，漏下的小东西更容易发现。",
+      "ja": "部屋を横切る前に一角を片づけよう。終えた場所と手つかずの場所の境目を見ると、取り残しに気づきやすい。",
+      "fr": "Terminez une petite surface avant de traverser la pièce. La limite entre la partie nette et le reste aide à repérer ce que vous avez oublié.",
+      "ko": "작은 구역 하나를 끝낸 다음 다른 곳으로 가세요. 정리한 곳과 아직 손대지 않은 곳의 경계를 보면 놓친 것이 잘 보여요."
+    }
+  },
+  "mix": {
+    "games": [
+      "chilly-guy-sprunky",
+      "sprunki-2c27-1",
+      "sprunki-baby-retake",
+      "sprunki-challenge",
+      "sprunki-kissing-mod",
+      "sprunki-night-time",
+      "sprunki-phase-3",
+      "sprunki-phase-4",
+      "sprunki-secret-ragdoll",
+      "sprunki-simulator-3d",
+      "sprunkybox"
+    ],
+    "text": {
+      "en": "Let a short loop repeat twice before adding the next sound. Listen for the moment the new part enters, then try a different voice in that position and compare the beat.",
+      "hi": "अगली आवाज़ जोड़ने से पहले छोटी लूप दो बार सुनें। नया हिस्सा जहाँ आता है वहाँ दूसरी आवाज़ रखकर ताल मिलाएँ।",
+      "zh-CN": "让一小段循环先放两遍，再加下一个声音。听清新声部从哪一拍进入，然后在同一位置换个声部比较。",
+      "ja": "短いループを二周聴いてから次の音を加えよう。新しい音の入りを確かめ、同じ場所に別の声を置いて拍の印象を比べる。",
+      "fr": "Laissez tourner une boucle deux fois avant d’ajouter un son. Écoutez à quel moment la nouvelle partie entre, puis essayez une autre voix à sa place.",
+      "ko": "짧은 루프를 두 번 들은 뒤 다음 소리를 넣으세요. 새 파트가 들어오는 박자를 듣고 같은 자리에 다른 목소리를 넣어 비교하세요."
+    }
+  },
+  "role": {
+    "games": [
+      "impostor",
+      "liars-bar",
+      "murder-mystery",
+      "murder-mystery-2-online",
+      "whos-your-daddy"
+    ],
+    "text": {
+      "en": "Check what your assigned role needs before interpreting another player’s move. The same action can help one role and work against another.",
+      "hi": "दूसरे खिलाड़ी की चाल समझने से पहले अपने मिले हुए रोल का लक्ष्य देखें। एक ही काम एक रोल को मदद और दूसरे को नुकसान दे सकता है।",
+      "zh-CN": "先弄清自己拿到的身份要完成什么，再解读其他玩家的动作。同一个举动对不同身份可能有完全不同的意义。",
+      "ja": "ほかの人の行動を読む前に、自分の役の目的を確認しよう。同じ行動でも役によって有利にも不利にもなる。",
+      "fr": "Vérifiez l’objectif de votre rôle avant d’interpréter le geste d’un autre joueur. La même action peut servir un rôle et desservir l’autre.",
+      "ko": "다른 플레이어의 행동을 해석하기 전에 내 역할의 목표부터 확인하세요. 같은 행동도 역할에 따라 도움이 되거나 불리할 수 있어요."
+    }
+  },
+  "sound": {
+    "games": [
+      "asmr-girl-livestream-mukbang",
+      "labubu-doll-mukbang-asmr-unblocked",
+      "relax-box-asmr-mini-games",
+      "voice-zoo"
+    ],
+    "text": {
+      "en": "Try a single interaction and let its sound finish. Repeat it once, then choose a different object so the two sounds are easy to tell apart.",
+      "hi": "एक चीज़ से क्रिया करके उसकी आवाज़ पूरी सुनें। उसे एक बार दोहराएँ, फिर दूसरी चीज़ चुनकर आवाज़ों का फ़र्क सुनें।",
+      "zh-CN": "先单独操作一次，让声音完整放完。重复一遍后再换另一件物品，两种声音的差别会更清楚。",
+      "ja": "一つだけ操作して音を最後まで聴こう。一度繰り返してから別の物を選ぶと、二つの音の違いが分かりやすい。",
+      "fr": "Essayez une interaction et laissez le son se terminer. Répétez-la une fois avant de choisir un autre objet pour mieux entendre la différence.",
+      "ko": "한 번 조작하고 소리가 끝날 때까지 들어 보세요. 한 차례 반복한 뒤 다른 물건을 골라 두 소리의 차이를 들어 보세요."
+    }
+  },
+  "collect": {
+    "games": [
+      "baolings-mystery-dumpling-unbox",
+      "be-a-lucky-block",
+      "brainrot-arena-online",
+      "break-a-lucky-block",
+      "case-simulator-cars",
+      "catch-lucky-block-for-sprunki-3d",
+      "catch-the-snowmen",
+      "collect-brainrot-arena",
+      "cowboy-safari",
+      "get-tall-and-fall",
+      "hatch-or-steal-online",
+      "italian-brainrot-neuro-beasts",
+      "obby-swim-for-brainrots",
+      "pet-run-bridge-of-heart",
+      "pet-simulator",
+      "ride-your-pet",
+      "rob-the-brainrot",
+      "snake-of-bullets-collect-and-shoot",
+      "snow-ball-racing-mutliplayer",
+      "starr-drops",
+      "steal-a-fish",
+      "steal-an-egg-original",
+      "steal-animal-eggs-online",
+      "steal-brainrot-eggs",
+      "steal-car-duel"
+    ],
+    "text": {
+      "en": "Check what changed after your first pickup. Watch whether it adds to a total, fills an empty collection spot or gives you something to use, then choose the next pickup with that result in mind.",
+      "hi": "पहली चीज़ लेने के बाद बदलाव देखें। गिनती बढ़ी, संग्रह में नई जगह भरी या इस्तेमाल की चीज़ मिली? उसी हिसाब से अगली चीज़ चुनें।",
+      "zh-CN": "拿到第一件东西后，看看变化发生在哪儿。是总数增加、图鉴多了一格，还是手里多了能用的物品？弄清用途再挑下一个目标。",
+      "ja": "最初に一つ取ったら変化を見よう。数が増えたか、図鑑が埋まったか、使える物が増えたかを確かめて次を選ぶ。",
+      "fr": "Regardez ce qui change à la première collecte. Le total augmente-t-il, une case se remplit-elle ou obtenez-vous un objet à utiliser ? Choisissez le suivant en conséquence.",
+      "ko": "첫 물건을 얻고 무엇이 달라졌는지 보세요. 개수가 늘었는지, 수집 칸이 찼는지, 쓸 물건이 생겼는지 확인한 뒤 다음 대상을 정하세요."
+    }
+  },
+  "color": {
+    "games": [
+      "color-pixels-coloring-by-numbers",
+      "coloring-book--color-by-number",
+      "coloring-by-numbers-pixel-room",
+      "jewel-coloring",
+      "jewel-coloring-crystal-sorting",
+      "numicolor",
+      "satis-coloring-journal",
+      "stand-on-the-right-color-robby"
+    ],
+    "text": {
+      "en": "Pick out the requested color before looking for a place to use it. Compare neighboring shades side by side when two areas look similar.",
+      "hi": "पहले माँगा गया रंग पहचानें, फिर उसकी जगह ढूँढें। दो हिस्से मिलते लगें तो पास के रंगों को साथ रखकर देखें।",
+      "zh-CN": "先认准提示给出的颜色，再找它对应的位置。两个区域看起来很接近时，把相邻色块放在一起对照。",
+      "ja": "先に指定された色を確かめてから使う場所を探そう。似た色があるときは隣り合う色を見比べる。",
+      "fr": "Identifiez d’abord la couleur demandée, puis cherchez où elle va. Comparez les teintes voisines côte à côte quand deux zones se ressemblent.",
+      "ko": "지정한 색을 먼저 확인한 뒤 쓸 곳을 찾으세요. 두 구역이 비슷해 보이면 이웃한 색을 나란히 비교하세요."
+    }
+  },
+  "map": {
+    "games": [
+      "frontwars-io",
+      "obby-battle-on-the-keyboard",
+      "paint-blasters",
+      "stick-warriors-new-battle"
+    ],
+    "text": {
+      "en": "Follow the boundary between two territories for a moment. A change at that edge tells you more about which area is contested than a glance at the total amount of each color.",
+      "hi": "दो इलाकों की सीमा को कुछ देर देखें। कुल रंग गिनने से बेहतर, बदलती सीमा से पता चलता है कि खींचतान कहाँ है।",
+      "zh-CN": "盯着两片领地的交界看一会儿。比起只看哪种颜色占得多，边界在哪里变化更能说明双方正在争哪一块。",
+      "ja": "二つの陣地の境目をしばらく見よう。色の総面積よりも、境目の変化から今どこを取り合っているか読みやすい。",
+      "fr": "Suivez un instant la frontière entre deux territoires. Son déplacement indique mieux la zone disputée que la surface totale de chaque couleur.",
+      "ko": "두 영역의 경계를 잠깐 살피세요. 색별 전체 면적보다 경계가 움직이는 곳을 보면 어느 구역을 다투는지 잘 보여요."
+    }
+  },
+  "arena": {
+    "games": [
+      "armor-clash",
+      "aura-edit-arena-obby",
+      "battle-ground-battle-royale",
+      "battle-shot-elite",
+      "chicken",
+      "cs-1",
+      "dashot-io",
+      "fragen",
+      "half-life-deathmatch",
+      "hazmob-fps",
+      "ks-2-snipers",
+      "ks-z",
+      "military-strike",
+      "mine-blade-online",
+      "obby-duelists-online",
+      "retakes-io",
+      "rivals-arena",
+      "sniper-vs-99-players",
+      "snipers-arena",
+      "space-wars-battleground",
+      "squad-brawls",
+      "steel-front",
+      "swat-ops-bodycamera",
+      "tapshot-io",
+      "veck-io",
+      "vortex-9",
+      "war-of-gun",
+      "war-the-knights",
+      "warfare-1942",
+      "world-wars-tanks",
+      "zombie-battle-royale"
+    ],
+    "text": {
+      "en": "Check what the current match counts toward its result. Watch the score or remaining-player display after an exchange to see which actions actually moved you closer to the round objective.",
+      "hi": "देखें कि मौजूदा मैच में नतीजा किस आधार पर तय होता है। एक भिड़ंत के बाद स्कोर या बचे खिलाड़ियों की गिनती देखकर समझें कि लक्ष्य की ओर क्या बदला।",
+      "zh-CN": "先看本局按什么判定结果。一次交锋后留意比分或剩余人数的变化，就能分清哪些动作确实让你更接近这局的目标。",
+      "ja": "現在の試合の勝敗条件を確認しよう。一度のやり取りの後に得点や残り人数を見て、何が目標の達成につながったか確かめる。",
+      "fr": "Vérifiez comment se décide le résultat de la manche. Après un échange, regardez le score ou le nombre de joueurs restants pour comprendre ce qui vous rapproche de l’objectif.",
+      "ko": "이번 경기의 결과를 정하는 기준을 확인하세요. 한 번 맞붙은 뒤 점수나 남은 인원이 어떻게 변했는지 보면 목표에 가까워진 행동을 알 수 있어요."
+    }
+  },
+  "slow": {
+    "games": [
+      "time-shooter",
+      "time-shooter-2",
+      "time-shooter-3-swat"
+    ],
+    "text": {
+      "en": "Make one brief movement, then pause and compare the positions on screen. Use the distance things travelled during that tiny input to judge how much the next movement will advance the scene.",
+      "hi": "ज़रा सा चलकर रुकें और स्क्रीन पर चीज़ों की नई जगह देखें। उस छोटे इनपुट से तय दूरी अगली चाल का असर बताएगी।",
+      "zh-CN": "先移动一小下就停住，比较屏幕上物体前后的位置。用这次短输入推进的距离，估算下一步会让场景变化多少。",
+      "ja": "少しだけ動いて止まり、画面内の位置を比べよう。その入力で物が進んだ距離から、次の動きでどこまで時間が進むか見積もる。",
+      "fr": "Faites un bref mouvement, puis arrêtez-vous pour comparer les positions. La distance parcourue pendant ce geste donne une idée de l’avance du décor au mouvement suivant.",
+      "ko": "짧게 움직였다가 멈추고 화면 속 위치를 비교하세요. 그 순간 물체가 이동한 거리를 보면 다음 동작으로 장면이 얼마나 진행될지 알 수 있어요."
+    }
+  },
+  "mission": {
+    "games": [
+      "command-strike-fps",
+      "commando-gun-shooting",
+      "lion-hunter-king",
+      "lion-hunting-3d",
+      "police-simulator",
+      "pure-sniper",
+      "snipe-for-animals",
+      "sniper-combat-3d",
+      "sniper-shooter-2",
+      "western-sniper",
+      "wildlife-africa-hunting-3d"
+    ],
+    "text": {
+      "en": "Read the stage objective and check which on-screen indicator tracks it. After your first attempt, use that indicator to tell whether the missing part was the required action, its count or the time limit.",
+      "hi": "मंच का लक्ष्य और उसे दिखाने वाला संकेतक देखें। पहली कोशिश के बाद उससे समझें कि कमी क्रिया, गिनती या समय में थी।",
+      "zh-CN": "先读关卡目标，找到对应的屏幕提示。第一次尝试后，对着进度看究竟是动作没做对、次数不够，还是时间用完了。",
+      "ja": "ステージの目標と対応する表示を確認しよう。一度試したら、操作の種類、回数、時間のどこが足りなかったか表示から読み取る。",
+      "fr": "Lisez l’objectif du niveau et repérez l’indicateur correspondant. Après un essai, servez-vous-en pour distinguer un geste manquant, un compte incomplet ou un délai dépassé.",
+      "ko": "스테이지 목표와 연결된 화면 표시를 확인하세요. 한 번 해 본 뒤 어떤 행동이 빠졌는지, 횟수가 부족한지, 시간이 모자랐는지 그 표시로 살피세요."
+    }
+  },
+  "anomaly": {
+    "games": [
+      "anomaly-hotel",
+      "brainrot-hospital",
+      "exit-8",
+      "night-shift-online-anomaly"
+    ],
+    "text": {
+      "en": "Choose three fixed details and check them in the same order on each pass. Once the familiar features match, inspect the space between them for something added, missing or moved.",
+      "hi": "तीन तय बारीकियाँ चुनें और हर चक्कर में उसी क्रम से देखें। वे मिलें तो उनके बीच की जगह में जुड़ी, हटी या खिसकी चीज़ तलाशें।",
+      "zh-CN": "选三个固定细节，每次都按同一顺序核对。熟悉的特征都对得上，再仔细看它们之间有没有多出、消失或挪位的东西。",
+      "ja": "固定の特徴を三つ選び、毎回同じ順で確かめよう。一致したら、その間に増えた物、消えた物、動いた物がないか探す。",
+      "fr": "Choisissez trois détails fixes et vérifiez-les dans le même ordre à chaque passage. Examinez ensuite les intervalles pour repérer un ajout, une disparition ou un déplacement.",
+      "ko": "고정된 특징 세 가지를 정해 매번 같은 순서로 확인하세요. 익숙한 부분이 맞으면 그사이에 생기거나 사라지거나 옮겨진 것을 찾으세요."
+    }
+  },
+  "watch": {
+    "games": [
+      "five-nights-with-sprunki",
+      "jolly",
+      "jolly-3-chapter-2",
+      "one-night-at-flumptys",
+      "one-night-at-flumptys-2"
+    ],
+    "text": {
+      "en": "Set a short routine for checking the available views. Return to the first one after each circuit so a change stands out against the place you saw it last.",
+      "hi": "उपलब्ध दृश्य देखने का छोटा क्रम बनाएँ। हर चक्कर के बाद पहले दृश्य पर लौटें ताकि पिछली स्थिति से बदलाव साफ़ दिखे।",
+      "zh-CN": "给几个观察位置排一个简短的巡查顺序。一圈结束就从头再来，刚才在哪看到过什么还记得，变化就更显眼。",
+      "ja": "見られる場所を短い順路にしよう。一周ごとに最初へ戻ると、前に見た状態との違いに気づきやすい。",
+      "fr": "Fixez un petit ordre de vérification des vues disponibles. Revenez à la première après chaque tour pour comparer avec l’état observé au passage précédent.",
+      "ko": "볼 수 있는 화면을 확인할 짧은 순서를 정하세요. 한 바퀴마다 첫 화면으로 돌아오면 직전에 본 모습과 달라진 점이 잘 보여요."
+    }
+  },
+  "jigsaw": {
+    "games": [
+      "cozy-puzzles",
+      "favorite-puzzles",
+      "jigsolitaire-puzzle"
+    ],
+    "text": {
+      "en": "Find a line in the picture that crosses from one piece into the next. Follow that contour through neighboring pieces before trying to fill large patches of similar color.",
+      "hi": "चित्र में दो टुकड़ों के पार जाती रेखा ढूँढें। एक जैसे रंग का बड़ा हिस्सा भरने से पहले पड़ोसी टुकड़ों में वही रेखा मिलाएँ।",
+      "zh-CN": "找一条横跨好几块拼片的清晰轮廓，先顺着它拼相邻的块。大面积同色区域等这条线接好后再补，更容易定位。",
+      "ja": "複数のピースをまたぐ輪郭線を探そう。同じ色が広がる部分を埋める前に、隣のピースへその線をつなぐ。",
+      "fr": "Cherchez un contour qui passe d’une pièce à l’autre. Suivez-le sur les pièces voisines avant de remplir les grandes surfaces de couleur uniforme.",
+      "ko": "여러 조각에 걸친 윤곽선을 찾으세요. 같은 색이 넓게 펼쳐진 부분보다 그 선을 따라 이웃한 조각부터 맞추면 위치를 잡기 쉬워요."
+    }
+  },
+  "sort": {
+    "games": [
+      "ball-sort-puzzle",
+      "color-sort-puzzle-milk-tea-sorting",
+      "nuts-bolts-sort",
+      "water-sort-master-color-puzzle"
+    ],
+    "text": {
+      "en": "Before using the last empty container, identify which top color you need to uncover. Use the spare space for that move and plan where its contents can go afterward.",
+      "hi": "आखिरी खाली पात्र लेने से पहले तय करें कि कौन सा रंग खोलना है। उसी काम के लिए जगह लें और फिर उसमें रखी चीज़ कहाँ जाएगी, सोचें।",
+      "zh-CN": "动用最后一个空容器前，先确定要露出哪种颜色。让这个空位为那一步服务，也提前想好临时挪进去的东西之后能放哪。",
+      "ja": "最後の空き容器を使う前に、どの色を出したいか決めよう。そのために一時置きし、入れた物を後でどこへ戻せるかも考える。",
+      "fr": "Avant d’utiliser le dernier récipient vide, choisissez la couleur à dégager. Réservez la place à ce déplacement et prévoyez où transférer ensuite son contenu.",
+      "ko": "마지막 빈 통을 쓰기 전에 드러내려는 색을 정하세요. 그 수를 위해 자리를 쓰고 임시로 옮긴 내용물을 나중에 어디로 보낼지도 생각하세요."
+    }
+  },
+  "tiles": {
+    "games": [
+      "candy-mahjong-3d",
+      "mahjong-3",
+      "mahjong-classic",
+      "mahjong-tide",
+      "mahjong-tile-club"
+    ],
+    "text": {
+      "en": "When the same symbol appears several times, look underneath and beside each candidate before making a pair. Removing the tile that uncovers another face gives you more information for the next choice.",
+      "hi": "एक निशान कई बार हो तो जोड़ी लेने से पहले हर टाइल के नीचे और बगल में देखें। दूसरी टाइल खोलने वाली चाल अगला विकल्प समझने में मदद करती है।",
+      "zh-CN": "同一个图案出现好几张时，先看看哪张压着别的牌、哪张挡在旁边。优先移走能露出新牌面的那一对，下一步就有更多信息。",
+      "ja": "同じ絵柄が複数あるときは、各牌の下と横を見よう。新しい牌の面が見える組を消せば、次の選択の材料が増える。",
+      "fr": "Si un symbole apparaît plusieurs fois, regardez sous les tuiles et sur leurs côtés. En retirant la paire qui dévoile une autre face, vous en saurez davantage pour le coup suivant.",
+      "ko": "같은 무늬가 여러 장이면 각 패 아래와 옆을 보세요. 다른 패의 면이 드러나는 짝을 먼저 치우면 다음 선택에 쓸 정보가 늘어요."
+    }
+  },
+  "board": {
+    "games": [
+      "domino-legend-0f25-1",
+      "english-checkers-online-multiplayer",
+      "master-chess"
+    ],
+    "text": {
+      "en": "Before finishing your turn, look at the position from the other side. If several replies are possible, check the one that would take away the most choices on your following turn.",
+      "hi": "बारी पूरी करने से पहले बोर्ड दूसरी तरफ़ से देखें। जवाब कई हों तो पहले वह जाँचें जो आपकी अगली बारी के सबसे अधिक विकल्प घटाए।",
+      "zh-CN": "落子前换到对手的视角看一遍。对方如果有几种回应，先检查哪一种会让你下一回合可走的选择少得最多。",
+      "ja": "手を決める前に相手側から盤面を見よう。返し方がいくつかあれば、次の自分の選択肢を一番減らす手から確かめる。",
+      "fr": "Avant de jouer, regardez la position du côté adverse. Parmi les réponses possibles, vérifiez celle qui vous laisserait le moins de choix au tour suivant.",
+      "ko": "수를 두기 전에 상대 쪽에서 판을 보세요. 가능한 응수 중 내 다음 선택지를 가장 많이 줄이는 수부터 확인하세요."
+    }
+  },
+  "triple": {
+    "games": [
+      "bbq-sort",
+      "flower-merge--triple-puzzle",
+      "good-sort-master",
+      "mahjong-match",
+      "master-of-3-tiles"
+    ],
+    "text": {
+      "en": "Find the third matching piece before moving the first two. If it is covered, work out what must move to expose it and whether you have room for those extra pieces.",
+      "hi": "पहले दो उठाने से पहले तीसरा मेल ढूँढें। वह ढका हो तो उसे खोलने वाली चीज़ें और उनके लिए खाली जगह पहले गिनें।",
+      "zh-CN": "先找齐第三个同类，再动前两个。如果第三个被盖住了，先数一数要挪开多少东西、临时空间够不够。",
+      "ja": "最初の二つを動かす前に三つ目を探そう。隠れているなら、どれを動かせば出せるか、一時的に置く余裕があるかを確認する。",
+      "fr": "Repérez le troisième élément identique avant de déplacer les deux premiers. S’il est couvert, vérifiez quoi déplacer et s’il reste assez de place pour ces éléments.",
+      "ko": "앞의 두 개를 옮기기 전에 세 번째 짝을 찾으세요. 가려져 있다면 무엇을 치워야 하는지, 그만큼 임시 자리가 남는지 확인하세요."
+    }
+  },
+  "search": {
+    "games": [
+      "word-search-hidden-words",
+      "word-search-offline-puzzle"
+    ],
+    "text": {
+      "en": "Start with a distinctive letter in the word. From each copy of that letter in the grid, check its neighbors for the letters on either side of it before tracing the whole word.",
+      "hi": "शब्द का कोई अलग दिखता अक्षर चुनें। ग्रिड में जहाँ वह मिले, पूरा शब्द खींचने से पहले उसके दोनों तरफ़ के अक्षर जाँचें।",
+      "zh-CN": "先挑目标词中一个好认的字母。在网格里找到它以后，检查周围有没有词中前后相邻的字母，再沿着方向找完整个词。",
+      "ja": "単語の中で目立つ文字を一つ選ぼう。盤面で見つけたら、単語全体をたどる前に前後の文字が隣り合っているか確認する。",
+      "fr": "Partez d’une lettre distinctive du mot. À chaque occurrence dans la grille, cherchez les lettres voisines attendues avant de suivre le mot en entier.",
+      "ko": "단어에서 눈에 띄는 글자 하나를 고르세요. 격자에서 그 글자를 찾으면 단어 전체를 긋기 전에 앞뒤 글자가 주변에 있는지 확인하세요."
+    }
+  },
+  "clock-out": {
+    "games": [
+      "clock-out"
+    ],
+    "text": {
+      "en": "Imagine a mixed office with six foxes and three bears. If the only matching shuttle at the front is an empty bear shuttle, it can take the three bears. Check the bus behind it before counting on any of the six foxes leaving the loop.",
+      "hi": "मान लें एक दफ़्तर में छह लोमड़ियाँ और तीन भालू हैं। सामने सिर्फ़ भालुओं की खाली बस मेल खाती है तो उसमें तीनों भालू बैठेंगे। लोमड़ियों के लिए जगह घटाने से पहले उसके पीछे की बस देखें।",
+      "zh-CN": "比如一间办公室里有六只狐狸和三只熊，站前能对上的只有一辆空熊车。三只熊刚好坐满一车；六只狐狸能不能跟着上车，还得看熊车后面排的是谁。",
+      "ja": "オフィスにキツネが6匹、クマが3匹いて、先頭で合うのが空のクマ用バスだけなら、クマ3匹で満席になる。キツネ6匹が周回路を離れられるかは、その後ろのバスを見て判断しよう。",
+      "fr": "Imaginez un bureau avec six renards et trois ours. Si seul un bus à ours vide attend au premier rang, les trois ours le rempliront. Regardez le bus suivant avant de compter sur le départ des six renards.",
+      "ko": "사무실에 여우 여섯과 곰 셋이 있고 맨 앞에서 맞는 차가 빈 곰 버스 한 대뿐이라면 곰 셋이 그 차를 채워요. 여우 여섯이 순환로를 빠져나갈 수 있을지는 그 뒤의 버스를 보고 판단하세요."
+    }
+  },
+  "glass-twist": {
+    "games": [
+      "glass-twist"
+    ],
+    "text": {
+      "en": "Suppose there are two free tray slots and two unmatched screws covering the color you need. Count both parking moves before tapping the first screw. If the second one fills the tray, look for another way to finish an open box first.",
+      "hi": "मान लें ट्रे में दो जगह हैं और ज़रूरी रंग के ऊपर दो बेमेल पेंच हैं। पहला निकालने से पहले दोनों की जगह गिनें। दूसरा पेंच ट्रे भर देगा तो पहले कोई खुला डिब्बा पूरा करने का रास्ता देखें।",
+      "zh-CN": "假设托盘只剩两格，要找的颜色又压在两颗暂时配不上盒子的螺丝下面。动第一颗前，把两颗都算进去。如果第二颗会填满托盘，就先找找有没有别的办法凑满一个开着的盒子。",
+      "ja": "トレイの空きが二つで、欲しい色の上に箱と合わないネジが二本あるとする。一本目を抜く前に二本分の置き場を数えよう。二本目で満杯になるなら、先に開いている箱を仕上げる別の手を探す。",
+      "fr": "Supposons qu’il reste deux places sur le plateau et que deux vis sans boîte correspondante cachent la couleur voulue. Comptez les deux dépôts avant de retirer la première vis. Si la seconde remplit le plateau, cherchez d’abord à compléter une boîte ouverte.",
+      "ko": "트레이에 두 칸이 남았고 필요한 색 위에 상자와 맞지 않는 나사 두 개가 있다고 해 보세요. 첫 나사를 빼기 전에 두 자리 모두를 계산하세요. 두 번째 나사로 트레이가 찬다면 열린 상자를 먼저 채울 다른 수를 찾으세요."
+    }
+  },
+  "mahjong": {
+    "games": [
+      "mahjong"
+    ],
+    "text": {
+      "en": "Compare bamboo 2–3 with bamboo 2–4. The first pair of tiles can become a sequence with either 1 or 4. The second needs exactly 3. Lay the two shapes side by side when practicing waits.",
+      "hi": "बाँस की 2–3 और 2–4 टाइलें साथ रखकर देखें। पहली दो टाइलों का क्रम 1 या 4 से पूरा होता है। दूसरी दो के बीच सिर्फ़ 3 आ सकती है।",
+      "zh-CN": "把二条、三条和二条、四条两种搭子摆在一起看。前者来一条或四条都能成顺子，后者只等中间那张三条。练习听牌时，可以用这个例子分辨两面搭和嵌张。",
+      "ja": "索子の2・3と2・4を並べて比べよう。前者は1でも4でも順子になるが、後者は間の3だけ。待ちを練習するときに両面と嵌張の違いを確認できる。",
+      "fr": "Comparez les bambous 2 et 3 aux bambous 2 et 4. Le premier groupe peut former une suite avec le 1 ou le 4. Le second attend précisément le 3. Posez-les côte à côte pour visualiser les deux formes d’attente.",
+      "ko": "대나무 2·3과 2·4를 나란히 비교하세요. 앞쪽은 1이나 4가 오면 연속된 세 장이 되고, 뒤쪽은 사이의 3만 필요해요. 대기패 연습에서 두 모양을 구분해 보세요."
+    }
+  },
+  "rocket": {
+    "games": [
+      "lift-off",
+      "lift-off-2"
+    ],
+    "text": {
+      "en": "Watch the active stage through one launch. If a separation costs height, keep the rocket setup unchanged on the next flight and change the timing of just that stage.",
+      "hi": "एक उड़ान में सक्रिय चरण पर नज़र रखें। अलग होने पर ऊँचाई घटे तो अगली उड़ान में रॉकेट वही रखें और सिर्फ़ उस चरण का समय बदलें।",
+      "zh-CN": "一次升空只观察其中一级。如果分离后高度上不去，下次保留同样的火箭配置，只改这一级的分离时机。",
+      "ja": "一度の打ち上げで一段に注目しよう。切り離しで高度を失うなら、次も機体を変えず、その段のタイミングだけ調整する。",
+      "fr": "Suivez un seul étage pendant un lancement. Si sa séparation vous coûte de l’altitude, gardez la même fusée au vol suivant et ne modifiez que ce moment.",
+      "ko": "한 번 발사할 때 한 단에 집중하세요. 분리할 때 높이를 잃는다면 다음 비행에서는 로켓 구성을 유지하고 그 단의 분리 시점만 바꾸세요."
+    }
+  },
+  "egg": {
+    "games": [
+      "egg-race",
+      "hill-climb-race-egg"
+    ],
+    "text": {
+      "en": "Watch the egg as the car crests a hill. The wheels may already be on the downslope while the egg is still rising. Give it time to settle before the next sharp change in speed.",
+      "hi": "चोटी पार करते समय अंडा देखें। पहिए ढलान पर पहुँच जाएँ तब भी अंडा ऊपर उठ रहा हो सकता है। रफ़्तार फिर बदलने से पहले उसे टिकने दें।",
+      "zh-CN": "翻过坡顶时盯一下车上的蛋。车轮已经开始下坡，蛋可能还在往上弹。等它落稳一点，再作下一次明显的加减速。",
+      "ja": "丘の頂上では卵を見よう。車輪が下り始めても卵はまだ浮いていることがある。次に速度を大きく変える前に落ち着くのを待つ。",
+      "fr": "Sur la crête, regardez l’œuf. Les roues peuvent être déjà dans la descente alors que l’œuf monte encore. Laissez-le se reposer avant de changer brusquement d’allure.",
+      "ko": "언덕 꼭대기에서는 알을 보세요. 바퀴가 내리막에 들어서도 알은 아직 위로 튈 수 있어요. 속도를 크게 바꾸기 전에 알이 가라앉게 하세요."
+    }
+  },
+  "power": {
+    "games": [
+      "last-light"
+    ],
+    "text": {
+      "en": "On a daytime trip, remember which doorway or lift you used to reach the next room. Before nightfall, check whether the same route still has power and where the nearest working switch is.",
+      "hi": "दिन में अगले कमरे तक जाने वाला दरवाज़ा या लिफ़्ट याद रखें। रात से पहले देखें कि उस रास्ते में बिजली है और पास का चालू स्विच कहाँ है।",
+      "zh-CN": "白天探索时，记住自己靠哪扇门或哪部电梯进入下个房间。天黑前再确认这条路还有没有电，以及最近能用的开关在哪里。",
+      "ja": "昼間に次の部屋へ入った扉やリフトを覚えておこう。夜になる前にその道にまだ電力があるか、最寄りの使えるスイッチはどこか確かめる。",
+      "fr": "De jour, retenez la porte ou l’ascenseur emprunté pour rejoindre la pièce suivante. Avant la nuit, vérifiez si ce trajet est alimenté et où se trouve l’interrupteur utilisable le plus proche.",
+      "ko": "낮에 다음 방으로 갈 때 쓴 문이나 승강기를 기억하세요. 밤이 오기 전에 그 길에 전력이 남았는지, 쓸 수 있는 가장 가까운 스위치가 어디인지 확인하세요."
+    }
+  },
+  "region": {
+    "games": [
+      "bodoku",
+      "capybas",
+      "catdoku"
+    ],
+    "text": {
+      "en": "If every remaining square for one color lies in the same row, that row’s occupant must belong to that color. Rule out the other colors in the row before guessing an exact square.",
+      "hi": "एक रंग के सभी बचे खाने एक ही पंक्ति में हों तो उस पंक्ति की जगह उसी रंग की होगी। सही खाना चुनने से पहले पंक्ति के बाकी रंग काट दें।",
+      "zh-CN": "如果某个色区只剩同一行里的几个候选格，那么这一行的目标一定属于这个色区。先划掉这行其他颜色的格子，不必急着猜具体是哪一格。",
+      "ja": "ある色の候補が同じ行にしか残っていなければ、その行の一つは必ずその色になる。正確なマスを決める前に、行のほかの色を候補から外せる。",
+      "fr": "Si toutes les cases possibles d’une couleur sont sur la même ligne, cette ligne doit accueillir cette couleur. Éliminez les autres couleurs de la ligne avant de choisir la case exacte.",
+      "ko": "한 색 구역의 후보 칸이 모두 같은 행에 있다면 그 행의 대상은 반드시 그 색에 속해요. 정확한 칸을 고르기 전에 그 행의 다른 색을 지우세요."
+    }
+  },
+  "crossum": {
+    "games": [
+      "crossum"
+    ],
+    "text": {
+      "en": "Try an intersection first. A number that fixes the horizontal equation still has to work vertically. Check both sums before using that tile and leaving a harder gap elsewhere.",
+      "hi": "पहले प्रतिच्छेद आज़माएँ। आड़ी गणना पूरी करने वाला अंक खड़ी गणना में भी सही होना चाहिए। टाइल रखने से पहले दोनों जाँचें।",
+      "zh-CN": "先试交叉格。一个数让横向算式成立，还得代进纵向算式验一次。两边都合适再放，免得别处反而缺了这张数字。",
+      "ja": "交差するマスから試そう。横の式が合う数でも縦に入れて確かめよう。両方に合うと分かってからタイルを使う。",
+      "fr": "Essayez d’abord un croisement. Un nombre qui complète l’équation horizontale doit aussi convenir à la verticale. Vérifiez les deux avant d’utiliser la tuile.",
+      "ko": "교차 칸부터 시험하세요. 가로 식에 맞는 수도 세로 식에서 확인해야 해요. 양쪽이 모두 맞을 때 숫자 타일을 쓰세요."
+    }
+  },
+  "sudoku2": {
+    "games": [
+      "sudoku",
+      "sudoku-online"
+    ],
+    "text": {
+      "en": "Suppose a row is missing only 2 and 7. If the column through one of its empty squares already contains a 2, put 7 there. That settles the other square in the row as well.",
+      "hi": "मान लें पंक्ति में केवल 2 और 7 बाकी हैं। एक खाली खाने के कॉलम में पहले से 2 हो तो वहाँ 7 रखें। अब पंक्ति का दूसरा खाना भी तय है।",
+      "zh-CN": "假设一行只缺 2 和 7，其中一个空格所在的列已经有 2，这格就只能填 7。再回到这一行，另一个空格也就确定了。",
+      "ja": "一つの行に2と7だけが足りないとしよう。空きマスの一方の列にすでに2があれば、そこには7が入る。もう一方も同時に決まる。",
+      "fr": "Supposons qu’il manque seulement 2 et 7 sur une ligne. Si la colonne d’une case vide contient déjà un 2, placez-y le 7. L’autre case de la ligne est alors résolue.",
+      "ko": "어느 행에 2와 7만 빠졌다고 해 보세요. 한 빈칸의 열에 이미 2가 있다면 거기에는 7이 들어가요. 이제 같은 행의 남은 칸도 정해져요."
+    }
+  },
+  "train": {
+    "games": [
+      "train-simulator-steel-express"
+    ],
+    "text": {
+      "en": "Use a platform sign as a braking reference on a familiar approach. If you roll past the stop, begin reducing speed before that sign the next time you bring in the same train.",
+      "hi": "जाने-पहचाने स्टेशन पर प्लेटफ़ॉर्म के संकेत को ब्रेक का निशान बनाएँ। आगे निकलें तो उसी ट्रेन से अगली बार संकेत से कुछ पहले रफ़्तार घटाएँ।",
+      "zh-CN": "进熟悉的车站时，挑一个站台标志当刹车参照。如果这次越过停车点，下次开同一列车进站，就在那个标志之前开始减速。",
+      "ja": "慣れた駅ではホームの標識を制動の目印にしよう。停止位置を過ぎたら、次に同じ列車で入るときはその手前で減速を始める。",
+      "fr": "Sur une approche connue, prenez un panneau du quai comme repère de freinage. Si vous dépassez l’arrêt, ralentissez avant ce panneau au prochain passage avec le même train.",
+      "ko": "익숙한 역에서는 승강장 표지를 제동 기준으로 삼으세요. 정차 지점을 지나쳤다면 다음에 같은 열차로 들어올 때 그 표지보다 조금 앞에서 감속하세요."
+    }
+  },
+  "stackrunner": {
+    "games": [
+      "marshmallow-rush"
+    ],
+    "text": {
+      "en": "Watch the height of the stack against the next opening. A pickup just before a low barrier can cost more pieces than it adds if the stack no longer fits through.",
+      "hi": "अगले रास्ते की ऊँचाई से ढेर को मिलाएँ। नीची बाधा से ठीक पहले उठाया टुकड़ा ढेर अटकाए तो लाभ से अधिक नुकसान हो सकता है।",
+      "zh-CN": "把堆叠高度和前面的开口比一比。矮障碍前再捡一个，看似赚了一块，如果整摞过不去，碰掉的可能更多。",
+      "ja": "積み上げた高さと次の隙間を比べよう。低い障害物の直前で一つ増やすと、通れずに拾った分以上を失うことがある。",
+      "fr": "Comparez la hauteur de la pile à la prochaine ouverture. Ramasser juste avant un obstacle bas peut coûter plus de pièces que cela n’en ajoute si la pile ne passe plus.",
+      "ko": "쌓은 높이와 다음 틈을 비교하세요. 낮은 장애물 직전에 하나 더 주웠다가 쌓은 더미가 통과하지 못하면 얻은 것보다 많이 잃을 수 있어요."
+    }
+  },
+  "box": {
+    "games": [
+      "the-box-of-secrets"
+    ],
+    "text": {
+      "en": "Turn the box one face at a time and remember which symbols share an edge. A mark on the front can make sense only when you line it up with a mark around the corner.",
+      "hi": "डिब्बे की एक-एक सतह देखें और साझा किनारे के निशान याद रखें। सामने का चिह्न कोने के पार वाले चिह्न के साथ समझ आ सकता है।",
+      "zh-CN": "一次只转一个面，记住哪些符号分布在同一条棱的两边。正面单独看不懂的标记，可能要和转角另一边放在一起看。",
+      "ja": "箱を一面ずつ回し、同じ辺を挟む印を覚えよう。正面だけでは分からない印も、角の向こう側と並べると意味が見えることがある。",
+      "fr": "Faites pivoter la boîte face par face et retenez les symboles qui partagent une arête. Une marque de devant peut prendre sens avec celle située juste après le coin.",
+      "ko": "상자를 한 면씩 돌리며 같은 모서리를 사이에 둔 기호들을 기억하세요. 앞면만 보고 모르던 표시도 모퉁이 너머 표시와 이어 보면 뜻이 보일 수 있어요."
+    }
+  },
+  "progress": {
+    "games": [
+      "1-weapon-evolution-online",
+      "arras-io",
+      "feeding-a-black-hole",
+      "footballer-from-first-contract-to-legend",
+      "god-simulator",
+      "golden-kid-football-career",
+      "obby-1-power",
+      "obby-toilet-line",
+      "prison-pump",
+      "swordsman-simulator"
+    ],
+    "text": {
+      "en": "Compare the next challenge with what your character can currently do. Try it once, develop the ability that fell short, then return to the same challenge to measure the difference.",
+      "hi": "अगली चुनौती को पात्र की मौजूदा क्षमता से मिलाएँ। एक बार आज़माकर जो कौशल कम पड़ा उसे बढ़ाएँ, फिर उसी चुनौती पर अंतर देखें।",
+      "zh-CN": "先用角色当前的能力试一次新挑战，看看具体差在哪。针对那项能力成长后，再回同一个挑战试，前后的差别最直观。",
+      "ja": "今の能力で次の課題を一度試そう。足りなかった能力を伸ばしてから同じ課題に戻ると、成長の差を確かめやすい。",
+      "fr": "Essayez le prochain défi avec les capacités actuelles du personnage. Développez celle qui a fait défaut et revenez au même défi pour mesurer la différence.",
+      "ko": "지금 능력으로 다음 도전을 한 번 해 보세요. 부족했던 능력을 키운 뒤 같은 도전으로 돌아오면 달라진 점을 확인하기 쉬워요."
+    }
+  },
+  "needs": {
+    "games": [
+      "pregnant-mom-simulator-family-life",
+      "your-life-simulator"
+    ],
+    "text": {
+      "en": "Check which need is closest to interrupting the task you want to do next. Taking a short break for that need first may leave a longer uninterrupted stretch for the next activity.",
+      "hi": "अगले काम को कौन सी ज़रूरत सबसे पहले रोकेगी, देखें। उसे पहले थोड़ी देर देने पर आगे काम के लिए लंबा समय मिल सकता है।",
+      "zh-CN": "先看哪项需求最可能打断接下来想做的事。提前花一点时间处理它，下一项活动往往可以一口气做得更久。",
+      "ja": "次にしたい作業をどの欲求が先に止めそうか見よう。先に短く世話をしておくと、その後まとまった時間を使える。",
+      "fr": "Repérez le besoin qui risque d’interrompre votre prochaine activité. Une courte pause pour vous en occuper peut vous laisser ensuite une plus longue plage de travail.",
+      "ko": "다음 활동을 가장 먼저 방해할 필요가 무엇인지 보세요. 먼저 잠깐 해결하면 다음 활동을 더 오래 이어갈 수 있어요."
+    }
+  },
+  "checkpoint": {
+    "games": [
+      "parkour-block-maker",
+      "stickman-racing",
+      "vex-10",
+      "vex-3-xmas",
+      "vex-5",
+      "vex-7",
+      "vex-8"
+    ],
+    "text": {
+      "en": "After reaching a checkpoint, study the first two obstacles beyond it together. When retrying, change the approach to the first obstacle if it keeps leaving you poorly placed for the second.",
+      "hi": "चेकपॉइंट के बाद पहली दो बाधाएँ साथ देखें। पहली पार करके बार-बार दूसरी के लिए गलत जगह पहुँचते हैं तो पहली तक जाने की चाल बदलें।",
+      "zh-CN": "到达检查点后，把前两道障碍连起来看。若每次都能过第一道，却总在第二道前站错位置，重试时从接近第一道的角度改起。",
+      "ja": "チェックポイントの先にある二つの障害物を一緒に見よう。一つ目を越えた位置がいつも悪ければ、再挑戦ではその手前から進み方を変える。",
+      "fr": "Après un point de contrôle, étudiez ensemble les deux obstacles suivants. Si le premier vous place mal pour le second, changez son approche au nouvel essai.",
+      "ko": "체크포인트 다음에 있는 두 장애물을 함께 보세요. 첫 번째를 넘은 위치 때문에 늘 두 번째에서 막히면 다시 시도할 때 첫 장애물에 들어가는 각도부터 바꾸세요."
+    }
+  },
+  "roll": {
+    "games": [
+      "slope-2"
+    ],
+    "text": {
+      "en": "On a nearly straight section, try a brief steering input and watch how far the ball drifts afterward. Use that distance to leave a margin when passing a red block near the edge.",
+      "hi": "लगभग सीधी राह पर हल्का मोड़ देकर देखें कि गेंद आगे कितनी खिसकती है। किनारे के लाल ब्लॉक से गुज़रते समय उतनी जगह बचाएँ।",
+      "zh-CN": "在较直的路面上轻点一下方向，看看松开后球还会横移多远。碰到靠近边缘的红块时，把这段横移距离也留出来。",
+      "ja": "直線に近い区間で短く操作し、放した後も球がどれだけ横へ動くか見よう。端に近い赤いブロックを通るときはその分の余白を残す。",
+      "fr": "Sur un tronçon presque droit, donnez une brève impulsion et observez la dérive de la balle. Gardez cette marge pour passer près d’un bloc rouge en bord de piste.",
+      "ko": "거의 곧은 구간에서 짧게 방향을 누르고 공이 옆으로 얼마나 더 가는지 보세요. 가장자리의 빨간 블록을 지날 때 그만큼 여유를 남기세요."
+    }
+  },
+  "twoturn": {
+    "games": [
+      "mahjong-lines"
+    ],
+    "text": {
+      "en": "For a pair in different rows and columns, picture two corner squares that share one empty row. Check the vertical leg at each end. A tile on either leg blocks the whole two-turn route, even if the middle is clear.",
+      "hi": "अलग पंक्ति और कॉलम की जोड़ी के लिए एक खाली पंक्ति पर दोनों मोड़ सोचें। दोनों सिरों की खड़ी रेखा जाँचें। बीच साफ़ हो फिर भी किसी सिरे पर टाइल रास्ता रोक देगी।",
+      "zh-CN": "两张牌不在同一行或同一列时，先在一条空行上想象两个拐点。再分别检查两端的竖线；哪怕中间完全畅通，只要一端被堵，这条两折路线就走不通。",
+      "ja": "行も列も異なる組では、一本の空いた行に二つの角を想像しよう。両端の縦の道を一本ずつ確かめる。中央が空いていても片端に牌があればその道は使えない。",
+      "fr": "Pour deux tuiles sur des lignes et colonnes différentes, imaginez deux angles sur la même rangée vide. Vérifiez les segments verticaux aux extrémités. Une seule tuile sur l’un d’eux bloque le trajet même si le milieu est libre.",
+      "ko": "행과 열이 모두 다른 두 패라면 한 빈 행에 두 모서리를 그려 보세요. 양 끝의 세로 구간도 따로 확인하세요. 가운데가 비어 있어도 한쪽 끝에 패가 있으면 그 길로는 연결할 수 없어요."
+    }
+  },
+  "numberround": {
+    "games": [
+      "guess-the-number"
+    ],
+    "text": {
+      "en": "Watch when the round closes and when its result appears. On the next round, leave a moment to check the selected number before the cutoff, especially when trying for a leaderboard score.",
+      "hi": "दौर बंद होने और नतीजा आने का समय देखें। अगली बार समय खत्म होने से पहले चुना अंक जाँचने का पल रखें, खासकर ऊँचा स्कोर बनाने में।",
+      "zh-CN": "留意这一轮什么时候停止选择、什么时候出结果。下一轮冲榜时，给自己留一瞬确认选中的数字，再等截止。",
+      "ja": "受付の終了と結果が出るタイミングを見よう。次のラウンドでは締切前に選んだ数字を見直す余裕を残すと、記録を狙いやすい。",
+      "fr": "Repérez la clôture du tour et l’arrivée du résultat. Au tour suivant, gardez un instant avant la limite pour vérifier le nombre choisi, surtout si vous visez le classement.",
+      "ko": "선택이 마감되고 결과가 나오는 시점을 살피세요. 다음 라운드에서는 마감 직전에 고른 숫자를 확인할 여유를 남기세요."
+    }
+  },
+  "odds": {
+    "games": [
+      "buckshot-roulette"
+    ],
+    "text": {
+      "en": "Keep a count of the revealed game pieces as the round unfolds. Update the remaining mix after each reveal before deciding whether to spend an item on more information.",
+      "hi": "दौर में सामने आए खेल-टुकड़े गिनते रहें। हर खुलासे के बाद बचा अनुपात देखें, फिर तय करें कि और जानकारी के लिए कोई आइटम इस्तेमाल करना है या नहीं।",
+      "zh-CN": "把本轮已经揭示的结果记下来。每揭示一次就更新剩余组合，再决定是否值得用道具换取更多信息。",
+      "ja": "ラウンドで判明した内訳を数えよう。一つ明かされるたびに残りを更新し、追加情報のためにアイテムを使うか決める。",
+      "fr": "Tenez le compte des éléments révélés au fil de la manche. Actualisez la composition restante après chaque révélation avant de dépenser un objet pour obtenir un indice.",
+      "ko": "라운드에서 공개된 결과를 세어 두세요. 하나씩 드러날 때마다 남은 구성을 갱신한 뒤 정보를 더 얻는 데 아이템을 쓸지 정하세요."
+    }
+  },
+  "seats": {
+    "games": [
+      "busdriver"
+    ],
+    "text": {
+      "en": "Try reading a passenger’s clue twice, once for their own seat and once for the neighbor it implies. A seat can fit the first passenger yet leave no suitable place beside them.",
+      "hi": "यात्री का संकेत दो तरह से पढ़ें: उसकी अपनी सीट और उसके पड़ोसी की सीट। पहली सीट सही लगे फिर भी बगल में सही जगह न बच सकती है।",
+      "zh-CN": "同一条乘客提示读两遍：一次用来选他自己的座位，一次用来检查他旁边得坐谁。有时自己坐得合适，却把邻座安排成了死局。",
+      "ja": "乗客のヒントを、本人の席と隣の席の両方から読もう。本人には合っていても、隣に必要な人を置けなくなる席がある。",
+      "fr": "Lisez l’indice pour la place du passager, puis pour son voisin. Un siège peut convenir au premier tout en ne laissant aucune place adaptée à côté.",
+      "ko": "승객의 단서를 본인 자리와 이웃 자리 관점에서 각각 읽으세요. 본인에게 맞는 좌석도 옆에 필요한 승객을 앉힐 수 없다면 곤란해요."
+    }
+  }
+}

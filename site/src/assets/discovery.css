@@ -343,3 +343,17 @@
   .discovery-nav, .discovery-nav-label { transition: none; }
   .discovery-drawer[open] { animation: none; }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .discovery-nav a .discovery-icon svg { transition: rotate 160ms ease-out, scale 160ms ease-out; }
+  .discovery-nav a:focus-visible .discovery-icon svg { rotate: -7deg; scale: 1.08; }
+  .discovery-nav a:active .discovery-icon svg { scale: .92; }
+  .discovery-tags .tag-count { transition: translate 160ms ease-out; }
+  .discovery-tags a:focus-visible .tag-count { translate: -3px 0; }
+  .discovery-drawer[open]::backdrop { animation: category-backdrop-in 180ms ease-out; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .discovery-nav a:hover .discovery-icon svg { rotate: -7deg; scale: 1.08; }
+  .discovery-tags a:hover .tag-count { translate: -3px 0; }
+}
+@keyframes category-backdrop-in { from { opacity: 0; } }

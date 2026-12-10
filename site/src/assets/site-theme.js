@@ -32,6 +32,7 @@
     }
 
     toggle.addEventListener('click', () => {
+      toggle.dataset.switched = '';
       root.dataset.theme = nextTheme();
       try {
         localStorage.setItem(key, root.dataset.theme);
