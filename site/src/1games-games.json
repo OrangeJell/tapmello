@@ -79384,5 +79384,529 @@
         ]
       }
     }
+  },
+  {
+    "id": "people-playground-3d",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "People Playground 3D",
+    "category": {
+      "en": "Red and blue ragdoll sandbox"
+    },
+    "source": "https://1games.io/people-playground-3d",
+    "url": "https://html5.gamedistribution.com/deca5ed90d474ed096f816bc892a1978/?gd_sdk_referrer_url=https://1games.io/people-playground-3d",
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/people-playground-3d-icon.png",
+      "artwork": "/assets/1games/people-playground-3d-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 800,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/people-playground-3d/people-playground-3d-3-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/people-playground-3d/people-playground-3d-3-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Arrange red and blue ragdoll teams in a 3D physics playground.",
+        "about": [
+          "Arrange red and blue ragdoll teams in a 3D physics playground.",
+          "Move objects in the scene and watch how a new setup changes the round."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Move objects in the scene and watch how a new setup changes the round."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Move objects in the scene and watch how a new setup changes the round."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "gun-maker",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Gun Maker",
+    "category": {
+      "en": "Virtual parts workshop"
+    },
+    "source": "https://1games.io/gun-maker",
+    "url": "https://1games.io/gun-maker",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/gun-maker-icon.png",
+      "artwork": "/assets/1games/gun-maker-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 797,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/gun-maker/gun-marker-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/gun-maker/gun-marker.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Customize virtual items in a game workshop and try the in-game demonstrations.",
+        "about": [
+          "Customize virtual items in a game workshop and try the in-game demonstrations.",
+          "Compare the available presets and save a design you like."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Compare the available presets and save a design you like."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Compare the available presets and save a design you like."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "case-simulator-cars",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Case Simulator: Cars",
+    "category": {
+      "en": "Mystery case vehicle collecting"
+    },
+    "source": "https://1games.io/case-simulator-cars",
+    "url": "https://1games.io/case-simulator-cars",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/case-simulator-cars-icon.png",
+      "artwork": "/assets/1games/case-simulator-cars-cover.webp",
+      "artworkWidth": 800,
+      "artworkHeight": 470,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/case-simulator-cars/case-simulator-cars-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/case-simulator-cars/case-simulator-cars.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Open mystery cases to build a garage and drive your cars in 3D areas.",
+        "about": [
+          "Open mystery cases to build a garage and drive your cars in 3D areas.",
+          "Pick a car from your collection and take it on a test drive."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Pick a car from your collection and take it on a test drive."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Pick a car from your collection and take it on a test drive."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "steal-an-egg-original",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Steal an Egg Original",
+    "category": {
+      "en": "Rare pet hatchery tycoon"
+    },
+    "source": "https://1games.io/steal-an-egg-original",
+    "url": "https://1games.io/steal-an-egg-original",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/steal-an-egg-original-icon.png",
+      "artwork": "/assets/1games/steal-an-egg-original-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 743,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/steal-an-egg-original/steal-an-egg-original-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/steal-an-egg-original/steal-an-egg-original-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Collect eggs, hatch rare pets and build up passive income.",
+        "about": [
+          "Collect eggs, hatch rare pets and build up passive income.",
+          "Use your earnings to prepare for the next area and grow your collection."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Use your earnings to prepare for the next area and grow your collection."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Use your earnings to prepare for the next area and grow your collection."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "prince-of-persia",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Prince Of Persia",
+    "category": {
+      "en": "Palace trap platform escape"
+    },
+    "source": "https://1games.io/prince-of-persia",
+    "url": "https://1games.io/prince-of-persia",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/prince-of-persia-icon.png",
+      "artwork": "/assets/1games/prince-of-persia-cover.webp",
+      "artworkWidth": 1000,
+      "artworkHeight": 650,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/prince-of-persia/prince-of-persia-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/prince-of-persia/prince-of-persia-png.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "platform"
+      ],
+      "tags": [
+        "obstacles-games",
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Cross a palace of traps and narrow ledges in an action platform adventure.",
+        "about": [
+          "Cross a palace of traps and narrow ledges in an action platform adventure.",
+          "Watch the floor and time each step to reach the next safe platform."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Watch the floor and time each step to reach the next safe platform."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Watch the floor and time each step to reach the next safe platform."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "obby-merge-a-nuke",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Obby: Merge a Nuke!",
+    "category": {
+      "en": "Fictional rocket merge tycoon"
+    },
+    "source": "https://1games.io/obby-merge-a-nuke",
+    "url": "https://1games.io/obby-merge-a-nuke",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/obby-merge-a-nuke-icon.png",
+      "artwork": "/assets/1games/obby-merge-a-nuke-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 744,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/obby-merge-a-nuke/obby-merge-a-nuke1-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/obby-merge-a-nuke/obby-merge-a-nuke1.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Combine matching cartoon rockets in an idle base-building game.",
+        "about": [
+          "Combine matching cartoon rockets in an idle base-building game.",
+          "Reinvest virtual rewards in the next set of base upgrades."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Reinvest virtual rewards in the next set of base upgrades."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Reinvest virtual rewards in the next set of base upgrades."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "half-life-deathmatch",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Half-Life: Deathmatch",
+    "category": {
+      "en": "Server and bot arena matches"
+    },
+    "source": "https://1games.io/half-life-deathmatch",
+    "url": "https://1games.io/half-life-deathmatch",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/half-life-deathmatch-icon.png",
+      "artwork": "/assets/1games/half-life-deathmatch-cover.webp",
+      "artworkWidth": 800,
+      "artworkHeight": 470,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/half-life-deathmatch/half-life-deathmatch-m200x130.png",
+        "artwork": "https://1games.io/data/image/game/half-life-deathmatch/half-life-deathmatch.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "io"
+      ],
+      "tags": [
+        "timing-games"
+      ],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Join a first-person match on a classic arena map against players or bots.",
+        "about": [
+          "Join a first-person match on a classic arena map against players or bots.",
+          "Compare the room settings and scoreboard as you try different maps."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Compare the room settings and scoreboard as you try different maps."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Compare the room settings and scoreboard as you try different maps."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "snipe-for-animals",
+    "addedOn": "2026-12-10",
+    "localizedOn": "2026-12-10",
+    "title": "Snipe for Animals",
+    "category": {
+      "en": "Virtual wildlife biome challenges"
+    },
+    "source": "https://1games.io/snipe-for-animals",
+    "url": "https://1games.io/snipe-for-animals",
+    "externalPlay": true,
+    "width": 200,
+    "height": 130,
+    "media": {
+      "icon": "/assets/1games/snipe-for-animals-icon.webp",
+      "artwork": "/assets/1games/snipe-for-animals-cover.webp",
+      "artworkWidth": 1200,
+      "artworkHeight": 745,
+      "preview": null,
+      "sources": {
+        "icon": "https://1games.io/cache/data/image/game/snipe-for-animals/snipe-for-animals-m200x130.webp",
+        "artwork": "https://1games.io/data/image/game/snipe-for-animals/snipe-for-animals.webp",
+        "preview": null
+      }
+    },
+    "metadata": {
+      "genres": [
+        "simulation"
+      ],
+      "tags": [],
+      "mobileReady": [
+        "For Android",
+        "For IOS",
+        "For Desktop"
+      ],
+      "supportedLanguages": [
+        "en"
+      ]
+    },
+    "details": {
+      "en": {
+        "summary": "Explore virtual habitats and follow the animal objectives listed in the game.",
+        "about": [
+          "Explore virtual habitats and follow the animal objectives listed in the game.",
+          "Check which area a challenge uses before selecting a level."
+        ],
+        "steps": [
+          [
+            "First move",
+            "Read the on-screen controls before starting."
+          ],
+          [
+            "Next move",
+            "Check which area a challenge uses before selecting a level."
+          ]
+        ],
+        "faq": [
+          [
+            "How does the game work?",
+            "Check which area a challenge uses before selecting a level."
+          ]
+        ]
+      }
+    }
   }
 ]

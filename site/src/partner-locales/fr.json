@@ -34136,6 +34136,198 @@
           "Essayez le rebord suivant quand votre hauteur de saut le permet."
         ]
       ]
+    },
+    "people-playground-3d": {
+      "category": "Simulation",
+      "summary": "Disposez deux équipes de personnages désarticulés dans un terrain de jeu physique en 3D.",
+      "about": [
+        "Disposez deux équipes de personnages désarticulés dans un terrain de jeu physique en 3D.",
+        "Déplacez les objets pour observer l’effet d’une nouvelle disposition sur la manche."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Déplacez les objets pour observer l’effet d’une nouvelle disposition sur la manche."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Déplacez les objets pour observer l’effet d’une nouvelle disposition sur la manche."
+        ]
+      ]
+    },
+    "gun-maker": {
+      "category": "Simulation",
+      "summary": "Personnalisez des objets virtuels dans un atelier et lancez les démonstrations du jeu.",
+      "about": [
+        "Personnalisez des objets virtuels dans un atelier et lancez les démonstrations du jeu.",
+        "Comparez les modèles proposés puis sauvegardez celui qui vous plaît."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez les modèles proposés puis sauvegardez celui qui vous plaît."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Comparez les modèles proposés puis sauvegardez celui qui vous plaît."
+        ]
+      ]
+    },
+    "case-simulator-cars": {
+      "category": "Simulation",
+      "summary": "Ouvrez des caisses surprises pour remplir votre garage et conduire en 3D.",
+      "about": [
+        "Ouvrez des caisses surprises pour remplir votre garage et conduire en 3D.",
+        "Choisissez une voiture de votre collection et essayez-la sur la route."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Choisissez une voiture de votre collection et essayez-la sur la route."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Choisissez une voiture de votre collection et essayez-la sur la route."
+        ]
+      ]
+    },
+    "steal-an-egg-original": {
+      "category": "Simulation",
+      "summary": "Ramassez des œufs, faites éclore des familiers rares et gagnez des revenus passifs.",
+      "about": [
+        "Ramassez des œufs, faites éclore des familiers rares et gagnez des revenus passifs.",
+        "Utilisez vos gains pour préparer la prochaine zone et enrichir votre collection."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Utilisez vos gains pour préparer la prochaine zone et enrichir votre collection."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Utilisez vos gains pour préparer la prochaine zone et enrichir votre collection."
+        ]
+      ]
+    },
+    "prince-of-persia": {
+      "category": "Jeu de plateforme",
+      "summary": "Traversez un palais de pièges et de corniches dans une aventure de plateformes.",
+      "about": [
+        "Traversez un palais de pièges et de corniches dans une aventure de plateformes.",
+        "Observez le sol et avancez au bon moment vers le prochain appui sûr."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Observez le sol et avancez au bon moment vers le prochain appui sûr."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Observez le sol et avancez au bon moment vers le prochain appui sûr."
+        ]
+      ]
+    },
+    "obby-merge-a-nuke": {
+      "category": "Simulation",
+      "summary": "Fusionnez des fusées de dessin animé dans un jeu de construction incrémental.",
+      "about": [
+        "Fusionnez des fusées de dessin animé dans un jeu de construction incrémental.",
+        "Réutilisez les récompenses virtuelles pour améliorer votre base."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Réutilisez les récompenses virtuelles pour améliorer votre base."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Réutilisez les récompenses virtuelles pour améliorer votre base."
+        ]
+      ]
+    },
+    "half-life-deathmatch": {
+      "category": "Arène",
+      "summary": "Jouez en vue subjective contre des joueurs ou des bots sur une carte classique.",
+      "about": [
+        "Jouez en vue subjective contre des joueurs ou des bots sur une carte classique.",
+        "Comparez les paramètres du salon et le score en essayant différentes cartes."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Comparez les paramètres du salon et le score en essayant différentes cartes."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Comparez les paramètres du salon et le score en essayant différentes cartes."
+        ]
+      ]
+    },
+    "snipe-for-animals": {
+      "category": "Simulation",
+      "summary": "Explorez des habitats virtuels et suivez les objectifs animaliers du jeu.",
+      "about": [
+        "Explorez des habitats virtuels et suivez les objectifs animaliers du jeu.",
+        "Vérifiez la zone du défi avant de sélectionner un niveau."
+      ],
+      "steps": [
+        [
+          "Première étape",
+          "Consultez les commandes à l’écran avant de commencer."
+        ],
+        [
+          "Étape suivante",
+          "Vérifiez la zone du défi avant de sélectionner un niveau."
+        ]
+      ],
+      "faq": [
+        [
+          "Comment fonctionne le jeu ?",
+          "Vérifiez la zone du défi avant de sélectionner un niveau."
+        ]
+      ]
     }
   }
 }
