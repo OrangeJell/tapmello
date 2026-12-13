@@ -379,3 +379,18 @@
   .discovery-shell .site-game-search input { padding-inline: 10px; }
   .discovery-shell .site-game-search input::placeholder { font-size: .85rem; }
 }
+
+.catalogue-pages { display:flex; flex-wrap:wrap; gap:6px; justify-content:center; margin-top:28px; }
+.catalogue-pages > * { display:grid; place-items:center; min-width:42px; min-height:44px; background:var(--discovery-surface); color:var(--discovery-accent); text-decoration:none; border-radius:14px; font-weight:650; font-variant-numeric:tabular-nums; }
+.catalogue-pages a:hover { background:var(--discovery-hover); }
+.catalogue-pages strong { background:var(--nav-selected); color:var(--nav-selected-text); }
+.collection-game[id] { scroll-margin-top:calc(var(--site-top) + 12px); }
+
+.game-topics { display:flex; flex-wrap:wrap; gap:8px 18px; justify-content:center; margin:28px auto 0; }
+.game-topics a, .guide-index a { color:var(--discovery-accent); font-weight:650; text-underline-offset:4px; }
+.game-topics a { display:inline-flex; align-items:center; min-height:40px; }
+.guide-index section { margin:28px 0; }
+.guide-index ul { list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr)); padding:0; gap:14px; }
+.guide-index li { background:var(--discovery-surface); border-radius:18px; padding:20px; }
+.guide-index li a { font-size:1.14rem; }
+.guide-index li p { margin-top:10px; line-height:1.6; max-width:64ch; color:var(--muted); }

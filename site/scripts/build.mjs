@@ -1,3 +1,4 @@
+import { optimizePage } from '../src/seo.mjs';
 import assert from 'node:assert/strict';
 import { languageCodes, translatedLanguages, localPath } from '../src/languages.mjs';
 import { createLocalizer, brandNames } from '../src/site-localization.mjs';
@@ -16,7 +17,7 @@ const extractLocales = process.argv.includes('--extract-locales');
 const extractHindiInfo = process.argv.includes('--extract-hi-info');
 const extracting = extractLocales || extractHindiInfo;
 if (!extracting) await import('../../mahjong-tutor/scripts/prepare-locales.mjs');
-const { discoveryPages, renderGame, renderHome, renderPage, renderPartnerGame } = await import('../src/render.mjs');
+const { mascot, discoveryPages, renderGame, renderHome, renderPage, renderPartnerGame } = await import('../src/render.mjs');
 const { articles, coverSVG, mahjongPath, mahjongGuidePath, renderMahjong, renderMahjongArticle, mahjongUpdated } = await import('../src/mahjong.mjs');
 import { marbleGuides, marblePath, marbleGuidePath, renderMarble, renderMarbleGuide, marbleUpdated } from '../src/marble.mjs';
 import { level2Guides, renderLevel2Guide } from '../src/level-2-guide.mjs';
@@ -27,6 +28,7 @@ if (!extracting) {
   const assetTreeOptions = { recursive: true, filter: file => path.basename(file) !== '.DS_Store' };
   await rm(path.join(root, 'dist'), { recursive: true, force: true });
   await cp(path.join(root, 'public'), path.join(root, 'dist'), assetTreeOptions);
+  await writeFile(path.join(root, 'dist/assets/melo.svg'), mascot.replace('</svg>', '<style>.melo-cap,.melo-glasses,.melo-sleep{display:none}</style></svg>'));
   await import('./sync-game.mjs');
   await import('./sync-mahjong.mjs');
   await import('./sync-marble.mjs');
@@ -39,7 +41,7 @@ if (!extracting) {
   await copyFile(path.join(root, 'src', 'assets', 'styles.css'), path.join(root, 'dist', 'assets', 'styles.css'));
   await copyFile(path.join(root, 'src', 'assets', 'home.css'), path.join(root, 'dist', 'assets', 'home.css'));
   await copyFile(path.join(root, 'src', 'assets', 'arcade.css'), path.join(root, 'dist', 'assets', 'arcade.css'));
-  for (const file of ['standard-detail.css', 'standard-detail.js', 'site-search.css', 'site-search.js', 'site-theme.js', 'discovery.css', 'discovery-nav.js', 'played-games.js', 'game-embed.js', 'x-logo.svg']) {
+  for (const file of ['library.js', 'library.css', 'standard-detail.css', 'standard-detail.js', 'site-search.css', 'site-search.js', 'site-theme.js', 'discovery.css', 'discovery-nav.js', 'played-games.js', 'game-embed.js', 'x-logo.svg']) {
     await copyFile(path.join(root, 'src', 'assets', file), path.join(root, 'dist', 'assets', file));
   }
   await cp(path.join(root, 'src', 'assets', 'logos'), path.join(root, 'dist', 'assets', 'logos'), assetTreeOptions);
@@ -57,6 +59,10 @@ const catalogues = [];
 let englishSearch;
 let sharedEnglishCatalogue;
 const detailUpdated = '2026-11-18';
+if (!extracting) {
+  const { optimizeCovers } = await import('./covers.mjs');
+  await optimizeCovers(path.join(root, 'dist'), [catalogueFor('en'), catalogueFor('hi'), catalogueFor('en', true)]);
+}
 const localizationUpdated = '2026-11-21';
 for (const edition of ['shared', 'en', 'hi']) {
   const sharedOnly = edition === 'shared';
@@ -79,10 +85,10 @@ for (const edition of ['shared', 'en', 'hi']) {
   if (sharedOnly) sharedEnglishCatalogue = catalogue;
   else catalogues.push([language, catalogue]);
   const c = locales[language];
-  const gameTitleFields = gameName => ({ gameName, title: gameDetailTitle(language, gameName) });
+  const gameTitleFields = (gameName, entry) => ({ gameName, gameId:entry.id, title: gameDetailTitle(language, gameName, entry) });
   const gameNameFor = id => games.find(game => game.id === id).title;
-  pages.push({ language, kind: 'home', cover:'/assets/shuttle-cover.png', coverHeight:732, coverAlt:language==='hi'?'जानवर और उनकी चार बस कतारें':'Animal coworkers and their four shuttle queues', updated: discoveryUpdated, path: c.home, title: c.homeTitle, description: c.description, main: renderHome(language, sharedOnly) });
-  pages.push({ language, kind: 'game', path: c.game, ...gameTitleFields(gameNameFor('glass-twist')), description: c.gameDescription, updated: localizationUpdated, main: renderGame(language, sharedOnly) });
+  pages.push({ language, kind: 'home', count:games.length, cover:'/assets/shuttle-cover.png', coverHeight:732, coverAlt:language==='hi'?'जानवर और उनकी चार बस कतारें':'Animal coworkers and their four shuttle queues', updated: discoveryUpdated, path: c.home, title: c.homeTitle, description: c.description, main: renderHome(language, sharedOnly) });
+  pages.push({ language, kind: 'game', path: c.game, ...gameTitleFields(gameNameFor('glass-twist'), {id:'glass-twist'}), description: c.gameDescription, updated: localizationUpdated, main: renderGame(language, sharedOnly) });
   const hi=language==='hi';
   for (const game of partnerGamesFor(language, sharedOnly)) {
     const gamePath = partnerGamePath(language, game);
@@ -94,7 +100,7 @@ for (const edition of ['shared', 'en', 'hi']) {
     const name = partnerGameName(language, game);
     pages.push({
       language, kind: 'partner-play', path: gamePath, updated: dateModified, game,
-      ...gameTitleFields(name),
+      ...gameTitleFields(name,game),
       description: detail.summary,
       cover: game.artwork, coverWidth: game.media.artworkWidth, coverHeight: game.media.artworkHeight, coverAlt: name,
       structured: {
@@ -111,13 +117,28 @@ for (const edition of ['shared', 'en', 'hi']) {
   }
   const mahjongDescription=hi?'माहजोंग के मुफ़्त अभ्यास में टाइलें पहचानें, ची और पोंग का फ़र्क समझें और हाथ पूरा करने वाली टाइल ढूँढें।':'Learn Mahjong online with free beginner exercises. Identify the tiles, build a winning hand, practise calling discards and find every tile that completes a wait.';
   const common={language,cover:'/assets/mahjong-cover.svg',coverHeight:732,coverAlt:hi?'हरी सतह पर माहजोंग टाइलें':'Mahjong tiles on a green playing surface',updated:mahjongUpdated};
-  pages.push({...common,updated:localizationUpdated,kind:'mahjong',path:mahjongPath(language),...gameTitleFields(gameNameFor('mahjong')),description:mahjongDescription,alternates:{en:mahjongPath('en'),hi:mahjongPath('hi')},main:renderMahjong(language, sharedOnly),structured:{'@context':'https://schema.org','@type':'WebApplication',name:'Mahjong basics',url:origin+mahjongPath(language),description:mahjongDescription,inLanguage:languageCodes,applicationCategory:'EducationalApplication',operatingSystem:'Web browser',isAccessibleForFree:true}});
+  pages.push({...common,updated:localizationUpdated,kind:'mahjong',path:mahjongPath(language),...gameTitleFields(gameNameFor('mahjong'), {id:'mahjong'}),description:mahjongDescription,alternates:{en:mahjongPath('en'),hi:mahjongPath('hi')},main:renderMahjong(language, sharedOnly),structured:{'@context':'https://schema.org','@type':'WebApplication',name:'Mahjong basics',url:origin+mahjongPath(language),description:mahjongDescription,inLanguage:languageCodes,applicationCategory:'EducationalApplication',operatingSystem:'Web browser',isAccessibleForFree:true}});
   for(const a of articles){const articlePath=mahjongGuidePath(language,a.id);pages.push({...common,kind:'mahjong-guide',path:articlePath,title:a.title[language]+' | tapmelo',description:a.lead[language],alternates:{en:mahjongGuidePath('en',a.id),hi:mahjongGuidePath('hi',a.id)},main:renderMahjongArticle(a,language),structured:{'@context':'https://schema.org','@type':'Article',headline:a.title[language],description:a.lead[language],inLanguage:language,dateModified:mahjongUpdated,mainEntityOfPage:origin+articlePath,image:origin+'/assets/mahjong-cover.svg',author:{'@type':'Person',name:'Jelly'}}});}
   const marbleDescription=hi?'Clock Out! में एक रंग के यात्रियों को उनकी बस में बिठाएँ। चार कतारें पढ़ें और जानें कि इंतज़ार की 27 जगहें भरने पर जाम कैसे खोलें।':'Play Clock Out!, a free bus sorting puzzle with 60 levels. Match nine riders at a time to four shuttle queues and keep the 27-space waiting loop moving.';
   const marbleCommon={language,cover:'/assets/shuttle-cover.png',coverHeight:732,coverAlt:hi?'कर्मचारी और उनकी बसें':'Animal commuters and their shuttles',updated:marbleUpdated};
-  pages.push({...marbleCommon,updated:localizationUpdated,kind:'marble',path:marblePath(language),...gameTitleFields(gameNameFor('clock-out')),description:marbleDescription,alternates:{en:marblePath('en'),hi:marblePath('hi')},main:renderMarble(language, sharedOnly),structured:{'@context':'https://schema.org','@type':['VideoGame','WebApplication'],name:'Clock Out!',url:origin+marblePath(language),description:marbleDescription,inLanguage:languageCodes,applicationCategory:'GameApplication',operatingSystem:'Web browser',isAccessibleForFree:true}});
+  pages.push({...marbleCommon,updated:localizationUpdated,kind:'marble',path:marblePath(language),...gameTitleFields(gameNameFor('clock-out'), {id:'clock-out'}),description:marbleDescription,alternates:{en:marblePath('en'),hi:marblePath('hi')},main:renderMarble(language, sharedOnly),structured:{'@context':'https://schema.org','@type':['VideoGame','WebApplication'],name:'Clock Out!',url:origin+marblePath(language),description:marbleDescription,inLanguage:languageCodes,applicationCategory:'GameApplication',operatingSystem:'Web browser',isAccessibleForFree:true}});
   for(const a of marbleGuides) pages.push({...marbleCommon,kind:'marble-guide',path:marbleGuidePath(language,a.id),title:a.title[language]+' | tapmelo',description:a.lead[language],alternates:{en:marbleGuidePath('en',a.id),hi:marbleGuidePath('hi',a.id)},main:renderMarbleGuide(a,language),structured:{'@context':'https://schema.org','@type':'Article',headline:a.title[language],description:a.lead[language],inLanguage:language,datePublished:marbleUpdated,dateModified:marbleUpdated,mainEntityOfPage:origin+marbleGuidePath(language,a.id),image:origin+'/assets/shuttle-cover.png',author:{'@type':'Person',name:'Jelly'}}});
   const guide = level2Guides[language];
+  const guideTitle = hi ? 'गेम गाइड' : 'Game guides';
+  const guideIntro = hi ? 'माहजोंग के नियम सीखें, Clock Out! में बसों की कतार सँभालें या चित्रों की मदद से Glass Twist का दूसरा लेवल पूरा करें।' : 'Learn the basics of Mahjong, plan a bus queue in Clock Out! or follow the Glass Twist level 2 walkthrough with screenshots.';
+  const sections = [
+    [gameNameFor('clock-out'), marblePath(language), marbleGuides.map(a => [marbleGuidePath(language,a.id),a.title[language],a.lead[language]])],
+    [gameNameFor('glass-twist'), c.game, [[c.guide,guide.heading,guide.description]]],
+    [gameNameFor('mahjong'), mahjongPath(language), articles.map(a => [mahjongGuidePath(language,a.id),a.title[language],a.lead[language]])],
+  ];
+  pages.push({ language, kind:'browse', hub:true, path:localPath(language,'/guides/'), title:guideTitle + ' | tapmelo', description:guideIntro, updated:'2026-12-13',
+    main:`<main id="main" class="shell collection-main guide-index" tabindex="-1">
+      <header class="browse-heading"><div><h1>${guideTitle}</h1><p>${guideIntro}</p></div></header>
+      ${sections.map(([game,href,links]) => `<section><h2><a href="${href}">${game}</a></h2>
+        <ul>${links.map(([path,heading,lead]) => `<li><a href="${path}">${heading}</a><p>${lead}</p></li>`).join('')}</ul>
+      </section>`).join('')}
+    </main>` });
+
   pages.push({ language, kind: 'guide', path: c.guide, title: guide.title, headline: guide.heading, description: guide.description, main: renderLevel2Guide(language) });
 }
 
@@ -128,7 +149,7 @@ const information = {
   terms: ['Terms of Use | tapmelo', 'Terms for playing on tapmelo, including saved progress and optional rewards in Glass Twist.'],
 };
 for (const [slug, [title, description]] of Object.entries(information)) {
-  const page = { kind: 'info', updated: '2026-11-18', path: `/${slug}/`, title, description, main: await readFile(path.join(root, 'src', 'info', `${slug}.html`), 'utf8') };
+  const page = { kind: 'info', updated: slug === 'privacy' ? '2026-12-13' : '2026-11-18', path: `/${slug}/`, title, description, main: await readFile(path.join(root, 'src', 'info', `${slug}.html`), 'utf8') };
   publishedPages.push(page);
   sharedEnglishPages.push(page);
 }
@@ -137,7 +158,7 @@ const pages = publishedPages.map(page => ({ ...page, englishOnly: (page.language
 // Content hashes keep a returning visitor's HTML, styles and screenshots in sync.
 const assetVersions = new Map();
 async function versionAssets(html) {
-  const paths = new Set(html.match(/\/assets\/[^"<>?\s]+\.(?:css|json|js|png|jpg|svg|mp4)/g) || []);
+  const paths = new Set(html.match(/\/assets\/[^"<>?\s]+\.(?:css|json|js|png|jpg|webp|svg|mp4)/g) || []);
   for (const asset of paths) {
     if (!assetVersions.has(asset)) {
       const bytes = await readFile(path.join(root, 'dist', asset));
@@ -152,7 +173,8 @@ for (const [language, catalogue] of extracting ? [] : catalogues) {
     await versionAssets(JSON.stringify(catalogue)));
 }
 const pageFilename = route => route + (route.endsWith('/') ? 'index.html' : '.html');
-async function writePage(route, html) {
+async function writePage(route, html, page) {
+  html = optimizePage(route, html, page);
   const file = path.join(root, 'dist', pageFilename(route));
   await mkdir(path.dirname(file), { recursive: true });
   await writeFile(file, await versionAssets(html));
@@ -205,7 +227,7 @@ for (const code of extracting ? ['hi'] : ['hi', ...translatedLanguages]) {
     let translated;
     if (page.gameName) {
       const name = copy ? partnerGameName(code, page.game) : page.gameName;
-      const title = gameDetailTitle(code, name);
+      const title = gameDetailTitle(code, name, page.game ?? {id:page.gameId});
       const localizedPage = { ...page, title };
       const preserved = new Set([title]);
       let main = page.main;
@@ -224,7 +246,7 @@ for (const code of extracting ? ['hi'] : ['hi', ...translatedLanguages]) {
     const route = localPath(code, page.path);
     pages.push({ ...page, path: route, language: code, localized: true, updated: page.game?.localizedOn ?? page.updated });
     const addRuntime = runtimeJSON && (fullLocale || page.path === '/privacy/');
-    await writePage(route, !addRuntime ? translated : translated.replace('<meta charset="utf-8">', `<meta charset="utf-8">\n  <script id="site-localized-copy" type="application/json" data-language="${code}" data-game-path="${startUrl}">${runtimeJSON}</script>`));
+    await writePage(route, !addRuntime ? translated : translated.replace('<meta charset="utf-8">', `<meta charset="utf-8">\n  <script id="site-localized-copy" type="application/json" data-language="${code}" data-game-path="${startUrl}">${runtimeJSON}</script>`), page);
   }
   if (source) {
     writeFileSync(1, JSON.stringify([...source].sort()) + '\n');
@@ -243,7 +265,7 @@ for (const page of pages) {
 }
 
 for (const page of pages.filter(page => !page.localized)) {
-  await writePage(page.path, renderPage(page, page.main));
+  await writePage(page.path, renderPage(page, page.main), page);
 }
 const publishedRoutes = new Set(pages.map(page => page.path));
 const retiredCategoryRedirects = languageCodes.flatMap(code => Object.entries(retiredGenres).flatMap(([oldId, newId]) => {
@@ -269,9 +291,25 @@ for (const [from, to] of Object.entries(legacyGameRedirects)) {
 }
 await writeFile(path.join(root, 'dist', 'legacy-game-redirects.json'), JSON.stringify(legacyGameRedirects));
 
-await writeFile(path.join(root, 'dist', 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${pages.filter(page => !page.noindex).map(page => `  <url><loc>${origin + page.path}</loc><lastmod>${page.updated || updated}</lastmod></url>`).join('\n')}
-</urlset>
-`);
+// Dates reflect edits to published templates or their content, not today's build time.
+const seoRelease = '2026-12-13';
+const groups = new Map();
+for (const page of pages) {
+  if (page.noindex) continue;
+  const family = page.gameName ? 'games' : page.tag ? 'tags' : page.listing ? 'categories'
+    : page.hub || page.kind.includes('guide') ? 'guides' : 'main';
+  const changed = page.gameName || page.listing || page.kind === 'home';
+  const date = [page.updated || updated, changed ? seoRelease : ''].sort().at(-1);
+  if (!groups.has(family)) groups.set(family, []);
+  groups.get(family).push(`  <url><loc>${origin + page.path}</loc><lastmod>${date}</lastmod></url>`);
+}
+const sitemapFile = (file, tag, lines) => writeFile(path.join(root,'dist',file),
+  `<?xml version="1.0" encoding="UTF-8"?>\n<${tag} xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${lines.join('\n')}\n</${tag}>\n`);
+const index = [];
+for (const [family, lines] of groups) {
+  const file = 'sitemap-' + family + '.xml';
+  await sitemapFile(file,'urlset',lines);
+  index.push(`  <sitemap><loc>${origin}/${file}</loc></sitemap>`);
+}
+await sitemapFile('sitemap.xml','sitemapindex',index);
 console.log(`Built ${pages.length} static pages from site/src; game counts come from the current level catalogue.`);

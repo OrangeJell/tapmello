@@ -385,14 +385,6 @@ html.detail-expanded { overflow: hidden; }
   color: #f5f1ff;
   text-align: center;
 }
-.game-loader-art {
-  width: clamp(52px, 11vh, 88px);
-  height: auto;
-  flex-shrink: 0;
-  border-radius: 20%;
-  box-shadow: 0 8px 24px #101525a6;
-  margin-bottom: 4px;
-}
 .game-loader-status {
   max-width: 34ch;
   font-size: 1rem;
@@ -531,4 +523,52 @@ html.detail-expanded { overflow: hidden; }
 }
 @keyframes answer-unfold {
   from { opacity: .45; transform: translateY(-4px); }
+}
+
+.detail-launch .detail-play {
+  background:#ffda58;
+  color:#372141;
+  font-weight:800;
+  border-radius:32px;
+  box-shadow:0 4px #cc8237,inset 0 3px #fff7;
+}
+.detail-launch .detail-play:hover { background:#ffe47f; }
+.detail-launch .detail-play:active { transform:translateY(3px); box-shadow:0 1px #cc8237; }
+.detail-bar-title { min-width:0; }
+.detail-bar-title strong { white-space:nowrap; text-overflow:ellipsis; overflow:hidden; }
+.detail-bar-title img { flex-shrink:0; }
+.detail-player:not(.detail-is-playing) :is(.player-mute,.player-rotate), .detail-is-playing .save-game { display:none; }
+.player-mute[aria-pressed=true] { position:relative; }
+.player-mute[aria-pressed=true]::after { content:''; position:absolute; width:24px; height:2px; rotate:-45deg; background:currentColor; box-shadow:0 -2px var(--white); }
+.detail-blocks :is(.detail-how,.detail-guides) summary { cursor:pointer; }
+.detail-blocks summary h2 { display:inline; font-size:1.25rem; }
+.detail-blocks details[open] > summary:has(h2) { margin-bottom:18px; }
+.loader-fox { display:block; position:relative; width:120px; height:66px; flex:none; }
+.loader-fox::before,.loader-fox::after { content:''; position:absolute; bottom:0; }
+.loader-fox::before { left:0; width:78px; height:60px; background:url(/assets/melo.svg) center/contain no-repeat; }
+.loader-fox::after { right:5px; width:19px; height:19px; border-radius:50%; background:#ffdc53; box-shadow:inset -3px -4px #ff9737; }
+@media (prefers-reduced-motion:no-preference) {
+  .detail-play:not(:active) { animation:play-invite 3s ease-in-out 3; }
+  [data-state=loading] .loader-fox::before { animation:chase .65s ease-in-out infinite alternate; }
+  [data-state=loading] .loader-fox::after { animation:bounce .65s ease-in infinite alternate; }
+}
+@keyframes play-invite { 65%,100% { scale:1; } 78% { scale:1.045; } }
+@keyframes chase { to { transform:translate(17px,-6px) rotate(12deg); } }
+@keyframes bounce { from { transform:translate(-10px,-40px); } to { transform:scaleY(.86); } }
+@media (pointer:coarse) {
+  .detail-is-playing .detail-player-bar .detail-fullscreen:not([hidden]) { display:grid; }
+}
+@media (max-width:420px) {
+  .detail-player-bar button { width:40px; flex-basis:40px; }
+  .detail-is-playing .detail-bar-title img { display:none; }
+}
+@media (max-width:700px) {
+  .detail-discovery {
+    overflow-x:auto;
+    grid-template-columns:repeat(6,76px);
+    justify-content:start;
+    scroll-snap-type:x proximity;
+    scrollbar-width:none;
+  }
+  .detail-discovery .detail-tile { scroll-snap-align:start; --game-tile-scale:1; }
 }

@@ -11,7 +11,7 @@ export class Sound {
   }
   unlock(){
     this.active=true;
-    if(this.blocked||(!this.enabled&&!this.musicEnabled))return null;
+    if(this.muted||this.blocked||(!this.enabled&&!this.musicEnabled))return null;
     try{
       this.context=this.context||new (window.AudioContext || window.webkitAudioContext)();
       if(!this.effects){this.effects=this.context.createGain();this.effects.gain.value=this.enabled?EFFECT_LEVEL:0;this.effects.connect(this.context.destination);}
@@ -20,7 +20,7 @@ export class Sound {
     }catch{return null;}
   }
   startMusic(){
-    if(!this.musicEnabled||!this.score||this.musicSource||!this.context||this.blocked)return;
+    if(this.muted||!this.musicEnabled||!this.score||this.musicSource||!this.context||this.blocked)return;
     let source,gain;
     try{
       const c=this.context,{data,sampleRate}=this.score;
@@ -43,7 +43,7 @@ export class Sound {
     this.musicSource=null;this.musicGain=null;
   }
   note(freq,duration,volume,delay=0,type='sine',end=freq*.7){
-    if(!this.enabled||this.blocked)return;
+    if(this.muted||!this.enabled||this.blocked)return;
     const context=this.context;if(!context||!this.active)return;
     // Bound both active and scheduled voices, including a burst within one frame.
     for(const voice of this.voices)if(voice.end<=context.currentTime)this.voices.delete(voice);

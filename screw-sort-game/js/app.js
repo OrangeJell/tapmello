@@ -376,3 +376,11 @@ if(embedded){
 }
 window.addEventListener('error',()=>window.screwSortEmbedSend?.('load_error',{reason:'runtime_error'}));
 if(local&&params.get('qa')==='1')window.glassDebug={snapshot:()=>JSON.parse(JSON.stringify({state,actions,phase,pending,selecting,levelId:level.id,collections:collections.snapshot()})),idle:()=>collectionTail.then(()=>motion.finish())};
+
+// Temporary host mute leaves the player's saved sound preferences intact.
+if (window.parent !== window) window.addEventListener('message', event => {
+  if (event.origin !== location.origin || event.source !== parent || event.data?.type !== 'tapmelo-mute') return;
+  sound.muted = event.data.muted === true;
+  if (sound.muted) { sound.pause(); }
+  else if (phase === 'playing') void sound.unlock();
+});

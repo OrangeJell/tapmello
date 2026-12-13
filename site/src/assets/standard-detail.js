@@ -22,6 +22,8 @@ let returnToDetails;
 let helpTrigger;
 
 const connection = navigator.connection;
+const conserveData = () => connection?.saveData || /2g/.test(connection?.effectiveType) || navigator.deviceMemory <= 2;
+const reportPlayer = state => window.tapmeloAnalytics?.catalogue('player_' + state, player.dataset.game);
 const mediaPreview = document.querySelector('.detail-media-preview video');
 let mediaPreviewVisible = false;
 let mediaPreviewAutoplaying = false;
@@ -30,7 +32,7 @@ let mediaPreviewPausedByViewer = false;
 function syncMediaPreviewAutoplay() {
   if (!mediaPreview) return;
   const allowed = mediaPreviewVisible && !mediaPreviewPausedByViewer && !mediaPreview.ended &&
-    connection?.type === 'wifi' && !connection.saveData && !started && !document.hidden && !reduceMotion.matches;
+    connection?.type === 'wifi' && !conserveData() && !started && !document.hidden && !reduceMotion.matches;
   if (!allowed) {
     if (mediaPreviewAutoplaying) {
       mediaPreviewAutoplaying = false;
@@ -49,7 +51,7 @@ function syncMediaPreviewAutoplay() {
 let coverVisible = false;
 function syncCoverPreview() {
   if (!preview) return;
-  if (coverVisible && !started && !document.hidden && !reduceMotion.matches) {
+  if (coverVisible && !conserveData() && !started && !document.hidden && !reduceMotion.matches) {
     preview.play().catch(() => {});
   } else {
     preview.pause();
@@ -60,6 +62,7 @@ if (preview) {
     coverVisible = entry.isIntersecting;
     syncCoverPreview();
   }).observe(preview);
+  connection?.addEventListener('change', syncCoverPreview);
   reduceMotion.addEventListener('change', syncCoverPreview);
   document.addEventListener('visibilitychange', syncCoverPreview);
 }
@@ -111,6 +114,7 @@ function createNativeLoader({ onStart, onError, onReady } = {}) {
     status.textContent = nativeRuntime.dataset.error;
     retry.hidden = false;
     if (document.activeElement === status) retry.focus({ preventScroll: true });
+    reportPlayer(reason === 'timeout' ? 'timeout' : 'error');
     onError?.(reason);
   }
 
@@ -124,6 +128,7 @@ function createNativeLoader({ onStart, onError, onReady } = {}) {
     status.textContent = loading;
     if (document.activeElement === retry) status.focus({ preventScroll: true });
     retry.hidden = true;
+    reportPlayer('loading');
     onStart?.(isRetry);
     timer = setTimeout(() => fail('timeout'), 15000);
   }
@@ -152,6 +157,7 @@ function createNativeLoader({ onStart, onError, onReady } = {}) {
       nativeFrame.inert = false;
       panel.inert = true;
       if (moveFocus) nativeFrame.focus({ preventScroll: true });
+      reportPlayer('ready');
       onReady?.();
     },
   };
@@ -182,6 +188,8 @@ function loadPartnerGame() {
 
   function showStatus(state) {
     const loading = state === 'loading';
+    if (loading || partnerStatus.dataset.state === 'loading') reportPlayer(state);
+    partnerStatus.dataset.state = state;
     message.textContent = partnerStatus.dataset[state];
     recoveryActions.hidden = loading;
     show.hidden = !frameLoaded;
@@ -191,6 +199,7 @@ function loadPartnerGame() {
   function revealFrame() {
     clearTimeout(attempt.timer);
     const moveFocus = partnerStatus.contains(document.activeElement);
+    if (partnerStatus.dataset.state === 'loading') reportPlayer('ready');
     frame.inert = false;
     partnerStatus.hidden = true;
     if (moveFocus) frame.focus({ preventScroll: true });
@@ -427,12 +436,16 @@ async function refreshRecommendations() {
   const railTiles = rail.querySelectorAll('[data-game-tile]');
   try {
     const entries = await loadRecommendationCatalogue();
-    const tiles = drawRecommendations(entries, discoveryTiles.length + railTiles.length).map(createRecommendation);
-    discovery.replaceChildren(...tiles.slice(0, discoveryTiles.length));
+    const fixed = [...discoveryTiles].slice(0,3);
+    const ids = new Set(fixed.map(tile => tile.dataset.game));
+    const count = discoveryTiles.length - fixed.length;
+    const tiles = drawRecommendations(entries.filter(item => !ids.has(item.id)), count + railTiles.length).map(createRecommendation);
+    document.dispatchEvent(new CustomEvent('game-tiles-removed', { detail: [...discoveryTiles].slice(fixed.length).concat([...railTiles]) }));
+    discovery.replaceChildren(...fixed, ...tiles.slice(0, count));
     railTiles.forEach(tile => tile.remove());
-    loadMore.before(...tiles.slice(discoveryTiles.length));
+    loadMore.before(...tiles.slice(count));
     document.dispatchEvent(new CustomEvent('game-tiles-added', { detail: tiles }));
-    return tiles.length < entries.length;
+    return tiles.length + fixed.length < entries.length;
   } catch {
     // Keep the initial HTML recommendations when the catalogue is unavailable.
     return true;
@@ -455,7 +468,7 @@ async function loadRecommendations() {
     document.dispatchEvent(new CustomEvent('game-tiles-added', { detail: tiles }));
     if (document.activeElement === loadMore && tiles.length) tiles[0].focus();
     loadMore.hidden = next.length < 6 || next.length >= remaining || shownGames.size + next.length >= entries.length;
-    if (!loadMore.hidden) recommendationObserver.observe(loadMore);
+    if (!loadMore.hidden && !conserveData()) recommendationObserver.observe(loadMore);
   } catch {
     // Leave the button available for a manual retry.
   } finally {
@@ -468,9 +481,9 @@ const recommendationObserver = new IntersectionObserver(entries => {
   if (entries.some(entry => entry.isIntersecting)) loadRecommendations();
 }, { rootMargin: '240px' });
 loadMore.addEventListener('click', loadRecommendations);
-refreshRecommendations().then(hasMore => {
+(conserveData() ? Promise.resolve(true) : refreshRecommendations()).then(hasMore => {
   loadMore.hidden = !hasMore;
-  if (hasMore) recommendationObserver.observe(loadMore);
+  if (hasMore && !conserveData()) recommendationObserver.observe(loadMore);
 });
 
 function openDetailMobilePlayer(stage, restorePreview) {
@@ -717,3 +730,56 @@ drawer.addEventListener('close', () => {
   drawer.classList.remove('is-closing');
   if (helpTrigger?.getClientRects().length) helpTrigger.focus({ preventScroll: true });
 });
+
+// Only expose controls that the current runtime can honor.
+player.addEventListener('player-controls', ({ detail }) => {
+  const bar = player.querySelector('.detail-bar-controls');
+  function control(name, path) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.title = name;
+    button.setAttribute('aria-label', name);
+    button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + path + '"/></svg>';
+    bar.prepend(button);
+    return button;
+  }
+  if (nativeFrame && ['glass-twist','clock-out'].includes(player.dataset.game)) {
+    const mute = control(detail.mute, 'M3 9h4l6-5v16l-6-5H3zM17 9q3 3 0 6M20 6q5 6 0 12');
+    mute.className = 'player-mute';
+    mute.setAttribute('aria-pressed','false');
+    const sync = () => nativeFrame.contentWindow?.postMessage({type:'tapmelo-mute', muted: mute.getAttribute('aria-pressed') === 'true'}, location.origin);
+    nativeFrame.addEventListener('load', sync);
+    mute.addEventListener('click', () => {
+      mute.setAttribute('aria-pressed', String(mute.getAttribute('aria-pressed') !== 'true'));
+      sync();
+    });
+  }
+  const orientation = window.screen.orientation;
+  if (orientation?.lock && document.fullscreenEnabled && matchMedia('(pointer: coarse)').matches) {
+    const rotate = control(detail.rotate, 'M3 10q0-7 8-7L8 6m13 8q0 7-8 7l3-3M4 12l8-8 8 8-8 8z');
+    rotate.className = 'player-rotate';
+    rotate.addEventListener('click', async () => {
+      try {
+        if (document.fullscreenElement !== player) await player.requestFullscreen();
+        await orientation.lock(orientation.type.startsWith('portrait') ? 'landscape' : 'portrait');
+      } catch { rotate.hidden = true; }
+    });
+    document.addEventListener('fullscreenchange', () => {
+      if (document.fullscreenElement !== player) orientation.unlock?.();
+    });
+  }
+});
+
+// Leave the in-player help copy expanded and searchable.
+for (const section of document.querySelectorAll('.detail-blocks :is(.detail-how,.detail-guides)')) {
+  const summary = document.createElement('summary');
+  const details = document.createElement('details');
+  summary.append(section.querySelector('h2'));
+  details.append(summary, ...section.children);
+  section.append(details);
+  const reveal = () => {
+    if (location.hash === '#' + section.id) details.open = true;
+  };
+  reveal();
+  window.addEventListener('hashchange', reveal);
+}

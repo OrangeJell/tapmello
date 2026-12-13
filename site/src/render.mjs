@@ -2,6 +2,7 @@ import { languageCodes, languages, localPath, pageAlternates } from './languages
 import { renderStandardDetail } from './standard-detail.mjs';
 import { catalogueFor, discoveryIcon, discoveryUpdated, gameCount, gamesLabel, gamesPath, genrePath, genres, playedGamesLabel, playedGamesPath, renderDiscoveryBrand, renderDiscoveryNav, renderMobileDiscovery, tagLabel, tagName, tagPath, tagsLabel, tagsPath } from './discovery.mjs';
 import { renderGameDetail } from './game-stage.mjs';
+import { redundantTag } from './seo.mjs';
 import { renderGameTile } from './game-tile.mjs';
 import { partnerGameName } from './partner-games.mjs';
 import { levels, origin, screenshot, updated } from './game.mjs';
@@ -51,34 +52,20 @@ export function renderHome(lang, sharedOnly) {
     ...games.filter(game => game.provider === '1games'),
     ...games.filter(game => game.provider && game.provider !== '1games'),
   ];
-  const remaining = homeGames.slice(homeGameLimit);
+  const daily = ['paws-bowls-logic-puzzle','piece-of-cake-merge--bake','track-puzzle','kitty-kitty',
+    'fruit-merge-playgama','pet-run-bridge-of-heart','bus-parking-game-car-sort','ants-color-puzzle',
+    'diy-cake-making','cat-blocks','ballpit-clean-master','jewel-coloring-crystal-sorting'];
+  const newest = homeGames.filter(game => game.addedOn).reverse().sort((a,b) => b.addedOn.localeCompare(a.addedOn)).slice(0,12).map(game => game.id);
+  const remaining = homeGames.slice(homeGameLimit).filter(game => daily.includes(game.id) || newest.includes(game.id));
 
   return `<main id="main" class="shell collection-main" tabindex="-1">
     <section class="continue-playing" aria-labelledby="continue-playing-title" hidden>
       <h2 id="continue-playing-title"><a href="${playedGamesPath(lang)}">${hi ? 'खेलना जारी रखें' : 'Continue playing'}${discoveryIcon('next')}</a></h2>
-      <div class="game-collection" data-played-games></div>
+      <div class="game-collection" data-played-games data-catalogue="/assets/game-recommendations-${lang}.json"></div>
     </section>
     <div class="game-picker">
       <h1 class="home-games-heading">
-        <svg class="melo" viewBox="0 0 132 100" aria-hidden="true">
-          <path fill="#ffbf27" d="M12 24Q13 35 22 36Q13 37 12 48Q11 37 2 36Q11 35 12 24M118 48Q119 62 130 63Q119 64 118 78Q117 64 106 63Q117 62 118 48"/>
-          <g class="melo-head">
-            <path fill="#ff8500" d="M26 49C18 34 26 5 33 5Q41 5 58 23Q66 22 74 23Q91 5 99 5C106 5 114 34 106 49Q112 58 110 67C106 81 85 93 66 93S26 81 22 67Q20 58 26 49Z"/>
-            <path fill="#ffebd3" d="M31 42Q27 27 33 13Q39 14 49 26Q38 31 31 42M101 42Q105 27 99 13Q93 14 83 26Q94 31 101 42M22 67Q32 52 50 64Q66 51 82 64Q100 52 110 67C106 81 85 93 66 93S26 81 22 67"/>
-            <g class="melo-eyes" fill="#451837">
-              <ellipse cx="49" cy="54" rx="6.6" ry="7.6"/>
-              <ellipse cx="83" cy="54" rx="6.6" ry="7.6"/>
-              <path d="M42 45L54 50M90 45L78 50" stroke="#451837" stroke-width="2.7" stroke-linecap="round"/>
-              <g fill="white">
-                <circle cx="51" cy="52" r="2.3"/><circle cx="85" cy="52" r="2.3"/>
-                <circle cx="46.5" cy="56.5" r="1"/><circle cx="80.5" cy="56.5" r="1"/>
-              </g>
-            </g>
-            <g fill="#ffab95"><ellipse cx="37" cy="65" rx="5.5" ry="3"/><ellipse cx="95" cy="65" rx="5.5" ry="3"/></g>
-            <path fill="#511c3e" d="M61 61C61 58 71 58 71 61Q71 63 66 66Q61 63 61 61M55 66Q61 69 66 66Q71 69 77 66C76 86 56 86 55 66"/>
-            <path fill="#ff756c" d="M58 75Q66 68 74 75C71 83 61 83 58 75"/>
-          </g>
-        </svg>
+        ${mascot}
         <span>${escape(locales[lang].homeHeading)}</span>
       </h1>
       <button class="surprise" type="button" hidden>
@@ -89,8 +76,21 @@ export function renderHome(lang, sharedOnly) {
         ${escape(locales[lang].surprise)}
       </button>
     </div>
+    <div class="library-tools" data-daily="${daily.join(' ')}" data-new-games="${newest.join(' ')}" hidden>
+      <div class="library-modes"></div>
+      ${['puzzle','driving','sports','arcade'].map(id => `<a href="${genrePath(lang,id)}">${discoveryIcon(id)}${genres[id][lang]}</a>`).join('')}
+    </div>
+    <div class="library-panel" hidden>
+      <div class="game-collection"></div>
+      <p role="status"></p>
+      <section class="play-record" hidden><h2></h2><p></p><ul></ul><button type="button" data-save-tapmelo>${locales[lang].save}</button></section>
+    </div>
     ${renderGameCollection(homeGames.slice(0, homeGameLimit), lang, true)}
     <a class="collection-more" href="${gamesPath(lang)}" data-all-games-link>${gamesLabel(lang)}${discoveryIcon('next')}</a>
+    <nav class="game-topics" aria-label="${tagsLabel(lang)}">
+      ${['color-sorting','one-button-games','2-player-puzzle','relaxing-games','touchscreen-games','rhythm-games'].map(id =>
+        `<a href="${tagPath(lang,id)}">${escape(tagLabel(id,lang))}</a>`).join('')}
+    </nav>
     <p class="home-catalogue-note">${escape(discoveryCopy.home[lang])}</p>
 ${remaining.length ? `    <template data-played-catalogue>${remaining.map(game => renderGameTile(game)).join('\n')}</template>` : ''}
   </main>`;
@@ -112,7 +112,20 @@ export function discoveryPages(lang, sharedOnly) {
     const label = hi ? 'इन गेम की श्रेणियाँ' : 'Categories for these games';
     return `<nav class="browse-topics" aria-label="${label}"><span>${label}</span><ul>${categories.map(([id]) => `<li><a href="${genrePath(lang, id)}">${genres[id][lang]}</a></li>`).join('')}</ul></nav>`;
   };
-  const listing = (route, heading, description, items, { style = '', back, label = heading, intro, tag } = {}) => page(route, heading, description, `<main id="main" class="shell collection-main browse-main" tabindex="-1">
+  const listing = (route, heading, description, items, { style = '', back, label = heading, intro, tag } = {}) => {
+    const size = 72;
+    const total = Math.ceil(items.length / size);
+    const numbered = (language, n) => route(language) + (n === 1 ? '' : 'page/' + n + '/');
+    return Array.from({length:total}, (_, i) => {
+      const number = i + 1;
+      const slice = items.slice(i * size, (i + 1) * size);
+      const links = Array.from({length:total}, (_, index) => {
+        const n = index + 1;
+        const rel = n === number - 1 ? ' rel="prev"' : n === number + 1 ? ' rel="next"' : '';
+        return n === number ? `<strong aria-current="page">${n}</strong>` : `<a href="${numbered(lang,n)}"${rel}>${n}</a>`;
+      });
+      const updated = slice.reduce((latest, game) => game.addedOn > latest ? game.addedOn : latest, discoveryUpdated);
+      return { ...page(language => numbered(language,number), heading, description, `<main id="main" class="shell collection-main browse-main" tabindex="-1">
     ${back ? `<nav class="discovery-breadcrumb" aria-label="${hi ? 'पेज का पथ' : 'Breadcrumb'}"><a href="${back[0]}">${back[1]}</a>${discoveryIcon('next')}<span aria-current="page">${escape(label)}</span></nav>` : ''}
     <header class="browse-heading"${style}>
       <div class="browse-heading-copy">
@@ -123,24 +136,24 @@ export function discoveryPages(lang, sharedOnly) {
       </div>
       <span class="browse-count">${gameCount(lang, items.length)}</span>
     </header>
-    ${renderGameCollection(items, lang, route === gamesPath)}
-${route === gamesPath && items.length > initialGameCount ? `    <noscript><div class="game-collection" aria-label="${hi ? 'और खेल' : 'More games'}">
-${items.slice(initialGameCount).map(game => `<a href="${escape(game.href)}"><img src="${escape(game.cover)}" alt="${escape(game.title)}" width="${game.width}" height="${game.height}" loading="lazy"></a>`).join('\n')}
-    </div></noscript>` : ''}
-  </main>`);
+    ${renderGameCollection(slice, lang, false)}
+    ${total > 1 ? `<nav class="catalogue-pages" data-size="${size}" data-ids="${items.map(item => item.id).join(' ')}">${links.join('')}</nav>` : ''}
+  </main>`), updated, number, tag, listing: true, noindex: tag && !intro && redundantTag(tag, byTag) };
+    });
+  };
   const tagDescription = hi ? 'सभी टैग देखें और अपनी पसंद के गेम खोजें।' : 'Browse every tag, from game mechanics to themes. Pick one to see matching games.';
   const tagHeading = tagsLabel(lang);
   const playedHeading = playedGamesLabel(lang);
   const playedDescription = hi ? 'इस ब्राउज़र में खेले गए गेम देखें।' : 'Find the games you’ve played in this browser.';
   return [
-    listing(gamesPath, gamesLabel(lang), hi ? 'tapmelo की पूरी गेम लाइब्रेरी देखें।' : 'Explore the full tapmelo library and play any game right in your browser.', games, { intro: discoveryCopy.all[lang] }),
+    ...listing(gamesPath, gamesLabel(lang), hi ? 'tapmelo की पूरी गेम लाइब्रेरी देखें।' : 'Explore the full tapmelo library and play any game right in your browser.', games, { intro: discoveryCopy.all[lang] }),
     { ...page(playedGamesPath, playedHeading, playedDescription, `<main id="main" class="shell collection-main browse-main" tabindex="-1">
       <header class="browse-heading"><h1>${playedHeading}</h1></header>
-      <div class="game-collection" data-played-games></div>
+      <div class="game-collection" data-played-games data-catalogue="/assets/game-recommendations-${lang}.json"></div>
       <p class="played-games-empty" data-played-empty>${hi ? 'आपके खेले गए गेम यहाँ दिखेंगे।' : 'Games you play will appear here.'} <a href="${gamesPath(lang)}">${hi ? 'गेम देखें' : 'Browse games'}</a></p>
-      <template data-played-catalogue>${games.map(game => renderGameTile(game)).join('')}</template>
+
     </main>`), noindex: true },
-    ...Object.values(genres).filter(genre => byGenre.has(genre.id)).map(genre => {
+    ...Object.values(genres).filter(genre => byGenre.has(genre.id)).flatMap(genre => {
       const description = hi ? `${genre.hi} श्रेणी के गेम ब्राउज़र में खेलें।` : `Explore ${genre.en.toLowerCase()} games you can play right in your browser.`;
       return listing(
         language => genrePath(language, genre.id), genre[lang], description,
@@ -154,7 +167,7 @@ ${items.slice(initialGameCount).map(game => `<a href="${escape(game.href)}"><img
       <header class="browse-heading"><div><h1>${tagHeading}</h1><p>${tagDescription}</p></div><span class="browse-count">${tags.length} ${hi ? 'टैग' : 'tags'}</span></header>
       <ul class="discovery-tags">${tags.map(id => `<li><a href="${tagPath(lang, id)}"><span lang="${lang}">${escape(tagLabel(id, lang))}</span><span class="tag-count">${gameCount(lang, byTag.get(id).length)}</span></a></li>`).join('')}</ul>
     </main>`),
-    ...tags.map(id => listing(language => tagPath(language, id), tagName(id), hi ? `“${tagName(id)}” टैग वाले गेम।` : `Games tagged “${tagName(id)}”.`, byTag.get(id), {
+    ...tags.flatMap(id => listing(language => tagPath(language, id), tagName(id), hi ? `“${tagName(id)}” टैग वाले गेम।` : `Games tagged “${tagName(id)}”.`, byTag.get(id), {
       back: [tagsPath(lang), tagHeading], label: tagLabel(id), intro: discoveryCopy[id]?.[lang], tag: id,
     })),
   ];
@@ -323,10 +336,10 @@ ${json ? `  <script type="application/ld+json">${JSON.stringify(json).replace(/<
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/return-visit.css">
   <link rel="stylesheet" href="/assets/styles.css">
-${arcade ? '  <link rel="stylesheet" href="/assets/arcade.css">\n  <link rel="stylesheet" href="/assets/home.css">\n  <script src="/assets/game-previews.js" defer></script>\n' : ''}${standardDetail ? '  <link rel="stylesheet" href="/assets/standard-detail.css">\n  <script src="/assets/standard-detail.js" defer></script>\n' : ''}  <script src="/assets/language-picker.js" defer></script>
+${arcade ? '  <link rel="stylesheet" href="/assets/arcade.css">\n  <link rel="stylesheet" href="/assets/home.css">\n  <link rel="stylesheet" href="/assets/library.css">\n  <script src="/assets/game-previews.js" defer></script>\n' : ''}${standardDetail ? '  <link rel="stylesheet" href="/assets/standard-detail.css">\n  <script src="/assets/standard-detail.js" defer></script>\n' : ''}  <script src="/assets/language-picker.js" defer></script>
 ${standardDetail || page.kind === 'home' || page.path === playedGamesPath(lang) ? '  <script src="/assets/played-games.js" defer></script>\n' : ''}  <link rel="stylesheet" href="/assets/site-search.css">
   <link rel="stylesheet" href="/assets/discovery.css">
-  <script src="/assets/site-search.js" defer></script>
+${arcade ? '  <script src="/assets/library.js" defer></script>\n' : ''}  <script src="/assets/site-search.js" defer></script>
   <script src="/assets/discovery-nav.js" defer></script>
   <script src="/assets/analytics.js"></script>
   <script src="/assets/return-visit.js"></script>
@@ -350,7 +363,7 @@ ${main}
   <footer class="site-footer">
     <div class="shell footer-inner">
       <p class="footer-note">${page.language==='hi'?'© 2026 tapmelo · Jelly की स्वतंत्र गेम साइट।':'© 2026 tapmelo · An independent game site by Jelly.'}</p>
-      <nav class="footer-nav" aria-label="${c.footerLabel}">${infoLinks.map(([slug, label]) => `<a href="${localPath(lang, `/${slug}/`)}"${current(slug)}>${lang === 'hi' ? hindiInfoLabels[slug] : label}</a>`).join('')}</nav>
+      <nav class="footer-nav" aria-label="${c.footerLabel}"><a href="${localPath(lang,'/guides/')}"${current('guides')}>${lang === 'hi' ? 'गेम गाइड' : 'Game guides'}</a>${infoLinks.map(([slug, label]) => `<a href="${localPath(lang, `/${slug}/`)}"${current(slug)}>${lang === 'hi' ? hindiInfoLabels[slug] : label}</a>`).join('')}</nav>
 ${page.kind === 'home' ? `      <div class="footer-links">
         <a class="footer-badge" href="https://fazier.com/launches/tapmelo.com" target="_blank" rel="noopener">
           <img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&amp;theme=neutral" width="160" height="38" alt="Fazier badge" loading="lazy">
@@ -365,3 +378,34 @@ ${page.kind === 'game' ? '  <script src="/assets/game-embed.js" defer></script>\
 </html>
 `;
 }
+
+export const mascot = `<svg xmlns="http://www.w3.org/2000/svg" class="melo" viewBox="0 0 132 100" aria-hidden="true">
+          <path fill="#ffbf27" d="M12 24Q13 35 22 36Q13 37 12 48Q11 37 2 36Q11 35 12 24M118 48Q119 62 130 63Q119 64 118 78Q117 64 106 63Q117 62 118 48"/>
+          <g class="melo-head">
+            <g class="melo-ear"><path fill="#ff8500" d="M26 49C18 34 26 5 33 5Q41 5 60 25Z"/><path fill="#ffebd3" d="M31 42Q27 27 33 13Q39 14 49 26Z"/></g>
+            <g class="melo-ear"><path fill="#ff8500" d="M106 49C114 34 106 5 99 5Q91 5 72 25Z"/><path fill="#ffebd3" d="M101 42Q105 27 99 13Q93 14 83 26Z"/></g>
+            <path fill="#ff8500" d="M22 67C19 49 36 22 66 22S113 49 110 67Z"/>
+            <path fill="#ffebd3" d="M22 67Q32 52 50 64Q66 51 82 64Q100 52 110 67C106 81 85 93 66 93S26 81 22 67"/>
+            <g class="melo-eyes" fill="#451837">
+              <ellipse cx="49" cy="54" rx="6.6" ry="7.6"/>
+              <ellipse cx="83" cy="54" rx="6.6" ry="7.6"/>
+              <path d="M42 45L54 50M90 45L78 50" stroke="#451837" stroke-width="2.7" stroke-linecap="round"/>
+              <g fill="white">
+                <circle cx="51" cy="52" r="2.3"/><circle cx="85" cy="52" r="2.3"/>
+                <circle cx="46.5" cy="56.5" r="1"/><circle cx="80.5" cy="56.5" r="1"/>
+              </g>
+            </g>
+            <g class="melo-cap">
+              <path d="M22 29Q34 -5 72 9Q88 10 94 27Q71 22 41 32Q39 24 22 29" fill="#8c69ef"/>
+              <path d="M39 31Q62 21 94 27" fill="none" stroke="#f9f0ff" stroke-width="8" stroke-linecap="round"/>
+              <circle cx="22" cy="29" r="7" fill="#fff8e5"/><path fill="#ffdb57" d="m61 9 2 5 5 1-5 2-2 5-2-5-5-2 5-1z"/>
+            </g>
+            <g class="melo-glasses" stroke="#342349" fill="none" stroke-width="3">
+              <circle cx="49" cy="54" r="12"/><circle cx="83" cy="54" r="12"/><path d="M61 53q5-5 10 0"/>
+            </g>
+            <path class="melo-sleep" d="M42 54q7 7 14 0m20 0q7 7 14 0M98 26h12l-12 12h12m2-31h16l-16 16h16" fill="none" stroke="#8565d9" stroke-width="4" stroke-linecap="round"/>
+            <g fill="#ffab95"><ellipse cx="37" cy="65" rx="5.5" ry="3"/><ellipse cx="95" cy="65" rx="5.5" ry="3"/></g>
+            <path fill="#511c3e" d="M61 61C61 58 71 58 71 61Q71 63 66 66Q61 63 61 61M55 66Q61 69 66 66Q71 69 77 66C76 86 56 86 55 66"/>
+            <path fill="#ff756c" d="M58 75Q66 68 74 75C71 83 61 83 58 75"/>
+          </g>
+        </svg>`;

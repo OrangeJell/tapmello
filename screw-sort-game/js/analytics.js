@@ -197,7 +197,12 @@
       game_language: fields.language === 'hi' ? 'hi' : 'en',
     });
   }
-  window.tapmeloAnalytics = { game, loadStart, loadError, setAvailable, retention };
+  function catalogue(name, id) {
+    if (['visit_day', 'return_next_day'].includes(name)) return send(name);
+    if (!['game_select','play_request','player_loading','player_ready','player_error','player_timeout'].includes(name)) return;
+    if (typeof id === 'string' && /^[a-z0-9-]+$/.test(id)) send(name, { catalogue_id: id });
+  }
+  window.tapmeloAnalytics = { game, loadStart, loadError, setAvailable, retention, catalogue };
   if (gamePage) {
     loadStart();
     let timer = setInterval(tick, 500);

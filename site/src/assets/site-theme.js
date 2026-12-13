@@ -5,6 +5,7 @@
   const themeColor = document.querySelector('meta[name="theme-color"]');
   const currentTheme = () => root.dataset.theme || (system.matches ? 'dark' : 'light');
   const syncThemeColor = () => {
+    root.classList.toggle('night', currentTheme() === 'dark');
     themeColor.content = currentTheme() === 'dark' ? '#211e2c' : '#f8f7f2';
   };
 

@@ -7,11 +7,11 @@ const escape = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
 })[char]);
 
-function renderEmbed(lang, game, { host, frame, title, src, loading }) {
+function renderEmbed(lang, { host, frame, title, src, loading }) {
   return `<div ${host} data-state="idle">
     <iframe id="${frame}" title="${escape(title)}" data-src="${escape(src)}" inert></iframe>
     <div class="game-loader">
-      <img class="game-loader-art" src="${game.cover}" width="${game.width}" height="${game.height}" alt="">
+      <span class="loader-fox" aria-hidden="true"></span>
       <p id="game-loader-status" class="game-loader-status" role="status" tabindex="-1">${escape(loading)}</p>
       <div class="game-loader-progress" role="progressbar" aria-labelledby="game-loader-status"><span></span></div>
       <button class="game-loader-retry" type="button" hidden>${locales[lang].retry}</button>
@@ -28,6 +28,6 @@ export function renderGameDetail(lang, {
     category: genres.join(' · '),
     aboutTitle, about: [...about, gameplayNoteFor(game, lang)],
     steps, faq, faqId, guides, introLinks, guideExtras, sharedOnly,
-    runtime: { html: renderEmbed(lang, entry, embed), layout: playerLayout },
+    runtime: { html: renderEmbed(lang, embed), layout: playerLayout },
   });
 }

@@ -13,7 +13,7 @@ function stopPreview(tile = activePreview?.tile) {
 }
 
 function schedulePreview(tile, video) {
-  if (reduceTileMotion.matches || document.hidden || activePreview?.tile === tile) return;
+  if (navigator.connection?.saveData || /2g/.test(navigator.connection?.effectiveType) || reduceTileMotion.matches || document.hidden || activePreview?.tile === tile) return;
 
   stopPreview();
   const preview = { tile, video, delay: 0 };
@@ -37,7 +37,7 @@ const visibilityObserver = new IntersectionObserver(entries => {
 
 function attachPreview(tile) {
   const video = tile.querySelector('.game-tile-video');
-  if (!video) return;
+  if (!video || navigator.deviceMemory <= 2) return;
   visibilityObserver.observe(tile);
 
   tile.addEventListener('pointerenter', event => {
@@ -52,6 +52,12 @@ function attachPreview(tile) {
   tile.addEventListener('blur', () => stopPreview(tile));
 }
 
+document.addEventListener('game-tiles-removed', event => {
+  for (const tile of event.detail) {
+    visibilityObserver.unobserve(tile);
+    stopPreview(tile);
+  }
+});
 document.querySelectorAll('[data-game-tile]').forEach(attachPreview);
 document.addEventListener('game-tiles-added', event => {
   event.detail.forEach(attachPreview);
@@ -70,10 +76,10 @@ if (status) {
     const batch = batches.shift();
     if (!batch) return;
     const fragment = pendingBatch?.template === batch ? pendingBatch.fragment : batch.content;
-    const tiles = [...fragment.querySelectorAll('.collection-game')];
+    const tiles = [...fragment.querySelectorAll('.tile-link')];
     grid.append(fragment);
     batch.remove();
-    tiles.forEach(attachPreview);
+    document.dispatchEvent(new CustomEvent('game-tiles-added', { detail: tiles }));
     status.textContent = status.dataset.single + tiles.length;
     if (!batches.length) {
       if (allGamesLink) allGamesLink.hidden = false;
@@ -89,7 +95,7 @@ if (status) {
     const fragment = document.importNode(template.content, true);
     pendingBatch = { template, fragment };
     // Decode covers offscreen so a batch can appear with its artwork ready.
-    await Promise.allSettled([...fragment.querySelectorAll('.game-cover')].map(cover => cover.decode()));
+    if (!navigator.connection?.saveData && !/2g/.test(navigator.connection?.effectiveType)) await Promise.allSettled([...fragment.querySelectorAll('.game-cover')].map(cover => cover.decode()));
     if (batches[0] === template) appendGames();
     pendingBatch = undefined;
   }
@@ -99,13 +105,13 @@ if (status) {
     const movingDown = scrollY > previousScrollY;
     previousScrollY = scrollY;
     const viewportHeight = document.documentElement.clientHeight;
-    if (movingDown && grid.getBoundingClientRect().bottom < viewportHeight * 2.5) loadNextBatch();
+    if (movingDown && !grid.hidden && grid.getBoundingClientRect().bottom < viewportHeight * 2.5) loadNextBatch();
   }
 
   async function fillInitialScrollBuffer() {
     // Wide layouts can fit all 36 initial games within the first screen.
     const minimumBottom = document.documentElement.clientHeight * 1.5;
-    while (batches.length && !pendingBatch && window.scrollY === 0 &&
+    while (!grid.hidden && batches.length && !pendingBatch && window.scrollY === 0 &&
       grid.getBoundingClientRect().bottom < minimumBottom) {
       await loadNextBatch();
     }
@@ -114,11 +120,11 @@ if (status) {
   // On a tall desktop viewport the first batch may fit without a scrollbar.
   function loadWhenPageFits(event) {
     const page = document.documentElement;
-    if (event.deltaY > 0 && !event.ctrlKey && page.scrollHeight <= page.clientHeight) loadNextBatch();
+    if (!grid.hidden && event.deltaY > 0 && !event.ctrlKey && page.scrollHeight <= page.clientHeight) loadNextBatch();
   }
 
   function loadForKeyboard(event) {
-    if (event.target === grid.lastElementChild && event.target.matches(':focus-visible')) appendGames();
+    if (grid.lastElementChild?.contains(event.target) && event.target.matches(':focus-visible')) appendGames();
   }
 
   window.addEventListener('scroll', loadWhileScrolling, { passive: true });
@@ -127,19 +133,23 @@ if (status) {
   grid.addEventListener('focusin', loadForKeyboard);
 
   // An incoming #game-id may point outside the first batch.
-  function revealLinkedGame() {
+  async function revealLinkedGame() {
     const id = location.hash.slice(1);
     const pendingIndex = batches.findIndex(batch => batch.content.getElementById(id));
     if (pendingIndex === -1) {
-      if (allGamesLink && document.querySelector('template[data-played-catalogue]')?.content.getElementById(id)) {
-        location.replace(allGamesLink.href + location.hash);
+      if (allGamesLink && !document.getElementById(id) && /^[a-z0-9-]+$/i.test(id)) {
+        if (!gameLibrary.tiles.has(id)) await gameLibrary.ensure([id]);
+        if (location.hash.slice(1) === id && gameLibrary.tiles.has(id)) {
+          location.replace(allGamesLink.href + location.hash);
+        }
       }
       return;
     }
     for (let i = 0; i <= pendingIndex; i++) appendGames();
     document.getElementById(id)?.scrollIntoView();
   }
-  revealLinkedGame();
+  // The catalogue helper is initialized by the next deferred script.
+  document.addEventListener('DOMContentLoaded', revealLinkedGame, { once: true });
   window.addEventListener('hashchange', revealLinkedGame);
 }
 
@@ -174,7 +184,7 @@ function transitionArtwork(event, activation, leaving) {
       const rect = item.getBoundingClientRect();
       return rect.width && rect.bottom > 0 && rect.top < innerHeight && rect.right > 0 && rect.left < innerWidth;
     });
-    artwork = tile?.querySelector('.game-tile-art');
+    artwork = tile?.querySelector('.game-cover');
   } else {
     artwork = document.querySelector('.detail-launch:not([hidden]) .detail-launch-content img');
   }
@@ -191,16 +201,16 @@ function transitionArtwork(event, activation, leaving) {
 window.addEventListener('pageswap', event => transitionArtwork(event, event.activation, true));
 window.addEventListener('pagereveal', event => transitionArtwork(event, window.navigation?.activation, false));
 
-// Include games still waiting in lazy batches without mounting their covers.
-const surprise = document.querySelector('.surprise');
-if (surprise) {
-  surprise.hidden = false;
-  surprise.addEventListener('click', () => {
-    const choices = [...document.querySelectorAll('#games [data-game-tile]')];
-    for (const template of document.querySelectorAll('template[data-game-batch], template[data-played-catalogue]')) {
-      choices.push(...template.content.querySelectorAll('[data-game-tile]'));
-    }
-    const pick = choices[Math.floor(Math.random() * choices.length)];
-    if (pick) location.assign(pick.getAttribute('href'));
-  });
+// Old bookmarks used /games/#id before the static catalogue was paginated.
+const pagesNav = document.querySelector('.catalogue-pages');
+if (pagesNav) {
+  function locateCard() {
+    const id = location.hash.slice(1);
+    if (!id || document.getElementById(id)) return;
+    const index = pagesNav.dataset.ids.split(' ').indexOf(id);
+    const link = pagesNav.children[Math.floor(index / Number(pagesNav.dataset.size))];
+    if (link?.href) location.replace(link.href + location.hash);
+  }
+  locateCard();
+  window.addEventListener('hashchange', locateCard);
 }

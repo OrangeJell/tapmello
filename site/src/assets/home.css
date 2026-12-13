@@ -189,7 +189,7 @@
 
 /* A short deal for the leading covers, independent of the hover preview on their artwork. */
 @media (prefers-reduced-motion: no-preference) {
-  :is(.home-page, .browse-page) #games > [data-game-tile]:nth-child(-n+6) .game-cover {
+  :is(.home-page, .browse-page) #games > .collection-game:nth-child(-n+6) .game-cover {
     animation: deal-cover 260ms var(--deal-delay, 0ms) cubic-bezier(.22,.8,.28,1) backwards;
     transform-origin: 50% 85%;
   }
@@ -210,13 +210,15 @@
   background-size: 18px 18px;
 }
 .game-collection .collection-game {
-  --game-tile-scale: 1;
+  position: relative;
+  min-width: 0;
   --caption: 36px;
   border-radius: 21px;
   padding: 5px 5px 0;
   background: light-dark(#fff,#312a40);
   box-shadow: 0 3px 0 light-dark(#ded6ec,#100e16), 0 5px 12px #3423540c;
 }
+.collection-game .tile-link { --game-tile-scale: 1; border-radius: inherit; }
 .collection-game .game-tile-art {
   aspect-ratio: auto;
   border-radius: 16px;
@@ -248,9 +250,9 @@
 }
 .collection-game .game-tile-title { display: block; text-overflow: ellipsis; white-space: nowrap; }
 .collection-game .game-tile-category { display: none; }
-.collection-game:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-.collection-game:focus-visible .game-tile-art { outline: none; }
-.collection-game:hover .game-tile-art { box-shadow: none; }
+.tile-link:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.tile-link:focus-visible .game-tile-art { outline: none; }
+.collection-game .tile-link:hover .game-tile-art { box-shadow: none; }
 .game-picker, .home-games-heading, .surprise:not([hidden]) { display: flex; align-items: center; }
 .game-picker { justify-content: space-between; gap: 6px; margin: -6px 0 18px; }
 .home-games-heading {

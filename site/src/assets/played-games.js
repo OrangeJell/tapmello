@@ -1,3 +1,64 @@
+// The first screen and featured games are static. Load the full localized
+// catalogue only for saved games outside that set or a random selection.
+const gameLibrary = (() => {
+  const tiles = new Map();
+  const grid = document.querySelector('[data-played-games]');
+  if (!grid) return { tiles };
+  for (const root of [document.getElementById('games'), ...Array.from(document.querySelectorAll('template[data-game-batch],template[data-played-catalogue]'), t => t.content)]) {
+    for (const card of root?.querySelectorAll('.collection-game') ?? []) tiles.set(card.dataset.game, card);
+  }
+  let catalogue;
+  function load() {
+    catalogue ??= fetch(grid.dataset.catalogue).then(response => {
+      if (!response.ok) throw Error('Catalogue unavailable');
+      return response.json();
+    }).then(entries => new Map(entries.map(item => [item.id, item]))).catch(() => {
+      catalogue = undefined;
+      return new Map();
+    });
+    return catalogue;
+  }
+  function card(game) {
+    if (tiles.has(game.id)) return tiles.get(game.id);
+    const slot = document.createElement('template');
+    slot.innerHTML = '<div class="collection-game"><a class="tile-link" data-game-tile><span class="game-tile-art"><img class="game-cover" alt="" loading="lazy" decoding="async"><span class="game-tile-label"><span class="game-tile-title"></span><span class="game-tile-category"></span></span></span></a></div>';
+    const node = slot.content.firstElementChild;
+    node.dataset.game = node.id = game.id;
+    node.dataset.genre = game.categories[0];
+    const link = node.firstElementChild;
+    link.href = game.href;
+    link.dataset.game = game.id;
+    const img = node.querySelector('img');
+    Object.assign(img, { src: game.cover, width: game.width, height: game.height });
+    if (game.preview) {
+      const video = document.createElement('video');
+      video.className = 'game-tile-video';
+      video.dataset.src = game.preview;
+      video.muted = video.playsInline = video.loop = true;
+      video.preload = 'none';
+      video.setAttribute('aria-hidden','true');
+      img.after(video);
+    }
+    const label = node.querySelector('.game-tile-title');
+    label.lang = game.titleLang;
+    label.textContent = game.title;
+    label.nextElementSibling.textContent = game.category;
+    tiles.set(game.id, node);
+    return node;
+  }
+  return {
+    tiles,
+    async ensure(ids) {
+      const entries = await load();
+      for (const id of ids) if (entries.has(id)) card(entries.get(id));
+    },
+    async random() {
+      const entries = [...(await load()).values()];
+      const choose = array => array[Math.floor(Math.random() * array.length)];
+      return entries.length ? card(choose(entries)) : choose([...tiles.values()]);
+    },
+  };
+})();
 (() => {
   const keyPrefix = 'tapmelo.lastPlayed.';
   const player = document.querySelector('.detail-player[data-game]');
@@ -17,17 +78,7 @@
 
   const section = grid.closest('.continue-playing');
   const emptyState = document.querySelector('[data-played-empty]');
-  const templates = document.querySelectorAll('template[data-game-batch], template[data-played-catalogue]');
-  const tiles = new Map();
-  for (const tile of document.querySelectorAll('#games [data-game-tile]')) {
-    tiles.set(tile.dataset.game, tile.cloneNode(true));
-  }
-  for (const template of templates) {
-    for (const tile of template.content.querySelectorAll('[data-game-tile]')) {
-      tiles.set(tile.dataset.game, tile);
-    }
-  }
-
+  const tiles = gameLibrary.tiles;
   const mobile = window.matchMedia('(max-width: 700px)');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const movingCards = new Set();
@@ -69,11 +120,17 @@
       if (tile) existing.delete(id);
       else {
         tile = tiles.get(id).cloneNode(true);
+        tile.classList.remove('is-previewing');
+        tile.style.removeProperty('rotate');
+        tile.querySelector('.tile-link').classList.remove('is-previewing');
+        tile.querySelector('video')?.removeAttribute('src');
+        tile.querySelector('.save-game')?.remove();
         if (section) tile.removeAttribute('id');
-        added.push(tile);
+        added.push(tile.querySelector('.tile-link'));
       }
       if (tile !== grid.children[index]) grid.insertBefore(tile, grid.children[index] ?? null);
     });
+    document.dispatchEvent(new CustomEvent('game-tiles-removed', { detail: [...existing.values()].map(tile => tile.querySelector('.tile-link')) }));
     for (const tile of existing.values()) tile.remove();
     if (focused?.isConnected && focused !== document.activeElement) focused.focus({ preventScroll: true });
     if (added.length) document.dispatchEvent(new CustomEvent('game-tiles-added', { detail: added }));
@@ -99,9 +156,17 @@
     }
   }
 
-  function refresh() {
+  let request = 0;
+  async function refresh() {
+    const current = ++request;
     try {
-      history = [...tiles.keys()]
+      const ids = Object.keys(localStorage)
+        .filter(key => key.startsWith(keyPrefix))
+        .map(key => key.slice(keyPrefix.length));
+      if (ids.some(id => !tiles.has(id))) await gameLibrary.ensure(ids);
+      if (current !== request) return;
+      history = ids
+        .filter(id => tiles.has(id))
         .map(id => ({ id, lastPlayed: Number(localStorage.getItem(keyPrefix + id)) }))
         .filter(entry => Number.isFinite(entry.lastPlayed) && entry.lastPlayed > 0)
         .sort((left, right) => right.lastPlayed - left.lastPlayed)

@@ -111,12 +111,13 @@ function renderMetadata(lang, game, taxonomy, sharedOnly, copyLanguage) {
 }
 
 function recommendGames(lang, game, sharedOnly) {
-  const { categories } = taxonomyFor(game);
+  const { categories, tags } = taxonomyFor(game);
   return catalogueFor(lang, sharedOnly).games
     .filter(item => item.id !== game.id)
     .map(item => ({
       item,
-      weight: item.categories[0] === categories[0] ? 20 : item.categories.some(category => categories.includes(category)) ? 7 : 1,
+      weight: (item.categories[0] === categories[0] ? 20 : item.categories.some(category => categories.includes(category)) ? 7 : 1)
+        + item.tags.filter(tag => tags.includes(tag)).length * 8,
     }))
     .sort((left, right) => right.weight - left.weight);
 }
@@ -145,7 +146,7 @@ export function renderStandardDetail(lang, game, {
       <section id="play" class="detail-player" aria-label="${escape(game.title)} · ${label.player}" data-game="${escape(game.id)}" data-fullscreen-label="${label.fullscreen}" data-exit-fullscreen-label="${label.exitFullscreen}">
         <div class="detail-screen">
           <div class="detail-launch">
-            ${game.preview ? `<video class="detail-preview" src="${escape(game.preview)}" poster="${escape(cover)}" muted playsinline loop aria-hidden="true"></video>` : `<img class="detail-preview" src="${escape(cover)}"${coverDimensions} alt="" fetchpriority="high">`}
+            ${game.preview ? `<video class="detail-preview" preload="none" src="${escape(game.preview)}" poster="${escape(cover)}" muted playsinline loop aria-hidden="true"></video>` : `<img class="detail-preview" src="${escape(cover)}"${coverDimensions} alt="" fetchpriority="high">`}
             <div class="detail-launch-content">
               <img src="${escape(game.cover)}" width="${game.width}" height="${game.height}" alt="">
               <h1${runtime ? '' : ` translate="no" lang="${game.titleLang ?? 'en'}"`}>${escape(title[0])}${title[1] ? ` <span>${escape(title[1])}</span>` : ''}</h1>
@@ -155,6 +156,7 @@ export function renderStandardDetail(lang, game, {
           ${game.externalPlay ? '' : runtime ? `<div class="detail-native-runtime" data-layout="${runtime.layout}" data-error="${escape(label.loadError)}" hidden>${runtime.html}</div>` : `
             <template><iframe title="${escape(game.title)}" src="${escape(game.url)}" allow="autoplay; fullscreen"></iframe></template>
             <div class="detail-partner-status" data-loading="${label.loading}" data-error="${label.loadError}" data-timeout="${label.loadTimeout}" hidden>
+              <span class="loader-fox" aria-hidden="true"></span>
               <p role="status" tabindex="-1"></p>
               <div hidden>
                 <button type="button" data-partner-retry>${label.retry}</button>

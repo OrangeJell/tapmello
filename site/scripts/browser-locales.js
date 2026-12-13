@@ -93,7 +93,34 @@ async page => {
 
     await visit(prefix + '/');
     await fits(`Home overflows: ${code}`);
+    assert(await page.locator('.daily-label').isVisible(), 'Daily pick is available');
+    const modes = page.locator('.library-modes button');
+    await page.locator('#clock-out .save-game').click();
+    await page.reload();
+    await modes.nth(1).click();
+    const saved = page.locator('.library-panel [data-game="clock-out"] .save-game');
+    assert(await saved.getAttribute('aria-pressed') === 'true', 'Favorite survives reload');
+    await saved.click();
+    assert(await page.locator('.library-panel .collection-game').count() === 0, 'Favorite removed');
+    await modes.nth(2).click();
+    assert(await page.locator('.library-panel .collection-game').count() > 0, 'New games are available');
+    await modes.nth(0).click();
     await search(code === 'zh-CN' ? '麻将' : 'Mahjong', prefix + '/mahjong');
+    await visit(prefix + '/games/page/2/');
+    const secondPageCard = page.locator('#games .collection-game').first();
+    const bookmark = await secondPageCard.getAttribute('id');
+    await secondPageCard.locator('.save-game').click();
+    await visit(prefix + '/');
+    await modes.nth(1).click();
+    const fromCatalogue = page.locator(`.library-panel [data-game="${bookmark}"] .save-game`);
+    await fromCatalogue.click();
+    await page.evaluate(id => { location.hash = id; }, bookmark);
+    await page.waitForURL(base + prefix + '/games/page/2/#' + bookmark);
+    assert(await secondPageCard.isVisible(), 'Old home bookmark opens the right page');
+    await fits('Pagination fits: ' + code);
+    await visit(prefix + '/guides/');
+    assert(await page.locator('.guide-index li a').count() >= 12, 'Guide directory links to the articles');
+    await fits('Guide directory fits: ' + code);
     await visit(prefix + '/guides/mahjong/tiles/');
     assert(await page.locator('article .reading-section').count() >= 5, `Missing article: ${code}`);
     await fits(`Guide overflows: ${code}`);
@@ -148,7 +175,7 @@ async page => {
 
     for (const width of [320, 1280]) {
       await page.setViewportSize({ width, height: 844 });
-      for (const path of ['/', '/games/', '/games/category/puzzle/', '/tags/', partner,
+      for (const path of ['/', '/games/', '/games/page/2/', '/guides/', '/games/category/puzzle/', '/tags/', partner,
         ...games.map(game => `/${game.slug}`), '/guides/glass-twist-level-2/',
         '/guides/mahjong/winning/', '/guides/marble-sort/getting-started/', '/about/', '/privacy/']) {
         await visit(path);
@@ -158,7 +185,7 @@ async page => {
 
     await visit('/games/');
     await search('Clock Out!', '/marble-sort');
-    await page.locator('a#clock-out').click();
+    await page.locator('#clock-out .tile-link').click();
     let frame = await startGame(games[2], 'en');
     await frame.locator('#start').click();
     if (await frame.locator('#guide-skip').isVisible()) await frame.locator('#guide-skip').click();

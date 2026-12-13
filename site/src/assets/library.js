@@ -1,0 +1,332 @@
+(() => {
+  const lang = document.documentElement.lang.split('-')[0];
+  const words = {
+    en: ['Explore','Favorites','New','Most played','My stats',"Today’s pick",'Tap a heart to save a game here.','Start a game to see it here.','Games played','Day streak','First game','10 games','3 days in a row','Level','Completed','Mute','Rotate','Top category','This tab only'],
+    zh: ['精选','我的收藏','最近上新','我的常玩','我的足迹','今日推荐','点一下游戏右上角的爱心，就能收藏到这里。','开始游戏后，这里会显示你的常玩游戏。','玩过的游戏','连续访问天数','首次开玩','玩过 10 款','连续来玩 3 天','关卡','已完成','静音','旋转屏幕','最常玩的类型','仅本页有效'],
+    hi: ['चुनिंदा','पसंदीदा','नए गेम','सबसे ज़्यादा खेले','मेरे आँकड़े','आज का गेम','गेम सहेजने के लिए दिल दबाएँ।','गेम शुरू करने पर वह यहाँ दिखेगा।','खेले गए गेम','लगातार दिन','पहला गेम','10 गेम','लगातार 3 दिन','लेवल','पूरे किए','म्यूट','स्क्रीन घुमाएँ','पसंदीदा श्रेणी','सिर्फ़ इस टैब में'],
+    fr: ['Découvrir','Favoris','Nouveautés','Mes jeux préférés','Mon bilan','Jeu du jour','Touche un cœur pour ajouter un jeu ici.','Lance un jeu pour le retrouver ici.','Jeux essayés','Jours de suite','Premier jeu','10 jeux','3 jours de suite','Niveau','Terminés','Couper le son','Pivoter','Catégorie préférée','Cet onglet uniquement'],
+    ja: ['おすすめ','お気に入り','新着','よく遊ぶ','プレイ記録','今日のゲーム','ハートを押すと、ここに保存できます。','遊んだゲームがここに表示されます。','遊んだゲーム数','連続訪問日数','初プレイ','10種類プレイ','3日連続','レベル','クリア数','ミュート','画面を回転','よく遊ぶジャンル','このタブのみ'],
+    ko: ['추천','즐겨찾기','새 게임','자주 하는 게임','내 기록','오늘의 게임','하트를 누르면 여기에 저장돼요.','게임을 시작하면 여기에 표시돼요.','플레이한 게임','연속 방문 일수','첫 게임','게임 10개','3일 연속','레벨','완료','음소거','화면 회전','좋아하는 장르','이 탭에서만 유지'],
+  };
+  const [explore, favorites, recent, frequent, stats, today, empty, unplayed, played, streak, first, ten, three, level, completed, mute, rotate, category, ephemeral] = words[lang] || words.en;
+  const el = (tag, text = '') => {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    return node;
+  };
+  function read(key) {
+    try { return JSON.parse(localStorage.getItem(key)); } catch { return null; }
+  }
+  function write(key, value) {
+    try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch { return false; }
+  }
+  const key = 'tapmelo.favorites';
+  const load = () => {
+    const ids = read(key);
+    return new Set(Array.isArray(ids) ? ids.filter(id => typeof id === 'string') : []);
+  };
+  let saved = load();
+  let temporary = false;
+  const player = document.querySelector('.detail-player');
+  const tools = document.querySelector('.library-tools');
+  document.addEventListener('click', event => {
+    const link = event.target.closest('[data-game-tile]');
+    if (link) window.tapmeloAnalytics?.catalogue('game_select', link.dataset.game);
+  });
+  const countsKey = 'tapmelo.launches';
+  const getCounts = () => Object.entries(read(countsKey) || {}).filter(([, n]) => Number.isSafeInteger(n) && n > 0);
+  const now = new Date();
+  const day = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000;
+  const stored = read('tapmelo.visit');
+  const visit = Number.isInteger(stored?.run) && Number.isInteger(stored.best) ? stored : null;
+  const days = visit?.day === day ? visit : {
+    day, run: visit?.day === day - 1 ? visit.run + 1 : 1, best: visit?.best || 0,
+  };
+  if (days !== visit) {
+    days.best = Math.max(days.run, days.best);
+    if (write('tapmelo.visit', days)) {
+      window.tapmeloAnalytics?.catalogue('visit_day');
+      if (days.run > 1) window.tapmeloAnalytics?.catalogue('return_next_day');
+    }
+  }
+
+  function heart(container, id, title) {
+    if (container.querySelector('.save-game')) return;
+    const button = el('button');
+    button.type = 'button';
+    button.className = 'save-game';
+    button.dataset.saveGame = id;
+    button.title = favorites + ' · ' + title;
+    button.setAttribute('aria-label', button.title);
+    button.setAttribute('aria-pressed', saved.has(id));
+    button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C8 17 2 14 2 8a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3c0 6-6 9-10 13Z"/></svg>';
+    container.append(button);
+  }
+  function decorate(link) {
+    const card = link.parentElement;
+    if (!card.matches('.collection-game')) return;
+    const id = link.dataset.game;
+    const title = link.querySelector('.game-tile-title').textContent;
+    heart(card, id, title);
+    link.title = title;
+    if (!card.closest('[data-played-games]')) return;
+    let amount;
+    if (id === 'glass-twist') amount = read('screw-sort.glass.v1.round')?.levelId ?? read('screw-sort.glass.v1')?.unlocked;
+    if (id === 'clock-out') amount = read('marble-sort.level');
+    if (id === 'mahjong') amount = read('mahjong-tutor.v2')?.completed?.length;
+    card.querySelector('.progress-note')?.remove();
+    if (Number.isInteger(amount) && amount > 0) {
+      const note = el('span', (id === 'mahjong' ? completed : level) + ' ' + amount);
+      note.className = 'progress-note';
+      card.append(note);
+    }
+  }
+  document.querySelectorAll('.tile-link').forEach(decorate);
+  document.addEventListener('game-tiles-added', event => event.detail.forEach(decorate));
+  let mode = 0;
+  let refreshPanel = () => {};
+  function sync() {
+    if (!temporary) saved = load();
+    document.querySelectorAll('.save-game').forEach(button => button.setAttribute('aria-pressed', saved.has(button.dataset.saveGame)));
+    document.querySelectorAll('[data-played-games] .tile-link').forEach(decorate);
+    if (modeIsPersonal()) refreshPanel();
+  }
+  function modeIsPersonal() { return tools && (mode === 1 || mode === 3 || mode === 4); }
+  window.addEventListener('pageshow', sync);
+  window.addEventListener('storage', event => {
+    if ([null, key, countsKey, 'marble-sort.level', 'screw-sort.glass.v1', 'mahjong-tutor.v2'].includes(event.key)) sync();
+  });
+  document.addEventListener('click', event => {
+    const button = event.target.closest('.save-game');
+    if (!button) return;
+    const id = button.dataset.saveGame;
+    if (saved.has(id)) saved.delete(id);
+    else saved.add(id);
+    temporary = !write(key, [...saved]);
+    if (temporary) {
+      const note = el('span', ephemeral);
+      note.className = 'save-warning';
+      note.role = 'status';
+      document.body.append(note);
+      setTimeout(() => note.remove(), 2400);
+    }
+    sync();
+    if (!button.isConnected) {
+      const next = [...document.querySelectorAll('.library-panel .save-game')].find(node => node.dataset.saveGame === id);
+      (next || tools?.querySelector('[aria-pressed=true]'))?.focus({ preventScroll: true });
+    }
+  });
+
+  if (player) {
+    const id = player.dataset.game;
+    const bar = player.querySelector('.detail-bar-controls');
+    heart(bar, id, player.querySelector('h1').textContent);
+    player.addEventListener('game-played', () => {
+      window.tapmeloAnalytics?.catalogue('play_request', id);
+      const counts = new Map(getCounts());
+      counts.set(id, (counts.get(id) || 0) + 1);
+      write(countsKey, Object.fromEntries(counts));
+    });
+    player.dispatchEvent(new CustomEvent('player-controls', { detail: { mute, rotate } }));
+  }
+  if (!tools) return;
+
+  const grid = document.getElementById('games');
+  const panel = document.querySelector('.library-panel');
+  const results = panel.querySelector('.game-collection');
+  const record = panel.querySelector('.play-record');
+  const modes = tools.querySelector('.library-modes');
+  const catalogue = gameLibrary.tiles;
+  function clone(id) {
+    const card = catalogue.get(id).cloneNode(true);
+    card.removeAttribute('id');
+    card.style.removeProperty('rotate');
+    card.querySelector('.tile-link').classList.remove('is-previewing');
+    card.querySelector('video')?.removeAttribute('src');
+    card.querySelector('.save-game')?.remove();
+    card.querySelector('img').loading = 'lazy';
+    return card;
+  }
+  function mount(root, cards) {
+    root.append(...cards);
+    document.dispatchEvent(new CustomEvent('game-tiles-added', { detail: cards.map(card => card.querySelector('.tile-link')) }));
+  }
+
+  // Rotate a curated selection by local calendar day, without reshuffling on reload.
+  const picks = tools.dataset.daily.split(' ').filter(id => catalogue.has(id) && !grid.querySelector('#' + CSS.escape(id)));
+  if (picks.length) {
+    const special = clone(picks[day % picks.length]);
+    special.classList.add('daily');
+    const badge = el('span', today);
+    badge.className = 'daily-label';
+    special.append(badge);
+    grid.prepend(special);
+    document.dispatchEvent(new CustomEvent('game-tiles-added', { detail: [special.querySelector('.tile-link')] }));
+  }
+  const paths = [
+    'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',
+    'M12 21C8 17 2 14 2 8a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3c0 6-6 9-10 13Z',
+    'M10 3Q11 12 19 13Q11 14 10 22Q9 14 1 13Q9 12 10 3ZM19 2v6m-3-3h6',
+    'M4 21V11h4v10zm6 0V4h4v17zm6 0v-7h4v7z',
+    'M6 3h12v6a6 6 0 0 1-12 0zM6 5H2q0 6 4 6m12-6h4q0 6-4 6m-6 4v6m-5 0h10',
+  ];
+  [explore, favorites, recent, frequent, stats].forEach((title, i) => {
+    const button = el('button');
+    button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + paths[i] + '"/></svg>';
+    button.append(title);
+    button.addEventListener('click', () => {
+      mode = i;
+      refreshPanel();
+      button.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    });
+    modes.append(button);
+  });
+  tools.hidden = false;
+  function showRecord(ranking) {
+    const genres = new Map();
+    const labels = new Map([...document.querySelectorAll('#discovery-nav a[href*="/category/"]')].map(a => [a.pathname.split('/').at(-2), a.textContent.trim()]));
+    for (const [id, n] of ranking) {
+      const slug = catalogue.get(id).dataset.genre;
+      const genre = labels.get(slug);
+      if (genre) genres.set(genre, (genres.get(genre) || 0) + n);
+    }
+    const top = [...genres].sort((a,b) => b[1] - a[1])[0]?.[0];
+    record.querySelector('h2').textContent = stats;
+    record.querySelector('p').replaceChildren(...[[played, ranking.length], [streak, days.run], [category, top]]
+      .filter(([,value]) => value !== undefined)
+      .map(([name,value]) => {
+        const field = el('span', name);
+        field.prepend(el('strong', value));
+        return field;
+      }));
+    record.querySelector('ul').replaceChildren(...[[first, ranking.length > 0], [ten, ranking.length >= 10], [three, days.best >= 3]].map(([name, earned]) => {
+      const item = el('li', (earned ? '★ ' : '☆ ') + name);
+      item.classList.toggle('earned', earned);
+      return item;
+    }));
+  }
+  let revision = 0;
+  refreshPanel = async () => {
+    const current = ++revision;
+    [...modes.children].forEach((button, i) => button.setAttribute('aria-pressed', i === mode));
+    grid.hidden = mode !== 0;
+    panel.hidden = !grid.hidden;
+    record.hidden = mode !== 4;
+    document.dispatchEvent(new CustomEvent('game-tiles-removed', { detail: results.querySelectorAll('.tile-link') }));
+    results.replaceChildren();
+    panel.querySelector('[role=status]').textContent = '';
+    if (!mode) return;
+    const wanted = mode === 1 ? [...saved] : mode === 2 ? [] : getCounts().map(([id]) => id);
+    if (wanted.some(id => !catalogue.has(id))) {
+      panel.querySelector('[role=status]').textContent = document.querySelector('.site-game-search').dataset.loading;
+      await gameLibrary.ensure(wanted);
+      if (revision !== current) return;
+      panel.querySelector('[role=status]').textContent = '';
+    }
+    const ranking = getCounts().filter(([id]) => catalogue.has(id)).sort((a,b) => b[1] - a[1]);
+    if (mode === 4) return showRecord(ranking);
+    const ids = mode === 1 ? [...saved].reverse() : mode === 2 ? tools.dataset.newGames.split(' ') : ranking.map(([id]) => id);
+    const cards = ids.filter(id => catalogue.has(id)).map(clone);
+    mount(results, cards);
+    if (!cards.length) panel.querySelector('[role=status]').textContent = mode === 1 ? empty : unplayed;
+  };
+  refreshPanel();
+  window.addEventListener('hashchange', () => {
+    if (location.hash && mode) { mode = 0; refreshPanel(); }
+  });
+
+  const fox = document.querySelector('.melo');
+  const eyes = fox.querySelector('.melo-eyes');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const light = () => motion.matches || navigator.connection?.saveData || /2g/.test(navigator.connection?.effectiveType) || navigator.deviceMemory <= 2;
+  const surprise = document.querySelector('.surprise');
+  const roll = el('dialog');
+  roll.className = 'roll';
+  roll.setAttribute('aria-label', surprise.textContent.trim());
+  const cover = el('img');
+  cover.alt = '';
+  const label = el('strong');
+  roll.append(fox.cloneNode(true), cover, label);
+  document.body.append(roll);
+  let timer;
+  function cancelRoll() {
+    clearTimeout(timer);
+    roll.close();
+    surprise.disabled = false;
+  }
+  roll.addEventListener('cancel', cancelRoll);
+  roll.addEventListener('click', cancelRoll);
+  window.addEventListener('pagehide', cancelRoll);
+  surprise.hidden = false;
+  surprise.addEventListener('click', async () => {
+    surprise.disabled = true;
+    const pick = await gameLibrary.random();
+    if (!surprise.disabled) return;
+    const launch = () => {
+      cancelRoll();
+      window.tapmeloAnalytics?.catalogue('game_select', pick.dataset.game);
+      location.assign(pick.querySelector('a').getAttribute('href'));
+    };
+    if (light() || !cover.animate) return launch();
+    surprise.disabled = true;
+    roll.showModal();
+    // Use already decoded covers for the reel. Fetch only the winner.
+    const visible = [...document.querySelectorAll('.collection-game')].filter(card => card.querySelector('img').naturalWidth);
+    const winner = new Image();
+    winner.src = pick.querySelector('img').src;
+    function spin(i) {
+      const card = i && visible.length ? visible[Math.floor(Math.random() * visible.length)] : pick;
+      cover.src = card.querySelector('img').src;
+      label.textContent = card.querySelector('.game-tile-title').textContent;
+      cover.animate([{ transform: 'translateY(-8px) rotate(-4deg)' }, { transform: 'none' }], { duration: 100 });
+      timer = setTimeout(i ? () => spin(i - 1) : launch, i ? 170 - i * 18 : 520);
+    }
+    spin(5);
+  });
+
+  fox.addEventListener('pointerdown', () => {
+    if (!light() && fox.animate) fox.animate([{scale:'1'}, {scale:'1.13 .9', rotate:'-6deg'}, {scale:'.94 1.1',rotate:'6deg'}, {scale:'1'}], { duration:420 });
+  });
+  const searchBox = document.querySelector('.site-game-search');
+  const input = searchBox.querySelector('input');
+  const popup = searchBox.querySelector('.site-search-popup');
+  const puzzled = fox.cloneNode(true);
+  puzzled.classList.add('puzzled');
+  popup.append(puzzled);
+  function searchFace() {
+    fox.classList.toggle('reading', document.activeElement === input);
+    puzzled.style.display = popup.querySelector('[role=status]').textContent === searchBox.dataset.empty ? 'block' : 'none';
+  }
+  input.addEventListener('focus', searchFace);
+  input.addEventListener('blur', searchFace);
+  new MutationObserver(searchFace).observe(popup.querySelector('[role=status]'), {childList:true});
+  searchFace();
+
+  let idle, frame, tilted;
+  function wake() {
+    clearTimeout(idle);
+    fox.classList.remove('asleep');
+    if (!light()) idle = setTimeout(() => fox.classList.add('asleep'), 30000);
+  }
+  wake();
+  motion.addEventListener('change', wake);
+  for (const event of ['pointerdown','keydown','scroll']) window.addEventListener(event, wake, { passive:true });
+  document.addEventListener('pointermove', event => {
+    if (light() || event.pointerType !== 'mouse' || frame) return;
+    frame = requestAnimationFrame(() => {
+      frame = 0;
+      wake();
+      const bounds = fox.getBoundingClientRect();
+      if (bounds.bottom > 0) {
+        const angle = Math.atan2(event.clientY - bounds.top - bounds.height / 2, event.clientX - bounds.left - bounds.width / 2);
+        eyes.setAttribute('transform', 'translate(' + 2.4 * Math.cos(angle) + ' ' + 1.8 * Math.sin(angle) + ')');
+      }
+      const card = event.target.closest('.collection-game');
+      if (tilted && tilted !== card) tilted.style.removeProperty('rotate');
+      tilted = card;
+      if (!card) return;
+      const rect = card.getBoundingClientRect();
+      card.style.rotate = ((event.clientX - rect.left) / rect.width - .5) * 4 + 'deg';
+    });
+  });
+})();

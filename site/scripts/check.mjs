@@ -1,3 +1,5 @@
+import { redundantTag } from '../src/seo.mjs';
+import discoveryCopy from '../src/discovery-copy.json' with { type: 'json' };
 import { languageCodes, languagePrefix, localPath, pageAlternates, pageLanguage } from '../src/languages.mjs';
 import assert from 'node:assert/strict';
 import { parse, parseFragment } from 'parse5';
@@ -98,6 +100,8 @@ async function pngDimensions(imagePath) {
   return imageDimensions.get(imagePath);
 }
 
+const gameLinks = new Set();
+const metadata = new Set();
 for (const file of htmlFiles) {
   const html = await readFile(file, 'utf8');
   const page = ('/' + path.relative(dist, file)).replace(/\/index\.html$/, '/').replace(/\.html$/, '');
@@ -123,11 +127,31 @@ for (const file of htmlFiles) {
   assert.ok(!retiredGamePaths.has(page.replace(/\/$/, '')), `Legacy game HTML: ${page}`);
   assert.match(html, /class="discovery-nav"/, `Shared navigation: ${page}`);
   assert.match(html, /<details class="language-picker">/, `Language picker: ${page}`);
-  if (historyPaths.has(page)) {
+  const tag = tagPages.get(page)?.id;
+  const locale = pageLanguage(page);
+  const excluded = tag && !discoveryCopy[tag] && redundantTag(tag, catalogueFor(locale === 'hi' ? 'hi' : 'en', locale !== 'en').byTag);
+  if (historyPaths.has(page) || excluded) {
     assert.match(html, /name="robots" content="noindex, follow"/, `Search indexing disabled: ${page}`);
   } else {
     assert.doesNotMatch(html, /<meta name="robots" content="[^"]*\bnoindex\b/, `Search indexing enabled: ${page}`);
     indexable.add(origin + page);
+    const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
+    const description = html.match(/<meta name="description" content="([^"]+)"/)?.[1];
+    assert.ok(title?.trim() && description?.trim(), 'Missing metadata: ' + page);
+    const signature = [locale,title,description].join('::');
+    assert.ok(!metadata.has(signature), 'Identical metadata: ' + page);
+    metadata.add(signature);
+    if (page.endsWith('/games/') || page === localPath(locale,'/')) assert.ok(Buffer.byteLength(html) < 150000,'Oversized catalogue: ' + page);
+    if (html.includes('class="browse-count"') && html.includes('id="games"')) {
+      const schema = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1]);
+      assert.equal(schema['@type'], 'CollectionPage');
+      const links = [...html.matchAll(/class="tile-link" href="([^"]+)"/g)].map(m => m[1]);
+      assert.deepEqual(schema.mainEntity.itemListElement.map(item => item.url), links.map(href => origin + href), 'Collection JSON-LD: ' + page);
+      for (const link of links) {
+        assert.ok(gamePages.has(link) && pageLanguage(link) === locale, 'Wrong game link: ' + page);
+        gameLinks.add(link);
+      }
+    }
   }
   assert.equal([...html.matchAll(/<h1\b/g)].length, 1, `Single H1: ${page}`);
   assert.ok(html.includes(`<link rel="canonical" href="${origin + page}">`), `Canonical: ${page}`);
@@ -155,7 +179,8 @@ for (const file of htmlFiles) {
     assert.ok(titleMarkup && shareTitleMarkup, `Game title metadata: ${page}`);
     const [title, shareTitle] = parseFragment(titleMarkup + shareTitleMarkup).childNodes;
     const name = partnerGame ? partnerGameName(code, partnerGame) : detailGame.title;
-    const expectedTitle = gameDetailTitle(code, name);
+    const expectedTitle = gameDetailTitle(code, name, detailGame);
+    assert.ok(html.includes('"@type":"BreadcrumbList"'), 'Missing game breadcrumb schema: ' + page);
     assert.equal(title.childNodes[0]?.value, expectedTitle, `Game search title: ${page}`);
     assert.equal(shareTitle.attrs.find(attr => attr.name === 'content')?.value, expectedTitle, `Game share title: ${page}`);
     const breadcrumb = html.match(/<nav class="discovery-breadcrumb"[\s\S]*?<\/nav>/)?.[0];
@@ -219,7 +244,19 @@ for (const route of englishOnlyRoutes) {
   }
 }
 const sitemap = await readFile(path.join(dist, 'sitemap.xml'), 'utf8');
-const sitemapUrls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(([, url]) => url);
+assert.deepEqual(gameLinks, gamePages, 'Every game reachable from an indexable static catalogue');
+assert.match(sitemap, /<sitemapindex /);
+const sitemapUrls = [];
+for (const [,url] of sitemap.matchAll(/<loc>(.*?)<\/loc>/g)) {
+  assert.ok(url.startsWith(origin + '/sitemap-'));
+  const child = await readFile(path.join(dist,new URL(url).pathname),'utf8');
+  const entries = [...child.matchAll(/<loc>(.*?)<\/loc><lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/g)];
+  assert.ok(entries.length > 0 && entries.length <= 50000, url);
+  for (const [,loc,date] of entries) {
+    assert.equal(new Date(date).toISOString().slice(0,10),date);
+    sitemapUrls.push(loc);
+  }
+}
 assert.equal(sitemapUrls.length, indexable.size, 'Sitemap URL count');
 assert.deepEqual(new Set(sitemapUrls), indexable, 'Sitemap contains only indexable pages');
 for (const route of gamePages) assert.ok(indexable.has(origin + route), `Game in sitemap: ${route}`);
@@ -292,14 +329,24 @@ for (const lang of ['en']) {
   const { games, byGenre, byTag } = catalogueFor(lang);
   const readPage = route => readFile(path.join(dist, route, 'index.html'), 'utf8');
   const tagIndex = await readPage(tagsPath(lang));
-  const allGames = await readPage(gamesPath(lang));
-  assert.deepEqual(initialTileIds(allGames), games.slice(0, 36).map(game => game.id));
-  assert.deepEqual(batchTileIds(allGames).flat(), games.slice(36).map(game => game.id));
+  async function listing(route) {
+    const start = await readPage(route);
+    const pageLinks = [...(start.match(/<nav class="catalogue-pages".*?<\/nav>/)?.[0] || '').matchAll(/href="([^"]+)"/g)];
+    const parts = [start];
+    for (const [,href] of pageLinks) {
+      assert.equal(href, route+'page/'+(parts.length+1)+'/');
+      parts.push(await readPage(href));
+    }
+    return parts.join('\n');
+  }
+  const allGames = await listing(gamesPath(lang));
+  assert.deepEqual(tileIds(allGames), games.map(game => game.id));
+
   for (const [id, matches] of byGenre) {
-    assert.deepEqual(tileIds(await readPage(genrePath(lang, id))), matches.map(game => game.id), `Category membership: ${id}/${lang}`);
+    assert.deepEqual(tileIds(await listing(genrePath(lang, id))), matches.map(game => game.id), `Category membership: ${id}/${lang}`);
   }
   for (const [id, matches] of byTag) {
-    assert.deepEqual(tileIds(await readPage(tagPath(lang, id))), matches.map(game => game.id), `Tag membership: ${id}/${lang}`);
+    assert.deepEqual(tileIds(await listing(tagPath(lang, id))), matches.map(game => game.id), `Tag membership: ${id}/${lang}`);
     const tagLink = tagIndex.split(`href="${tagPath(lang, id)}"`)[1]?.split('</a>')[0];
     assert.ok(tagLink?.includes(`>${gameCount(lang, matches.length)}</span>`), `Tag count: ${id}/${lang}`);
   }
@@ -372,4 +419,19 @@ for (const code of languageCodes) {
 for(const file of ['tests','README.md','package.json']) {
   await assert.rejects(stat(path.join(dist,'play/marble-sort',file)),{code:'ENOENT'},'development files excluded');
 }
+// Exercise the Worker independently of static hosting and its URL normalization.
+const { default: worker } = await import('../worker.mjs');
+const missingAsset = { ASSETS: { fetch: () => new Response('missing', { status: 404 }) } };
+const requestPath = (route, accept = 'text/html') =>
+  worker.fetch(new Request('https://tapmelo.com' + route, { headers: { accept } }), missingAsset);
+const moved = await requestPath('/ja/play/1games/slope-2/?ref=test');
+assert.equal(moved.status, 301);
+assert.equal(moved.headers.get('location'), 'https://tapmelo.com/ja/slope-2?ref=test');
+for (const route of ['/de/slope-2', '/es/play/1games/slope-2/']) {
+  const lost = await requestPath(route);
+  assert.equal(lost.status, 404);
+  assert.match(await lost.text(), /href="\/slope-2" hreflang="en"/);
+}
+assert.doesNotMatch(await (await requestPath('/de/missing')).text(), /Play in English/);
+assert.equal(await (await requestPath('/missing.png', 'image/png')).text(), 'missing');
 console.log(`Checked ${htmlFiles.length} HTML files, ${checkedLinks} local links, image dimensions, JSON-LD, level counts, sitemap and locale declarations.`);

@@ -96,7 +96,12 @@ Playgama 游戏的目录数据维护在 `src/playgama-games.json`。在数组末
 
 ## 页面与搜索信息
 
-原有十个可索引页面：`/`、`/games/screw-sort/`、`/hi/`、`/hi/games/screw-sort/`、`/guides/glass-twist-level-2/`、`/hi/guides/glass-twist-level-2/`、`/about/`、`/contact/`、`/privacy/`、`/terms/`。每页有自身 canonical；两种语言的首页和游戏页有双向 `en`、`hi`、`x-default` hreflang。默认英语，不按地区自动跳转。
+首页、游戏详情、分类、标签和攻略提供六种语言版本。各页使用独立的 canonical、双向 hreflang 和英语 x-default。默认显示英语，不按地区自动跳转。攻略入口为 `/guides/`，收录麻将、Clock Out! 和 Glass Twist 的现有文章。
+
+- `/games/`、分类与标签列表每页最多 72 款游戏。第 2 页起使用 `page/2/` 等静态路径，关闭 JavaScript 后仍能翻页。旧游戏锚点由浏览器定位到对应分页。
+- `/sitemap.xml` 索引指向 games、categories、tags、guides、main 五份子地图。构建使用页面内容日期和相关模板的实质变更日期生成 lastmod。仅重新构建时保留原日期。
+- 已玩记录和独立播放器不进入站点地图。`src/seo.mjs` 中选定的重复标签仅在游戏集合相同且没有专属介绍时设置 noindex，保留可跟踪链接。标签内容发生变化后重新构建即可重新判断。
+- 已下线语言的页面保持 404。若旧地址能匹配现有英文游戏，错误页会提供该游戏的链接。
 
 游戏页结构化数据包含 `WebPage`、免费游戏／Web 应用和面包屑，分享图尺寸与实际 PNG 一致。不加入虚构评分或评论。`/play/screw-sort/` 保持 `noindex, follow`。游戏详情页使用 `/{slug}` 及对应的语言前缀地址。原 `/games/{slug}/` 和 `/play/{provider}/{slug}/` 游戏详情地址由 `worker.mjs` 直接 301 到对应的短地址，保留语言和查询参数。站点地图使用短地址。`/games/coming-soon/` 返回 404。
 
@@ -169,3 +174,10 @@ AdSense 网站验证仅保留 `ads.txt`，奖励行为采用上述试玩确认�
 ## 当前共用详情页流程与维护边界
 
 `src/standard-detail.mjs` 统一生成详情页，`src/assets/standard-detail.js` 管理游戏的按需加载和播放控件，`src/assets/standard-detail.css` 管理详情页布局。原创游戏封面和预览视频按 `src/game-catalog.mjs` 的游戏 ID 组织，合作游戏素材路径来自 `src/playgama-games.json`。
+
+## 首页游戏库
+
+- 每日推荐按浏览器本地日期从 `src/render.mjs` 的精选清单轮换。最近上新按目录中的 `addedOn` 降序排列，同日按录入顺序倒序取前 12 款。新增游戏时请填写实际收录日期。
+- 收藏、各游戏启动次数和连续访问天数保存在 `tapmelo.favorites`、`tapmelo.launches`、`tapmelo.visit`。我的常玩只统计本机启动请求。继续游戏沿用 `tapmelo.lastPlayed.*`，有存档时读取两款分类游戏的关卡和麻将的已完成数。
+- 构建时 `scripts/covers.mjs` 用 sharp 转换本地封面，只替换缩小后的文件，原始素材和分享图仍保留。构建环境需安装开发依赖及当前平台的可选依赖。
+- 测试浏览器的关闭统计开关沿用隐私页面配置。目录事件定义见 ANALYTICS.md。

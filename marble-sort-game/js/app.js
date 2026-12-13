@@ -553,3 +553,11 @@ if (new URLSearchParams(location.search).get('embed') === '1' && parent !== wind
     else if (!document.hidden) { sound.resume(); requestFrame(); }
   });
 }
+
+// Temporary host mute leaves the player's saved sound preferences intact.
+if (window.parent !== window) window.addEventListener('message', event => {
+  if (event.origin !== location.origin || event.source !== parent || event.data?.type !== 'tapmelo-mute') return;
+  sound.muted = event.data.muted === true;
+  if (sound.muted) { sound.stopEffects(); sound.stopMusic(); }
+  else if (sound.active) sound.unlock();
+});
