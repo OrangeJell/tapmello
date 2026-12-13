@@ -190,3 +190,17 @@ function transitionArtwork(event, activation, leaving) {
 
 window.addEventListener('pageswap', event => transitionArtwork(event, event.activation, true));
 window.addEventListener('pagereveal', event => transitionArtwork(event, window.navigation?.activation, false));
+
+// Include games still waiting in lazy batches without mounting their covers.
+const surprise = document.querySelector('.surprise');
+if (surprise) {
+  surprise.hidden = false;
+  surprise.addEventListener('click', () => {
+    const choices = [...document.querySelectorAll('#games [data-game-tile]')];
+    for (const template of document.querySelectorAll('template[data-game-batch], template[data-played-catalogue]')) {
+      choices.push(...template.content.querySelectorAll('[data-game-tile]'));
+    }
+    const pick = choices[Math.floor(Math.random() * choices.length)];
+    if (pick) location.assign(pick.getAttribute('href'));
+  });
+}

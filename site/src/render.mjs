@@ -58,7 +58,37 @@ export function renderHome(lang, sharedOnly) {
       <h2 id="continue-playing-title"><a href="${playedGamesPath(lang)}">${hi ? 'खेलना जारी रखें' : 'Continue playing'}${discoveryIcon('next')}</a></h2>
       <div class="game-collection" data-played-games></div>
     </section>
-    <h1 class="home-games-heading">${escape(locales[lang].homeHeading)}</h1>
+    <div class="game-picker">
+      <h1 class="home-games-heading">
+        <svg class="melo" viewBox="0 0 132 100" aria-hidden="true">
+          <path fill="#ffbf27" d="M12 24Q13 35 22 36Q13 37 12 48Q11 37 2 36Q11 35 12 24M118 48Q119 62 130 63Q119 64 118 78Q117 64 106 63Q117 62 118 48"/>
+          <g class="melo-head">
+            <path fill="#ff8500" d="M26 49C18 34 26 5 33 5Q41 5 58 23Q66 22 74 23Q91 5 99 5C106 5 114 34 106 49Q112 58 110 67C106 81 85 93 66 93S26 81 22 67Q20 58 26 49Z"/>
+            <path fill="#ffebd3" d="M31 42Q27 27 33 13Q39 14 49 26Q38 31 31 42M101 42Q105 27 99 13Q93 14 83 26Q94 31 101 42M22 67Q32 52 50 64Q66 51 82 64Q100 52 110 67C106 81 85 93 66 93S26 81 22 67"/>
+            <g class="melo-eyes" fill="#451837">
+              <ellipse cx="49" cy="54" rx="6.6" ry="7.6"/>
+              <ellipse cx="83" cy="54" rx="6.6" ry="7.6"/>
+              <path d="M42 45L54 50M90 45L78 50" stroke="#451837" stroke-width="2.7" stroke-linecap="round"/>
+              <g fill="white">
+                <circle cx="51" cy="52" r="2.3"/><circle cx="85" cy="52" r="2.3"/>
+                <circle cx="46.5" cy="56.5" r="1"/><circle cx="80.5" cy="56.5" r="1"/>
+              </g>
+            </g>
+            <g fill="#ffab95"><ellipse cx="37" cy="65" rx="5.5" ry="3"/><ellipse cx="95" cy="65" rx="5.5" ry="3"/></g>
+            <path fill="#511c3e" d="M61 61C61 58 71 58 71 61Q71 63 66 66Q61 63 61 61M55 66Q61 69 66 66Q71 69 77 66C76 86 56 86 55 66"/>
+            <path fill="#ff756c" d="M58 75Q66 68 74 75C71 83 61 83 58 75"/>
+          </g>
+        </svg>
+        <span>${escape(locales[lang].homeHeading)}</span>
+      </h1>
+      <button class="surprise" type="button" hidden>
+        <svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+          <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2.2" fill="#fffaf4"/>
+          <circle cx="8" cy="8" r="1.6"/><circle cx="16" cy="8" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="8" cy="16" r="1.6"/><circle cx="16" cy="16" r="1.6"/>
+        </svg>
+        ${escape(locales[lang].surprise)}
+      </button>
+    </div>
     ${renderGameCollection(homeGames.slice(0, homeGameLimit), lang, true)}
     <a class="collection-more" href="${gamesPath(lang)}" data-all-games-link>${gamesLabel(lang)}${discoveryIcon('next')}</a>
     <p class="home-catalogue-note">${escape(discoveryCopy.home[lang])}</p>
