@@ -16,11 +16,15 @@ export async function optimizeCovers(dist, catalogues) {
       while (sources.length) {
         const src = sources.pop();
         const original = await readFile(path.join(dist, src));
-        const bytes = await sharp(original).resize(size, size, { fit: 'inside', withoutEnlargement: true })
+        let bytes = await sharp(original).resize(size, size, { fit: 'inside', withoutEnlargement: true })
           .webp({ quality, effort: 2 }).toBuffer();
-        if (bytes.length >= original.length) continue;
+        if (bytes.length >= original.length) {
+          // Even existing small covers need the same immutable URL in HTML and JSON.
+          if (field !== 'cover') continue;
+          bytes = original;
+        }
         const hash = createHash('sha256').update(bytes).digest('hex').slice(0, 16);
-        const file = '/assets/cache/' + hash + '.webp';
+        const file = '/assets/cache/' + hash + (bytes === original ? path.extname(src) : '.webp');
         await writeFile(path.join(dist, file), bytes);
         replacements.set(src, file);
       }
@@ -30,8 +34,8 @@ export async function optimizeCovers(dist, catalogues) {
     return replacements;
   }
 
-  const thumbnails = await convert('cover', 384, 78);
-  const posters = await convert('artwork', 960, 78);
+  const thumbnails = await convert('cover', 240, 72);
+  const posters = await convert('artwork', 800, 74);
   for (const game of games) {
     game.cover = thumbnails.get(game.cover) ?? game.cover;
     game.poster = posters.get(game.artwork);

@@ -499,25 +499,17 @@ function createRecommendation(game) {
   return tile;
 }
 
-async function refreshRecommendations() {
-  const discoveryTiles = discovery.querySelectorAll('[data-game-tile]');
-  const railTiles = rail.querySelectorAll('[data-game-tile]');
-  try {
-    const entries = await loadRecommendationCatalogue();
-    const fixed = [...discoveryTiles].slice(0,3);
-    const ids = new Set(fixed.map(tile => tile.dataset.game));
-    const count = discoveryTiles.length - fixed.length;
-    const tiles = drawRecommendations(entries.filter(item => !ids.has(item.id)), count + railTiles.length).map(createRecommendation);
-    document.dispatchEvent(new CustomEvent('game-tiles-removed', { detail: [...discoveryTiles].slice(fixed.length).concat([...railTiles]) }));
-    discovery.replaceChildren(...fixed, ...tiles.slice(0, count));
-    railTiles.forEach(tile => tile.remove());
-    loadMore.before(...tiles.slice(count));
-    document.dispatchEvent(new CustomEvent('game-tiles-added', { detail: tiles }));
-    return tiles.length + fixed.length < entries.length;
-  } catch {
-    // Keep the initial HTML recommendations when the catalogue is unavailable.
-    return true;
+// Keep the closest three matches. Rotate the other server-rendered cards
+// before observing their images, without downloading the full catalogue.
+function rotateRecommendations() {
+  const slots = [...discovery.querySelectorAll('[data-game-tile]')].slice(3);
+  const pool = [...slots, ...rail.querySelectorAll('[data-game-tile]')];
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [pool[i], pool[j]] = [pool[j], pool[i]];
   }
+  discovery.append(...pool.splice(0, slots.length));
+  loadMore.before(...pool);
 }
 
 async function loadRecommendations() {
@@ -549,10 +541,11 @@ const recommendationObserver = new IntersectionObserver(entries => {
   if (entries.some(entry => entry.isIntersecting)) loadRecommendations();
 }, { rootMargin: '240px' });
 loadMore.addEventListener('click', loadRecommendations);
-(conserveData() ? Promise.resolve(true) : refreshRecommendations()).then(hasMore => {
-  loadMore.hidden = !hasMore;
-  if (hasMore && !conserveData()) recommendationObserver.observe(loadMore);
-});
+loadMore.hidden = false;
+if (!conserveData()) {
+  rotateRecommendations();
+  recommendationObserver.observe(loadMore);
+}
 
 function openDetailMobilePlayer(stage, restorePreview) {
   if (!matchMedia('(any-pointer: coarse)').matches || Math.min(innerWidth, innerHeight) > 600) return;

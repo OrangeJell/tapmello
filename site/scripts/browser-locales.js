@@ -171,6 +171,14 @@ async page => {
     }
 
     const firstRecommendations = await initialRecommendations();
+    await page.waitForLoadState('load');
+    assert(await page.evaluate(() => !performance.getEntriesByType('resource')
+      .some(entry => entry.name.includes('game-recommendations-'))),
+      'Mobile detail should not fetch the full catalogue on entry');
+    await page.locator('.detail-rail-more').scrollIntoViewIfNeeded();
+    await page.locator('.detail-rail [data-game-tile]').nth(12).waitFor();
+    const expanded = await page.locator('main [data-game-tile]').evaluateAll(tiles => tiles.map(tile => tile.dataset.game));
+    assert(new Set(expanded).size === expanded.length, 'Expanded recommendations must stay unique');
     await Promise.all([
       page.waitForURL(url => url.pathname !== partner),
       page.locator('.detail-discovery [data-game-tile]').first().click(),

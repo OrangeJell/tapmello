@@ -329,8 +329,8 @@ export function renderPage(page, main, sharedOnly) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f8f7f2">
-${arcade ? `  <style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
+${standardDetail ? '  <link rel="preload" as="style" href="/assets/standard-detail.css">\n  <link rel="preload" as="script" href="/assets/standard-detail.js">\n' : ''}  <meta name="theme-color" content="#f8f7f2">
+${arcade ? `  <style>@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
   <script>${transitionScript}</script>
 ` : ''}  <script>${themeScript}</script>
   <meta name="description" content="${escape(page.description)}">
@@ -353,7 +353,7 @@ ${json ? `  <script type="application/ld+json">${JSON.stringify(json).replace(/<
 ${poster ? `  <link rel="preload" as="image" href="${poster}" fetchpriority="high">\n` : ''}  <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/base.css">
 ${arcade ? '  <noscript><style>.game-cover[data-cover]{display:none}</style></noscript>\n  <link rel="stylesheet" href="/assets/tiles.css">\n' : ''}${standardDetail ? '  <link rel="stylesheet" href="/assets/standard-detail.css">\n' : ''}  <link rel="stylesheet" href="/assets/navigation.css">
-${arcade ? '  <script src="/assets/game-previews.js" defer></script>\n' : ''}  <script src="/assets/services.js" defer></script>
+${arcade ? `  <script src="/assets/game-previews.js" defer${collection ? ' data-detail-assets="/assets/standard-detail.css /assets/standard-detail.js"' : ''}></script>\n` : ''}  <script src="/assets/services.js" defer></script>
 ${standardDetail || page.kind === 'home' || page.path === playedGamesPath(lang) ? '  <script src="/assets/played-games.js" defer></script>\n' : ''}${standardDetail ? '  <script src="/assets/standard-detail.js" defer></script>\n' : ''}${arcade ? '  <script src="/assets/library.js" defer></script>\n' : ''}  <script src="/assets/navigation.js" defer></script>
 </head>
 <body class="discovery-shell ${standardDetail ? 'detail-page ' : ''}${page.kind}-page${arcade ? ' arcade-page' : ''}${standardDetail ? ' game-detail-page' : ''}">

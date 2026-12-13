@@ -39,9 +39,13 @@ function schedulePreview(tile) {
 
 // Keep the browser's native lazy-load distance from fetching several screens at once.
 const coverObserver = new IntersectionObserver(entries => {
-  for (const { target, isIntersecting } of entries) {
+  for (const entry of entries) {
+    const { target, isIntersecting } = entry;
     if (!isIntersecting || !target.dataset.cover) continue;
     coverObserver.unobserve(target);
+    if (target.closest('.detail-page') || entry.boundingClientRect.top >= innerHeight) {
+      target.fetchPriority = 'low';
+    }
     target.src = target.dataset.cover;
     delete target.dataset.cover;
   }
@@ -186,4 +190,19 @@ if (pagesNav) {
   }
   locateCard();
   window.addEventListener('hashchange', locateCard);
+}
+
+// Warm only shared, content-hashed player assets after the catalogue has loaded.
+const detailAssets = document.currentScript.dataset.detailAssets;
+if (detailAssets) {
+  window.addEventListener('load', () => {
+    const network = navigator.connection;
+    if (document.hidden || network?.saveData || /2g|3g/.test(network?.effectiveType)) return;
+    for (const href of detailAssets.split(' ')) {
+      const link = document.createElement('link');
+      link.rel = 'prefetch';
+      link.href = href;
+      document.head.append(link);
+    }
+  }, { once: true });
 }

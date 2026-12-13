@@ -417,8 +417,10 @@ for (const code of languageCodes) {
   for (const slug of ['marble-sort', 'screw-sort', 'mahjong']) {
     const detail = await readFile(path.join(dist, prefix, slug + '.html'), 'utf8');
     checkDetailLayout(detail, prefix + '/' + slug);
-    const historyScript = detail.indexOf('-played-games.js');
-    assert.ok(historyScript >= 0 && historyScript < detail.indexOf('-standard-detail.js'),
+    // Preload hints can appear before either deferred script.
+    const scripts = [...detail.matchAll(/<script src="([^"]+)" defer/g)].map(match => match[1]);
+    const historyScript = scripts.findIndex(src => src.endsWith('-played-games.js'));
+    assert.ok(historyScript >= 0 && historyScript < scripts.findIndex(src => src.endsWith('-standard-detail.js')),
       'Recommendation scoring must be ready before the detail script runs');
     const poster = detail.match(/<video class="detail-preview"[^>]* poster="([^"]+)"/)?.[1];
     assert.ok(poster && detail.includes(`rel="preload" as="image" href="${poster}"`),
