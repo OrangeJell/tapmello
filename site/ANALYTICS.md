@@ -114,7 +114,7 @@ https://tapmelo.com/games/screw-sort/?utm_source=google&utm_medium=cpc&utm_campa
 
 ## 游戏目录事件（2026-12-13）
 
-沿用同一收集器、QA 标记及关闭统计选项。以下事件仅在游戏目录、分类和标准详情页触发。游戏维度为 `catalogue_id`，与原有 Glass Twist 局内事件分开。收藏、成就、各游戏本地累计启动次数不随事件发送。
+沿用同一收集器、QA 标记及关闭统计选项。以下事件仅在游戏目录、分类和标准详情页触发。游戏维度为 `catalogue_id`，与原有 Glass Twist 局内事件分开。收藏操作会报告当前游戏 ID，完整收藏列表、成就、类别偏好和本地累计启动次数保留在浏览器中。
 
 | 事件 | 计数时机 |
 | --- | --- |
@@ -127,3 +127,20 @@ https://tapmelo.com/games/screw-sort/?utm_source=google&utm_medium=cpc&utm_campa
 | return_next_day | 当天触发 visit_day 且上一访问日是昨天 |
 
 按同一流量来源和统计窗口，用发生 game_select 的目录页面访问数除以目录浏览量估算点击率，用发生 play_request 的详情页访问数除以详情浏览量计算启动请求率。加载失败率为错误和超时之和除以 player_loading 次数。合作方就绪只说明播放器可访问，无法确认局内已开始。次日回访可用当天 return_next_day 与前一天 visit_day 的比值估算，无法跨设备去重，也不等同于新用户分群留存。清除存储、跨时区及统计拦截会影响结果。
+
+### 推荐、搜索与挑战
+
+- 首页卡片至少一半进入视口时发送 game_impression，每个游戏每页一次。game_select 的 placement 和 position 区分入口与位置。详情页推荐点击和搜索切换也会发送 game_switch。
+- catalogue_search 记录停顿 450 毫秒后的结果数 result_count 和命中的游戏 ID、已知主题或 other。零结果看 result_count=0。search_select 记录选中游戏及名次，不上报原始输入。
+- favorite_add、favorite_remove 记录收藏变动。challenge_share 代表分享接口或复制成功，challenge_open 代表打开挑战链接。双方自行比较三局最佳成绩。
+- play_request 的 repeat_play 代表该浏览器此前请求过同一游戏。player_ready 的 load_ms 从本次加载开始计算，load_type 区分 native 与 iframe。player_exit 的 visible_ms 是播放器就绪后的前台可见时长，exit_to 区分返回详情、重试、换游戏、站内外链接和其他离开。关闭页面可能漏报。
+
+### 构建七日榜
+
+普通构建不访问线上数据。在已有 GA4 BigQuery 日表导出、查询权限和 bq 环境的发布任务里，从 site 目录运行 `TAPMELO_GA_DATASET=项目名.数据集名 node scripts/build-ranked.mjs`，仅查询 live 流量并使用临时汇总文件。也可将 scripts/catalogue-stats.sql 的查询结果保存为 JSON 数组，执行 `TAPMELO_STATS=/absolute/path/stats.json npm run build`。榜单在构建时更新，不读取访客个人记录。
+
+仅使用最近七个完整 UTC 日，至少 20 次加载才打分。成功率、可验证的有效游玩率、前台可见时长（120 秒封顶）、重复请求占比、收藏新增与请求之比分别占 30、25、20、15、10。没有的指标不计权重，目前只有 Glass Twist 可测有效游玩。七日榜按就绪次数乘以质量分排序，低于 40 分不入榜。快速开玩保留三款自研游戏，另选成功率至少 90% 且平均就绪时间低于 3 秒的入榜游戏。无样本时隐藏榜单。使用 `node --test scripts/ranking.test.mjs` 验证。
+
+### 第三方入口检查
+
+在 site 下执行 `node scripts/check-partners.mjs ../output/partner-health-new.ndjson`，输出文件需为新文件。首次 HEAD 异常后使用 GET 复查，遇限流停止。HTTP 200 不代表局内正常，也不能验证特定地区的触控体验。

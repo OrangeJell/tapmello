@@ -6,6 +6,7 @@
   const status = popup.querySelector('[role="status"]');
   const normalize = value => value.normalize('NFKC').toLowerCase().replace(/[-_:!]+/g, ' ').replace(/\s+/g, ' ').trim();
   let catalogue;
+  let searchTimer;
   let generation = 0;
   let options = [];
   let active = -1;
@@ -50,6 +51,11 @@
     const link = document.createElement('a');
     link.id = 'site-search-result-' + index;
     link.href = game.href;
+    link.addEventListener('click',()=>{
+      window.tapmeloAnalytics?.catalogue('search_select',game.id,{position:index+1});
+      const current=document.querySelector('.detail-player')?.dataset.game;
+      if(current) window.tapmeloAnalytics?.catalogue('game_switch',game.id,{from_game:current});
+    });
     link.tabIndex = -1;
     link.setAttribute('role', 'option');
     link.setAttribute('aria-selected', 'false');
@@ -85,6 +91,14 @@
         else if (terms.every(term => (entry.words + ' ' + entry.keywords).includes(term))) rank = 1;
         return { entry, rank };
       }).filter(match => match.rank).sort((a, b) => b.rank - a.rank);
+      // Only report known catalogue labels. Free text stays in this browser.
+      const keyword = matches[0]?.rank===4 ? matches[0].entry.id :
+        ({'单手':'one-hand','竖屏':'portrait','触屏':'touch','双人':'two-players','省流量':'light',
+          'one hand':'one-hand','portrait':'portrait','touch':'touch','quick':'quick','puzzle':'puzzle','赛车':'driving'})[query];
+      clearTimeout(searchTimer);
+      searchTimer=setTimeout(()=>window.tapmeloAnalytics?.catalogue('catalogue_search',null,{
+        result_count:matches.length,keyword:keyword||'other'
+      }),450);
       options = matches.slice(0, 8).map(({ entry }, index) => makeOption(entry, index));
       list.replaceChildren(...options);
       showStatus(options.length ? '' : search.dataset.empty);
@@ -93,7 +107,7 @@
     }
   }
 
-  input.addEventListener('input', update);
+  input.addEventListener('input', () => {clearTimeout(searchTimer); update();});
   input.addEventListener('focus', () => { if (input.value) update(); });
   input.addEventListener('click', () => { if (popup.hidden && input.value) update(); });
   input.addEventListener('keydown', event => {

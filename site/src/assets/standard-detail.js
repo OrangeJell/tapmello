@@ -23,7 +23,45 @@ let helpTrigger;
 
 const connection = navigator.connection;
 const conserveData = () => connection?.saveData || /2g/.test(connection?.effectiveType) || navigator.deviceMemory <= 2;
-const reportPlayer = state => window.tapmeloAnalytics?.catalogue('player_' + state, player.dataset.game);
+let loadAt, visibleAt, visibleMs=0, ready=false;
+function pauseClock(){
+  if(visibleAt!=null) visibleMs+=performance.now()-visibleAt;
+  visibleAt=null;
+}
+function exitPlayer(exit_to){
+  if(loadAt==null) return;
+  pauseClock();
+  window.tapmeloAnalytics?.catalogue('player_exit',player.dataset.game,{exit_to,visible_ms:Math.round(visibleMs)});
+  loadAt=null;
+  ready=false;
+  visibleMs=0;
+}
+function reportPlayer(state){
+  if(state==='loading'){
+    exitPlayer('retry');
+    loadAt=performance.now();
+  }
+  if(state==='ready'){
+    ready=true;
+    if(!document.hidden) visibleAt=performance.now();
+  }
+  window.tapmeloAnalytics?.catalogue('player_'+state,player.dataset.game,{
+    load_type:nativeFrame?'native':'iframe',load_ms:Math.round(performance.now()-loadAt)
+  });
+}
+document.addEventListener('visibilitychange',()=>{
+  pauseClock();
+  if(!document.hidden && ready) visibleAt=performance.now();
+});
+let destination='leave';
+document.addEventListener('click',e=>{
+  const link=e.target.closest('a[href]');
+  if(link && !link.target && !e.ctrlKey && !e.metaKey) {
+    destination=link.matches('[data-game-tile],[role=option]')?'game':link.origin===location.origin?'site':'external';
+    setTimeout(()=>destination='leave',2000);
+  }
+});
+window.addEventListener('pagehide',()=>exitPlayer(destination));
 const mediaPreview = document.querySelector('.detail-media-preview video');
 let mediaPreviewVisible = false;
 let mediaPreviewAutoplaying = false;
@@ -244,6 +282,19 @@ barReload?.addEventListener('click', loadPartnerGame);
 barBack.addEventListener('click', () => returnToDetails?.());
 helpButton.hidden = false;
 
+// Warm only the connection after intent, without fetching the game itself.
+function warmPlayer(){
+  const frame=screen.querySelector('template')?.content.querySelector('iframe');
+  if(!frame || conserveData()) return;
+  const hint=document.createElement('link');
+  hint.rel='preconnect';
+  hint.href=new URL(frame.src).origin;
+  document.head.append(hint);
+  startGame.removeEventListener('focus',warmPlayer);
+  startGame.removeEventListener('pointerenter',warmPlayer);
+}
+startGame.addEventListener('pointerenter',warmPlayer);
+startGame.addEventListener('focus',warmPlayer);
 startGame.addEventListener('click', () => {
   if (startGame instanceof HTMLAnchorElement) {
     player.dispatchEvent(new Event('game-played'));
@@ -267,6 +318,7 @@ startGame.addEventListener('click', () => {
   if (barReload) barReload.hidden = false;
 
   function restorePreview() {
+    exitPlayer('details');
     tuckToggle();
     if (drawer.open) drawer.close();
     menuToggle.hidden = true;
@@ -372,11 +424,17 @@ async function loadRecommendationCatalogue() {
 }
 
 function drawRecommendations(entries, count) {
+  const history=genreHistory();
+  const totalTrend=entries.reduce((sum,item)=>sum+(item.trend||0),0);
+  const similar=item=>item.categories[0]===currentCategories[0]?20:item.categories.some(c=>currentCategories.includes(c))?7:0;
+  const similarity=entries.reduce((sum,item)=>sum+similar(item),0);
+  const affinity=entries.reduce((sum,item)=>sum+preferenceScore(item,history),0);
   const candidates = entries
     .map(item => ({
       item,
-      weight: item.categories[0] === currentCategories[0] ? 20
-        : item.categories.some(category => currentCategories.includes(category)) ? 7 : 1,
+      weight: preferenceScore(item,new Map()) * (
+          .5*similar(item)/(similarity||1) + .25*preferenceScore(item,history)/(affinity||1)
+          + .15*(totalTrend?(item.trend||0)/totalTrend:1/entries.length) + .1/entries.length),
     }));
   const drawn = [];
   let totalWeight = candidates.reduce((total, entry) => total + entry.weight, 0);
@@ -783,3 +841,50 @@ for (const section of document.querySelectorAll('.detail-blocks :is(.detail-how,
   reveal();
   window.addEventListener('hashchange', reveal);
 }
+
+// Compare results with a friend without uploading either player's score.
+function addChallenge(){
+  const [invite,rule,copied]=({
+    en:['Challenge a friend','Play three rounds each and compare your best results.','Link copied'],
+    zh:['挑战好友','每人玩三局，比一比谁的最佳成绩更好。','已复制链接'],
+    hi:['दोस्त को चुनौती दें','तीन-तीन राउंड खेलें और अपना सबसे अच्छा नतीजा मिलाएँ।','लिंक कॉपी हुआ'],
+    ja:['友達に挑戦','3回ずつプレイして、ベスト記録を比べよう。','リンクをコピーしました'],
+    fr:['Défier un ami','Jouez trois manches chacun et comparez vos meilleurs résultats.','Lien copié'],
+    ko:['친구에게 도전','각자 세 번 플레이하고 최고 기록을 비교하세요.','링크 복사 완료']
+  })[document.documentElement.lang.split('-')[0]];
+  const button=document.createElement('button');
+  button.type='button';
+  button.className='invite-friend';
+  button.textContent=invite;
+  const status=document.createElement('p');
+  status.role='status';
+  const title=player.querySelector('h1').textContent.trim();
+  const url=location.origin+location.pathname+'?challenge=3';
+  document.querySelector('.detail-info-title').after(button,status);
+  if(new URLSearchParams(location.search).get('challenge')==='3'){
+    const notice=document.createElement('p');
+    notice.className='challenge-rule';
+    notice.textContent=rule;
+    player.before(notice);
+    window.tapmeloAnalytics?.catalogue('challenge_open',player.dataset.game);
+  }
+  button.onclick=async()=>{
+    try{
+      if(navigator.share) await navigator.share({title,text:title+' · '+rule,url});
+      else {
+        await navigator.clipboard.writeText(url);
+        status.textContent=copied;
+      }
+      window.tapmeloAnalytics?.catalogue('challenge_share',player.dataset.game);
+    }catch(error){
+      if(error.name==='AbortError') return;
+      const input=document.createElement('input');
+      input.readOnly=true;
+      input.value=url;
+      input.setAttribute('aria-label',invite);
+      status.replaceChildren(input);
+      input.select();
+    }
+  };
+}
+addChallenge();

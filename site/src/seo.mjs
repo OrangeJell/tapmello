@@ -53,7 +53,7 @@ export function optimizePage(route, html, page) {
     const label = code === 'zh-CN' && path.startsWith('/games/category/puzzle/') ? '益智' : decode(html.match(/class="browse-local-tag">([^<]+)/)?.[1] || html.match(/<h1[^>]*>([^<]+)/)[1]);
     const [gameTitle, all, action, pageLabel] = directory[code];
     const allGames = /^\/games\/(page\/\d+\/)?$/.test(path);
-    const topic = allGames ? all : gameTitle(label);
+    const topic = allGames ? all : path.startsWith('/collections/') ? label : gameTitle(label);
     const suffix = page.number > 1 ? (code === 'zh-CN' ? `第${page.number}页` : `${pageLabel} ${page.number}`) : '';
     title = [topic, !allGames && action, suffix].filter(Boolean).join(' – ');
     const items = [...html.matchAll(/class="tile-link" href="([^"]+)"[^>]*>[\s\S]*?class="game-tile-title"[^>]*>([^<]+)/g)]

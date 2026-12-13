@@ -1,3 +1,6 @@
+import {collections,collectionDictionary} from '../src/collections.mjs';
+import {rankGames} from '../src/ranking.mjs';
+const scores = rankGames(process.env.TAPMELO_STATS ? JSON.parse(await readFile(process.env.TAPMELO_STATS,'utf8')) : []);
 import { optimizePage } from '../src/seo.mjs';
 import assert from 'node:assert/strict';
 import { languageCodes, translatedLanguages, localPath } from '../src/languages.mjs';
@@ -71,23 +74,31 @@ for (const edition of ['shared', 'en', 'hi']) {
   pages.push(...discoveryPages(language, sharedOnly));
   const { games } = catalogueFor(language, sharedOnly);
   const searchEntries = games.map(game => ({
-    title: game.title, href: game.href, cover: game.cover,
+    id: game.id, title: game.title, href: game.href, cover: game.cover,
     originalTitle: game.originalTitle,
-    keywords: [game.id, game.category, game.originalTitle, ...(game.searchAliases ?? []), ...game.categories.map(id => genres[id][language]), ...(game.metadata?.genres ?? []), ...game.tags, ...(language === 'hi' ? game.tags.map(id => tagLabel(id, language)) : [])].filter(Boolean).join(' '),
+    keywords: [...collections.filter(c=>c.matches(game)).map(c=>({
+      touch:'不用键盘 触控 no keyboard',light:'low data low end 低配置',quick:'5 minute 短局',
+      'one-hand':'one hand 单手',portrait:'竖屏', 'two-players':'双人 2 player',
+    })[c.slug]), ...collections.filter(c=>c.matches(game)).map(c=>c.title[language]), game.id, game.category, game.originalTitle, ...(game.searchAliases ?? []), ...game.categories.map(id => genres[id][language]), ...(game.metadata?.genres ?? []), ...game.tags, ...(language === 'hi' ? game.tags.map(id => tagLabel(id, language)) : [])].filter(Boolean).join(' '),
   }));
-  const searchTerms = language === 'en' && games.map(game => [game.category, ...(game.searchAliases ?? []), ...game.categories.map(id => genres[id]?.en ?? id), ...game.tags.map(tagName)].filter(Boolean));
+  const searchTerms = language === 'en' && games.map(game => [...collections.filter(c=>c.matches(game)).map(c=>c.title.en), game.category, ...(game.searchAliases ?? []), ...game.categories.map(id => genres[id]?.en ?? id), ...game.tags.map(tagName)].filter(Boolean));
   if (!extracting && !sharedOnly) await writeFile(path.join(root, 'dist', 'assets', `game-search-${language}.json`), JSON.stringify(searchEntries));
   if (sharedOnly) englishSearch = searchEntries.map(({ keywords, ...entry }, index) => ({
     ...entry, id: games[index].id, keywords, searchTerms: searchTerms[index],
   }));
-  const catalogue = games.map(({ id, title, titleLang, href, cover, width, height, category, categories, preview }) =>
-    ({ id, title, titleLang, href, cover, width, height, category, categories, preview }));
+  const catalogue = games.map(game => {
+    const { id, title, titleLang, href, cover, width, height, category, categories, preview } = game;
+    const mobile = !game.provider || game.metadata?.mobileReady?.includes('For Android');
+    const touch = collections.slice(0,4).some(c=>c.slug!=='quick' && c.matches(game));
+    return {id,title,titleLang,href,cover,width,height,category,categories,preview,
+      fit: touch ? 2 : mobile && !game.id.startsWith('fireboy-') ? 1 : 0, ...scores[id]};
+  });
   if (sharedOnly) sharedEnglishCatalogue = catalogue;
   else catalogues.push([language, catalogue]);
   const c = locales[language];
   const gameTitleFields = (gameName, entry) => ({ gameName, gameId:entry.id, title: gameDetailTitle(language, gameName, entry) });
   const gameNameFor = id => games.find(game => game.id === id).title;
-  pages.push({ language, kind: 'home', count:games.length, cover:'/assets/shuttle-cover.png', coverHeight:732, coverAlt:language==='hi'?'जानवर और उनकी चार बस कतारें':'Animal coworkers and their four shuttle queues', updated: discoveryUpdated, path: c.home, title: c.homeTitle, description: c.description, main: renderHome(language, sharedOnly) });
+  pages.push({ language, kind: 'home', count:games.length, cover:'/assets/shuttle-cover.png', coverHeight:732, coverAlt:language==='hi'?'जानवर और उनकी चार बस कतारें':'Animal coworkers and their four shuttle queues', updated: discoveryUpdated, path: c.home, title: c.homeTitle, description: c.description, main: renderHome(language, sharedOnly, catalogue) });
   pages.push({ language, kind: 'game', path: c.game, ...gameTitleFields(gameNameFor('glass-twist'), {id:'glass-twist'}), description: c.gameDescription, updated: localizationUpdated, main: renderGame(language, sharedOnly) });
   const hi=language==='hi';
   for (const game of partnerGamesFor(language, sharedOnly)) {
@@ -191,7 +202,7 @@ for (const code of extracting ? ['hi'] : ['hi', ...translatedLanguages]) {
   const dictionary = source ? null : JSON.parse(await readFile(path.join(root, 'src', 'translations', code + '.json'), 'utf8'));
   const gameNames = new Map();
   if (dictionary) {
-    Object.assign(dictionary, gameplayTranslations(code));
+    Object.assign(dictionary, gameplayTranslations(code), collectionDictionary(code));
     for (const game of partnerGamesFor('en', true)) {
       const locale = partnerLocales[code];
       if (!locale.games[game.id]) continue;

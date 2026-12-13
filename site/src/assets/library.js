@@ -29,10 +29,33 @@
   let temporary = false;
   const player = document.querySelector('.detail-player');
   const tools = document.querySelector('.library-tools');
+  const track = (name,id,fields) => window.tapmeloAnalytics?.catalogue(name,id,fields);
+  function placement(link) {
+    const group=link.closest('.detail-rail,.detail-discovery,[data-played-games],.library-panel,#games');
+    return { placement:group?.id || group?.classList[0] || 'other',
+      position:group ? [...group.querySelectorAll('[data-game-tile]')].indexOf(link)+1 : 0 };
+  }
   document.addEventListener('click', event => {
     const link = event.target.closest('[data-game-tile]');
-    if (link) window.tapmeloAnalytics?.catalogue('game_select', link.dataset.game);
+    if (!link) return;
+    track('game_select',link.dataset.game,placement(link));
+    if(player) track('game_switch',link.dataset.game, {from_game:player.dataset.game});
   });
+  if(tools && window.tapmeloAnalytics) {
+    const seen = new Set();
+    const observer = new IntersectionObserver(entries=>{
+      for(const entry of entries) if(entry.intersectionRatio>=.5) {
+        const link=entry.target;
+        observer.unobserve(link);
+        if(!link.isConnected || seen.has(link.dataset.game)) continue;
+        seen.add(link.dataset.game);
+        track('game_impression',link.dataset.game,placement(link));
+      }
+    },{threshold:.5});
+    document.querySelectorAll('[data-game-tile]').forEach(link=>observer.observe(link));
+    document.addEventListener('game-tiles-added',e=>e.detail.forEach(link=>observer.observe(link)));
+    document.addEventListener('game-tiles-removed',e=>e.detail.forEach(link=>observer.unobserve(link)));
+  }
   const countsKey = 'tapmelo.launches';
   const getCounts = () => Object.entries(read(countsKey) || {}).filter(([, n]) => Number.isSafeInteger(n) && n > 0);
   const now = new Date();
@@ -102,6 +125,7 @@
     const id = button.dataset.saveGame;
     if (saved.has(id)) saved.delete(id);
     else saved.add(id);
+    track(saved.has(id)?'favorite_add':'favorite_remove',id);
     temporary = !write(key, [...saved]);
     if (temporary) {
       const note = el('span', ephemeral);
@@ -122,8 +146,15 @@
     const bar = player.querySelector('.detail-bar-controls');
     heart(bar, id, player.querySelector('h1').textContent);
     player.addEventListener('game-played', () => {
-      window.tapmeloAnalytics?.catalogue('play_request', id);
       const counts = new Map(getCounts());
+      track('play_request',id,{repeat_play:Number(counts.has(id))});
+      const genre = document.querySelector('.detail-rail')?.dataset.categories.split(' ')[0];
+      if(genre){
+        const history=genreHistory();
+        for(const [key,n] of history) history.set(key,n*.9);
+        history.set(genre,(history.get(genre)||0)+1);
+        write('tapmelo.genres',Object.fromEntries(history));
+      }
       counts.set(id, (counts.get(id) || 0) + 1);
       write(countsKey, Object.fromEntries(counts));
     });
@@ -153,6 +184,14 @@
   }
 
   // Rotate a curated selection by local calendar day, without reshuffling on reload.
+  const history=genreHistory();
+  const signals=new Map(tools.dataset.signals.split(' ').map(entry=>{
+    const [id,fit,quality]=entry.split(':');
+    const card=catalogue.get(id);
+    return [id,preferenceScore({fit:+fit,quality:+quality,categories:[card?.dataset.genre]},history)];
+  }));
+  const cards=[...grid.querySelectorAll(':scope > .collection-game')];
+  grid.prepend(...cards.sort((a,b)=>signals.get(b.dataset.game)-signals.get(a.dataset.game)));
   const picks = tools.dataset.daily.split(' ').filter(id => catalogue.has(id) && !grid.querySelector('#' + CSS.escape(id)));
   if (picks.length) {
     const special = clone(picks[day % picks.length]);
@@ -170,7 +209,15 @@
     'M4 21V11h4v10zm6 0V4h4v17zm6 0v-7h4v7z',
     'M6 3h12v6a6 6 0 0 1-12 0zM6 5H2q0 6 4 6m12-6h4q0 6-4 6m-6 4v6m-5 0h10',
   ];
-  [explore, favorites, recent, frequent, stats].forEach((title, i) => {
+  const [personal,instant,trending] = ({
+    en:['For you','Quick start','Top 7 days'],zh:['为你推荐','快速开玩','七日热门'],
+    hi:['आपके लिए','तुरंत खेलें','पिछले 7 दिन'],ja:['あなた向け','すぐ遊べる','週間人気'],
+    fr:['Pour vous','Accès rapide','Top 7 jours'],ko:['맞춤 추천','바로 시작','주간 인기']
+  })[lang];
+  paths.push(paths[2],paths[0],paths[3]);
+  const tabs=[explore,favorites,recent,frequent,stats,personal,instant];
+  if(tools.dataset.top) tabs.push(trending);
+  tabs.forEach((title, i) => {
     const button = el('button');
     button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + paths[i] + '"/></svg>';
     button.append(title);
@@ -179,7 +226,9 @@
       refreshPanel();
       button.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     });
-    modes.append(button);
+    button.dataset.mode=i;
+    if(i>=5) modes.insertBefore(button,modes.querySelector('[data-mode="1"]'));
+    else modes.append(button);
   });
   tools.hidden = false;
   function showRecord(ranking) {
@@ -208,7 +257,7 @@
   let revision = 0;
   refreshPanel = async () => {
     const current = ++revision;
-    [...modes.children].forEach((button, i) => button.setAttribute('aria-pressed', i === mode));
+    [...modes.children].forEach((button) => button.setAttribute('aria-pressed', +button.dataset.mode === mode));
     grid.hidden = mode !== 0;
     panel.hidden = !grid.hidden;
     record.hidden = mode !== 4;
@@ -216,7 +265,20 @@
     results.replaceChildren();
     panel.querySelector('[role=status]').textContent = '';
     if (!mode) return;
-    const wanted = mode === 1 ? [...saved] : mode === 2 ? [] : getCounts().map(([id]) => id);
+    let curated;
+    if(mode===5) {
+      const status=panel.querySelector('[role=status]');
+      const search=document.querySelector('.site-game-search');
+      status.textContent=search.dataset.loading;
+      const entries=await gameLibrary.load();
+      if(revision!==current) return;
+      if(!entries.size){status.textContent=search.dataset.error;return;}
+      status.textContent='';
+      const counts=new Map(getCounts());
+      const score=g=>preferenceScore(g,history)*(counts.has(g.id)?.4:1);
+      curated=[...entries.values()].sort((a,b)=>score(b)-score(a)).slice(0,24).map(g=>g.id);
+    } else if(mode===6 || mode===7) curated=(mode===6?tools.dataset.fast:tools.dataset.top).split(' ');
+    const wanted = curated || (mode === 1 ? [...saved] : mode === 2 ? [] : getCounts().map(([id]) => id));
     if (wanted.some(id => !catalogue.has(id))) {
       panel.querySelector('[role=status]').textContent = document.querySelector('.site-game-search').dataset.loading;
       await gameLibrary.ensure(wanted);
@@ -225,7 +287,7 @@
     }
     const ranking = getCounts().filter(([id]) => catalogue.has(id)).sort((a,b) => b[1] - a[1]);
     if (mode === 4) return showRecord(ranking);
-    const ids = mode === 1 ? [...saved].reverse() : mode === 2 ? tools.dataset.newGames.split(' ') : ranking.map(([id]) => id);
+    const ids = curated || (mode === 1 ? [...saved].reverse() : mode === 2 ? tools.dataset.newGames.split(' ') : ranking.map(([id]) => id));
     const cards = ids.filter(id => catalogue.has(id)).map(clone);
     mount(results, cards);
     if (!cards.length) panel.querySelector('[role=status]').textContent = mode === 1 ? empty : unplayed;

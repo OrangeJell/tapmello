@@ -1,3 +1,4 @@
+import {collections} from './collections.mjs';
 import { languageCodes, languages, localPath, pageAlternates } from './languages.mjs';
 import { renderStandardDetail } from './standard-detail.mjs';
 import { catalogueFor, discoveryIcon, discoveryUpdated, gameCount, gamesLabel, gamesPath, genrePath, genres, playedGamesLabel, playedGamesPath, renderDiscoveryBrand, renderDiscoveryNav, renderMobileDiscovery, tagLabel, tagName, tagPath, tagsLabel, tagsPath } from './discovery.mjs';
@@ -44,7 +45,7 @@ ${batches.join('\n')}
 ${batches.length ? `    <span class="collection-heading" data-game-status role="status" data-single="${hi ? 'नए खेल: ' : 'Games added: '}"></span>` : ''}`;
 }
 
-export function renderHome(lang, sharedOnly) {
+export function renderHome(lang, sharedOnly, entries) {
   const hi = lang === 'hi';
   const { games } = catalogueFor(lang, sharedOnly);
   const homeGames = [
@@ -52,6 +53,11 @@ export function renderHome(lang, sharedOnly) {
     ...games.filter(game => game.provider === '1games'),
     ...games.filter(game => game.provider && game.provider !== '1games'),
   ];
+  const ranked = entries.filter(g=>g.trend>0 && g.quality>=40).sort((a,b)=>b.trend-a.trend);
+  const top = ranked.slice(0,24).map(g=>g.id);
+  const instant = [...new Set(['clock-out','glass-twist','mahjong', ...ranked.filter(g=>g.fast).slice(0,15).map(g=>g.id)])];
+  const first = new Set(homeGames.slice(0,36).map(g=>g.id));
+  const signals = entries.filter(g=>first.has(g.id)).map(g=>[g.id,g.fit,g.quality??50].join(':'));
   const daily = ['paws-bowls-logic-puzzle','piece-of-cake-merge--bake','track-puzzle','kitty-kitty',
     'fruit-merge-playgama','pet-run-bridge-of-heart','bus-parking-game-car-sort','ants-color-puzzle',
     'diy-cake-making','cat-blocks','ballpit-clean-master','jewel-coloring-crystal-sorting'];
@@ -76,10 +82,11 @@ export function renderHome(lang, sharedOnly) {
         ${escape(locales[lang].surprise)}
       </button>
     </div>
-    <div class="library-tools" data-daily="${daily.join(' ')}" data-new-games="${newest.join(' ')}" hidden>
+    <div class="library-tools" data-signals="${signals.join(' ')}" data-top="${top.join(' ')}" data-fast="${instant.join(' ')}" data-daily="${daily.join(' ')}" data-new-games="${newest.join(' ')}" hidden>
       <div class="library-modes"></div>
       ${['puzzle','driving','sports','arcade'].map(id => `<a href="${genrePath(lang,id)}">${discoveryIcon(id)}${genres[id][lang]}</a>`).join('')}
     </div>
+    <nav class="quick-topics">${collections.map(c=>`<a href="${c.route(lang)}">${c.title[lang]}</a>`).join('')}</nav>
     <div class="library-panel" hidden>
       <div class="game-collection"></div>
       <p role="status"></p>
@@ -146,6 +153,9 @@ export function discoveryPages(lang, sharedOnly) {
   const playedHeading = playedGamesLabel(lang);
   const playedDescription = hi ? 'इस ब्राउज़र में खेले गए गेम देखें।' : 'Find the games you’ve played in this browser.';
   return [
+    ...collections.flatMap(c=>listing(c.route,c.title[lang],c.intro[lang],games.filter(c.matches),{
+      intro:c.intro[lang],back:[gamesPath(lang),gamesLabel(lang)],
+    })),
     ...listing(gamesPath, gamesLabel(lang), hi ? 'tapmelo की पूरी गेम लाइब्रेरी देखें।' : 'Explore the full tapmelo library and play any game right in your browser.', games, { intro: discoveryCopy.all[lang] }),
     { ...page(playedGamesPath, playedHeading, playedDescription, `<main id="main" class="shell collection-main browse-main" tabindex="-1">
       <header class="browse-heading"><h1>${playedHeading}</h1></header>

@@ -23,10 +23,10 @@
   cursor: pointer;
 }
 .library-tools svg { width: 19px; height: 19px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.library-modes button:nth-child(2) svg { color: #ef5078; fill: #ef5078; }
-.library-modes button:nth-child(3) svg { color: light-dark(#b65b06,#ffc658); }
-.library-modes button:nth-child(4) svg { color: light-dark(#14837f,#6fe8cf); }
-.library-modes button:nth-child(5) svg { color: light-dark(#8950ce,#bfa2ff); }
+.library-modes button[data-mode="1"] svg { color: #ef5078; fill: #ef5078; }
+.library-modes button[data-mode="2"] svg { color: light-dark(#b65b06,#ffc658); }
+.library-modes button[data-mode="3"] svg { color: light-dark(#14837f,#6fe8cf); }
+.library-modes button[data-mode="4"] svg { color: light-dark(#8950ce,#bfa2ff); }
 .library-tools :is(button,a):hover { background: var(--discovery-hover); }
 .library-tools button[aria-pressed=true], .play-record button {
   background: light-dark(#32254d,#eee4ff);
@@ -138,3 +138,13 @@
   .home-games-heading .melo:hover .melo-ear:nth-child(2) { animation-delay:90ms; }
 }
 @keyframes perk { 35% {rotate:9deg;} 70% {rotate:-5deg;} }
+
+.quick-topics {
+  display:flex; gap:8px; overflow:auto; margin:0 0 14px;
+  scrollbar-width:thin; scrollbar-color:var(--line) transparent;
+}
+.quick-topics a {
+  flex:none; text-decoration:none; color:var(--discovery-muted); font-weight:600;
+  font-size:.88rem; border:1px solid var(--line); border-radius:20px; padding:9px 14px;
+}
+.quick-topics a:is(:hover,:focus-visible) {background:var(--discovery-hover)}

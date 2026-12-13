@@ -197,10 +197,19 @@
       game_language: fields.language === 'hi' ? 'hi' : 'en',
     });
   }
-  function catalogue(name, id) {
+  function catalogue(name, id, fields = {}) {
+    const values = {};
+    for (const key of ['position','result_count','repeat_play','visible_ms','load_ms']) {
+      if(Number.isSafeInteger(fields[key]) && fields[key]>=0) values[key]=fields[key];
+    }
+    for (const key of ['placement','from_game','exit_to','load_type','keyword']) {
+      if(typeof fields[key]==='string' && /^[a-z0-9_-]{1,100}$/.test(fields[key])) values[key]=fields[key];
+    }
+    if (name==='catalogue_search') return send(name,values);
     if (['visit_day', 'return_next_day'].includes(name)) return send(name);
-    if (!['game_select','play_request','player_loading','player_ready','player_error','player_timeout'].includes(name)) return;
-    if (typeof id === 'string' && /^[a-z0-9-]+$/.test(id)) send(name, { catalogue_id: id });
+    if (!['game_impression','game_switch','search_select','favorite_add','favorite_remove','player_exit',
+      'challenge_share','challenge_open','game_select','play_request','player_loading','player_ready','player_error','player_timeout'].includes(name)) return;
+    if (typeof id === 'string' && /^[a-z0-9-]+$/.test(id)) send(name, { catalogue_id: id, ...values });
   }
   window.tapmeloAnalytics = { game, loadStart, loadError, setAvailable, retention, catalogue };
   if (gamePage) {

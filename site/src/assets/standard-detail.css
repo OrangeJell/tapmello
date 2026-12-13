@@ -537,7 +537,7 @@ html.detail-expanded { overflow: hidden; }
 .detail-bar-title { min-width:0; }
 .detail-bar-title strong { white-space:nowrap; text-overflow:ellipsis; overflow:hidden; }
 .detail-bar-title img { flex-shrink:0; }
-.detail-player:not(.detail-is-playing) :is(.player-mute,.player-rotate), .detail-is-playing .save-game { display:none; }
+.detail-player:not(.detail-is-playing) :is(.player-mute,.player-rotate) { display:none; }
 .player-mute[aria-pressed=true] { position:relative; }
 .player-mute[aria-pressed=true]::after { content:''; position:absolute; width:24px; height:2px; rotate:-45deg; background:currentColor; box-shadow:0 -2px var(--white); }
 .detail-blocks :is(.detail-how,.detail-guides) summary { cursor:pointer; }
@@ -572,3 +572,11 @@ html.detail-expanded { overflow: hidden; }
   }
   .detail-discovery .detail-tile { scroll-snap-align:start; --game-tile-scale:1; }
 }
+
+.invite-friend,.challenge-rule {
+  border:0; border-radius:16px; padding:11px 16px; background:var(--discovery-hover);
+  font:650 .96rem var(--font); color:var(--ink); margin:10px 0;
+}
+.invite-friend { cursor:pointer; border:1px solid var(--line); }
+.invite-friend + p:empty { display:none; }
+.invite-friend + p input { width:100%; }
