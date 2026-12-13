@@ -25,6 +25,7 @@
     const ids = read(key);
     return new Set(Array.isArray(ids) ? ids.filter(id => typeof id === 'string') : []);
   };
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
   let saved = load();
   let temporary = false;
   const player = document.querySelector('.detail-player');
@@ -135,6 +136,16 @@
       setTimeout(() => note.remove(), 2400);
     }
     sync();
+    if (saved.has(id) && button.isConnected && !motion.matches && button.animate) {
+      button.querySelector('svg').animate([
+        { transform: 'scale(1)' }, { transform: 'scale(1.45) rotate(-12deg)' },
+        { transform: 'scale(.9)' }, { transform: 'scale(1)' }
+      ], { duration: 340, easing: 'ease-out' });
+      button.animate([
+        { outline: '3px solid #ff527e', outlineOffset: '-4px' },
+        { outline: '1px solid transparent', outlineOffset: '7px' }
+      ], { duration: 360, easing: 'ease-out' });
+    }
     if (!button.isConnected) {
       const next = [...document.querySelectorAll('.library-panel .save-game')].find(node => node.dataset.saveGame === id);
       (next || tools?.querySelector('[aria-pressed=true]'))?.focus({ preventScroll: true });
@@ -171,7 +182,6 @@
   function clone(id) {
     const card = catalogue.get(id).cloneNode(true);
     card.removeAttribute('id');
-    card.style.removeProperty('rotate');
     card.querySelector('.tile-link').classList.remove('is-previewing');
     card.querySelector('video')?.removeAttribute('src');
     card.querySelector('.save-game')?.remove();
@@ -223,7 +233,11 @@
     button.append(title);
     button.addEventListener('click', () => {
       mode = i;
-      refreshPanel();
+      refreshPanel().then(() => {
+        if (mode !== i || motion.matches || !panel.animate || !i) return;
+        panel.animate([{ opacity: .6, transform: 'translateY(5px)' }, { opacity: 1, transform: 'none' }],
+          { duration: 180, easing: 'ease-out' });
+      });
       button.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     });
     button.dataset.mode=i;
@@ -231,6 +245,16 @@
     else modes.append(button);
   });
   tools.hidden = false;
+  // Only fade edges that have more choices beyond them.
+  for (const row of document.querySelectorAll('.library-tools, .quick-topics')) {
+    const updateEdges = () => {
+      row.classList.toggle('more-left', row.scrollLeft > 1);
+      row.classList.toggle('more-right', row.scrollWidth - row.clientWidth - row.scrollLeft > 1);
+    };
+    row.addEventListener('scroll', updateEdges, { passive: true });
+    new ResizeObserver(updateEdges).observe(row);
+    document.fonts.ready.then(updateEdges);
+  }
   function showRecord(ranking) {
     const genres = new Map();
     const labels = new Map([...document.querySelectorAll('#discovery-nav a[href*="/category/"]')].map(a => [a.pathname.split('/').at(-2), a.textContent.trim()]));
@@ -299,7 +323,6 @@
 
   const fox = document.querySelector('.melo');
   const eyes = fox.querySelector('.melo-eyes');
-  const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const light = () => motion.matches || navigator.connection?.saveData || /2g/.test(navigator.connection?.effectiveType) || navigator.deviceMemory <= 2;
   const surprise = document.querySelector('.surprise');
   const roll = el('dialog');
@@ -314,6 +337,7 @@
   function cancelRoll() {
     clearTimeout(timer);
     roll.close();
+    roll.classList.remove('winner');
     surprise.disabled = false;
   }
   roll.addEventListener('cancel', cancelRoll);
@@ -340,7 +364,11 @@
       const card = i && visible.length ? visible[Math.floor(Math.random() * visible.length)] : pick;
       cover.src = card.querySelector('img').src;
       label.textContent = card.querySelector('.game-tile-title').textContent;
-      cover.animate([{ transform: 'translateY(-8px) rotate(-4deg)' }, { transform: 'none' }], { duration: 100 });
+      if (i) {
+        cover.animate([{ transform: 'translateY(-8px) rotate(-3deg)' }, { transform: 'none' }], { duration: 80 });
+      } else {
+        roll.classList.add('winner');
+      }
       timer = setTimeout(i ? () => spin(i - 1) : launch, i ? 170 - i * 18 : 520);
     }
     spin(5);
@@ -364,7 +392,7 @@
   new MutationObserver(searchFace).observe(popup.querySelector('[role=status]'), {childList:true});
   searchFace();
 
-  let idle, frame, tilted;
+  let idle, frame;
   function wake() {
     clearTimeout(idle);
     fox.classList.remove('asleep');
@@ -383,12 +411,6 @@
         const angle = Math.atan2(event.clientY - bounds.top - bounds.height / 2, event.clientX - bounds.left - bounds.width / 2);
         eyes.setAttribute('transform', 'translate(' + 2.4 * Math.cos(angle) + ' ' + 1.8 * Math.sin(angle) + ')');
       }
-      const card = event.target.closest('.collection-game');
-      if (tilted && tilted !== card) tilted.style.removeProperty('rotate');
-      tilted = card;
-      if (!card) return;
-      const rect = card.getBoundingClientRect();
-      card.style.rotate = ((event.clientX - rect.left) / rect.width - .5) * 4 + 'deg';
     });
   });
 })();

@@ -105,16 +105,10 @@
 }
 @media (prefers-reduced-motion:no-preference) {
   .save-game { transition:opacity 140ms ease,scale 180ms ease; }
-  .save-game:hover { scale:1.1; }
-  .save-game[aria-pressed=true] svg { animation:love 370ms ease-out; }
   .roll .melo-head { animation:cheer 310ms ease-in-out infinite alternate; }
   .roll[open] { animation:deal-cover 180ms ease-out; }
   .library-tools button:active { scale:.95; }
-  .home-page .collection-game { transition-property:transform,box-shadow,rotate; }
-  .home-page .collection-game:hover:not(:active) { transform:translateY(-5px); }
-  .home-page .collection-game:nth-child(even):hover:not(:active) { transform:translateY(-5px); }
 }
-@keyframes love { 40% { transform:scale(1.55) rotate(-12deg); } 75% { transform:scale(.9); } }
 @keyframes cheer { from { transform:rotate(-10deg); } to { transform:rotate(10deg) translateY(-3px); } }
 
 .melo-cap { display:none; }
@@ -129,9 +123,6 @@
   .melo-glasses { animation:cap-on 240ms ease-out; }
 }
 @keyframes cap-on { from { transform:translateY(-12px); opacity:0; } }
-@media (prefers-reduced-motion:reduce) {
-  .collection-game { rotate:none!important; }
-}
 @media (prefers-reduced-motion:no-preference) {
   .melo-ear { transform-origin:50% 90%; transform-box:fill-box; }
   .home-games-heading .melo:not(.asleep):hover .melo-ear { animation:perk .48s ease; }
@@ -148,3 +139,35 @@
   font-size:.88rem; border:1px solid var(--line); border-radius:20px; padding:9px 14px;
 }
 .quick-topics a:is(:hover,:focus-visible) {background:var(--discovery-hover)}
+
+.library-tools, .quick-topics {
+  scroll-padding-inline: 24px;
+  mask-image: linear-gradient(to right, var(--left-edge, black), black 22px, black calc(100% - 22px), var(--right-edge, black));
+}
+.more-left { --left-edge: transparent; }
+.more-right { --right-edge: transparent; }
+.quick-topics { padding-block: 3px; margin-block: -3px 11px; }
+.library-tools :is(button,a):focus-visible, .quick-topics a:focus-visible {
+  outline: 2px solid var(--discovery-accent);
+  outline-offset: -2px;
+}
+@media (pointer: coarse) {
+  .collection-game .save-game::before { content: ""; position: absolute; inset: -6px; }
+  .library-tools :is(button,a), .quick-topics a, .surprise { min-height: 44px; }
+  .quick-topics a { display: flex; align-items: center; }
+}
+@media (pointer: coarse) and (max-width:700px) {
+  .collection-game .save-game::before { inset: -8px; }
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  .save-game:hover { scale:1.1; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .library-tools :is(button,a), .quick-topics a { transition: background-color 150ms ease, color 150ms ease, scale 120ms ease; }
+  .roll[open]::backdrop { animation: library-dim 160ms ease-out; }
+  .roll.winner img { animation: prize 320ms ease-out; box-shadow: 0 0 0 4px #ffdb54; }
+  .roll.winner strong { animation: library-in 200ms ease-out; }
+}
+@keyframes library-in { from { opacity: .55; translate: 0 5px; } }
+@keyframes library-dim { from { opacity: 0; } }
+@keyframes prize { 0% { scale: .92; } 55% { scale: 1.035; } }
