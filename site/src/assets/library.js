@@ -207,6 +207,13 @@
   if (picks.length) {
     const special = clone(picks[day % picks.length]);
     special.classList.add('daily');
+    const featuredCover = special.querySelector('.game-cover');
+    featuredCover.fetchPriority = 'high';
+    featuredCover.loading = 'eager';
+    if (featuredCover.dataset.cover) {
+      featuredCover.src = featuredCover.dataset.cover;
+      delete featuredCover.dataset.cover;
+    }
     const badge = el('span', today);
     badge.className = 'daily-label';
     special.append(badge);
@@ -372,10 +379,11 @@
     // Use already decoded covers for the reel. Fetch only the winner.
     const visible = [...document.querySelectorAll('.collection-game')].filter(card => card.querySelector('img').naturalWidth);
     const winner = new Image();
-    winner.src = pick.querySelector('img').src;
+    const pickedImage = pick.querySelector('img');
+    winner.src = pickedImage.dataset.cover || pickedImage.src;
     function spin(i) {
       const card = i && visible.length ? visible[Math.floor(Math.random() * visible.length)] : pick;
-      cover.src = card.querySelector('img').src;
+      cover.src = card === pick ? winner.src : card.querySelector('img').src;
       label.textContent = card.querySelector('.game-tile-title').textContent;
       if (i) {
         cover.animate([{ transform: 'translateY(-8px) rotate(-3deg)' }, { transform: 'none' }], { duration: 80 });

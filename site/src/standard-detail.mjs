@@ -9,7 +9,7 @@ const backArrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6-6 
 const helpIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.8 8.2a3.3 3.3 0 1 1 5.5 2.45c-1.46 1.27-2.3 1.6-2.3 3.35m0 3.25v.25"/></svg>';
 const retryIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6v5h-5m5-.5A8 8 0 1 0 19 17"/></svg>';
 
-const renderRecommendation = (item, loading = 'lazy') => renderGameTile(item, { recommendation: true, loading });
+const renderRecommendation = item => renderGameTile(item, { recommendation: true });
 
 const labels = {
   "en": {
@@ -129,7 +129,9 @@ export function renderStandardDetail(lang, game, {
   const label = labels[lang];
   const taxonomy = taxonomyFor(game);
   const primary = taxonomy.categories[0];
-  const cover = game.artwork || game.cover;
+  const optimized = catalogueFor(lang, sharedOnly).games.find(item => item.id === game.id);
+  const icon = optimized?.cover ?? game.cover;
+  const cover = optimized?.poster || game.artwork || icon;
   const width = game.media?.artworkWidth ?? game.width;
   const height = game.media?.artworkHeight ?? game.height;
   const coverDimensions = ` width="${width}" height="${height}"`;
@@ -146,9 +148,9 @@ export function renderStandardDetail(lang, game, {
       <section id="play" class="detail-player" aria-label="${escape(game.title)} · ${label.player}" data-game="${escape(game.id)}" data-fullscreen-label="${label.fullscreen}" data-exit-fullscreen-label="${label.exitFullscreen}">
         <div class="detail-screen">
           <div class="detail-launch">
-            ${game.preview ? `<video class="detail-preview" preload="none" src="${escape(game.preview)}" poster="${escape(cover)}" muted playsinline loop aria-hidden="true"></video>` : `<img class="detail-preview" src="${escape(cover)}"${coverDimensions} alt="" fetchpriority="high">`}
+            ${game.preview ? `<video class="detail-preview" preload="none" data-src="${escape(game.preview)}" poster="${escape(cover)}" muted playsinline loop aria-hidden="true"></video>` : `<img class="detail-preview" src="${escape(cover)}"${coverDimensions} alt="" fetchpriority="high">`}
             <div class="detail-launch-content">
-              <img src="${escape(game.cover)}" width="${game.width}" height="${game.height}" alt="">
+              <img src="${escape(icon)}" width="${game.width}" height="${game.height}" alt="">
               <h1${runtime ? '' : ` translate="no" lang="${game.titleLang ?? 'en'}"`}>${escape(title[0])}${title[1] ? ` <span>${escape(title[1])}</span>` : ''}</h1>
               ${launchControl}
             </div>
@@ -174,7 +176,7 @@ export function renderStandardDetail(lang, game, {
         <div class="detail-player-bar">
           <div class="detail-bar-title">
             <button class="detail-bar-back" type="button" aria-label="${label.back}" title="${label.back}" hidden>${backArrow}</button>
-            <img src="${escape(game.cover)}" width="${game.width}" height="${game.height}" alt=""><strong>${escape(game.title)}</strong>
+            <img src="${escape(icon)}" width="${game.width}" height="${game.height}" alt=""><strong>${escape(game.title)}</strong>
           </div>
           <div class="detail-bar-controls">
             ${runtime ? '' : `<button class="detail-bar-reload" type="button" aria-label="${label.reload}" title="${label.reload}" hidden>${retryIcon}</button>`}
@@ -205,7 +207,7 @@ export function renderStandardDetail(lang, game, {
             <a href="#play" aria-current="page" lang="${game.titleLang ?? 'en'}">${escape(game.title)}</a>
           </nav>
           <div class="detail-info-title">
-            <img src="${escape(game.cover)}" width="${game.width}" height="${game.height}" alt="" loading="lazy">
+            <img src="${escape(icon)}" width="${game.width}" height="${game.height}" alt="" loading="lazy">
             <div><h2>${escape(game.title)}</h2><p class="detail-category">${escape(category)}</p></div>
           </div>
           ${renderMetadata(lang, game, taxonomy, sharedOnly, copyLanguage)}

@@ -26,6 +26,27 @@ import { marbleGuides, marblePath, marbleGuidePath, renderMarble, renderMarbleGu
 import { level2Guides, renderLevel2Guide } from '../src/level-2-guide.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
+// Content hashes keep a returning visitor's HTML, styles and screenshots in sync.
+const assetVersions = new Map();
+async function versionAssets(html) {
+  const paths = new Set(html.match(/\/assets\/[^"<>?\s]+\.(?:css|json|js|png|jpg|webp|svg|mp4|woff2)/g) || []);
+  for (const asset of paths) {
+    if (asset.startsWith('/assets/cache/')) continue;
+    if (!assetVersions.has(asset)) {
+      const bytes = await readFile(path.join(root, 'dist', asset));
+      const hash = createHash('sha256').update(bytes).digest('hex').slice(0, 12);
+      let url = asset + '?v=' + hash;
+      if (/\.(js|css|json|woff2)$/.test(asset)) {
+        url = '/assets/cache/' + hash + '-' + path.basename(asset);
+        await writeFile(path.join(root, 'dist', url), bytes);
+      }
+      assetVersions.set(asset, url);
+    }
+    html = html.replaceAll(asset, assetVersions.get(asset));
+  }
+  return html;
+}
+
 // Keep game code and shared collectors in sync before rendering the static pages.
 if (!extracting) {
   const assetTreeOptions = { recursive: true, filter: file => path.basename(file) !== '.DS_Store' };
@@ -44,7 +65,7 @@ if (!extracting) {
   await copyFile(path.join(root, 'src', 'assets', 'styles.css'), path.join(root, 'dist', 'assets', 'styles.css'));
   await copyFile(path.join(root, 'src', 'assets', 'home.css'), path.join(root, 'dist', 'assets', 'home.css'));
   await copyFile(path.join(root, 'src', 'assets', 'arcade.css'), path.join(root, 'dist', 'assets', 'arcade.css'));
-  for (const file of ['library.js', 'library.css', 'standard-detail.css', 'standard-detail.js', 'site-search.css', 'site-search.js', 'site-theme.js', 'discovery.css', 'discovery-nav.js', 'played-games.js', 'game-embed.js', 'x-logo.svg']) {
+  for (const file of ['library.js', 'library.css', 'standard-detail.css', 'standard-detail.js', 'site-search.css', 'site-search.js', 'discovery.css', 'discovery-nav.js', 'played-games.js', 'game-embed.js', 'x-logo.svg']) {
     await copyFile(path.join(root, 'src', 'assets', file), path.join(root, 'dist', 'assets', file));
   }
   await cp(path.join(root, 'src', 'assets', 'logos'), path.join(root, 'dist', 'assets', 'logos'), assetTreeOptions);
@@ -55,6 +76,21 @@ if (!extracting) {
   await writeFile(path.join(root,'dist/assets/mahjong-cover.svg'),coverSVG());
   await copyFile(path.join(root,'src/assets/marble-embed.js'),path.join(root,'dist/assets/marble-embed.js'));
   await copyFile(path.join(root,'src/assets/shuttle-cover.png'),path.join(root,'dist/assets/shuttle-cover.png'));
+
+  // Keep the original cascade order and reuse each bundle across page types.
+  const assets = path.join(root, 'dist/assets');
+  await mkdir(path.join(assets, 'cache'), { recursive: true });
+  async function bundle(name, sources) {
+    const parts = await Promise.all(sources.map(file => readFile(path.join(assets, file), 'utf8')));
+    const css = name.endsWith('.css');
+    const body = parts.join(css ? '\n' : '\n;\n');
+    await writeFile(path.join(assets, name), css ? await versionAssets(body) : body);
+  }
+  await bundle('base.css', ['return-visit.css', 'styles.css']);
+  await bundle('tiles.css', ['arcade.css', 'home.css', 'library.css']);
+  await bundle('navigation.css', ['site-search.css', 'discovery.css']);
+  await bundle('services.js', ['analytics.js', 'return-visit.js']);
+  await bundle('navigation.js', ['language-picker.js', 'site-search.js', 'discovery-nav.js']);
 }
 const publishedPages = [];
 const sharedEnglishPages = [];
@@ -166,19 +202,6 @@ for (const [slug, [title, description]] of Object.entries(information)) {
 }
 const routes = new Set(sharedEnglishPages.map(page => page.path));
 const pages = publishedPages.map(page => ({ ...page, englishOnly: (page.language ?? 'en') === 'en' && !routes.has(page.path) }));
-// Content hashes keep a returning visitor's HTML, styles and screenshots in sync.
-const assetVersions = new Map();
-async function versionAssets(html) {
-  const paths = new Set(html.match(/\/assets\/[^"<>?\s]+\.(?:css|json|js|png|jpg|webp|svg|mp4)/g) || []);
-  for (const asset of paths) {
-    if (!assetVersions.has(asset)) {
-      const bytes = await readFile(path.join(root, 'dist', asset));
-      assetVersions.set(asset, createHash('sha256').update(bytes).digest('hex').slice(0, 12));
-    }
-    html = html.replaceAll(asset, `${asset}?v=${assetVersions.get(asset)}`);
-  }
-  return html;
-}
 for (const [language, catalogue] of extracting ? [] : catalogues) {
   await writeFile(path.join(root, 'dist', 'assets', `game-recommendations-${language}.json`),
     await versionAssets(JSON.stringify(catalogue)));

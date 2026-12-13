@@ -2,6 +2,7 @@ import { redundantTag } from '../src/seo.mjs';
 import discoveryCopy from '../src/discovery-copy.json' with { type: 'json' };
 import { languageCodes, languagePrefix, localPath, pageAlternates, pageLanguage } from '../src/languages.mjs';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { parse, parseFragment } from 'parse5';
 import { readFile, readdir, stat } from 'node:fs/promises';
 import path from 'node:path';
@@ -21,6 +22,15 @@ async function walk(directory) {
     ? walk(path.join(directory, entry.name)) : path.join(directory, entry.name)))).flat();
 }
 const files = await walk(dist), htmlFiles = files.filter(file => file.endsWith('.html'));
+// Only content-addressed assets can safely skip revalidation for a year.
+const cacheDir = path.join(dist, 'assets/cache');
+for (const file of files.filter(file => path.dirname(file) === cacheDir)) {
+  const hash = path.basename(file).match(/^([a-f0-9]{12,16})[-.]/)?.[1];
+  assert.ok(hash && createHash('sha256').update(await readFile(file)).digest('hex').startsWith(hash),
+    'Cache filename must match the file contents: ' + file);
+}
+assert.match(await readFile(path.join(dist, '_headers'), 'utf8'),
+  /\/assets\/cache\/\*\s+Cache-Control: public, max-age=31536000, immutable/);
 assert.deepEqual(
   partnerGames.filter(game => !game.details.hi).map(game => game.id),
   [],
@@ -105,9 +115,11 @@ const metadata = new Set();
 for (const file of htmlFiles) {
   const html = await readFile(file, 'utf8');
   const page = ('/' + path.relative(dist, file)).replace(/\/index\.html$/, '/').replace(/\.html$/, '');
-  const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
+  // Keep external script URLs, but don't interpret selectors in inline JS as HTML links.
+  const markup = html.replace(/(<script\b[^>]*>)[\s\S]*?<\/script>/gi, '$1</script>');
+  const ids = [...markup.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
   assert.equal(new Set(ids).size, ids.length, `Duplicate ID: ${page}`);
-  for (const [, value] of html.matchAll(/\b(?:src|href)="([^"]+)"/g)) await localTarget(value, page);
+  for (const [, value] of markup.matchAll(/\b(?:src|href|data-cover|data-preview|poster)="([^"]+)"/g)) await localTarget(value, page);
   for (const [, body] of html.matchAll(/<script type="(?:application\/ld\+json|importmap)"[^>]*>([\s\S]*?)<\/script>/g)) {
     const data = JSON.parse(body);
     if (data.imports) for (const value of Object.values(data.imports)) await localTarget(value, page);
@@ -351,6 +363,8 @@ for (const lang of ['en']) {
     assert.ok(tagLink?.includes(`>${gameCount(lang, matches.length)}</span>`), `Tag count: ${id}/${lang}`);
   }
   const home = await readFile(path.join(dist, prefix, 'index.html'), 'utf8');
+  assert.doesNotMatch(home, /class="game-tile-video"/, 'Tile videos are created on demand');
+  assert.match(home, /class="game-cover"[^>]+data-cover=/, 'Offscreen tiles defer their image');
   assert.doesNotMatch(home, /discovery-hero|discovery-filters|home-questions/, 'Homepage only shows the game grid');
   assert.match(home, /href="\/games\/" data-all-games-link/, 'Homepage links to the full game catalogue');
   for (const game of partnerGames) {
@@ -403,12 +417,18 @@ for (const code of languageCodes) {
   for (const slug of ['marble-sort', 'screw-sort', 'mahjong']) {
     const detail = await readFile(path.join(dist, prefix, slug + '.html'), 'utf8');
     checkDetailLayout(detail, prefix + '/' + slug);
+    const historyScript = detail.indexOf('-played-games.js');
+    assert.ok(historyScript >= 0 && historyScript < detail.indexOf('-standard-detail.js'),
+      'Recommendation scoring must be ready before the detail script runs');
+    const poster = detail.match(/<video class="detail-preview"[^>]* poster="([^"]+)"/)?.[1];
+    assert.ok(poster && detail.includes(`rel="preload" as="image" href="${poster}"`),
+      'Preload the same poster displayed by the player');
     assert.match(detail, new RegExp(`data-src="/play/${slug}/\\?[^"]*lang=${code}(?:&amp;|")`), `Supported iframe language: ${code}/${slug}`);
     assert.match(detail, /class="detail-native-runtime"/, 'Original game retains its local loader: ' + slug);
   }
   const marble=await readFile(path.join(dist,prefix,'marble-sort.html'),'utf8');
   assert.equal((marble.match(/class="game-guide-link"/g)||[]).length,marbleGuides.length,'four Marble Sort guides');
-  assert.ok(marble.includes('/assets/marble-embed.js?v='),'Marble Sort embed controller');
+  assert.ok(/\/assets\/cache\/[a-f0-9]{12}-marble-embed\.js/.test(marble),'Marble Sort embed controller');
   assert.ok(marble.includes('/play/marble-sort/?embed=1&amp;lang='),'same-origin Marble Sort iframe');
   for(const a of marbleGuides) {
     const article=await readFile(path.join(dist,prefix,'guides/marble-sort',a.id,'index.html'),'utf8');

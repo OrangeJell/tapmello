@@ -1,28 +1,39 @@
+import { createHash } from 'node:crypto';
 import sharp from 'sharp';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
-// Generate one thumbnail per local cover. Keep originals for share images and artwork.
+// Preserve original artwork for social cards. Only the rendered page uses WebP.
 export async function optimizeCovers(dist, catalogues) {
-  const sources = [...new Set(catalogues.flatMap(({ games }) => games.map(game => game.cover)))]
-    .filter(src => /^\/assets\/.*\.(png|jpg)$/i.test(src));
-  const replacements = new Map();
-  await mkdir(path.join(dist, 'assets/thumbs'), { recursive: true });
-  async function convert() {
-    while (sources.length) {
-      const src = sources.pop();
-      const original = await readFile(path.join(dist, src));
-      const bytes = await sharp(original).resize(480, 480, { fit: 'inside', withoutEnlargement: true })
-        .webp({ quality: 84, effort: 2 }).toBuffer();
-      if (bytes.length >= original.length) continue;
-      const file = '/assets/thumbs/' + src.slice(8).replaceAll('/', '_') + '.webp';
-      await writeFile(path.join(dist, file), bytes);
-      replacements.set(src, file);
+  const games = catalogues.flatMap(catalogue => catalogue.games);
+  await mkdir(path.join(dist, 'assets/cache'), { recursive: true });
+
+  async function convert(field, size, quality) {
+    const sources = [...new Set(games.map(game => game[field]))]
+      .filter(src => /^\/assets\/.*\.(png|jpe?g|webp)$/i.test(src));
+    const replacements = new Map();
+    async function processNext() {
+      while (sources.length) {
+        const src = sources.pop();
+        const original = await readFile(path.join(dist, src));
+        const bytes = await sharp(original).resize(size, size, { fit: 'inside', withoutEnlargement: true })
+          .webp({ quality, effort: 2 }).toBuffer();
+        if (bytes.length >= original.length) continue;
+        const hash = createHash('sha256').update(bytes).digest('hex').slice(0, 16);
+        const file = '/assets/cache/' + hash + '.webp';
+        await writeFile(path.join(dist, file), bytes);
+        replacements.set(src, file);
+      }
     }
+    await Promise.all(Array.from({ length: 4 }, processNext));
+    console.log(`Optimized ${replacements.size} ${field} images.`);
+    return replacements;
   }
-  await Promise.all(Array.from({ length: 4 }, convert));
-  for (const { games } of catalogues) {
-    for (const game of games) game.cover = replacements.get(game.cover) ?? game.cover;
+
+  const thumbnails = await convert('cover', 384, 78);
+  const posters = await convert('artwork', 960, 78);
+  for (const game of games) {
+    game.cover = thumbnails.get(game.cover) ?? game.cover;
+    game.poster = posters.get(game.artwork);
   }
-  console.log(`Optimized ${replacements.size} game covers.`);
 }

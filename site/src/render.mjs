@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import {collections} from './collections.mjs';
 import { languageCodes, languages, localPath, pageAlternates } from './languages.mjs';
 import { renderStandardDetail } from './standard-detail.mjs';
@@ -10,6 +11,9 @@ import { levels, origin, screenshot, updated } from './game.mjs';
 import { locales } from './locales.mjs';
 import discoveryCopy from './discovery-copy.json' with { type: 'json' };
 
+// Register page transitions and apply the saved palette before the first paint.
+const transitionScript = readFileSync(new URL('./assets/artwork-transition.js', import.meta.url), 'utf8');
+const themeScript = readFileSync(new URL('./assets/site-theme.js', import.meta.url), 'utf8');
 const escape = value => String(value).replace(/[&<>"']/g, character => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
 })[character]);
@@ -35,11 +39,11 @@ function renderGameCollection(games, lang, paginate) {
   const initialCount = paginate ? initialGameCount : games.length;
   const batches = [];
   for (let i = initialCount; i < games.length; i += gameBatchSize) {
-    const tiles = games.slice(i, i + gameBatchSize).map(game => renderGameTile(game, { loading: 'eager' }));
+    const tiles = games.slice(i, i + gameBatchSize).map(game => renderGameTile(game));
     batches.push(`    <template data-game-batch>${tiles.join('\n')}</template>`);
   }
   return `<div id="games" class="game-collection" tabindex="-1">
-${games.slice(0, initialCount).map(game => renderGameTile(game)).join('\n')}
+${games.slice(0, initialCount).map((game, index) => renderGameTile(game, { eager: index < 6 })).join('\n')}
     </div>
 ${batches.join('\n')}
 ${batches.length ? `    <span class="collection-heading" data-game-status role="status" data-single="${hi ? 'नए खेल: ' : 'Games added: '}"></span>` : ''}`;
@@ -303,6 +307,7 @@ export function renderPage(page, main, sharedOnly) {
   const c = locales[page.language || 'en'];
   const collection = ['home', 'browse'].includes(page.kind);
   const arcade = standardDetail || collection;
+  const poster = standardDetail && main.match(/<video class="detail-preview"[^>]* poster="([^"]+)"/)?.[1];
   const url = origin + page.path, json = page.structured || structuredData(page, c);
   const lang = page.language || 'en';
   const current = slug => page.path === localPath(lang, `/${slug}/`) ? ' aria-current="page"' : '';
@@ -325,7 +330,9 @@ export function renderPage(page, main, sharedOnly) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f8f7f2">
-  <script src="/assets/site-theme.js"></script>
+${arcade ? `  <style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
+  <script>${transitionScript}</script>
+` : ''}  <script>${themeScript}</script>
   <meta name="description" content="${escape(page.description)}">
 ${page.noindex ? '  <meta name="robots" content="noindex, follow">\n' : ''}  <title>${escape(page.title)}</title>
   <link rel="canonical" href="${url}">
@@ -343,16 +350,11 @@ ${languageCodes.filter(code => code !== lang && alternates[code]).map(code => ` 
 ${json ? `  <script type="application/ld+json">${JSON.stringify(json).replace(/</g, '\\u003c')}</script>\n` : ''}  <link rel="icon" type="image/png" href="/favicon-fox.png" sizes="96x96">
   <link rel="apple-touch-icon" href="/assets/tapmelo-fox-180.png" sizes="180x180">
   <link rel="manifest" href="${page.language === 'hi' ? '/hi' : ''}/manifest.webmanifest">
-  <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/return-visit.css">
-  <link rel="stylesheet" href="/assets/styles.css">
-${arcade ? '  <link rel="stylesheet" href="/assets/arcade.css">\n  <link rel="stylesheet" href="/assets/home.css">\n  <link rel="stylesheet" href="/assets/library.css">\n  <script src="/assets/game-previews.js" defer></script>\n' : ''}${standardDetail ? '  <link rel="stylesheet" href="/assets/standard-detail.css">\n  <script src="/assets/standard-detail.js" defer></script>\n' : ''}  <script src="/assets/language-picker.js" defer></script>
-${standardDetail || page.kind === 'home' || page.path === playedGamesPath(lang) ? '  <script src="/assets/played-games.js" defer></script>\n' : ''}  <link rel="stylesheet" href="/assets/site-search.css">
-  <link rel="stylesheet" href="/assets/discovery.css">
-${arcade ? '  <script src="/assets/library.js" defer></script>\n' : ''}  <script src="/assets/site-search.js" defer></script>
-  <script src="/assets/discovery-nav.js" defer></script>
-  <script src="/assets/analytics.js"></script>
-  <script src="/assets/return-visit.js"></script>
+${poster ? `  <link rel="preload" as="image" href="${poster}" fetchpriority="high">\n` : ''}  <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/base.css">
+${arcade ? '  <noscript><style>.game-cover[data-cover]{display:none}</style></noscript>\n  <link rel="stylesheet" href="/assets/tiles.css">\n' : ''}${standardDetail ? '  <link rel="stylesheet" href="/assets/standard-detail.css">\n' : ''}  <link rel="stylesheet" href="/assets/navigation.css">
+${arcade ? '  <script src="/assets/game-previews.js" defer></script>\n' : ''}  <script src="/assets/services.js" defer></script>
+${standardDetail || page.kind === 'home' || page.path === playedGamesPath(lang) ? '  <script src="/assets/played-games.js" defer></script>\n' : ''}${standardDetail ? '  <script src="/assets/standard-detail.js" defer></script>\n' : ''}${arcade ? '  <script src="/assets/library.js" defer></script>\n' : ''}  <script src="/assets/navigation.js" defer></script>
 </head>
 <body class="discovery-shell ${standardDetail ? 'detail-page ' : ''}${page.kind}-page${arcade ? ' arcade-page' : ''}${standardDetail ? ' game-detail-page' : ''}">
   <a class="skip-link" href="#main">${c.skip}</a>

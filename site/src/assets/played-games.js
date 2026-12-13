@@ -29,16 +29,9 @@ const gameLibrary = (() => {
     link.href = game.href;
     link.dataset.game = game.id;
     const img = node.querySelector('img');
-    Object.assign(img, { src: game.cover, width: game.width, height: game.height });
-    if (game.preview) {
-      const video = document.createElement('video');
-      video.className = 'game-tile-video';
-      video.dataset.src = game.preview;
-      video.muted = video.playsInline = video.loop = true;
-      video.preload = 'none';
-      video.setAttribute('aria-hidden','true');
-      img.after(video);
-    }
+    img.dataset.cover = game.cover;
+    Object.assign(img, { width: game.width, height: game.height });
+    if (game.preview) link.dataset.preview = game.preview;
     const label = node.querySelector('.game-tile-title');
     label.lang = game.titleLang;
     label.textContent = game.title;

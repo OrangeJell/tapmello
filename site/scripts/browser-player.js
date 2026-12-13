@@ -6,8 +6,12 @@ async (page) => {
     Element.prototype.requestFullscreen = undefined;
     // This script runs in an existing browser context without touch emulation.
     const matchMedia = window.matchMedia.bind(window);
-    window.matchMedia = query => query === '(any-pointer: coarse)' ? { matches: true } : matchMedia(query);
-    Object.defineProperty(navigator, 'connection', { value: Object.assign(new EventTarget(), { type: 'cellular', saveData: true }) });
+    window.matchMedia = query => {
+      if (query === '(any-pointer: coarse)') return matchMedia('all');
+      if (query.includes('hover: hover')) return matchMedia('not all');
+      return matchMedia(query);
+    };
+    Object.defineProperty(navigator, 'connection', { value: Object.assign(new EventTarget(), { type: 'wifi', saveData: false }) });
   });
   for (const game of ['marble-sort', 'screw-sort', 'mahjong']) {
     await page.setViewportSize({ width: 390, height: 667 });
@@ -16,11 +20,9 @@ async (page) => {
     const start = await page.locator('.detail-play').boundingBox();
     check(start.y + start.height < 667, `${game}: start is visible above the fold`);
     const preview = page.locator('video.detail-preview');
-    await page.waitForFunction(() => {
-      const video = document.querySelector('video.detail-preview');
-      return video.muted && video.playsInline && video.currentTime > 0 && !video.paused;
-    });
-    check(await page.locator('.detail-preview-toggle').count() === 0, `${game}: preview autoplays on cellular without a play button`);
+    check(await preview.evaluate(video => video.paused && video.readyState === 0 &&
+      !performance.getEntriesByType('resource').some(entry => entry.name.includes('.mp4'))), `${game}: touch mode keeps the poster static`);
+    check(await page.locator('.game-tile-video').count() === 0, `${game}: no tile video elements on touch`);
     await page.locator('.detail-play').click();
     await page.locator('.detail-native-runtime > [data-state="ready"]').waitFor();
     check(await preview.evaluate(video => video.paused), `${game}: starting the game pauses the background video`);
@@ -61,7 +63,7 @@ async (page) => {
     await page.locator('[data-game-details]').click();
     await page.waitForTimeout(200);
     check(await page.locator('.detail-play').isVisible(), `${game}: exit restores preview after internal navigation`);
-    check(await preview.evaluate(video => !video.paused), `${game}: returning to details resumes the preview`);
+    check(await preview.evaluate(video => video.paused), `${game}: returning to details keeps the poster static`);
     check(!await page.locator('html').evaluate(element => element.classList.contains('detail-mobile-playing')), `${game}: exit leaves gameplay mode`);
   }
   const desktopContext = await page.context().browser().newContext({

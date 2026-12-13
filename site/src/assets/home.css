@@ -167,7 +167,7 @@
 
 
 @media (prefers-reduced-motion: no-preference) {
-  @view-transition { navigation: auto; }
+  /* Navigation opts in inline, before the browser reveals the destination page. */
   :root:active-view-transition { view-transition-name: none; }
   ::view-transition { pointer-events: none; }
   ::view-transition-group(selected-game-art) {

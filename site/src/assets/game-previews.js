@@ -12,14 +12,22 @@ function stopPreview(tile = activePreview?.tile) {
   if (video.readyState > 0) video.currentTime = 0;
 }
 
-function schedulePreview(tile, video) {
+function schedulePreview(tile) {
   if (navigator.connection?.saveData || /2g/.test(navigator.connection?.effectiveType) || reduceTileMotion.matches || document.hidden || activePreview?.tile === tile) return;
 
   stopPreview();
+  let video = tile.querySelector('.game-tile-video');
+  if (!video) {
+    video = document.createElement('video');
+    video.className = 'game-tile-video';
+    video.muted = video.playsInline = video.loop = true;
+    video.setAttribute('aria-hidden', 'true');
+    tile.querySelector('.game-cover').after(video);
+  }
   const preview = { tile, video, delay: 0 };
   activePreview = preview;
   preview.delay = window.setTimeout(async () => {
-    if (!video.hasAttribute('src')) video.src = video.dataset.src;
+    if (!video.hasAttribute('src')) video.src = tile.dataset.preview;
     try {
       await video.play();
       if (activePreview === preview) tile.classList.add('is-previewing');
@@ -29,38 +37,52 @@ function schedulePreview(tile, video) {
   }, 120);
 }
 
+// Keep the browser's native lazy-load distance from fetching several screens at once.
+const coverObserver = new IntersectionObserver(entries => {
+  for (const { target, isIntersecting } of entries) {
+    if (!isIntersecting || !target.dataset.cover) continue;
+    coverObserver.unobserve(target);
+    target.src = target.dataset.cover;
+    delete target.dataset.cover;
+  }
+}, { rootMargin: '240px 0px' });
+
+const canPreview = matchMedia('(any-hover: hover) and (any-pointer: fine)');
 const visibilityObserver = new IntersectionObserver(entries => {
   for (const entry of entries) {
     if (!entry.isIntersecting) stopPreview(entry.target);
   }
 });
 
-function attachPreview(tile) {
-  const video = tile.querySelector('.game-tile-video');
-  if (!video || navigator.deviceMemory <= 2) return;
+function attachTile(tile) {
+  const cover = tile.querySelector('img[data-cover]');
+  if (cover) coverObserver.observe(cover);
+  if (!canPreview.matches || !tile.dataset.preview || navigator.deviceMemory <= 2) return;
   visibilityObserver.observe(tile);
 
   tile.addEventListener('pointerenter', event => {
-    if (event.pointerType === 'mouse') schedulePreview(tile, video);
+    if (event.pointerType === 'mouse') schedulePreview(tile);
   });
   tile.addEventListener('pointerleave', () => {
     if (!tile.matches(':focus-visible')) stopPreview(tile);
   });
   tile.addEventListener('focus', () => {
-    if (tile.matches(':focus-visible')) schedulePreview(tile, video);
+    if (tile.matches(':focus-visible')) schedulePreview(tile);
   });
   tile.addEventListener('blur', () => stopPreview(tile));
 }
 
 document.addEventListener('game-tiles-removed', event => {
   for (const tile of event.detail) {
+    const cover = tile.querySelector('img[data-cover]');
+    if (cover) coverObserver.unobserve(cover);
     visibilityObserver.unobserve(tile);
     stopPreview(tile);
   }
 });
-document.querySelectorAll('[data-game-tile]').forEach(attachPreview);
+document.querySelectorAll('[data-game-tile]').forEach(attachTile);
 document.addEventListener('game-tiles-added', event => {
-  event.detail.forEach(attachPreview);
+  event.detail.forEach(attachTile);
 });
 
 const status = document.querySelector('[data-game-status]');
@@ -70,12 +92,11 @@ if (status) {
   const allGamesLink = document.querySelector('[data-all-games-link]');
   if (allGamesLink) allGamesLink.hidden = true;
   let previousScrollY = window.scrollY;
-  let pendingBatch;
 
   function appendGames() {
     const batch = batches.shift();
     if (!batch) return;
-    const fragment = pendingBatch?.template === batch ? pendingBatch.fragment : batch.content;
+    const fragment = batch.content;
     const tiles = [...fragment.querySelectorAll('.tile-link')];
     grid.append(fragment);
     batch.remove();
@@ -89,38 +110,27 @@ if (status) {
     }
   }
 
-  async function loadNextBatch() {
-    const template = batches[0];
-    if (!template || pendingBatch) return;
-    const fragment = document.importNode(template.content, true);
-    pendingBatch = { template, fragment };
-    // Decode covers offscreen so a batch can appear with its artwork ready.
-    if (!navigator.connection?.saveData && !/2g/.test(navigator.connection?.effectiveType)) await Promise.allSettled([...fragment.querySelectorAll('.game-cover')].map(cover => cover.decode()));
-    if (batches[0] === template) appendGames();
-    pendingBatch = undefined;
-  }
-
   function loadWhileScrolling() {
     const scrollY = window.scrollY;
     const movingDown = scrollY > previousScrollY;
     previousScrollY = scrollY;
     const viewportHeight = document.documentElement.clientHeight;
-    if (movingDown && !grid.hidden && grid.getBoundingClientRect().bottom < viewportHeight * 2.5) loadNextBatch();
+    if (movingDown && !grid.hidden && grid.getBoundingClientRect().bottom < viewportHeight * 2.5) appendGames();
   }
 
-  async function fillInitialScrollBuffer() {
+  function fillInitialScrollBuffer() {
     // Wide layouts can fit all 36 initial games within the first screen.
     const minimumBottom = document.documentElement.clientHeight * 1.5;
-    while (!grid.hidden && batches.length && !pendingBatch && window.scrollY === 0 &&
+    while (!grid.hidden && batches.length && window.scrollY === 0 &&
       grid.getBoundingClientRect().bottom < minimumBottom) {
-      await loadNextBatch();
+      appendGames();
     }
   }
 
   // On a tall desktop viewport the first batch may fit without a scrollbar.
   function loadWhenPageFits(event) {
     const page = document.documentElement;
-    if (!grid.hidden && event.deltaY > 0 && !event.ctrlKey && page.scrollHeight <= page.clientHeight) loadNextBatch();
+    if (!grid.hidden && event.deltaY > 0 && !event.ctrlKey && page.scrollHeight <= page.clientHeight) appendGames();
   }
 
   function loadForKeyboard(event) {
@@ -163,43 +173,6 @@ document.addEventListener('keydown', event => {
 reduceTileMotion.addEventListener('change', () => {
   if (reduceTileMotion.matches) stopPreview();
 });
-
-// Carry just the selected artwork between catalogue and player. Ordinary links
-// still navigate immediately if either page has no visible matching artwork.
-function transitionArtwork(event, activation, leaving) {
-  const transition = event.viewTransition;
-  if (!transition) return;
-  if (reduceTileMotion.matches || !activation?.from || !activation.entry) {
-    transition.skipTransition();
-    return;
-  }
-
-  const back = activation.navigationType === 'traverse' && activation.entry.index < activation.from.index;
-  let artwork;
-  if (leaving !== back) {
-    const gameURL = leaving ? activation.entry.url : activation.from.url;
-    const path = new URL(gameURL).pathname;
-    const candidates = document.querySelectorAll(`[data-game-tile][href="${CSS.escape(path)}"]`);
-    const tile = [...candidates].find(item => {
-      const rect = item.getBoundingClientRect();
-      return rect.width && rect.bottom > 0 && rect.top < innerHeight && rect.right > 0 && rect.left < innerWidth;
-    });
-    artwork = tile?.querySelector('.game-cover');
-  } else {
-    artwork = document.querySelector('.detail-launch:not([hidden]) .detail-launch-content img');
-  }
-
-  if (!artwork) {
-    transition.skipTransition();
-    return;
-  }
-  artwork.style.viewTransitionName = 'selected-game-art';
-  const cleanup = () => artwork.style.removeProperty('view-transition-name');
-  transition.finished.then(cleanup, cleanup);
-}
-
-window.addEventListener('pageswap', event => transitionArtwork(event, event.activation, true));
-window.addEventListener('pagereveal', event => transitionArtwork(event, window.navigation?.activation, false));
 
 // Old bookmarks used /games/#id before the static catalogue was paginated.
 const pagesNav = document.querySelector('.catalogue-pages');

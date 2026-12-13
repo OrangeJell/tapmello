@@ -62,6 +62,7 @@ document.addEventListener('click',e=>{
   }
 });
 window.addEventListener('pagehide',()=>exitPlayer(destination));
+const hoverPreview = matchMedia('(hover: hover) and (pointer: fine)');
 const mediaPreview = document.querySelector('.detail-media-preview video');
 let mediaPreviewVisible = false;
 let mediaPreviewAutoplaying = false;
@@ -69,7 +70,7 @@ let mediaPreviewPausedByViewer = false;
 
 function syncMediaPreviewAutoplay() {
   if (!mediaPreview) return;
-  const allowed = mediaPreviewVisible && !mediaPreviewPausedByViewer && !mediaPreview.ended &&
+  const allowed = hoverPreview.matches && mediaPreviewVisible && !mediaPreviewPausedByViewer && !mediaPreview.ended &&
     connection?.type === 'wifi' && !conserveData() && !started && !document.hidden && !reduceMotion.matches;
   if (!allowed) {
     if (mediaPreviewAutoplaying) {
@@ -87,15 +88,31 @@ function syncMediaPreviewAutoplay() {
 }
 
 let coverVisible = false;
+let posterState = 'idle';
+async function waitForPoster() {
+  posterState = 'loading';
+  // Reuse the video poster request, then allow a paint before competing for bandwidth.
+  const image = new Image();
+  image.src = preview.poster;
+  try { await image.decode(); } catch { /* A broken poster should not disable playback. */ }
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    posterState = 'ready';
+    syncCoverPreview();
+  }));
+}
 function syncCoverPreview() {
   if (!preview) return;
-  if (coverVisible && !conserveData() && !started && !document.hidden && !reduceMotion.matches) {
+  if (hoverPreview.matches && coverVisible && !conserveData() && !started && !document.hidden && !reduceMotion.matches) {
+    if (posterState === 'idle') waitForPoster();
+    if (posterState !== 'ready') return;
+    if (!preview.hasAttribute('src')) preview.src = preview.dataset.src;
     preview.play().catch(() => {});
   } else {
     preview.pause();
   }
 }
 if (preview) {
+  hoverPreview.addEventListener('change', syncCoverPreview);
   new IntersectionObserver(([entry]) => {
     coverVisible = entry.isIntersecting;
     syncCoverPreview();
@@ -106,6 +123,7 @@ if (preview) {
 }
 
 if (mediaPreview) {
+  hoverPreview.addEventListener('change', syncMediaPreviewAutoplay);
   new IntersectionObserver(([entry]) => {
     mediaPreviewVisible = entry.intersectionRatio >= 0.4;
     syncMediaPreviewAutoplay();
@@ -458,22 +476,14 @@ function createRecommendation(game) {
   art.className = 'game-tile-art';
   const cover = document.createElement('img');
   cover.className = 'game-cover';
-  cover.src = game.cover;
+  cover.dataset.cover = game.cover;
   cover.alt = '';
   cover.width = game.width;
   cover.height = game.height;
   cover.loading = 'lazy';
   cover.decoding = 'async';
   art.append(cover);
-  if (game.preview) {
-    const video = document.createElement('video');
-    video.className = 'game-tile-video';
-    video.dataset.src = game.preview;
-    video.preload = 'none';
-    video.muted = video.playsInline = video.loop = true;
-    video.setAttribute('aria-hidden', 'true');
-    art.append(video);
-  }
+  if (game.preview) tile.dataset.preview = game.preview;
   const label = document.createElement('span');
   label.className = 'game-tile-label';
   const title = document.createElement('span');
