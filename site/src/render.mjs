@@ -82,7 +82,7 @@ export function renderHome(lang, sharedOnly, entries) {
         ${escape(locales[lang].surprise)}
       </button>
     </div>
-    <div class="library-tools" data-signals="${signals.join(' ')}" data-top="${top.join(' ')}" data-fast="${instant.join(' ')}" data-daily="${daily.join(' ')}" data-new-games="${newest.join(' ')}" hidden>
+    <div id="favorites" class="library-tools" data-signals="${signals.join(' ')}" data-top="${top.join(' ')}" data-fast="${instant.join(' ')}" data-daily="${daily.join(' ')}" data-new-games="${newest.join(' ')}" hidden>
       <div class="library-modes"></div>
       ${['puzzle','driving','sports','arcade'].map(id => `<a href="${genrePath(lang,id)}">${discoveryIcon(id)}${genres[id][lang]}</a>`).join('')}
     </div>

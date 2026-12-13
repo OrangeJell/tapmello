@@ -64,6 +64,11 @@ if (navigation && toggle) {
     if (!mobile) revealCurrentCategory();
   }
 
+  navigation.querySelector('a[href$="#favorites"]').addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (categoryDrawer.open) categoryDrawer.close();
+    else setOpen(false);
+  });
   mobileToggle.addEventListener('click', () => {
     categoryDrawer.showModal();
     mobileToggle.setAttribute('aria-expanded', 'true');

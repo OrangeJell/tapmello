@@ -231,6 +231,15 @@
   color: var(--nav-selected-text);
   font-weight: 650;
 }
+.discovery-nav-start a[href$="#favorites"] { --nav-icon: light-dark(#d63363, #ff83aa); }
+.discovery-nav-start a[href$="#favorites"] svg { fill: currentColor; }
+@media (max-height: 440px) {
+  .discovery-shell .discovery-nav, .discovery-drawer[open] .discovery-nav {
+    display: block;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
 .discovery-nav-start a, .discovery-nav-end a { font-weight: 600; }
 .discovery-nav-label {
   min-width: 0;

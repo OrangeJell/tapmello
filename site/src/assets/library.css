@@ -141,6 +141,7 @@
 .quick-topics a:is(:hover,:focus-visible) {background:var(--discovery-hover)}
 
 .library-tools, .quick-topics {
+  scroll-margin-top: calc(var(--site-top) + 10px);
   scroll-padding-inline: 24px;
   mask-image: linear-gradient(to right, var(--left-edge, black), black 22px, black calc(100% - 22px), var(--right-edge, black));
 }

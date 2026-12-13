@@ -37,6 +37,7 @@ export const retiredGenres = {
 };
 const icons = {
   home: '<path fill="currentColor" fill-opacity=".16" d="M4 11 10.7 5a2 2 0 0 1 2.6 0l6.7 6v7a2 2 0 0 1-2 2h-3.5v-4.5a1 1 0 0 0-1-1h-3a1 1 0 0 0-1 1V20H6a2 2 0 0 1-2-2z"/>|m2.5 12.5 1.5-1.5m16 0 1.5 1.5',
+  favorites: 'M12 21C8 17 2 14 2 8a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3c0 6-6 9-10 13Z',
   history: '<circle cx="12" cy="12" r="7.5" fill="currentColor" fill-opacity=".14" stroke="none"/>|M4 11a8 8 0 1 1 1.9 6.2M4 6v5h5m3-3v4l3 1.8',
   games: '<path fill="currentColor" fill-opacity=".17" d="M8 7h8a4.5 4.5 0 0 1 4.4 3.6l1 5a2.6 2.6 0 0 1-4.2 2.5l-2.4-2.1H9.2l-2.4 2.1a2.6 2.6 0 0 1-4.2-2.5l1-5A4.5 4.5 0 0 1 8 7Z"/>|M8.5 9.5v4m-2-2h4M15.5 10.5h.01M18 12.9h.01',
   tags: '<path fill="currentColor" fill-opacity=".16" d="M4 5h6.5a2 2 0 0 1 1.4.6l7.5 7.5a1.5 1.5 0 0 1 0 2.1l-4.2 4.2a1.5 1.5 0 0 1-2.1 0L5.6 12A2 2 0 0 1 5 10.6V6a1 1 0 0 0-1-1Z"/><circle cx="8.5" cy="8.5" r=".65"/>|M15.4 5.8l6 6',
@@ -199,7 +200,7 @@ export function renderDiscoveryNav(lang, current, sharedOnly) {
   const { byGenre } = catalogueFor(lang, sharedOnly);
   const link = (href, name, icon) => `<a href="${href}"${href === current ? ' aria-current="page"' : ''} aria-label="${name}"><span class="discovery-icon">${discoveryIcon(icon)}</span><span class="discovery-nav-label">${name}</span></a>`;
   return `<nav class="discovery-nav" id="discovery-nav" aria-label="${hi ? 'गेम लाइब्रेरी' : 'Game library'}" tabindex="-1">
-    <div class="discovery-nav-start"><button type="button" class="discovery-toggle" aria-label="${hi ? 'गेम नेविगेशन' : 'Game navigation'}" aria-controls="discovery-nav" aria-expanded="false" hidden>${discoveryIcon('unfold')}</button>${link(locales[lang].home, hi ? 'होम' : 'Home', 'home')}${link(playedGamesPath(lang), playedGamesLabel(lang), 'history')}${link(gamesPath(lang), gamesLabel(lang), 'games')}</div>
+    <div class="discovery-nav-start"><button type="button" class="discovery-toggle" aria-label="${hi ? 'गेम नेविगेशन' : 'Game navigation'}" aria-controls="discovery-nav" aria-expanded="false" hidden>${discoveryIcon('unfold')}</button>${link(locales[lang].home, hi ? 'होम' : 'Home', 'home')}${link(playedGamesPath(lang), playedGamesLabel(lang), 'history')}${link(locales[lang].home + '#favorites', hi ? 'पसंदीदा' : 'Favorites', 'favorites')}${link(gamesPath(lang), gamesLabel(lang), 'games')}</div>
     <div class="discovery-nav-categories" role="group" aria-label="${hi ? 'श्रेणियाँ' : 'Categories'}">
       ${Object.keys(genres).filter(id => byGenre.has(id)).map(id => link(genrePath(lang, id), genres[id][lang], id)).join('')}
     </div>

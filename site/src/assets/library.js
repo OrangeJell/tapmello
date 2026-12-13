@@ -107,7 +107,8 @@
   }
   document.querySelectorAll('.tile-link').forEach(decorate);
   document.addEventListener('game-tiles-added', event => event.detail.forEach(decorate));
-  let mode = 0;
+  const favoritesHash = '#favorites';
+  let mode = location.hash === favoritesHash ? 1 : 0;
   let refreshPanel = () => {};
   function sync() {
     if (!temporary) saved = load();
@@ -232,6 +233,9 @@
     button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + paths[i] + '"/></svg>';
     button.append(title);
     button.addEventListener('click', () => {
+      if (i === 1 || location.hash === favoritesHash) {
+        window.history.replaceState(window.history.state, '', location.pathname + location.search + (i === 1 ? favoritesHash : ''));
+      }
       mode = i;
       refreshPanel().then(() => {
         if (mode !== i || motion.matches || !panel.animate || !i) return;
@@ -278,9 +282,13 @@
       return item;
     }));
   }
+  const homeLink = document.querySelector('.discovery-nav-start a:first-of-type');
+  const favoritesLink = document.querySelector('.discovery-nav-start a[href$="#favorites"]');
   let revision = 0;
   refreshPanel = async () => {
     const current = ++revision;
+    (mode === 1 ? homeLink : favoritesLink).removeAttribute('aria-current');
+    (mode === 1 ? favoritesLink : homeLink).setAttribute('aria-current', 'page');
     [...modes.children].forEach((button) => button.setAttribute('aria-pressed', +button.dataset.mode === mode));
     grid.hidden = mode !== 0;
     panel.hidden = !grid.hidden;
@@ -316,10 +324,15 @@
     mount(results, cards);
     if (!cards.length) panel.querySelector('[role=status]').textContent = mode === 1 ? empty : unplayed;
   };
-  refreshPanel();
-  window.addEventListener('hashchange', () => {
-    if (location.hash && mode) { mode = 0; refreshPanel(); }
-  });
+  function openFromLocation() {
+    mode = location.hash === favoritesHash ? 1 : 0;
+    refreshPanel();
+    if (mode === 1) {
+      modes.querySelector('[data-mode="1"]').scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    }
+  }
+  openFromLocation();
+  window.addEventListener('hashchange', openFromLocation);
 
   const fox = document.querySelector('.melo');
   const eyes = fox.querySelector('.melo-eyes');
