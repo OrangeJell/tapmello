@@ -1,6 +1,7 @@
 import { wear } from './looks.js';
 import { inventory, minutes, progress, rewards, transact } from './rewards.js';
 const symbols = {
+  persona: 'M3 4l5 3q4-2 8 0l5-3-1 10-8 7-8-7Zm5 8h.1m7.9 0h.1M11 16h2',
   coin: 'M12 3 14.8 9 21.5 10 16.5 14.5 18 21 12 17.8 6 21 7.5 14.5 2.5 10 9.2 9Z',
   arrow: 'm9 5 7 7-7 7',
   tick: 'm5 12 5 5L20 7',
@@ -95,7 +96,7 @@ export async function profile(ui) {
     const strip = make('div', '', 'account-strip');
     strip.append(face(), label('Melo', w.points), balance);
     append(strip);
-    for (const key of ['games', 'daily', 'passport', 'week', 'mix', 'style', 'settings']) {
+    for (const key of ['games', 'persona', 'daily', 'passport', 'week', 'mix', 'style', 'settings']) {
       const b = click('', () => go(key), 'account-link');
       const glyph = make('span', '', 'badge-icon');
       glyph.append(mark(key));

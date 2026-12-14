@@ -34,7 +34,11 @@
       (a[i]===b[i+1] && a[i+1]===b[i] && a.slice(i+2)===b.slice(i+2));
   }
 
+  function signal(state) {
+    document.dispatchEvent(new CustomEvent('melo-search', { detail: state }));
+  }
   function showStatus(message) {
+    signal(message === search.dataset.loading ? 'loading' : message ? 'lost' : 'found');
     status.textContent = message;
     status.hidden = !message;
   }
@@ -52,6 +56,7 @@
 
   function close() {
     generation++;
+    signal('');
     popup.hidden = true;
     input.setAttribute('aria-expanded', 'false');
     select(-1);

@@ -1122,3 +1122,7 @@ html:has(.club[open]) {
     overflow: visible;
   }
 }
+.club [data-link='persona'] .badge-icon { background:#ffe1c3; color:#963909 }
+.club[data-page='persona'] canvas { width:min(100%, 51dvh); margin:6px auto 16px }
+.club[data-page='persona'] .choices { justify-content:center }
+.club[data-page='persona'] p { text-align:center }

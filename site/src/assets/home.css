@@ -86,13 +86,13 @@
 .game-cover { object-fit: cover; transition: opacity 160ms ease-out; }
 .game-tile-video {
   object-fit: contain;
-  background: #202822;
+  background: #251f38;
   pointer-events: none;
   opacity: 0;
-  transition: opacity 140ms ease-out;
+  transition: opacity 80ms ease-out;
 }
 .is-previewing .game-tile-video { opacity: 1; }
-.is-previewing .game-cover { opacity: 0; }
+/* Keep the cover opaque under the video so the card never flashes white. */
 .game-tile-label {
   position: absolute;
   inset-inline: 0;
@@ -313,10 +313,11 @@
 
 /* Keep the play cue off live previews and out of the caption. */
 @media (hover: hover) and (pointer: fine) {
-  .collection-game .tile-link:not(:has(video)) .game-tile-art::after {
+  .collection-game .tile-link:not(.is-previewing) .game-tile-art::after {
     content: "";
     position: absolute;
     left: 50%;
+    z-index: 2;
     top: calc((100% - var(--caption)) / 2);
     translate: -50% -50%;
     width: 44px;
@@ -326,7 +327,7 @@
     box-shadow: 0 0 0 2px #322049, 0 5px 0 #322049;
     opacity: 0;
   }
-  .collection-game .tile-link:is(:hover,:focus-visible):not(:has(video)) .game-tile-art::after { opacity: 1; }
+  .collection-game .tile-link:is(:hover,:focus-visible):not(.is-previewing) .game-tile-art::after { opacity: 1; }
 }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   .collection-game .game-tile-art::after {

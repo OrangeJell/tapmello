@@ -24,11 +24,8 @@
   };
   const day = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000);
   const motion = matchMedia('(prefers-reduced-motion:reduce)');
-  const lite = () =>
-    motion.matches ||
-    navigator.connection?.saveData ||
-    /2g|3g/.test(navigator.connection?.effectiveType) ||
-    navigator.deviceMemory <= 2;
+  const limitMotion = () => motion.matches || navigator.connection?.saveData || navigator.deviceMemory <= 2;
+  const lite = () => limitMotion() || /2g|3g/.test(navigator.connection?.effectiveType);
   const [mood, personal, more, offline, portrait, wide, fail, award] = {
     en: [
       'By mood',
@@ -106,7 +103,7 @@
   document.addEventListener('game-tiles-added', () => {
     if (hidden.size) filter();
   });
-  const ctx = { lang, day, get, put, tone, notice, player, hidden, lite, fail, fox };
+  const ctx = { lang, day, get, put, tone, notice, player, hidden, lite, limitMotion, fail, fox };
   // Snapshot the old unlock rules once. New launches no longer grant paid items.
   if (!get('wardrobe', null)) {
     const n = Object.keys(get('launches', {})).length;
@@ -168,7 +165,7 @@
   }
   let timer;
   function animate(node, frames, duration = 450) {
-    if (!lite()) node?.animate?.(frames, { duration, easing: 'cubic-bezier(.24,.75,.33,1)' });
+    if (!limitMotion()) node?.animate?.(frames, { duration, easing: 'cubic-bezier(.24,.75,.33,1)' });
   }
   function dress() {
     const hat = get('hat', 'auto');
@@ -255,9 +252,61 @@
     if (home && fox) hub.replaceChildren(fox.cloneNode(true));
     ctx.hub = hub;
   }
+  // A small reaction in the header stays visible when search covers the larger fox.
+  const buddy = hub?.querySelector('.melo');
+  if (buddy) {
+    const react = (state) => {
+      buddy.dataset.scene = state;
+      animate(buddy, [{ scale: '1' }, { scale: '1.12 .89' }, { scale: '.97 1.08' }, { scale: '1' }], 370);
+    };
+    document.addEventListener('melo-search', (e) => {
+      if (buddy.dataset.scene !== e.detail) react(e.detail);
+    });
+    player?.addEventListener('player-phase', (e) => {
+      react(['timeout', 'error'].includes(e.detail) ? 'lost' : e.detail);
+    });
+    window.addEventListener('pageshow', (e) => {
+      if (e.persisted) react('');
+    });
+  }
   if (home) {
     entry(home, mood, 'mood');
     playful(fox);
+    // Let Melo peek toward the player's next pick, including keyboard navigation.
+    const peek = (e) => {
+      if (limitMotion()) return;
+      const card = e.target.closest('[data-game-tile]');
+      const head = fox.querySelector('.melo-head');
+      if (!card) {
+        head.style.rotate = '';
+        return;
+      }
+      const rect = card.getBoundingClientRect();
+      head.style.rotate = (rect.left + rect.width / 2 < innerWidth / 2 ? -9 : 9) + 'deg';
+    };
+    const resetPeek = () => {
+      fox.querySelector('.melo-head').style.rotate = '';
+    };
+    motion.addEventListener('change', resetPeek);
+    document.addEventListener('pointerover', peek);
+    document.addEventListener('pointerup', (e) => {
+      if (e.pointerType !== 'mouse') resetPeek();
+    });
+    document.addEventListener('pointercancel', resetPeek);
+    document.addEventListener('focusin', peek);
+    window.addEventListener('pageshow', (e) => {
+      if (e.persisted)
+        animate(
+          fox,
+          [
+            { rotate: '0deg' },
+            { rotate: '-15deg', translate: '0 -7px' },
+            { rotate: '12deg' },
+            { rotate: '0deg' },
+          ],
+          560,
+        );
+    });
     let pullY;
     home.parentElement.addEventListener(
       'touchstart',
@@ -421,6 +470,43 @@
   document.addEventListener('click', (e) => {
     if (e.target.closest('.library-tools button,.quick-topics button,.club button')) tone(450);
   });
+  // Measure the stable link, never its transformed child. Coalesce rapid pointer events.
+  let frame, activeTile;
+  function lightTile(tile, { clientX, clientY }) {
+    if (activeTile !== tile) releaseTile();
+    activeTile = tile;
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(() => {
+      const r = tile.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      const x = Math.min(1, Math.max(0, (clientX - r.left) / r.width));
+      const y = Math.min(1, Math.max(0, (clientY - r.top) / r.height));
+      tile.style.setProperty('--pitch', (0.5 - y) * 13 + 'deg');
+      tile.style.setProperty('--tilt', (x - 0.5) * 15 + 'deg');
+      tile.style.setProperty('--spot', x * 100 + '%');
+      tile.style.setProperty('--shine-y', y * 100 + '%');
+      tile.classList.add('lit-tile');
+    });
+  }
+  function releaseTile() {
+    cancelAnimationFrame(frame);
+    activeTile?.classList.remove('lit-tile');
+    activeTile = null;
+  }
+  document.addEventListener('pointerout', (e) => {
+    if (activeTile && !activeTile.contains(e.relatedTarget)) releaseTile();
+  });
+  document.addEventListener('pointercancel', releaseTile);
+  window.addEventListener('blur', releaseTile);
+  motion.addEventListener('change', releaseTile);
+  document.addEventListener('pointerdown', (e) => {
+    const tile = e.target.closest('[data-game-tile]');
+    if (!tile || limitMotion() || e.button !== 0) return;
+    if (e.pointerType !== 'mouse') lightTile(tile, e);
+  });
+  document.addEventListener('pointerup', (e) => {
+    if (e.pointerType !== 'mouse') releaseTile();
+  });
   let hold, held, x, y, preview;
   if (home)
     document.addEventListener('pointerover', (e) => {
@@ -456,11 +542,9 @@
     'pointermove',
     (e) => {
       if ((hold || preview) && Math.hypot(e.clientX - x, e.clientY - y) > 12) cancel();
-      const tile = e.target.closest('.tile-link');
-      if (!tile || e.pointerType !== 'mouse' || lite()) return;
-      const r = tile.getBoundingClientRect();
-      tile.style.setProperty('--tilt', ((e.clientX - r.x) / r.width - 0.5) * 10 + 'deg');
-      tile.style.setProperty('--spot', (100 * (e.clientX - r.x)) / r.width + '%');
+      if (e.pointerType !== 'mouse' || limitMotion()) return;
+      const tile = e.target.closest('[data-game-tile]');
+      if (tile) lightTile(tile, e);
     },
     { passive: true },
   );
@@ -525,15 +609,39 @@
   // Use a tiny sample of an already decoded local cover. No additional image request.
   const cover = $('.detail-launch-content img');
   function tint() {
-    if (lite() || !cover.naturalWidth || !cover.src.startsWith(location.origin + '/')) return;
+    if (!cover.naturalWidth || !cover.src.startsWith(location.origin + '/')) return;
     try {
       const canvas = document.createElement('canvas');
-      canvas.width = canvas.height = 1;
+      canvas.width = canvas.height = 16;
       const c = canvas.getContext('2d');
-      c.drawImage(cover, 0, 0, 1, 1);
-      const [r, g, b] = c.getImageData(0, 0, 1, 1).data;
-      player.style.setProperty('--cover-tint', 'rgb(' + r + ' ' + g + ' ' + b + ')');
+      c.drawImage(cover, 0, 0, 16, 16);
+      const pixels = c.getImageData(0, 0, 16, 16).data;
+      // Weight colourful pixels on each side so highlights and black outlines don't muddy the light.
+      const sides = [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+      ];
+      for (let i = 0; i < pixels.length; i += 4) {
+        const rgb = pixels.subarray(i, i + 3);
+        const weight = pixels[i + 3] * (Math.max(...rgb) - Math.min(...rgb)) ** 2;
+        const side = sides[i % 64 < 32 ? 0 : 1];
+        rgb.forEach((v, j) => (side[j] += v * weight));
+        side[3] += weight;
+      }
+      sides.forEach(([r, g, b, n], i) => {
+        if (!n) return;
+        const mean = (r + g + b) / (3 * n);
+        const rgb = [r, g, b].map((v) => Math.round(mean + (v / n - mean) * 1.55));
+        player.style.setProperty(i ? '--rim' : '--cover-tint', 'rgb(' + rgb.join(' ') + ')');
+      });
     } catch {}
+  }
+  const launch = $('.detail-launch');
+  if (launch) {
+    const watch = new IntersectionObserver(([item]) => {
+      launch.classList.toggle('illuminated', item.isIntersecting && !limitMotion());
+    });
+    watch.observe(launch);
   }
   if (cover?.complete) tint();
   else cover?.addEventListener('load', tint, { once: true });

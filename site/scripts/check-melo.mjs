@@ -35,7 +35,7 @@ for (const lang of ['en', 'zh', 'fr', 'hi', 'ja', 'ko']) {
   const translations = words(lang);
   for (const [key, source] of Object.entries(words('en'))) {
     assert.ok(translations[key]?.trim(), lang + ' ' + key);
-    if (['hats', 'caps', 'colors', 'prints', 'themes', 'moods', 'badges', 'tasks', 'boxes', 'issues', 'fur', 'personas'].includes(key))
+    if (['hats', 'caps', 'colors', 'prints', 'themes', 'moods', 'badges', 'tasks', 'boxes', 'issues', 'fur', 'personas', 'roles', 'mottos'].includes(key))
       assert.equal(translations[key].split(',').length, source.split(',').length, lang + ' ' + key);
   }
 }
@@ -84,3 +84,17 @@ assert.equal(transact(ctx, { day, task: 0 }), true);
 assert.equal(transact(ctx, { day, group: 'world', index: 5 }), true);
 assert.equal(local.wardrobe.balance, 10);
 assert.deepEqual(local.wardrobe.owned, ['specs', 'neon']);
+
+// The personality card only counts known games and positive launch counts.
+const { classify } = await import('../public/assets/melo/persona.js');
+const catalog = new Map(['puzzle', 'driving', 'simulation', 'adventure'].map(key =>
+  [key, { categories: [key], genreName: key }]));
+assert.equal(classify(catalog, { missing: 10, puzzle: -1, driving: '5' }), null);
+assert.equal(classify(catalog, { puzzle: 1 }).role, 0);
+assert.equal(classify(catalog, { driving: 3, adventure: 1 }).role, 1);
+assert.equal(classify(catalog, { simulation: 2 }).role, 2);
+assert.equal(classify(catalog, { puzzle: 1, driving: 1, simulation: 1, adventure: 1 }).role, 3);
+assert.equal(classify(catalog, { puzzle: 5, adventure: 1 }).role, 4);
+assert.equal(classify(catalog, { adventure: 4 }).role, 5);
+assert.equal(words('en').roles.split(',').length, 6);
+assert.equal(words('en').mottos.split(',').length, 6);

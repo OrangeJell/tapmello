@@ -408,6 +408,14 @@
   const popup = searchBox.querySelector('.site-search-popup');
   const puzzled = fox.cloneNode(true);
   puzzled.classList.add('puzzled');
+  const lens = document.createElementNS(puzzled.namespaceURI, 'g');
+  lens.setAttribute('class', 'melo-lens');
+  lens.innerHTML = `<path d="M98 67l15 17" stroke="#452152" stroke-width="12" stroke-linecap="round"/>
+    <path d="M98 67l15 17" stroke="#ffcc42" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="84" cy="53" r="19" fill="#57e4ff" fill-opacity=".3" stroke="#452152" stroke-width="5"/>
+    <path d="M73 49q2-7 10-8" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="111" cy="81" rx="10" ry="9" fill="#ff8500"/><path d="M106 78v4m5-5v5" stroke="#ffe6b9" stroke-width="2" stroke-linecap="round"/>`;
+  puzzled.append(lens);
   popup.append(puzzled);
   function searchFace() {
     fox.classList.toggle('reading', document.activeElement === input);
@@ -421,6 +429,9 @@
   let idle, frame;
   function wake() {
     clearTimeout(idle);
+    if (fox.classList.contains('asleep') && !light()) {
+      fox.animate?.([{scale:'1'}, {scale:'1.09 .86'}, {scale:'.94 1.09',rotate:'-6deg'}, {scale:'1'}], {duration:460,easing:'ease-out'});
+    }
     fox.classList.remove('asleep');
     if (!light()) idle = setTimeout(() => fox.classList.add('asleep'), 30000);
   }

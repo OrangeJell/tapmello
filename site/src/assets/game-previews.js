@@ -34,7 +34,7 @@ function schedulePreview(tile) {
     } catch {
       if (activePreview === preview) stopPreview(tile);
     }
-  }, 120);
+  }, 280);
 }
 
 // Keep the browser's native lazy-load distance from fetching several screens at once.

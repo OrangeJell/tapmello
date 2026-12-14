@@ -322,6 +322,11 @@ export async function show(ctx, page = 'main', id) {
       });
       return;
     }
+    if (page === 'persona') {
+      const { personality } = await import('./persona.js');
+      if (valid()) await personality({games, plays, w, ctx, make, append, row, click, share, valid, list, suited, note});
+      return;
+    }
     if (page === 'passport') {
       const genres = [...new Set(all.map((g) => g.categories[0]))],
         counts = (k) => played.filter((id) => games.get(id)?.categories[0] === k).length;

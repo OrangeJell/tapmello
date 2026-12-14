@@ -2,6 +2,14 @@ const copy = `
 caps|Berry beret,Stardust,DJ Melo,Froggy,Ribbon,Sailor|草莓贝雷帽,星尘巫师,DJ 耳机,小青蛙,樱桃蝴蝶结,远航水手|Béret fraise,Mage étoilé,DJ Melo,Grenouille,Ruban,Marin|स्ट्रॉबेरी,जादूगर,डीजे मेलो,मेंढक,रिबन,नाविक|いちごベレー,星の魔法使い,DJ メロ,カエル,リボン,セーラー|딸기 베레모,별빛 마법사,DJ 멜로,개구리,리본,선원
 colors|Mint,Grape,Mocha,Lemon,Ink|薄荷,葡萄,摩卡,柠檬,雾蓝|Menthe,Raisin,Moka,Citron,Encre|पुदीना,अंगूर,मोका,नींबू,स्याही|ミント,ぶどう,モカ,レモン,インク|민트,포도,모카,레몬,잉크
 prints|Cherry soda,Daydream,Daisy field,Saturn|樱桃汽水,云朵晴空,雏菊草地,土星漫游|Cerises,Ciel bleu,Pâquerettes,Saturne|चेरी,बादल,फूलों का मैदान,शनि|チェリーソーダ,青空,花畑,土星|체리 소다,푸른 하늘,데이지 들판,토성
+persona|My play style|我的游戏人格|Mon profil de jeu|मेरी खेल शैली|ゲームタイプ診断|나의 게임 성향
+reveal|Play a game to unlock your card.|玩一款游戏，解锁你的专属人格卡。|Lance un jeu pour découvrir ta carte.|अपना कार्ड पाने के लिए खेलें।|ゲームを遊んでカードを手に入れよう。|게임을 하나 플레이하고 카드를 받아요.
+roles|Puzzle wizard,Speed ace,Steady builder,Star scout,Encore champion,Adventure seeker|解谜魔法师,疾速领航员,悠闲建造家,星际探索家,返场冠军,冒险先锋|Mage des énigmes,As de la vitesse,Bâtisseur zen,Explorateur stellaire,Champion du replay,Aventurier|पहेली जादूगर,रफ़्तार के उस्ताद,शांत निर्माता,सितारों के खोजी,रीप्ले चैंपियन,साहसी खिलाड़ी|ひらめきの魔法使い,スピードの達人,のんびり職人,星の探検家,リプレイ王,冒険の先駆者|퍼즐 마법사,스피드 에이스,느긋한 건축가,별빛 탐험가,재도전 챔피언,모험의 선구자
+mottos|Every puzzle has a way in.,Catch the beat. Make the move.,One little step at a time.,A new world with every tap.,One more round? Always.,What’s around the bend?|换个角度，答案就在眼前。,抓住那一瞬间，出发！,慢慢来，看小世界一点点长大。,下一站，去没玩过的地方。,最后一局？那就再来一局！,拐角后面，一定有惊喜。|À chaque énigme sa clé.,Le bon geste au bon moment.,Un petit pas à la fois.,Un nouveau monde à chaque clic.,Encore une partie ? Toujours !,Voyons ce qui nous attend !|हर पहेली की एक चाबी है।,सही पल पर सही चाल।,एक बार में एक कदम।,हर टैप पर नई दुनिया।,एक और बाज़ी? हमेशा!,अगले मोड़ पर क्या है?|見方を変えれば答えが見える。,一瞬のチャンスを逃さない！,一歩ずつ育てていこう。,次は知らない世界へ。,あと一回だけ！,曲がり角の先を見に行こう。|다르게 보면 답이 보여요.,타이밍을 잡고 출발!,한 걸음씩 천천히.,누를 때마다 새로운 세계로.,한 판 더? 언제든지!,모퉁이 너머로 떠나요.
+genresCount|Genres|体验类型|Genres|शैलियाँ|ジャンル数|장르 수
+starts|Starts|开玩次数|Parties|बार खेला|プレイ回数|시작 횟수
+topGenre|Top genre|最常玩的类型|Genre préféré|पसंदीदा शैली|よく遊ぶジャンル|가장 많이 한 장르
+basis|Based on game starts on this device|依据本机开玩记录生成，会随游玩变化|Selon les parties sur cet appareil|इस डिवाइस के खेल के आधार पर|この端末のプレイ記録に基づきます|이 기기의 플레이 기록 기준
 main|My games|个人中心|Mes jeux|मेरे गेम|マイページ|내 게임
 daily|Daily tasks|每日任务|Missions du jour|रोज़ के काम|デイリーミッション|일일 미션
 style|Points shop|积分商店|Boutique de points|पॉइंट स्टोर|ポイントショップ|포인트 상점
