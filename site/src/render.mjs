@@ -365,7 +365,7 @@ ${standardDetail || page.kind === 'home' || page.path === playedGamesPath(lang) 
       ${renderSiteSearch(lang)}
       <div class="header-actions">
         ${page.kind === 'guide' ? `<button type="button" class="save-tapmelo" data-save-tapmelo>${c.save}</button>` : ''}
-        <div class="header-preferences">${languageNav}${themeToggle}</div>
+        <div class="header-preferences">${languageNav}${themeToggle}${arcade ? '<button class="melo-hub" type="button" hidden aria-haspopup="dialog">' + (page.kind === 'home' ? '' : mascot) + '</button>' : ''}</div>
       </div>
     </div>
   </header>
@@ -412,6 +412,9 @@ export const mascot = `<svg xmlns="http://www.w3.org/2000/svg" class="melo" view
               <path d="M39 31Q62 21 94 27" fill="none" stroke="#f9f0ff" stroke-width="8" stroke-linecap="round"/>
               <circle cx="22" cy="29" r="7" fill="#fff8e5"/><path fill="#ffdb57" d="m61 9 2 5 5 1-5 2-2 5-2-5-5-2 5-1z"/>
             </g>
+            <g class="melo-love" display="none" fill="#e32156"><path d="M49 63l-8-8c-6-8 5-13 8-6 4-7 14-2 8 6Z"/><path d="M83 63l-8-8c-6-8 5-13 8-6 4-7 14-2 8 6Z"/></g>
+            <path class="melo-crown" display="none" fill="#ffdf57" stroke="#8c4518" stroke-width="2" d="M46 30 42 9l14 9L66 3l10 15 14-9-4 21Z"/>
+            <g class="melo-helmet" display="none"><path fill="#00a1b4" d="M24 44Q27 8 66 8T108 44Z"/><path d="M62 10h8v32h-8z" fill="#fff5c7"/><path fill="none" stroke="#283053" stroke-linecap="round" stroke-width="6" d="M25 43h82"/></g>
             <g class="melo-glasses" stroke="#342349" fill="none" stroke-width="3">
               <circle cx="49" cy="54" r="12"/><circle cx="83" cy="54" r="12"/><path d="M61 53q5-5 10 0"/>
             </g>

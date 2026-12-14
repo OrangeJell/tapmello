@@ -7,7 +7,7 @@ import { languageCodes, translatedLanguages, localPath } from '../src/languages.
 import { createLocalizer, brandNames } from '../src/site-localization.mjs';
 import { writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { appendFile, copyFile, cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { readdir, appendFile, copyFile, cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { gameDetailTitle } from '../src/game-catalog.mjs';
@@ -65,7 +65,7 @@ if (!extracting) {
   await copyFile(path.join(root, 'src', 'assets', 'styles.css'), path.join(root, 'dist', 'assets', 'styles.css'));
   await copyFile(path.join(root, 'src', 'assets', 'home.css'), path.join(root, 'dist', 'assets', 'home.css'));
   await copyFile(path.join(root, 'src', 'assets', 'arcade.css'), path.join(root, 'dist', 'assets', 'arcade.css'));
-  for (const file of ['library.js', 'library.css', 'standard-detail.css', 'standard-detail.js', 'site-search.css', 'site-search.js', 'discovery.css', 'discovery-nav.js', 'played-games.js', 'game-embed.js', 'x-logo.svg']) {
+  for (const file of ['melo.js', 'library.js', 'library.css', 'standard-detail.css', 'standard-detail.js', 'site-search.css', 'site-search.js', 'discovery.css', 'discovery-nav.js', 'played-games.js', 'game-embed.js', 'x-logo.svg']) {
     await copyFile(path.join(root, 'src', 'assets', file), path.join(root, 'dist', 'assets', file));
   }
   await cp(path.join(root, 'src', 'assets', 'logos'), path.join(root, 'dist', 'assets', 'logos'), assetTreeOptions);
@@ -86,6 +86,7 @@ if (!extracting) {
     const body = parts.join(css ? '\n' : '\n;\n');
     await writeFile(path.join(assets, name), css ? await versionAssets(body) : body);
   }
+  await bundle('library.js', ['library.js','melo.js']);
   await bundle('base.css', ['return-visit.css', 'styles.css']);
   await bundle('tiles.css', ['arcade.css', 'home.css', 'library.css']);
   await bundle('navigation.css', ['site-search.css', 'discovery.css']);
@@ -127,7 +128,7 @@ for (const edition of ['shared', 'en', 'hi']) {
     const mobile = !game.provider || game.metadata?.mobileReady?.includes('For Android');
     const touch = collections.slice(0,4).some(c=>c.slug!=='quick' && c.matches(game));
     return {id,title,titleLang,href,cover,width,height,category,categories,preview,
-      fit: touch ? 2 : mobile && !game.id.startsWith('fireboy-') ? 1 : 0, ...scores[id]};
+      genreName:genres[categories[0]][language], fit: touch ? 2 : mobile && !game.id.startsWith('fireboy-') ? 1 : 0, ...scores[id]};
   });
   if (sharedOnly) sharedEnglishCatalogue = catalogue;
   else catalogues.push([language, catalogue]);
@@ -237,13 +238,13 @@ for (const code of extracting ? ['hi'] : ['hi', ...translatedLanguages]) {
   }
   const localizer = createLocalizer({ code, dictionary, source, routes, titles, editorialAliases, gameNames });
   const fullLocale = code !== 'hi' || extractLocales;
-  const startUrl = localPath(code, manifest.start_url);
+  const startUrl = localPath(code, '/screw-sort');
   let clientCopy = dictionary?.runtime;
   if (fullLocale) {
     const messages = Object.fromEntries(Object.entries(runtimeCopy).map(([key, value]) => [key, localizer.translate(value, 'runtime ' + key)]));
     clientCopy = { ...messages, ...clientCopy };
-    const localManifest = { ...manifest, lang: code, start_url: startUrl,
-      description: localizer.translate(manifest.description, 'manifest description') };
+    const localManifest = { ...manifest, lang: code, start_url: localPath(code, '/'),
+      description: ({ja:'気軽に遊べるブラウザゲーム',ko:'가볍게 즐기는 브라우저 게임',fr:'Des jeux à emporter', 'zh-CN':'随时玩一局',hi:'छोटे ब्रेक के लिए गेम'})[code] };
     const search = localizer.catalogue(englishSearch);
     const recommendations = localizer.catalogue(sharedEnglishCatalogue);
     if (!source) {
@@ -347,3 +348,10 @@ for (const [family, lines] of groups) {
 }
 await sitemapFile('sitemap.xml','sitemapindex',index);
 console.log(`Built ${pages.length} static pages from site/src; game counts come from the current level catalogue.`);
+
+if (!extracting) {
+  const folder=path.join(root,'dist/play');
+  const files=await readdir(folder,{recursive:true,withFileTypes:true});
+  const urls=files.filter(file=>file.isFile()).map(file=>'/play/'+path.relative(folder,path.join(file.parentPath,file.name)).replace(/index\.html$/,''));
+  await writeFile(path.join(root,'dist/offline.json'),JSON.stringify(urls));
+}

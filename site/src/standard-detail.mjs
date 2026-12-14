@@ -145,7 +145,7 @@ export function renderStandardDetail(lang, game, {
 
   return `<main id="main" class="detail-layout" tabindex="-1">
     <div class="detail-main">
-      <section id="play" class="detail-player" aria-label="${escape(game.title)} · ${label.player}" data-game="${escape(game.id)}" data-fullscreen-label="${label.fullscreen}" data-exit-fullscreen-label="${label.exitFullscreen}">
+      <section id="play" class="detail-player" data-orientation="${game.portrait || runtime ? 'portrait' : game.portrait===false || game.id.startsWith('fireboy-') || game.id.startsWith('vex-') ? 'wide' : ''}" aria-label="${escape(game.title)} · ${label.player}" data-game="${escape(game.id)}" data-fullscreen-label="${label.fullscreen}" data-exit-fullscreen-label="${label.exitFullscreen}">
         <div class="detail-screen">
           <div class="detail-launch">
             ${game.preview ? `<video class="detail-preview" preload="none" data-src="${escape(game.preview)}" poster="${escape(cover)}" muted playsinline loop aria-hidden="true"></video>` : `<img class="detail-preview" src="${escape(cover)}"${coverDimensions} alt="" fetchpriority="high">`}

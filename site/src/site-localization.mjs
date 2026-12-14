@@ -154,6 +154,7 @@ export function createLocalizer({ code, dictionary, source, routes, titles, edit
         ...entry,
         href: route(entry.href),
         ...(name && { title: name, ...(entry.titleLang && { titleLang: code }) }),
+        ...(entry.genreName && { genreName: translate(entry.genreName, 'genre') }),
         ...(entry.category && { category: translate(entry.category, `catalogue ${entry.id}`) }),
         ...(entry.keywords && {
           originalTitle: name ? entry.title : entry.originalTitle,

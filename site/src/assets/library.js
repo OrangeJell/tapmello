@@ -62,6 +62,7 @@
   const now = new Date();
   const day = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000;
   const stored = read('tapmelo.visit');
+  if(stored)document.documentElement.dataset.returning='';
   const visit = Number.isInteger(stored?.run) && Number.isInteger(stored.best) ? stored : null;
   const days = visit?.day === day ? visit : {
     day, run: visit?.day === day - 1 ? visit.run + 1 : 1, best: visit?.best || 0,
@@ -136,6 +137,7 @@
       document.body.append(note);
       setTimeout(() => note.remove(), 2400);
     }
+    document.dispatchEvent(new CustomEvent('heart-change',{detail:{button,added:saved.has(id),count:saved.size}}));
     sync();
     if (saved.has(id) && button.isConnected && !motion.matches && button.animate) {
       button.querySelector('svg').animate([
@@ -174,6 +176,7 @@
   }
   if (!tools) return;
 
+  window.meloHidden=new Set(read('tapmelo.hidden')||[]);
   const grid = document.getElementById('games');
   const panel = document.querySelector('.library-panel');
   const results = panel.querySelector('.game-collection');
@@ -183,6 +186,7 @@
   function clone(id) {
     const card = catalogue.get(id).cloneNode(true);
     card.removeAttribute('id');
+    card.classList.remove('melo-hidden');
     card.querySelector('.tile-link').classList.remove('is-previewing');
     card.querySelector('video')?.removeAttribute('src');
     card.querySelector('.save-game')?.remove();
@@ -203,7 +207,7 @@
   }));
   const cards=[...grid.querySelectorAll(':scope > .collection-game')];
   grid.prepend(...cards.sort((a,b)=>signals.get(b.dataset.game)-signals.get(a.dataset.game)));
-  const picks = tools.dataset.daily.split(' ').filter(id => catalogue.has(id) && !grid.querySelector('#' + CSS.escape(id)));
+  const picks = tools.dataset.daily.split(' ').filter(id => !window.meloHidden.has(id) && catalogue.has(id) && !grid.querySelector('#' + CSS.escape(id)));
   if (picks.length) {
     const special = clone(picks[day % picks.length]);
     special.classList.add('daily');
@@ -366,6 +370,7 @@
   surprise.hidden = false;
   surprise.addEventListener('click', async () => {
     surprise.disabled = true;
+    document.dispatchEvent(new Event('melo-roll'));
     const pick = await gameLibrary.random();
     if (!surprise.disabled) return;
     const launch = () => {

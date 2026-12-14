@@ -37,6 +37,7 @@ function exitPlayer(exit_to){
   visibleMs=0;
 }
 function reportPlayer(state){
+  player.dispatchEvent(new CustomEvent('player-phase',{detail:state}));
   if(state==='loading'){
     exitPlayer('retry');
     loadAt=performance.now();
@@ -438,7 +439,7 @@ async function loadRecommendationCatalogue() {
     if (!response.ok) throw Error('Recommendations unavailable');
     catalogue = (await response.json()).filter(item => item.id !== rail.dataset.game);
   }
-  return catalogue;
+  return catalogue.filter(g=>!window.meloHidden?.has(g.id));
 }
 
 function drawRecommendations(entries, count) {

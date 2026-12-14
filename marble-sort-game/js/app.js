@@ -136,7 +136,9 @@ function showHome() {
   playfield.hidden = playfield.inert = true;
   $('lobby').hidden = false;
   $('unlocked').textContent = t('unlocked', {n:unlocked, count:LEVEL_COUNT});
-  $('start-label').textContent = t('start', {n:unlocked});
+  const saved=storage.get('round',null);
+  $('start-label').textContent = saved?.level===unlocked && saved.state?.moves
+    ? t('resume')+' · '+unlocked : t('start', {n:unlocked});
   $('start').hidden = false;
   $('loading').hidden = $('loading-label').hidden = true;
   $('help').hidden = true;
@@ -221,6 +223,7 @@ function handleEvents(){
     if (event.type === 'box') event.combo = feedback.depart(event);
   }
   hopper.consume(events);
+  if(events.some(e=>['release','won','lost','expand','undo'].includes(e.type)))checkpoint();
   view.events(events);
   sound.events(events);
   for(const event of events){
@@ -245,9 +248,41 @@ function handleEvents(){
   }
   return true;
 }
-function start(level) {
+// Resume only on the lobby button. Explicit retry and next-level actions start clean.
+function checkpoint() {
+  if (screen !== 'game') return;
+  const active=game.status==='playing' && game.moves>0 && !guideStep;
+  storage.set('round',active ? {level:game.level.number,state:game.snapshot(),
+    expanded:game.expanded,undoLeft:game.undoLeft,history:game.history.slice(-1)} : null);
+}
+window.addEventListener('pagehide',checkpoint);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)checkpoint()});
+function restoreRound(data) {
+  if(!data || data.level!==game.level.number || data.state?.status!=='playing')return;
+  const fields=Object.keys(game.snapshot());
+  const valid=s=>s && fields.every(k=>Object.hasOwn(s,k)) &&
+    s.status==='playing'&&Number.isSafeInteger(s.moves)&&s.moves>=(s===data.state?1:0)&&
+    Number.isFinite(s.time)&&Number.isFinite(s.phase)&&
+    Number.isInteger(s.capacity)&&s.capacity>0&&s.capacity<200&&
+    Array.isArray(s.pending)&&Array.isArray(s.slots)&&s.slots.length===s.capacity&&
+    s.columns?.length===game.columns.length&&s.columns.every(col=>Array.isArray(col)&&col.every(pack=>pack?.colors?.length===9))&&
+    s.pending.every(m=>m&&Number.isInteger(m.id)&&Number.isInteger(m.column)&&m.column>=0&&m.column<5)&&
+    Array.isArray(s.boxes)&&s.boxes.length===4&&s.busLanes?.length===4&&s.busLanes.every(Array.isArray);
+  if(!valid(data.state)||!Array.isArray(data.history)||!data.history.every(valid))return;
+  // JSON encodes the physics engine's Infinity sentinel as null.
+  for(const state of [data.state,...data.history])for(const m of state.pending)if(m.ready===null)m.ready=Infinity;
+  for(const k of fields)game[k]=data.state[k];
+  game.expanded=!!data.expanded;game.undoLeft=data.undoLeft===1?1:0;
+  game.history=data.history.map(s=>Object.fromEntries(fields.map(k=>[k,s[k]])));
+}
+function start(level,resume=false) {
   screen = 'game';
   game = new Game(level, {physics:true});
+  if(resume){
+    try{restoreRound(storage.get('round',null))}
+    catch{game=new Game(level,{physics:true});storage.set('round',null)}
+  }
+  else storage.set('round',null);
   $('lobby').hidden = true;
   playfield.hidden = playfield.inert = false;
   $('help').hidden = false;
@@ -438,7 +473,7 @@ $('vibration-setting').addEventListener('change', () => {
   if (vibration) vibrate();
 });
 $('settings').addEventListener('close', requestFrame);
-$('start').addEventListener('click', () => { sound.unlock(); start(unlocked); });
+$('start').addEventListener('click', () => { sound.unlock(); start(unlocked,true); });
 $('guide-next').addEventListener('click', () => finishGuide());
 $('guide-skip').addEventListener('click', () => finishGuide(true));
 $('guide').addEventListener('cancel', event => { event.preventDefault(); finishGuide(true); });

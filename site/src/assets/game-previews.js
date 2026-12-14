@@ -149,6 +149,7 @@ if (status) {
   // An incoming #game-id may point outside the first batch.
   async function revealLinkedGame() {
     const id = location.hash.slice(1);
+    if (id==='daily' || id.startsWith('mix=')) return;
     const pendingIndex = batches.findIndex(batch => batch.content.getElementById(id));
     if (pendingIndex === -1) {
       if (allGamesLink && !document.getElementById(id) && /^[a-z0-9-]+$/i.test(id)) {

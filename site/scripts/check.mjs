@@ -132,6 +132,15 @@ for (const file of htmlFiles) {
     assert.equal(Number(attributes.match(/\bwidth="(\d+)"/)?.[1]), width, `Image width: ${page}/${value}`);
     assert.equal(Number(attributes.match(/\bheight="(\d+)"/)?.[1]), height, `Image height: ${page}/${value}`);
   }
+  if (page === '/offline') {
+    assert.match(html, /name="robots"\s+content="noindex"/);
+    const pack = JSON.parse(await readFile(path.join(dist,'offline.json'),'utf8'));
+    for (const route of runtimePaths) {
+      assert.ok(html.includes('href="'+route+'"') && pack.includes(route), 'Offline game: '+route);
+    }
+    for (const asset of pack) await localTarget(asset,page);
+    continue;
+  }
   if (runtimePaths.has(page)) {
     assert.match(html, /name="robots" content="noindex, follow"/);
     continue;
@@ -237,7 +246,7 @@ for (const language of languageCodes) {
   const manifestPath = localPath(language, '/manifest.webmanifest');
   const manifest = JSON.parse(await readFile(path.join(dist, manifestPath), 'utf8'));
   assert.equal(manifest.id, '/', `Installation identity: ${language}`);
-  assert.equal(manifest.start_url, localPath(language, '/screw-sort'), `Installation URL: ${language}`);
+  assert.equal(manifest.start_url, localPath(language, '/'), `Installation URL: ${language}`);
   assert.equal(manifest.lang, language === 'en' ? 'en-IN' : language, `Installation language: ${language}`);
   await localTarget(manifest.start_url, manifestPath);
   const slug = language.toLowerCase();
@@ -442,6 +451,7 @@ for(const file of ['tests','README.md','package.json']) {
   await assert.rejects(stat(path.join(dist,'play/marble-sort',file)),{code:'ENOENT'},'development files excluded');
 }
 // Exercise the Worker independently of static hosting and its URL normalization.
+await import('./check-melo.mjs');
 const { default: worker } = await import('../worker.mjs');
 const missingAsset = { ASSETS: { fetch: () => new Response('missing', { status: 404 }) } };
 const requestPath = (route, accept = 'text/html') =>

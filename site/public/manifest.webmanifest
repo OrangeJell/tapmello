@@ -2,17 +2,32 @@
   "id": "/",
   "name": "tapmelo",
   "short_name": "tapmelo",
-  "description": "A little play break with Glass Twist: Screw Puzzle. Internet connection required.",
+  "description": "Games for a quick break",
   "lang": "en-IN",
-  "start_url": "/screw-sort",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#f8f6ee",
   "theme_color": "#183d34",
   "prefer_related_applications": false,
   "icons": [
-    { "src": "/assets/tapmelo-fox-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/assets/tapmelo-fox-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/assets/tapmelo-fox-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "/assets/tapmelo-fox-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/tapmelo-fox-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/tapmelo-fox-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

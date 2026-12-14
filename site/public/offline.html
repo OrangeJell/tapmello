@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta
+    name="robots"
+    content="noindex"
+  /><title>tapmelo</title>
+  <style>
+    body {
+      margin: 12vh auto;
+      max-width: 350px;
+      background: #1e182c;
+      color: #ffe084;
+      font: 700 19px system-ui;
+      text-align: center;
+    }
+    a {
+      margin: 14px;
+      display: block;
+      background: #3d3156;
+      padding: 18px;
+      border-radius: 18px;
+      color: white;
+      text-decoration: none;
+    }
+  </style>
+  <h1>tapmelo</h1>
+  <a href="/play/marble-sort/">Clock Out!</a
+  ><a href="/play/screw-sort/">Glass Twist</a
+  ><a href="/play/mahjong/">Mahjong</a>
+  <script>
+    const lang =
+      { 'zh-cn': 'zh-CN', ja: 'ja', fr: 'fr', hi: 'hi', ko: 'ko' }[location.pathname.split('/')[1]] || 'en';
+    document.documentElement.lang = lang;
+    for (const a of document.links) a.search = '?lang=' + lang;
+  </script>
+</html>

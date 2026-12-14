@@ -6,3 +6,11 @@ compatibility_date = "2026-11-17"
 directory = "./site/dist"
 binding = "ASSETS"
 html_handling = "auto-trailing-slash"
+
+[[durable_objects.bindings]]
+name = "MELO"
+class_name = "MeloCounts"
+
+[[migrations]]
+tag = "melo-v1"
+new_sqlite_classes = ["MeloCounts"]

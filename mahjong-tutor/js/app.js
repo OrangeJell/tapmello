@@ -100,6 +100,14 @@ function articleView(){
   return `<main id="main" class="reading article" tabindex="-1"><a href="${esc(returnTo)}" class="back-link">← ${tr('返回','Back')}</a><span class="eyebrow">${tr('麻将图文教程','MAHJONG GUIDE')}</span><h1>${t(article.title)}</h1><p class="reading-lead">${t(article.lead)}</p>${article.paragraphs.map(p=>`<p>${t(p)}</p>`).join('')}${sections.length?`<nav class="article-contents" aria-label="${tr('本文目录','On this page')}"><span>${tr('想先看哪一段？','Jump to a section')}</span>${sections.map((s,i)=>`<button type="button" data-action="article-section" data-index="${i}">${t(s.title)}</button>`).join('')}</nav>`:''}${sections.map(articleSection).join('')}${article.patterns.map(id=>patternBlock(id,{articleMode:true})).join('')}<div class="article-bottom"><a href="#learn/${article.level}" class="btn primary">${tr('去练一练','Practise this')} ${arrow}</a><a href="#articles">${tr('全部文章','All guides')}</a></div></main>`;
 }
 function render(focus=false){
+  try {
+    if(view==='practice'){
+      if(feedback?.ok)storage?.removeItem('mahjong-tutor.practice');
+      else storage?.setItem('mahjong-tutor.practice',JSON.stringify({seed:practiceSeed,selected}));
+    }
+    if(view==='learn'&&!feedback?.ok)storage?.setItem('mahjong-tutor.selection',JSON.stringify({level:level.id,id:q.id,selected}));
+    else if(view==='learn'||view==='complete')storage?.removeItem('mahjong-tutor.selection');
+  }catch{}
   const active=document.activeElement,action=active?.dataset?.action,index=active?.dataset?.index,id=active?.dataset?.id;
   const scroll=scrollY;
   document.documentElement.lang=progress.lang;
@@ -116,7 +124,19 @@ function goto(hash) {
   else location.hash = hash;
 }
 function openLevel(id){const l=levels.find(x=>x.id===id);if(!l)return;const target=progress.positions[id]||l.questions.find(x=>!progress.completed.includes(x.id))?.id||l.questions[0].id;goto(`#learn/${id}/${target}`);}
-function setPractice(){practice=createPractice();q={...practice,id:'practice',kind:'wait',profile:'basic',patterns:['standard'],article:'winning',prompt:L('选出所有能胡的牌。','Select every tile that completes this hand.'),hint:L('先找已有组合，再看未完成的牌。','Find completed groups, then inspect the unfinished tiles.'),explain:L('每张选中的牌，都能单独补齐基本胡牌。','Each selected tile independently completes the standard shape.'),wrong:L('有听口没选到，或多选了牌，再检查一下。','A winning tile is missing, or an extra tile is selected.')};}
+// Recreate the hand from its seed so a backup never supplies tile markup.
+let practiceSeed;
+function setPractice(resume=false){
+  let saved;
+  if(resume)try{saved=JSON.parse(storage?.getItem('mahjong-tutor.practice'))}catch{}
+  practiceSeed=Number.isSafeInteger(saved?.seed)?saved.seed>>>0:Math.floor(Math.random()*4294967296);
+  let seed=practiceSeed;
+  practice=createPractice(()=>{
+    seed=(Math.imul(seed,1664525)+1013904223)>>>0;
+    return seed/4294967296;
+  });
+  if(Array.isArray(saved?.selected))selected=saved.selected.filter(i=>Number.isInteger(i)&&i>=0&&i<practice.options.length);
+  q={...practice,id:'practice',kind:'wait',profile:'basic',patterns:['standard'],article:'winning',prompt:L('选出所有能胡的牌。','Select every tile that completes this hand.'),hint:L('先找已有组合，再看未完成的牌。','Find completed groups, then inspect the unfinished tiles.'),explain:L('每张选中的牌，都能单独补齐基本胡牌。','Each selected tile independently completes the standard shape.'),wrong:L('有听口没选到，或多选了牌，再检查一下。','A winning tile is missing, or an extra tile is selected.')};}
 function route(){
   newSelection();
   const hash=location.hash||'#home';let match;
@@ -129,8 +149,13 @@ function route(){
   }
   if((match=hash.match(/^#learn\/(beginner|intermediate|advanced)(?:\/([a-z0-9-]+))?$/))){
     level=levels.find(x=>x.id===match[1]);q=level.questions.find(x=>x.id===match[2])||level.questions.find(x=>x.id===progress.positions[level.id])||level.questions.find(x=>!progress.completed.includes(x.id))||level.questions[0];
+    try {
+      const saved=JSON.parse(storage?.getItem('mahjong-tutor.selection'));
+      if(saved?.level===level.id&&saved.id===q.id&&Array.isArray(saved.selected))
+        selected=saved.selected.filter(i=>Number.isInteger(i)&&i>=0&&i<32);
+    }catch{}
     view='learn';progress.active=level.id;progress.positions[level.id]=q.id;save();history.replaceState(null,'',`#learn/${level.id}/${q.id}`);
-  }else if(hash==='#practice'){view='practice';setPractice();}
+  }else if(hash==='#practice'){view='practice';setPractice(true);}
   else if(hash==='#articles'){view='articles';returnTo='#articles';}
   else if((match=hash.match(/^#article\/([a-z-]+)$/))&&articles.some(a=>a.id===match[1])){view='article';article=articles.find(a=>a.id===match[1]);}
   else if(/^#battle(?:\/.*)?$/.test(hash)){view='home';history.replaceState(null,'','#home');}

@@ -24,6 +24,16 @@
     return catalogue;
   }
 
+  // At most one insertion, deletion, substitution or swapped pair.
+  function near(a,b) {
+    if(a.length<4 || Math.abs(a.length-b.length)>1) return false;
+    let i=0;
+    while(i<a.length && a[i]===b[i]) i++;
+    if(a.length!==b.length) return a.length>b.length ? a.slice(i+1)===b.slice(i) : b.slice(i+1)===a.slice(i);
+    return a.slice(i+1)===b.slice(i+1) ||
+      (a[i]===b[i+1] && a[i+1]===b[i] && a.slice(i+2)===b.slice(i+2));
+  }
+
   function showStatus(message) {
     status.textContent = message;
     status.hidden = !message;
@@ -89,6 +99,12 @@
         else if (entry.words.startsWith(query) || entry.originalWords.startsWith(query)) rank = 3;
         else if (terms.every(term => entry.words.includes(term))) rank = 2;
         else if (terms.every(term => (entry.words + ' ' + entry.keywords).includes(term))) rank = 1;
+        else if (query.length>=2 && query.length<=32) {
+          const title=entry.originalWords || entry.words;
+          const words=title.split(' ');
+          if(words.map(word=>word[0]).join('')===query) rank=.9;
+          else if(near(query,title)||words.some(word=>near(query,word))) rank=.5;
+        }
         return { entry, rank };
       }).filter(match => match.rank).sort((a, b) => b.rank - a.rank);
       // Only report known catalogue labels. Free text stays in this browser.

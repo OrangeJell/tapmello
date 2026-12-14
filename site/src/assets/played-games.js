@@ -48,7 +48,7 @@ const gameLibrary = (() => {
     async random() {
       const entries = [...(await load()).values()];
       const choose = array => array[Math.floor(Math.random() * array.length)];
-      const compatible = entries.filter(g=>(!touchScreen || g.fit) && (g.quality??50)>=40);
+      const compatible = entries.filter(g=>!window.meloHidden?.has(g.id) && (!touchScreen || g.fit) && (g.quality??50)>=40);
       return entries.length ? card(choose(compatible.length ? compatible : entries)) : choose([...tiles.values()]);
     },
   };
@@ -114,7 +114,7 @@ const gameLibrary = (() => {
       if (tile) existing.delete(id);
       else {
         tile = tiles.get(id).cloneNode(true);
-        tile.classList.remove('is-previewing');
+        tile.classList.remove('is-previewing','melo-hidden');
         tile.style.removeProperty('rotate');
         tile.querySelector('.tile-link').classList.remove('is-previewing');
         tile.querySelector('video')?.removeAttribute('src');
@@ -189,6 +189,7 @@ function genreHistory() {
   catch {return new Map();}
 }
 function preferenceScore(game, history) {
+  if (window.meloHidden?.has(game.id)) return -1;
   const affinity = history.get(game.categories[0]) || 0;
   const fit = touchScreen ? [0.08,1,2][game.fit] : 1;
   return (fit || 1) * (1 + Math.min(5,affinity)) * ((game.quality ?? 50)+5)/55;
