@@ -114,16 +114,20 @@ export function discoveryPages(lang, sharedOnly) {
     language: lang, kind: 'browse', path: route(lang), title: `${heading} | tapmelo`, description,
     alternates: { en: route('en'), hi: route('hi') }, main, updated: discoveryUpdated,
   });
-  const categoryLinks = items => {
+  const topCategories = items => {
     const counts = new Map();
     for (const game of items) {
       for (const id of game.categories) counts.set(id, (counts.get(id) ?? 0) + 1);
     }
-    const categories = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'en')).slice(0, 3);
+    return [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'en')).slice(0, 3);
+  };
+  const categoryLinks = categories => {
     const label = hi ? 'इन गेम की श्रेणियाँ' : 'Categories for these games';
     return `<nav class="browse-topics" aria-label="${label}"><span>${label}</span><ul>${categories.map(([id]) => `<li><a href="${genrePath(lang, id)}">${genres[id][lang]}</a></li>`).join('')}</ul></nav>`;
   };
-  const listing = (route, heading, description, items, { style = '', back, label = heading, intro, tag } = {}) => {
+  const listing = (route, heading, description, items, { style = '', theme, back, label = heading, intro, tag } = {}) => {
+    const categories = tag ? topCategories(items) : [];
+    const print = theme || categories[0]?.[0] || 'all';
     const size = 72;
     const total = Math.ceil(items.length / size);
     const numbered = (language, n) => route(language) + (n === 1 ? '' : 'page/' + n + '/');
@@ -138,14 +142,15 @@ export function discoveryPages(lang, sharedOnly) {
       const updated = slice.reduce((latest, game) => game.addedOn > latest ? game.addedOn : latest, discoveryUpdated);
       return { ...page(language => numbered(language,number), heading, description, `<main id="main" class="shell collection-main browse-main" tabindex="-1">
     ${back ? `<nav class="discovery-breadcrumb" aria-label="${hi ? 'पेज का पथ' : 'Breadcrumb'}"><a href="${back[0]}">${back[1]}</a>${discoveryIcon('next')}<span aria-current="page">${escape(label)}</span></nav>` : ''}
-    <header class="browse-heading"${style}>
+    <header class="browse-heading" data-print="${print}" style="--category-print:url('/assets/melo/categories/${print}-print.svg');${style}">
       <div class="browse-heading-copy">
         <h1${hi && tag ? ' lang="en"' : ''}>${escape(label)}</h1>
         ${hi && tag ? `<p class="browse-local-tag">${escape(tagLabel(tag, lang))}</p>` : ''}
         ${intro ? `<p class="browse-intro">${escape(intro)}</p>` : ''}
-        ${tag ? categoryLinks(items) : ''}
+        ${tag ? categoryLinks(categories) : ''}
       </div>
       <span class="browse-count">${gameCount(lang, items.length)}</span>
+      <img class="category-melo" src="/assets/melo/categories/${print}.svg" width="156" height="123" alt="" decoding="async">
     </header>
     ${renderGameCollection(slice, lang, false)}
     ${total > 1 ? `<nav class="catalogue-pages" data-size="${size}" data-ids="${items.map(item => item.id).join(' ')}">${links.join('')}</nav>` : ''}
@@ -158,7 +163,7 @@ export function discoveryPages(lang, sharedOnly) {
   const playedDescription = hi ? 'इस ब्राउज़र में खेले गए गेम देखें।' : 'Find the games you’ve played in this browser.';
   return [
     ...collections.flatMap(c=>listing(c.route,c.title[lang],c.intro[lang],games.filter(c.matches),{
-      intro:c.intro[lang],back:[gamesPath(lang),gamesLabel(lang)],
+      theme:c.slug,intro:c.intro[lang],back:[gamesPath(lang),gamesLabel(lang)],
     })),
     ...listing(gamesPath, gamesLabel(lang), hi ? 'tapmelo की पूरी गेम लाइब्रेरी देखें।' : 'Explore the full tapmelo library and play any game right in your browser.', games, { intro: discoveryCopy.all[lang] }),
     { ...page(playedGamesPath, playedHeading, playedDescription, `<main id="main" class="shell collection-main browse-main" tabindex="-1">
@@ -172,7 +177,8 @@ export function discoveryPages(lang, sharedOnly) {
       return listing(
         language => genrePath(language, genre.id), genre[lang], description,
         byGenre.get(genre.id), {
-          style: ` style="--browse-tint:${genre.fill};--browse-accent:${genre.ink}"`,
+          theme: genre.id,
+          style: `--browse-tint:${genre.fill};--browse-accent:${genre.ink}`,
           back: [gamesPath(lang), gamesLabel(lang)], intro: discoveryCopy[genre.id][lang],
         },
       );
@@ -391,14 +397,13 @@ ${page.kind === 'game' ? '  <script src="/assets/game-embed.js" defer></script>\
 `;
 }
 
-export const mascot = `<svg xmlns="http://www.w3.org/2000/svg" class="melo" viewBox="0 0 132 100" aria-hidden="true">
-          <path fill="#ffbf27" d="M12 24Q13 35 22 36Q13 37 12 48Q11 37 2 36Q11 35 12 24M118 48Q119 62 130 63Q119 64 118 78Q117 64 106 63Q117 62 118 48"/>
-          <g class="melo-head">
+export const meloFace = {
+  head: `<g class="melo-head">
             <g class="melo-ear"><path fill="#ff8500" d="M26 49C18 34 26 5 33 5Q41 5 60 25Z"/><path fill="#ffebd3" d="M31 42Q27 27 33 13Q39 14 49 26Z"/></g>
             <g class="melo-ear"><path fill="#ff8500" d="M106 49C114 34 106 5 99 5Q91 5 72 25Z"/><path fill="#ffebd3" d="M101 42Q105 27 99 13Q93 14 83 26Z"/></g>
             <path fill="#ff8500" d="M22 67C19 49 36 22 66 22S113 49 110 67Z"/>
-            <path fill="#ffebd3" d="M22 67Q32 52 50 64Q66 51 82 64Q100 52 110 67C106 81 85 93 66 93S26 81 22 67"/>
-            <g class="melo-eyes" fill="#451837">
+            <path fill="#ffebd3" d="M22 67Q32 52 50 64Q66 51 82 64Q100 52 110 67C106 81 85 93 66 93S26 81 22 67"/>`,
+  eyes: `<g class="melo-eyes" fill="#451837">
               <ellipse cx="49" cy="54" rx="6.6" ry="7.6"/>
               <ellipse cx="83" cy="54" rx="6.6" ry="7.6"/>
               <path d="M42 45L54 50M90 45L78 50" stroke="#451837" stroke-width="2.7" stroke-linecap="round"/>
@@ -406,7 +411,16 @@ export const mascot = `<svg xmlns="http://www.w3.org/2000/svg" class="melo" view
                 <circle cx="51" cy="52" r="2.3"/><circle cx="85" cy="52" r="2.3"/>
                 <circle cx="46.5" cy="56.5" r="1"/><circle cx="80.5" cy="56.5" r="1"/>
               </g>
-            </g>
+            </g>`,
+  smile: `<g fill="#ffab95"><ellipse cx="37" cy="65" rx="5.5" ry="3"/><ellipse cx="95" cy="65" rx="5.5" ry="3"/></g>
+            <path fill="#511c3e" d="M61 61C61 58 71 58 71 61Q71 63 66 66Q61 63 61 61M55 66Q61 69 66 66Q71 69 77 66C76 86 56 86 55 66"/>
+            <path fill="#ff756c" d="M58 75Q66 68 74 75C71 83 61 83 58 75"/>`,
+};
+
+export const mascot = `<svg xmlns="http://www.w3.org/2000/svg" class="melo" viewBox="0 0 132 100" aria-hidden="true">
+          <path fill="#ffbf27" d="M12 24Q13 35 22 36Q13 37 12 48Q11 37 2 36Q11 35 12 24M118 48Q119 62 130 63Q119 64 118 78Q117 64 106 63Q117 62 118 48"/>
+          ${meloFace.head}
+            ${meloFace.eyes}
             <g class="melo-cap">
               <path d="M22 29Q34 -5 72 9Q88 10 94 27Q71 22 41 32Q39 24 22 29" fill="#8c69ef"/>
               <path d="M39 31Q62 21 94 27" fill="none" stroke="#f9f0ff" stroke-width="8" stroke-linecap="round"/>
@@ -419,8 +433,6 @@ export const mascot = `<svg xmlns="http://www.w3.org/2000/svg" class="melo" view
               <circle cx="49" cy="54" r="12"/><circle cx="83" cy="54" r="12"/><path d="M61 53q5-5 10 0"/>
             </g>
             <path class="melo-sleep" d="M42 54q7 7 14 0m20 0q7 7 14 0M98 26h12l-12 12h12m2-31h16l-16 16h16" fill="none" stroke="#8565d9" stroke-width="4" stroke-linecap="round"/>
-            <g fill="#ffab95"><ellipse cx="37" cy="65" rx="5.5" ry="3"/><ellipse cx="95" cy="65" rx="5.5" ry="3"/></g>
-            <path fill="#511c3e" d="M61 61C61 58 71 58 71 61Q71 63 66 66Q61 63 61 61M55 66Q61 69 66 66Q71 69 77 66C76 86 56 86 55 66"/>
-            <path fill="#ff756c" d="M58 75Q66 68 74 75C71 83 61 83 58 75"/>
+            ${meloFace.smile}
           </g>
         </svg>`;
