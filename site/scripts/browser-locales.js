@@ -102,7 +102,12 @@ async page => {
     await fits(`Home overflows: ${code}`);
     assert(await page.locator('.daily-label').isVisible(), 'Daily pick is available');
     const libraryMode = id => page.locator(`.library-modes button[data-mode="${id}"]`);
-    await page.locator('#clock-out .save-game').click();
+    assert(await page.locator('[data-game-tile] .favorite-badge, .collection-game .save-game').count() === 0, 'No hearts before saving');
+    const toggleFavorite = async card => {
+      await card.locator('.tile-link').click();
+      await page.locator('.detail-player-bar .save-game').click();
+    };
+    await toggleFavorite(page.locator('#clock-out'));
     await visit(prefix + '/games/');
     await page.locator('.discovery-mobile-toggle').click();
     const shortcuts = page.locator('.discovery-nav-start a');
@@ -112,9 +117,10 @@ async page => {
     await page.reload();
     assert(await libraryMode(1).getAttribute('aria-pressed') === 'true', 'Favorites deep link survives reload');
     assert(await shortcuts.nth(2).getAttribute('aria-current') === 'page', 'Favorites shortcut is selected');
-    const saved = page.locator('.library-panel [data-game="clock-out"] .save-game');
-    assert(await saved.getAttribute('aria-pressed') === 'true', 'Favorite survives reload');
-    await saved.click();
+    const saved = page.locator('.library-panel .collection-game[data-game="clock-out"]');
+    assert(await saved.locator('.favorite-badge').isVisible(), 'Favorite survives reload');
+    await toggleFavorite(saved);
+    await visit(prefix + '/#favorites');
     assert(await page.locator('.library-panel .collection-game').count() === 0, 'Favorite removed');
     await libraryMode(2).click();
     assert(await page.locator('.library-panel .collection-game').count() > 0, 'New games are available');
@@ -131,11 +137,12 @@ async page => {
     await visit(prefix + '/games/page/2/');
     const secondPageCard = page.locator('#games .collection-game').first();
     const bookmark = await secondPageCard.getAttribute('id');
-    await secondPageCard.locator('.save-game').click();
+    await toggleFavorite(secondPageCard);
     await visit(prefix + '/');
     await libraryMode(1).click();
-    const fromCatalogue = page.locator(`.library-panel [data-game="${bookmark}"] .save-game`);
-    await fromCatalogue.click();
+    const fromCatalogue = page.locator(`.library-panel .collection-game[data-game="${bookmark}"]`);
+    await toggleFavorite(fromCatalogue);
+    await visit(prefix + '/');
     await page.evaluate(id => { location.hash = id; }, bookmark);
     await page.waitForURL(base + prefix + '/games/page/2/#' + bookmark);
     assert(await secondPageCard.isVisible(), 'Old home bookmark opens the right page');

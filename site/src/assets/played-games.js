@@ -118,7 +118,6 @@ const gameLibrary = (() => {
         tile.style.removeProperty('rotate');
         tile.querySelector('.tile-link').classList.remove('is-previewing');
         tile.querySelector('video')?.removeAttribute('src');
-        tile.querySelector('.save-game')?.remove();
         if (section) tile.removeAttribute('id');
         added.push(tile.querySelector('.tile-link'));
       }

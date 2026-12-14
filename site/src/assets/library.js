@@ -1,12 +1,12 @@
 (() => {
   const lang = document.documentElement.lang.split('-')[0];
   const words = {
-    en: ['Explore','Favorites','New','Most played','My stats',"Today’s pick",'Tap a heart to save a game here.','Start a game to see it here.','Games played','Day streak','First game','10 games','3 days in a row','Level','Completed','Mute','Rotate','Top category','This tab only'],
-    zh: ['精选','我的收藏','最近上新','我的常玩','我的足迹','今日推荐','点一下游戏右上角的爱心，就能收藏到这里。','开始游戏后，这里会显示你的常玩游戏。','玩过的游戏','连续访问天数','首次开玩','玩过 10 款','连续来玩 3 天','关卡','已完成','静音','旋转屏幕','最常玩的类型','仅本页有效'],
-    hi: ['चुनिंदा','पसंदीदा','नए गेम','सबसे ज़्यादा खेले','मेरे आँकड़े','आज का गेम','गेम सहेजने के लिए दिल दबाएँ।','गेम शुरू करने पर वह यहाँ दिखेगा।','खेले गए गेम','लगातार दिन','पहला गेम','10 गेम','लगातार 3 दिन','लेवल','पूरे किए','म्यूट','स्क्रीन घुमाएँ','पसंदीदा श्रेणी','सिर्फ़ इस टैब में'],
-    fr: ['Découvrir','Favoris','Nouveautés','Mes jeux préférés','Mon bilan','Jeu du jour','Touche un cœur pour ajouter un jeu ici.','Lance un jeu pour le retrouver ici.','Jeux essayés','Jours de suite','Premier jeu','10 jeux','3 jours de suite','Niveau','Terminés','Couper le son','Pivoter','Catégorie préférée','Cet onglet uniquement'],
-    ja: ['おすすめ','お気に入り','新着','よく遊ぶ','プレイ記録','今日のゲーム','ハートを押すと、ここに保存できます。','遊んだゲームがここに表示されます。','遊んだゲーム数','連続訪問日数','初プレイ','10種類プレイ','3日連続','レベル','クリア数','ミュート','画面を回転','よく遊ぶジャンル','このタブのみ'],
-    ko: ['추천','즐겨찾기','새 게임','자주 하는 게임','내 기록','오늘의 게임','하트를 누르면 여기에 저장돼요.','게임을 시작하면 여기에 표시돼요.','플레이한 게임','연속 방문 일수','첫 게임','게임 10개','3일 연속','레벨','완료','음소거','화면 회전','좋아하는 장르','이 탭에서만 유지'],
+    en: ['Explore','Favorites','New','Most played','My stats',"Today’s pick",'Open a game and tap the heart to save it here.','Start a game to see it here.','Games played','Day streak','First game','10 games','3 days in a row','Level','Completed','Mute','Rotate','Top category','This tab only'],
+    zh: ['精选','我的收藏','最近上新','我的常玩','我的足迹','今日推荐','在游戏详情页点一下爱心，就能收藏到这里。','开始游戏后，这里会显示你的常玩游戏。','玩过的游戏','连续访问天数','首次开玩','玩过 10 款','连续来玩 3 天','关卡','已完成','静音','旋转屏幕','最常玩的类型','仅本页有效'],
+    hi: ['चुनिंदा','पसंदीदा','नए गेम','सबसे ज़्यादा खेले','मेरे आँकड़े','आज का गेम','गेम के पेज पर दिल दबाकर उसे यहाँ सहेजें।','गेम शुरू करने पर वह यहाँ दिखेगा।','खेले गए गेम','लगातार दिन','पहला गेम','10 गेम','लगातार 3 दिन','लेवल','पूरे किए','म्यूट','स्क्रीन घुमाएँ','पसंदीदा श्रेणी','सिर्फ़ इस टैब में'],
+    fr: ['Découvrir','Favoris','Nouveautés','Mes jeux préférés','Mon bilan','Jeu du jour','Sur la page du jeu, touche le cœur pour l’ajouter ici.','Lance un jeu pour le retrouver ici.','Jeux essayés','Jours de suite','Premier jeu','10 jeux','3 jours de suite','Niveau','Terminés','Couper le son','Pivoter','Catégorie préférée','Cet onglet uniquement'],
+    ja: ['おすすめ','お気に入り','新着','よく遊ぶ','プレイ記録','今日のゲーム','ゲームの詳細ページでハートを押すと、ここに保存できます。','遊んだゲームがここに表示されます。','遊んだゲーム数','連続訪問日数','初プレイ','10種類プレイ','3日連続','レベル','クリア数','ミュート','画面を回転','よく遊ぶジャンル','このタブのみ'],
+    ko: ['추천','즐겨찾기','새 게임','자주 하는 게임','내 기록','오늘의 게임','게임 상세 페이지에서 하트를 누르면 여기에 저장돼요.','게임을 시작하면 여기에 표시돼요.','플레이한 게임','연속 방문 일수','첫 게임','게임 10개','3일 연속','레벨','완료','음소거','화면 회전','좋아하는 장르','이 탭에서만 유지'],
   };
   const [explore, favorites, recent, frequent, stats, today, empty, unplayed, played, streak, first, ten, three, level, completed, mute, rotate, category, ephemeral] = words[lang] || words.en;
   const el = (tag, text = '') => {
@@ -75,6 +75,20 @@
     }
   }
 
+  const heartIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C8 17 2 14 2 8a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3c0 6-6 9-10 13Z"/></svg>';
+  function updateBadge(link) {
+    const badge = link.querySelector('.favorite-badge');
+    if (!saved.has(link.dataset.game)) {
+      badge?.remove();
+    } else if (!badge) {
+      const mark = el('span');
+      mark.className = 'favorite-badge';
+      mark.setAttribute('role', 'img');
+      mark.setAttribute('aria-label', favorites);
+      mark.innerHTML = heartIcon;
+      link.querySelector('.game-tile-art').append(mark);
+    }
+  }
   function heart(container, id, title) {
     if (container.querySelector('.save-game')) return;
     const button = el('button');
@@ -84,15 +98,15 @@
     button.title = favorites + ' · ' + title;
     button.setAttribute('aria-label', button.title);
     button.setAttribute('aria-pressed', saved.has(id));
-    button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C8 17 2 14 2 8a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3c0 6-6 9-10 13Z"/></svg>';
+    button.innerHTML = heartIcon;
     container.append(button);
   }
   function decorate(link) {
+    updateBadge(link);
     const card = link.parentElement;
     if (!card.matches('.collection-game')) return;
     const id = link.dataset.game;
     const title = link.querySelector('.game-tile-title').textContent;
-    heart(card, id, title);
     link.title = title;
     if (!card.closest('[data-played-games]')) return;
     let amount;
@@ -106,7 +120,7 @@
       card.append(note);
     }
   }
-  document.querySelectorAll('.tile-link').forEach(decorate);
+  document.querySelectorAll('[data-game-tile]').forEach(decorate);
   document.addEventListener('game-tiles-added', event => event.detail.forEach(decorate));
   const favoritesHash = '#favorites';
   let mode = location.hash === favoritesHash ? 1 : 0;
@@ -114,7 +128,7 @@
   function sync() {
     if (!temporary) saved = load();
     document.querySelectorAll('.save-game').forEach(button => button.setAttribute('aria-pressed', saved.has(button.dataset.saveGame)));
-    document.querySelectorAll('[data-played-games] .tile-link').forEach(decorate);
+    document.querySelectorAll('[data-game-tile]').forEach(decorate);
     if (modeIsPersonal()) refreshPanel();
   }
   function modeIsPersonal() { return tools && (mode === 1 || mode === 3 || mode === 4); }
@@ -148,10 +162,6 @@
         { outline: '3px solid #ff527e', outlineOffset: '-4px' },
         { outline: '1px solid transparent', outlineOffset: '7px' }
       ], { duration: 360, easing: 'ease-out' });
-    }
-    if (!button.isConnected) {
-      const next = [...document.querySelectorAll('.library-panel .save-game')].find(node => node.dataset.saveGame === id);
-      (next || tools?.querySelector('[aria-pressed=true]'))?.focus({ preventScroll: true });
     }
   });
 
@@ -189,7 +199,6 @@
     card.classList.remove('melo-hidden');
     card.querySelector('.tile-link').classList.remove('is-previewing');
     card.querySelector('video')?.removeAttribute('src');
-    card.querySelector('.save-game')?.remove();
     card.querySelector('img').loading = 'lazy';
     return card;
   }

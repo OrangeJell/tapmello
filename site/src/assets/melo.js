@@ -178,7 +178,6 @@
     parent.prepend(b);
     return b;
   }
-  let timer;
   function animate(node, frames, duration = 450) {
     if (!limitMotion()) node?.animate?.(frames, { duration, easing: 'cubic-bezier(.24,.75,.33,1)' });
   }
@@ -414,39 +413,6 @@
     window.addEventListener('storage', count);
     document.addEventListener('heart-change', () => queueMicrotask(count));
   }
-  let clicks = 0;
-  $('.site-header .brand')?.addEventListener('click', (e) => {
-    if (
-      !home ||
-      scrollY > 0 ||
-      location.hash ||
-      e.metaKey ||
-      e.ctrlKey ||
-      !$('[data-mode="0"][aria-pressed=true]')
-    )
-      return;
-    e.preventDefault();
-    clearTimeout(timer);
-    timer = setTimeout(() => (clicks = 0), 1700);
-    if (++clicks === 5) {
-      clicks = 0;
-      if (!lite())
-        for (let i = 0; i < 12; i++) {
-          const candy = document.createElement('i');
-          candy.className = 'candy-drop';
-          candy.style.left = Math.random() * 95 + 'vw';
-          candy.style.background = ['#ffdf5b', '#f95487', '#5bcef1', '#ae8cff'][i % 4];
-          document.body.append(candy);
-          candy.animate([{ transform: 'none' }, { transform: 'translateY(105dvh) rotate(520deg)' }], {
-            duration: 700 + i * 50,
-            delay: i * 35,
-            easing: 'ease-in',
-          }).onfinish = () => candy.remove();
-        }
-      animate(fox, [{ rotate: '0deg' }, { rotate: '360deg' }], 580);
-      open('catch');
-    }
-  });
   document.addEventListener('heart-change', ({ detail: { button, added } }) => {
     tone(added ? 800 : 420);
     if (lite()) return;

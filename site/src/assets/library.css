@@ -62,7 +62,7 @@
 }
 .daily-label::before { content:'★ '; }
 .progress-note { top:auto; bottom:calc(var(--caption) + 6px); font-size:.75rem; left:10px; }
-.collection-game .save-game {
+.favorite-badge {
   position:absolute;
   top:10px;
   right:10px;
@@ -75,12 +75,11 @@
   border:0;
   border-radius:50%;
   background:#fffffff2;
-  color:#4b395e;
   box-shadow:0 2px 5px #28113433;
-  cursor:pointer;
+  pointer-events:none;
 }
-.save-game svg { width:19px; height:19px; overflow:visible; stroke:currentColor; stroke-width:2; fill:none; }
-.save-game[aria-pressed=true] svg, .detail-player-bar .save-game[aria-pressed=true] svg { color:#e62d60; fill:currentColor; }
+.favorite-badge svg, .save-game svg { width:19px; height:19px; overflow:visible; stroke:currentColor; stroke-width:2; fill:none; }
+.favorite-badge svg, .save-game[aria-pressed=true] svg, .detail-player-bar .save-game[aria-pressed=true] svg { color:#e62d60; fill:currentColor; }
 .save-game:focus-visible { outline:3px solid #ffcd44; outline-offset:1px; }
 .save-warning { position:fixed; inset:auto 10% 40px; text-align:center; background:var(--ink); color:var(--paper); padding:12px; border-radius:16px; z-index:20; }
 .roll { width:min(80vw,300px); padding:20px; border:none; border-radius:30px; background:var(--discovery-surface); color:var(--ink); text-align:center; }
@@ -91,14 +90,11 @@
 .melo-glasses, .melo-sleep, .asleep:not(.reading) .melo-eyes { display:none; }
 .reading .melo-glasses, .asleep:not(.reading) .melo-sleep { display:block; }
 .puzzled { transform:rotate(16deg); margin-bottom:10px; }
-@media (hover:hover) and (pointer:fine) {
-  .collection-game:not(:hover,:focus-within) .save-game[aria-pressed=false] { opacity:0; }
-}
 @media (max-width:700px) {
   .library-tools :is(button,a) { font-size:.85rem; padding-inline:10px; }
   .library-tools:not([hidden]) { margin-bottom:6px; scrollbar-width:none; }
-  .collection-game .save-game { top:6px; right:6px; width:28px; height:28px; }
-  .save-game svg { width:16px; height:16px; }
+  .favorite-badge { top:6px; right:6px; width:28px; height:28px; }
+  .favorite-badge svg, .save-game svg { width:16px; height:16px; }
   .daily-label { top:8px; left:8px; font-size:.73rem; }
   .progress-note { left:5px; padding:3px 5px; font-size:.66rem; }
   .daily .game-tile-label { font-size:.94rem; }
@@ -153,12 +149,8 @@
   outline-offset: -2px;
 }
 @media (pointer: coarse) {
-  .collection-game .save-game::before { content: ""; position: absolute; inset: -6px; }
   .library-tools :is(button,a), .quick-topics a, .surprise { min-height: 44px; }
   .quick-topics a { display: flex; align-items: center; }
-}
-@media (pointer: coarse) and (max-width:700px) {
-  .collection-game .save-game::before { inset: -8px; }
 }
 @media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
   .save-game:hover { scale:1.1; }
@@ -246,8 +238,7 @@ html[data-world=stars]{--wash:#1a1531;--tint:#332752;color-scheme:dark}
 [data-world=neon] .collection-game{outline:1px solid #ae79ff}
 [data-world=sakura] .collection-game,[data-world=candy] .collection-game,[data-world=sea] .collection-game{background:var(--tint)}
 @media(prefers-reduced-motion:reduce){.home-games-heading .melo{transition:none}}
-.candy-drop,.heart-spark{position:fixed;pointer-events:none;z-index:10001}
-.candy-drop{width:17px;height:11px;top:-15px;border-radius:8px;box-shadow:inset 0 3px #fff5}
+.heart-spark{position:fixed;pointer-events:none;z-index:10001}
 .heart-spark{width:9px;height:9px;background:#ffbd32;clip-path:polygon(50% 0,64% 36%,100% 50%,64% 64%,50% 100%,36% 64%,0 50%,36% 36%)}
 .melo[data-genre=driving] .melo-helmet,.melo[data-genre=puzzle] .melo-glasses{display:block}
 .melo[data-genre=driving] .melo-cap{display:none}

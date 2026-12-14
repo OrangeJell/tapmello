@@ -31,6 +31,11 @@
   border-bottom: 1px solid var(--discovery-nav-line);
   color: var(--discovery-ink);
 }
+html[data-world]:not([data-world=""]) .arcade-page .site-header {
+  --header-veil: color-mix(in srgb, var(--discovery-chrome) 85%, transparent);
+  background-image: linear-gradient(var(--header-veil), var(--header-veil)), var(--decor, none);
+  background-size: auto, var(--size, auto);
+}
 .discovery-shell .site-header .header-inner {
   min-height: calc(var(--site-bar) - 1px);
   padding: 0 max(var(--site-gutter), env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left));
