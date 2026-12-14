@@ -255,6 +255,9 @@ html[data-world]:not([data-world=""]) body.arcade-page {--paper:var(--wash);--gr
 .melo[data-genre=driving] .melo-cap{display:none}
 
 .header-preferences .melo-hub{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:50%;padding:0;border:2px solid light-dark(#fff,#372954);background:#ffe2a5;box-shadow:0 0 0 1px light-dark(#e4d7ee,#665187);cursor:pointer;position:relative}
+.melo-hub[aria-busy=true]::after{content:"";position:absolute;inset:0;border:3px solid var(--accent);border-top-color:transparent;border-radius:50%}
+@media(prefers-reduced-motion:no-preference){.melo-hub[aria-busy=true]::after{animation:hub-spin .75s linear infinite}}
+@keyframes hub-spin{to{rotate:360deg}}
 .melo-hub img{border-radius:50%}
 .melo-hub .melo{width:43px;position:absolute}
 .melo-hub:hover,.melo-hub:focus-visible{outline:2px solid var(--accent);outline-offset:2px}

@@ -1,4 +1,4 @@
-// Small entry points only. The extended library loads on demand.
+// Small entry points for the extended library.
 (() => {
   const $ = (s) => document.querySelector(s),
     root = document.documentElement;
@@ -145,9 +145,24 @@
     document.addEventListener('melo-roll', () => queueMicrotask(stamp));
     window.addEventListener('pageshow', stamp);
   }
+  // Fetch the static imports and stylesheet in parallel without opening the dialog.
+  let clubPromise;
+  function prepareClub() {
+    if (clubPromise) return clubPromise;
+    for (const file of ['profile.js', 'words.js', 'looks.js', 'rewards.js', 'club.css']) {
+      const link = document.createElement('link');
+      link.href = '/assets/melo/' + file;
+      link.rel = file.endsWith('.css') ? 'preload' : 'modulepreload';
+      if (link.rel === 'preload') link.as = 'style';
+      document.head.append(link);
+    }
+    clubPromise = import('/assets/melo/club.js');
+    clubPromise.catch(() => { clubPromise = null; });
+    return clubPromise;
+  }
   async function open(page, id) {
     try {
-      const club = await import('/assets/melo/club.js');
+      const club = await prepareClub();
       await club.show(ctx, page, id);
     } catch (error) {
       console.error(error);
@@ -248,7 +263,22 @@
   if (hub) {
     hub.ariaLabel = hub.title = personal;
     hub.hidden = false;
-    hub.onclick = () => open('main');
+    const warmClub = () => navigator.onLine && prepareClub();
+    hub.addEventListener('pointerenter', warmClub, { once: true });
+    hub.addEventListener('focus', warmClub, { once: true });
+    if (!navigator.connection?.saveData) {
+      if (window.requestIdleCallback) requestIdleCallback(warmClub, { timeout: 1500 });
+      else setTimeout(warmClub, 500);
+    }
+    hub.onclick = async () => {
+      if (hub.ariaBusy === 'true') return;
+      hub.ariaBusy = 'true';
+      try {
+        await open('main');
+      } finally {
+        hub.removeAttribute('aria-busy');
+      }
+    };
     if (home && fox) hub.replaceChildren(fox.cloneNode(true));
     ctx.hub = hub;
   }
