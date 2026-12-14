@@ -205,8 +205,6 @@ html[data-world=neon] {--wash:#140d32;--tint:#362766;color-scheme:dark}
 [data-world=sakura] {--wash:light-dark(#fff0f6,#341e30);--tint:light-dark(#ffdaeb,#4a2843)}
 html[data-world=oled]{--wash:#000;--tint:#171717;color-scheme:dark}
 html[data-world=stars]{--wash:#1a1531;--tint:#332752;color-scheme:dark}
-html[data-world]:not([data-world=""]) body.arcade-page {--paper:var(--wash);--green:var(--tint);background-color:var(--wash)}
-[data-world=oled] body.arcade-page{background-image:none}
 @media(prefers-reduced-motion:no-preference){
  [data-game-tile] .game-tile-art {
    transition:transform 210ms cubic-bezier(.2,.8,.2,1),scale 340ms cubic-bezier(.22,1.8,.36,1),box-shadow 220ms ease;
@@ -277,7 +275,15 @@ html[data-world=pixel],[data-scene=pixel]{--scene:light-dark(#d7efca,#203520);--
 html[data-world=sakura],[data-scene=sakura]{--scene:light-dark(#ffe1ee,#44243c);--decor:radial-gradient(ellipse 6px 3px at 24% 30%,#ec70ab69 80%,transparent),radial-gradient(ellipse 3px 6px at 70% 65%,#e573a650 80%,transparent);--size:48px 49px,59px 53px}
 html[data-world=neon],[data-scene=neon]{--scene:#140d32;--decor:linear-gradient(125deg,transparent 48%,#f63cb255 49%,transparent 50%),linear-gradient(55deg,transparent 48%,#24d9ff44 49%,transparent 50%);--size:64px 89px}
 html[data-world=oled],[data-scene=oled]{--scene:#000;--decor:none}
-html[data-world]:not([data-world=""]) body.arcade-page{background-color:var(--scene);background-image:var(--decor,none);background-size:var(--size,auto);--paper:var(--scene)}
+/* Soften the pattern behind text while keeping the shop samples vivid. */
+html[data-world]:not([data-world=""]) body.arcade-page {
+  --paper: var(--wash, color-mix(in srgb, var(--scene) 52%, light-dark(white, black)));
+  --green: var(--tint);
+  --veil: color-mix(in srgb, var(--paper) 78%, transparent);
+  background-color: var(--paper);
+  background-image: linear-gradient(var(--veil), var(--veil)), var(--decor, none);
+  background-size: auto, var(--size, auto);
+}
 .header-preferences .melo-hub[hidden]{display:none}
 .melo[data-react] .melo-head{transform-origin:66px 53px}
 .melo-smile,.melo[data-react] :is(.melo-eyes,.melo-love,.melo-sleep){display:none}
